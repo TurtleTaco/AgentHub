@@ -1,0 +1,80 @@
+{
+ "version": "v1 draft — Enterprise Knowledge AI; refined after profiling",
+ "lifecycle": ["Capture", "Structure", "Put to work"],
+ "domains": [
+  {"id":"SEARCH","stage":"Put to work","name":"Enterprise Search & Company Brain","def":"Ask anything about the company and get a grounded answer.","categories":[
+   {"id":"SEARCH.search","name":"Enterprise search & answer engines","def":"Permission-aware search and cited answers across company apps."},
+   {"id":"SEARCH.brain","name":"Work-AI assistants / company brain","def":"Chat assistants and agents that know the whole company's knowledge."},
+   {"id":"SEARCH.private","name":"Private & sovereign AI workspaces","def":"Single-tenant, on-prem or sovereign assistants with model choice and governance."},
+   {"id":"SEARCH.selfserve","name":"Employee self-service answers","def":"HR, IT and policy answers for employees in Slack/Teams/portals."}]},
+  {"id":"KB","stage":"Structure","name":"Knowledge Bases & Content","def":"Curate, verify and keep company knowledge fresh.","categories":[
+   {"id":"KB.wiki","name":"AI knowledge bases & wikis","def":"Knowledge bases with AI authoring, verification and answers."},
+   {"id":"KB.quality","name":"Knowledge quality & governance","def":"Detect stale, duplicate, conflicting or risky content before AI uses it."},
+   {"id":"KB.intranet","name":"Intranets & employee experience","def":"Employee portals and comms with AI search and answers."},
+   {"id":"KB.support","name":"Support knowledge management","def":"Agent-facing knowledge (KCS) for contact centres and service teams."},
+   {"id":"KB.docs","name":"Product docs & developer knowledge","def":"Docs platforms and AI answer bots over product documentation."}]},
+  {"id":"FLOW","stage":"Capture","name":"Workflow & Process Capture","def":"Learn how work is actually done.","categories":[
+   {"id":"FLOW.mining","name":"Process mining & intelligence","def":"Reconstruct processes from system event logs."},
+   {"id":"FLOW.task","name":"Task mining & activity capture","def":"Capture desktop/screen activity to see how people work."},
+   {"id":"FLOW.sop","name":"SOP & how-to documentation","def":"Turn recorded work into step-by-step guides and SOPs."},
+   {"id":"FLOW.dap","name":"Digital adoption & in-app guidance","def":"Overlay process knowledge inside apps; capture usage."},
+   {"id":"FLOW.observe","name":"Learn-by-observation agents","def":"Watch workflows and turn them into agents or automations."},
+   {"id":"FLOW.decision","name":"Decision traces & context graphs","def":"Capture why decisions were made, as reusable context."}]},
+  {"id":"PEOPLE","stage":"Capture","name":"Tacit & Expert Knowledge","def":"Get know-how out of people's heads.","categories":[
+   {"id":"PEOPLE.experts","name":"Expertise location & skills graphs","def":"Find who knows what; skills and expertise inference."},
+   {"id":"PEOPLE.elicit","name":"Knowledge elicitation & retention","def":"AI interviews and capture of expert know-how before people leave."},
+   {"id":"PEOPLE.frontline","name":"Frontline, field & industrial know-how","def":"Capture technician and operator knowledge; guide work on the floor."},
+   {"id":"PEOPLE.learning","name":"Onboarding & learning from company knowledge","def":"Generate training and onboarding from internal knowledge."},
+   {"id":"PEOPLE.community","name":"Internal Q&A & video knowledge","def":"Internal Q&A communities and video-based knowledge capture."}]},
+  {"id":"CONV","stage":"Capture","name":"Conversations & Communications","def":"Turn what is said into reusable knowledge.","categories":[
+   {"id":"CONV.meetings","name":"Meeting memory & notes","def":"Record, summarise and make meetings searchable as org memory."},
+   {"id":"CONV.revenue","name":"Customer conversation intelligence","def":"Mine sales/customer calls for knowledge and insight."},
+   {"id":"CONV.voc","name":"Voice of customer from tickets & feedback","def":"Distil support tickets, reviews and feedback into themes."},
+   {"id":"CONV.comms","name":"Email & chat knowledge mining","def":"Extract knowledge and decisions from email, Slack and Teams."}]},
+  {"id":"DATA","stage":"Structure","name":"Data, Semantics & Ontologies","def":"Model what the business's data means.","categories":[
+   {"id":"DATA.graph","name":"Knowledge graphs & graph databases","def":"Store entities and relationships as a graph for AI."},
+   {"id":"DATA.ontology","name":"Ontology & operational twin platforms","def":"Model the enterprise as objects, links and actions (Palantir class)."},
+   {"id":"DATA.semantic","name":"Semantic layers & metrics","def":"Governed business definitions and metrics that ground AI answers."},
+   {"id":"DATA.catalog","name":"AI data catalogs & glossaries","def":"Metadata, lineage and business glossary that tell AI what data means."},
+   {"id":"DATA.context","name":"Business context for data agents","def":"Context layers that make text-to-SQL and analytics agents accurate."},
+   {"id":"DATA.decision","name":"Decision intelligence","def":"Model business decisions and recommend actions from enterprise data."}]},
+  {"id":"MEM","stage":"Structure","name":"Context, Memory & RAG Infrastructure","def":"Plumbing that feeds company knowledge into models and agents.","categories":[
+   {"id":"MEM.ingest","name":"Document ingestion & parsing","def":"Parse, chunk and structure documents for AI."},
+   {"id":"MEM.rag","name":"Enterprise RAG & retrieval platforms","def":"Managed retrieval and grounded generation over company data."},
+   {"id":"MEM.memory","name":"Agent memory & context engineering","def":"Long-term memory and context assembly for agents."},
+   {"id":"MEM.vector","name":"Vector databases & search engines","def":"Store and retrieve embeddings at scale."},
+   {"id":"MEM.connect","name":"Connectors & integration layers","def":"Pipe company apps' data into AI with permissions."},
+   {"id":"MEM.models","name":"Custom models from company data","def":"Fine-tune, distil or train models on enterprise knowledge."}]},
+  {"id":"OUT","stage":"Put to work","name":"Answering Outsiders","def":"Use company knowledge to answer customers, buyers and auditors.","categories":[
+   {"id":"OUT.rfp","name":"RFP & proposal response","def":"Answer RFPs/RFIs and draft proposals from a company knowledge library."},
+   {"id":"OUT.security","name":"Security questionnaires, DDQs & trust centres","def":"Answer security and due-diligence questionnaires from approved knowledge."},
+   {"id":"OUT.sales","name":"Sales enablement knowledge","def":"Product and competitive knowledge served to sellers in context."},
+   {"id":"OUT.brand","name":"Brand & product knowledge for content","def":"Generate on-brand content grounded in company voice and product facts."},
+   {"id":"OUT.support","name":"Customer-facing knowledge agents","def":"Support agents that answer customers from company knowledge and policies."}]},
+  {"id":"APPLY","stage":"Put to work","name":"Knowledge-grounded Work & Agents","def":"Turn company knowledge into finished work and actions.","categories":[
+   {"id":"APPLY.draft","name":"Deliverables drafted from past work","def":"Draft documents, decks and models in the company's style from its own past work."},
+   {"id":"APPLY.builders","name":"Agent builders on company knowledge","def":"Build agents and workflows grounded in company knowledge."},
+   {"id":"APPLY.workers","name":"Digital workers trained on SOPs","def":"Agents that execute internal processes the way the company does."},
+   {"id":"APPLY.services","name":"Forward-deployed knowledge services","def":"Services firms that embed to distil enterprise knowledge into AI systems."}]},
+  {"id":"VERT","stage":"Put to work","name":"Vertical Institutional Memory","def":"Knowledge AI built for one industry.","categories":[
+   {"id":"VERT.ps","name":"Consulting & professional services","def":"Institutional memory for consulting, advisory and services firms (Verra)."},
+   {"id":"VERT.finance","name":"Investment & PE deal memory","def":"Deal history, memos and portfolio knowledge for investment firms."},
+   {"id":"VERT.code","name":"Software engineering knowledge","def":"Codebase understanding, internal docs and engineering Q&A."},
+   {"id":"VERT.aec","name":"AEC & construction projects","def":"Project documents, specs and lessons learned for builders and engineers."},
+   {"id":"VERT.industrial","name":"Manufacturing, energy & industrial","def":"Engineering, maintenance and operations knowledge for industrial firms."},
+   {"id":"VERT.rnd","name":"R&D, life sciences & healthcare","def":"Research, regulatory and clinical-operations knowledge."},
+   {"id":"VERT.public","name":"Government & defense","def":"Institutional knowledge for public-sector and defense organisations."}]}
+ ],
+ "sources": ["Documents & content","Structured data","Workflows & screen activity","Conversations & communications","People / tacit expertise","Code & technical systems","Customer interactions"],
+ "models": [
+  {"id":"platform","name":"Horizontal AI platform","def":"Broad knowledge AI platform serving many functions."},
+  {"id":"point","name":"Point solution","def":"Focused product for one job or function."},
+  {"id":"vertical","name":"Vertical solution","def":"Built for one industry."},
+  {"id":"suite","name":"Incumbent suite","def":"Established software company adding knowledge AI to an installed base."},
+  {"id":"infra","name":"Infrastructure / API","def":"Components sold to builders."},
+  {"id":"services","name":"AI-native services","def":"Delivers outcomes with people plus AI."}
+ ],
+ "customers": ["Enterprise-wide (all employees)","IT & knowledge management","Customer support & service","Sales & revenue teams","Marketing & brand teams","Engineering & R&D","Operations & process excellence","HR & L&D","Data & analytics teams","Security & compliance teams","Consulting & professional services","Investment & financial firms","Manufacturing & field operations","AEC & construction","Public sector","SMBs","AI/ML developers"],
+ "surfaces": ["Web app","Slack / Teams","Browser extension","Desktop / screen capture","Microsoft Office add-in","Meeting bot","API / SDK","Mobile / wearable","People-delivered service"],
+ "deployment": ["Multi-tenant SaaS","Single-tenant / private cloud","On-premise","Bring your own model"]
+}

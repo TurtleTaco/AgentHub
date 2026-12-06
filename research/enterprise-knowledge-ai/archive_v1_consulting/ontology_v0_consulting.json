@@ -1,0 +1,94 @@
+{
+ "version": "v0 (provisional, from 464 discovery segment labels; refined after profiling)",
+ "domains": [
+  {"id":"KNOW","name":"Firm Knowledge & Institutional Memory","def":"Make a firm's own accumulated knowledge findable and reusable.","categories":[
+   {"id":"KNOW.memory","name":"Institutional memory over past work","def":"Index a firm's past deliverables, proposals, decks and models; cited answers and reuse. Verra's core."},
+   {"id":"KNOW.search","name":"Enterprise search & work AI","def":"Horizontal search/assistant across company apps (Glean class)."},
+   {"id":"KNOW.wiki","name":"Knowledge bases & wikis with AI","def":"Curated knowledge bases, verified answers, intranet KM."},
+   {"id":"KNOW.experts","name":"Expertise location & credentials","def":"Find who knows what; CVs, project references, credentials, expert matching inside a firm."},
+   {"id":"KNOW.tacit","name":"Tacit-knowledge capture","def":"Capture know-how from experts: SOPs, process recording, interview-based knowledge capture."},
+   {"id":"KNOW.context","name":"Context layers for AI agents","def":"Knowledge graphs / semantic context layers that ground enterprise agents."}]},
+  {"id":"DELIV","name":"Deliverable Production","def":"Produce the artefacts clients pay for: decks, models, reports.","categories":[
+   {"id":"DELIV.slides","name":"AI deck & slide generation","def":"Generate presentations from prompts, documents or data."},
+   {"id":"DELIV.pptaddin","name":"PowerPoint productivity & slide QA","def":"PowerPoint add-ins for charts, formatting, storyline and slide checking (think-cell class)."},
+   {"id":"DELIV.brand","name":"Slide libraries, templates & brand control","def":"Reusable slide/content libraries, template and brand governance across Office."},
+   {"id":"DELIV.excel","name":"Excel & spreadsheet AI agents","def":"AI that builds, edits and analyses spreadsheets and financial models."},
+   {"id":"DELIV.modelaudit","name":"Model auditing & spreadsheet risk","def":"Check, audit and de-risk complex spreadsheets and models."},
+   {"id":"DELIV.word","name":"Report & memo drafting","def":"Draft reports, memos and documents, often inside Word, from firm knowledge."},
+   {"id":"DELIV.data2doc","name":"Data-to-document automation","def":"Push data and charts into decks/reports automatically and keep them updated."},
+   {"id":"DELIV.pitch","name":"Pitch books & banker materials","def":"Generate pitch books, CIMs, teasers and comps pages."}]},
+  {"id":"ASSIST","name":"AI Workspaces, Copilots & Agents","def":"General AI work surfaces used by knowledge workers.","categories":[
+   {"id":"ASSIST.consult","name":"Consultant & advisor copilots","def":"AI workspaces built specifically for consultants, advisors or analysts."},
+   {"id":"ASSIST.secure","name":"Secure / private enterprise AI assistants","def":"Private-GPT, single-tenant or sovereign assistants with model choice and governance."},
+   {"id":"ASSIST.agents","name":"Agent builders & workflow automation","def":"No-code/low-code builders for AI agents and multi-step knowledge workflows."},
+   {"id":"ASSIST.bulk","name":"Bulk document analysis & extraction grids","def":"Ask questions across many documents; extract into tables (matrix/grid UX)."},
+   {"id":"ASSIST.data","name":"AI data-analyst agents","def":"Agents that query, analyse and chart data for analysts."}]},
+  {"id":"RES","name":"Research, Market Intelligence & Diligence","def":"Secondary research and analysis that feeds advice.","categories":[
+   {"id":"RES.desk","name":"AI desk research & market analysis","def":"Deep-research agents for markets, industries, sizing and trends."},
+   {"id":"RES.company","name":"Company intelligence & deal sourcing","def":"Private/public company data, market maps, target lists, sourcing."},
+   {"id":"RES.ci","name":"Competitive intelligence","def":"Track competitors, battlecards, win/loss, market signals."},
+   {"id":"RES.cdd","name":"Commercial due diligence automation","def":"Automated CDD: market, customer and competitor work for deals."},
+   {"id":"RES.data","name":"Market data & content with AI layer","def":"Research/data publishers adding AI Q&A over proprietary content."},
+   {"id":"RES.webapi","name":"Search & web-research APIs","def":"Search, crawl and deep-research APIs used to build research agents."},
+   {"id":"RES.strategy","name":"Strategy & decision intelligence","def":"Scenario planning, strategy frameworks, AI decision support and strategy diagnostics."}]},
+  {"id":"PRIM","name":"Primary Research & Expert Insight","def":"Collect new insight from people: experts, customers, simulated respondents.","categories":[
+   {"id":"PRIM.network","name":"Expert networks & call marketplaces","def":"Source and schedule expert calls; AI matching and compliance."},
+   {"id":"PRIM.transcripts","name":"Expert-call transcript libraries","def":"Searchable libraries of expert-interview transcripts."},
+   {"id":"PRIM.interviews","name":"AI-moderated interviews","def":"AI runs voice/video/chat interviews with customers, buyers or experts at scale."},
+   {"id":"PRIM.synthetic","name":"Synthetic respondents & simulation","def":"Simulated customers, digital twins and population models answering research questions."},
+   {"id":"PRIM.survey","name":"Surveys, panels & quant analysis","def":"AI survey design, B2B panels and automated quantitative analysis."},
+   {"id":"PRIM.qual","name":"Qualitative synthesis & insight repositories","def":"Analyse interviews/notes into themes; research repositories."}]},
+  {"id":"WIN","name":"Proposals, Bids & Business Development","def":"Win the work: responses, proposals and pursuit.","categories":[
+   {"id":"WIN.rfp","name":"RFP & RFI response automation","def":"Answer RFPs/RFIs from a content library with AI drafting."},
+   {"id":"WIN.tender","name":"Public tenders & bid writing","def":"Find and write public-sector tenders (UK/EU/APAC)."},
+   {"id":"WIN.govcon","name":"GovCon capture & proposals","def":"US federal capture, compliance matrices and proposal writing."},
+   {"id":"WIN.secq","name":"Security questionnaires & DDQs","def":"Security reviews, due-diligence questionnaires, trust centres."},
+   {"id":"WIN.proposal","name":"Proposals & SOWs for services firms","def":"Proposal, SOW and pitch generation for consulting, agency and AEC firms."},
+   {"id":"WIN.pursuit","name":"Pursuit & opportunity intelligence","def":"Signal tracking and account intelligence to find and qualify opportunities."}]},
+  {"id":"FIN","name":"Banking, PE & Investment Knowledge Work","def":"Analyst work in deals and investing.","categories":[
+   {"id":"FIN.analyst","name":"AI analyst platforms for IB/PE","def":"Agents for deal teams: comps, memos, screening, pitch prep."},
+   {"id":"FIN.research","name":"Investment research copilots","def":"Research assistants over filings, transcripts and news (mostly public markets)."},
+   {"id":"FIN.extract","name":"Financial data extraction","def":"Extract KPIs and statements from filings, CIMs and documents."},
+   {"id":"FIN.dd","name":"Deal diligence & data rooms","def":"Data-room analysis, diligence workflows and VDRs with AI."},
+   {"id":"FIN.portfolio","name":"Portfolio monitoring & valuation","def":"Track portfolio companies, valuations and reporting."},
+   {"id":"FIN.memory","name":"Deal memory & deal CRM","def":"Institutional memory and relationship CRM for investment firms."},
+   {"id":"FIN.fpa","name":"FP&A & corporate finance modeling","def":"Planning, budgeting and finance modeling tools with AI (corporate finance teams)."}]},
+  {"id":"ACCT","name":"Accounting, Audit & Tax Firm AI","def":"Knowledge work of CPA firms and the Big 4.","categories":[
+   {"id":"ACCT.audit","name":"Audit automation & assurance","def":"Audit testing, evidence matching, risk analytics, audit workflow."},
+   {"id":"ACCT.tax","name":"Tax research & preparation","def":"Tax research Q&A, return prep and tax advisory drafting."},
+   {"id":"ACCT.close","name":"Bookkeeping & close agents for firms","def":"Client accounting, reconciliation and close automation used by firms."},
+   {"id":"ACCT.practice","name":"Accounting practice management","def":"Client workflow, engagement, document collection and portals for firms."},
+   {"id":"ACCT.qoe","name":"Financial due diligence & QoE","def":"Quality-of-earnings and transaction-advisory analysis."},
+   {"id":"ACCT.controls","name":"Internal audit, SOX & controls","def":"Internal audit, SOX testing and controls monitoring."}]},
+  {"id":"OPS","name":"Running the Professional-Services Firm","def":"Operate the firm: people, projects, money, clients.","categories":[
+   {"id":"OPS.psa","name":"PSA & project financials","def":"Professional services automation: projects, budgets, billing, utilisation."},
+   {"id":"OPS.resource","name":"Resourcing & staffing","def":"Match people to projects; capacity planning; skills inventory."},
+   {"id":"OPS.time","name":"AI time capture","def":"Automatic timesheets and activity capture for billable work."},
+   {"id":"OPS.pricing","name":"Scoping, pricing & engagement letters","def":"Estimate, price and paper engagements."},
+   {"id":"OPS.crm","name":"Relationship intelligence & PS CRM","def":"Relationship mapping, CRM and BD analytics for firms."},
+   {"id":"OPS.feedback","name":"Client feedback & experience","def":"Client listening, NPS and service-quality analytics for firms."},
+   {"id":"OPS.talent","name":"Talent marketplaces & skills","def":"Internal talent mobility and skills intelligence."}]},
+  {"id":"MEET","name":"Meetings & Client Conversations","def":"Capture and use what is said with clients.","categories":[
+   {"id":"MEET.notes","name":"AI meeting notes","def":"Record, transcribe and summarise meetings into notes and actions."},
+   {"id":"MEET.intel","name":"Conversation intelligence","def":"Analyse client/sales conversations for insight and coaching."}]},
+  {"id":"SERV","name":"AI-native Services & Talent Models","def":"Sell outcomes or people, with AI at the core.","categories":[
+   {"id":"SERV.consultancy","name":"AI-native consultancies & AI boutiques","def":"Consulting firms built around AI delivery, or AI strategy/implementation boutiques."},
+   {"id":"SERV.fde","name":"Forward-deployed AI engineering firms","def":"Firms that embed engineers to build AI systems for enterprises."},
+   {"id":"SERV.rollup","name":"AI roll-ups of services firms","def":"Acquire traditional services firms (accounting, IT, etc.) and transform them with AI."},
+   {"id":"SERV.acctfirm","name":"AI-native accounting, audit & tax firms","def":"Licensed or service-delivering accounting/audit/tax firms built on AI."},
+   {"id":"SERV.marketplace","name":"Consultant talent marketplaces","def":"Match independent consultants and experts to projects."},
+   {"id":"SERV.kpo","name":"Tech-enabled research & KPO services","def":"Outsourced research, analytics and pitchbook services using AI."},
+   {"id":"SERV.substitute","name":"AI consulting substitutes for SMBs","def":"Self-serve AI 'consultant' products replacing advisory for smaller firms."}]}
+ ],
+ "models": [
+  {"id":"platform","name":"Horizontal AI platform","def":"Broad AI workspace or engine serving many tasks."},
+  {"id":"point","name":"Point solution","def":"Focused product for one workflow or vertical."},
+  {"id":"suite","name":"Incumbent suite / data vendor","def":"Established software or data company adding AI to an installed base."},
+  {"id":"services","name":"AI-native services","def":"Sells outcomes or delivered work, powered by AI."},
+  {"id":"marketplace","name":"Marketplace / network","def":"Two-sided network of experts, consultants or respondents."},
+  {"id":"infra","name":"Infrastructure / API","def":"APIs, data or tooling sold to builders."}
+ ],
+ "customers": ["Strategy & management consulting","Big 4 & large advisory","Boutique & independent consultants","Economic & expert consulting","IT services & systems integrators","Engineering & AEC firms","Accounting, audit & tax firms","Investment banks & M&A advisory","Private equity & VC","Asset managers & hedge funds","Corporate strategy & finance teams","Market research & insights teams","Sales, bid & proposal teams","Government contractors","General enterprise knowledge workers","SMBs & founders","Agencies"],
+ "surfaces": ["PowerPoint add-in","Excel add-in","Word add-in","Outlook / email","Slack / Teams","Web app","Desktop app","Browser extension","Mobile","API / SDK","Voice / phone","People-delivered service"],
+ "deployment": ["Multi-tenant SaaS","Single-tenant / private cloud","On-premise","Bring your own model"]
+}
