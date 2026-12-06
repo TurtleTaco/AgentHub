@@ -8,3 +8,6 @@
 - Thin-evidence carry-overs flagged in v2-00a/v2-00b notes (UK bid / GovCon tools)
 - Regions still thin: Southeast Asia, Middle East, Latin America
 - Acquired retrieval infra (Neeva, Rockset, MosaicML, Lilac...) and regional sovereign LLMs: likely out or adjacent; confirm in profiling
+- K0494 merged two companies: profiled "Together" (mentoring); Together AI (fine-tuning infra) needs its own entry
+- K0499 Delphi: two companies share the name; profiled delphi.ai
+- Unconfirmed acquisitions to check: Procore–Datagrid, Meta–Limitless, Parsable ownership

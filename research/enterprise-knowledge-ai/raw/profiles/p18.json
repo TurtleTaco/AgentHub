@@ -2572,5 +2572,2366 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge only; HQ city, founders, founding year and funding unknown; integrations unverified."
+ },
+ {
+  "cid": "K0891",
+  "name": "Claap",
+  "website": "claap.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Video workspace and AI notetaker capturing sales calls into deal knowledge, automatic CRM updates and a searchable video library.",
+  "problem": "Sales call knowledge stays in reps' heads and CRMs stay incomplete.",
+  "products": [
+   {
+    "name": "Claap AI notetaker",
+    "description": "Records and transcribes sales and team meetings with AI notes.",
+    "capabilities": [
+     "record meetings",
+     "transcribe calls",
+     "summarize meetings"
+    ]
+   },
+   {
+    "name": "CRM autofill and deal insights",
+    "description": "Fills CRM fields and builds deal summaries from calls.",
+    "capabilities": [
+     "update crm fields automatically",
+     "summarize deal history"
+    ]
+   },
+   {
+    "name": "Screen and video recording",
+    "description": "Async video messages and screen recordings shared in a workspace.",
+    "capabilities": [
+     "record screen videos",
+     "share async video"
+    ]
+   },
+   {
+    "name": "Video library / wiki",
+    "description": "Searchable library of recordings organised as team knowledge.",
+    "capabilities": [
+     "search meeting history",
+     "organize recordings into knowledge library"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe calls",
+   "summarize meetings",
+   "update crm fields automatically",
+   "summarize deal history",
+   "record screen videos",
+   "share async video",
+   "search meeting history",
+   "organize recordings into knowledge library"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ASR plus LLM extraction mapping call content to CRM fields and deal summaries.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "HubSpot",
+   "Salesforce",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Combines async video with sales call capture",
+   "CRM autofill focus"
+  ],
+  "news": [],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "CONV.meetings",
+   "PEOPLE.community"
+  ],
+  "model": "point",
+  "unique_angle": "Async video workspace repositioned as sales-call deal knowledge tool.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; Paris-based; founders (possibly Robin Bonduelle, Pierre Touzeau), founding year (~2020) and seed funding unverified."
+ },
+ {
+  "cid": "K0975",
+  "name": "Clova Note (Naver)",
+  "website": "naver.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": "Naver Corporation",
+  "hq_city": "Seongnam",
+  "hq_country": "South Korea",
+  "founded": 1999,
+  "founders": [
+   "Lee Hae-jin"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "product of Naver Corporation (KRX-listed)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "not applicable (public company)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI voice notes app transcribing and summarising meetings, lectures and calls, mainly for the Korean market, alongside Naver's enterprise collaboration suite.",
+  "problem": "Korean-language meetings and calls are hard to record, transcribe and summarise accurately.",
+  "products": [
+   {
+    "name": "CLOVA Note",
+    "description": "Mobile/web app recording and transcribing conversations with speaker separation and AI summaries.",
+    "capabilities": [
+     "record meetings",
+     "transcribe audio",
+     "detect speakers",
+     "summarize meetings",
+     "search transcripts"
+    ]
+   },
+   {
+    "name": "NAVER WORKS",
+    "description": "Enterprise collaboration suite with messaging and AI meeting notes (meeting-notes features unverified).",
+    "capabilities": [
+     "summarize meetings",
+     "share meeting notes with team"
+    ]
+   },
+   {
+    "name": "HyperCLOVA X",
+    "description": "Naver's Korean-centric LLM powering summaries and enterprise AI offerings.",
+    "capabilities": [
+     "generate korean-language summaries"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe audio",
+   "detect speakers",
+   "summarize meetings",
+   "search transcripts",
+   "share meeting notes with team",
+   "generate korean-language summaries"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Mobile / wearable",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Naver's in-house Korean speech recognition (CLOVA Speech) with HyperCLOVA X summarisation.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Best-in-class Korean speech recognition",
+   "Distribution through Naver ecosystem"
+  ],
+  "news": [],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings"
+  ],
+  "model": "suite",
+  "unique_angle": "Korean-language meeting notes backed by an in-house LLM and ASR.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Profile covers CLOVA Note only; employee band reflects Naver group (consolidated) and is unverified. Product URL likely clovanote.naver.com (not in evidence)."
+ },
+ {
+  "cid": "K0885",
+  "name": "Grain",
+  "website": "grain.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI notetaker for customer-facing teams capturing call highlights, notes and insights into a searchable library and CRM.",
+  "problem": "Customer call insights are not shared or logged consistently.",
+  "products": [
+   {
+    "name": "Grain AI notetaker",
+    "description": "Records and transcribes calls with AI notes and action items.",
+    "capabilities": [
+     "record meetings",
+     "transcribe calls",
+     "summarize meetings",
+     "extract action items"
+    ]
+   },
+   {
+    "name": "Highlights, clips and stories",
+    "description": "Clip key moments and assemble highlight reels for sharing.",
+    "capabilities": [
+     "create highlight clips",
+     "share call snippets"
+    ]
+   },
+   {
+    "name": "CRM sync and deal insights",
+    "description": "Logs notes and fields to HubSpot/Salesforce and surfaces deal signals.",
+    "capabilities": [
+     "sync notes to crm",
+     "surface deal signals"
+    ]
+   },
+   {
+    "name": "Customer insights library",
+    "description": "Searchable library of customer conversations for product/research teams.",
+    "capabilities": [
+     "search meeting history",
+     "tag customer insights"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe calls",
+   "summarize meetings",
+   "extract action items",
+   "create highlight clips",
+   "share call snippets",
+   "sync notes to crm",
+   "surface deal signals",
+   "search meeting history",
+   "tag customer insights"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Customer support & service",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ASR plus LLM summarisation and CRM field extraction.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "HubSpot",
+   "Salesforce",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Clip-and-share highlight workflow",
+   "Customer-facing team focus"
+  ],
+  "news": [],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "CONV.meetings",
+   "CONV.voc"
+  ],
+  "model": "point",
+  "unique_angle": "Highlight clips and insight library from customer calls.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ (believed US), founders, founding year and funding unverified."
+ },
+ {
+  "cid": "K0883",
+  "name": "Krisp",
+  "website": "krisp.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Berkeley, CA",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Davit Baghdasaryan",
+   "Artavazd Minasyan"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A plus extension (per model knowledge; unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Voice AI company adding an AI meeting assistant to noise cancellation, capturing transcripts and notes across any call app without bots.",
+  "problem": "Noisy calls and manual note-taking hurt communication and lose meeting knowledge.",
+  "products": [
+   {
+    "name": "Krisp Noise Cancellation",
+    "description": "On-device AI removing background noise, voices and echo across call apps.",
+    "capabilities": [
+     "cancel background noise",
+     "remove echo"
+    ]
+   },
+   {
+    "name": "Krisp AI Meeting Assistant",
+    "description": "Bot-free recording, transcription, AI notes and action items across call apps.",
+    "capabilities": [
+     "record meetings without bot",
+     "transcribe calls",
+     "summarize meetings",
+     "extract action items",
+     "search meeting history"
+    ]
+   },
+   {
+    "name": "Krisp Accent Conversion and AI Voice Translation",
+    "description": "Real-time accent conversion and translation for call centres (translation details unverified).",
+    "capabilities": [
+     "convert accents in real time",
+     "translate speech in real time"
+    ]
+   },
+   {
+    "name": "Krisp for Call Centers and Voice AI SDK",
+    "description": "Contact-centre deployment and SDKs for embedding voice processing.",
+    "capabilities": [
+     "embed voice processing via sdk"
+    ]
+   }
+  ],
+  "capabilities": [
+   "cancel background noise",
+   "remove echo",
+   "record meetings without bot",
+   "transcribe calls",
+   "summarize meetings",
+   "extract action items",
+   "search meeting history",
+   "convert accents in real time",
+   "translate speech in real time",
+   "embed voice processing via sdk"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Customer support & service",
+   "SMBs",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Desktop / screen capture",
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "On-device speech enhancement models plus ASR and LLM summarisation for meeting notes.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "Slack",
+   "HubSpot",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "On-device voice processing works with any call app",
+   "Large installed base from noise cancellation"
+  ],
+  "news": [],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Distribution via noise-cancellation installs; on-device, bot-free capture.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders and Berkeley/Yerevan footprint believed correct; funding totals unverified. Core is voice processing, so adjacent."
+ },
+ {
+  "cid": "K0889",
+  "name": "Laxis",
+  "website": "laxis.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI meeting assistant capturing customer conversations into notes, insights and CRM records for revenue teams, extended into AI-assisted prospecting.",
+  "problem": "Revenue teams lose customer conversation details and spend time on CRM entry.",
+  "products": [
+   {
+    "name": "Laxis AI meeting assistant",
+    "description": "Records and transcribes customer meetings with AI notes and highlights.",
+    "capabilities": [
+     "record meetings",
+     "transcribe calls",
+     "summarize meetings",
+     "extract action items"
+    ]
+   },
+   {
+    "name": "CRM sync",
+    "description": "Pushes notes and key fields into CRM.",
+    "capabilities": [
+     "sync notes to crm"
+    ]
+   },
+   {
+    "name": "AI sales prospecting assistant",
+    "description": "AI tooling for lead research and outreach (details unverified).",
+    "capabilities": [
+     "research prospects",
+     "draft outreach messages"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe calls",
+   "summarize meetings",
+   "extract action items",
+   "sync notes to crm",
+   "research prospects",
+   "draft outreach messages"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ASR plus LLM summarisation and extraction into CRM.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "Salesforce",
+   "HubSpot"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Revenue-team focus with prospecting add-ons"
+  ],
+  "news": [],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Small revenue-team notetaker extending into prospecting.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ city, founders, founding year, funding and prospecting product unverified."
+ },
+ {
+  "cid": "K0884",
+  "name": "MeetGeek",
+  "website": "meetgeek.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI meeting assistant recording, transcribing and summarising meetings into a searchable repository of team meetings with automations.",
+  "problem": "Teams cannot find what was discussed or decided in past meetings.",
+  "products": [
+   {
+    "name": "MeetGeek AI meeting assistant",
+    "description": "Auto-joins and records meetings, producing transcripts, summaries and highlights.",
+    "capabilities": [
+     "record meetings",
+     "transcribe calls",
+     "summarize meetings with templates",
+     "extract action items"
+    ]
+   },
+   {
+    "name": "Meeting repository and AI search",
+    "description": "Searchable library of team meetings with Q&A across them.",
+    "capabilities": [
+     "search meeting history",
+     "answer questions across meetings",
+     "share meeting library"
+    ]
+   },
+   {
+    "name": "Automations and integrations",
+    "description": "Sends notes to CRM, docs and task tools.",
+    "capabilities": [
+     "automate meeting follow-ups",
+     "sync notes to crm"
+    ]
+   },
+   {
+    "name": "Meeting insights",
+    "description": "Analytics on talk time, sentiment and engagement.",
+    "capabilities": [
+     "analyze talk time",
+     "analyze sentiment"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe calls",
+   "summarize meetings with templates",
+   "extract action items",
+   "search meeting history",
+   "answer questions across meetings",
+   "share meeting library",
+   "automate meeting follow-ups",
+   "sync notes to crm",
+   "analyze talk time",
+   "analyze sentiment"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "SMBs",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ASR plus LLM summarisation; semantic search over meeting repository.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "HubSpot",
+   "Slack",
+   "Notion"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Team meeting repository with automations at SMB pricing"
+  ],
+  "news": [],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "SMB meeting repository with workflow automations.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; believed Romania-founded (unverified); founders, founding year and funding unknown."
+ },
+ {
+  "cid": "K0890",
+  "name": "Noota",
+  "website": "noota.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI meeting recorder and notetaker for recruiting and sales teams producing searchable summaries, interview scorecards and ATS/CRM updates.",
+  "problem": "Recruiters and sellers spend time writing interview and call notes into systems.",
+  "products": [
+   {
+    "name": "Noota notetaker",
+    "description": "Records, transcribes and summarises meetings in multiple languages.",
+    "capabilities": [
+     "record meetings",
+     "transcribe calls",
+     "summarize meetings with templates"
+    ]
+   },
+   {
+    "name": "Noota for recruiting",
+    "description": "Interview summaries and scorecards synced to applicant tracking systems.",
+    "capabilities": [
+     "generate interview scorecards",
+     "sync notes to ats"
+    ]
+   },
+   {
+    "name": "Noota for sales",
+    "description": "Call notes and fields pushed to CRM.",
+    "capabilities": [
+     "sync notes to crm"
+    ]
+   },
+   {
+    "name": "Meeting search",
+    "description": "Search across recorded meetings.",
+    "capabilities": [
+     "search meeting history"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe calls",
+   "summarize meetings with templates",
+   "generate interview scorecards",
+   "sync notes to ats",
+   "sync notes to crm",
+   "search meeting history"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "HR & L&D",
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ASR plus LLM summaries with function-specific templates (recruiting, sales).",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "HubSpot",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Recruiting-specific notes and ATS integrations"
+  ],
+  "news": [],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings",
+   "CONV.revenue"
+  ],
+  "model": "point",
+  "unique_angle": "Recruiting-interview focus among European notetakers.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; founders, founding year, funding and ATS integration names unverified."
+ },
+ {
+  "cid": "K0888",
+  "name": "Spinach AI",
+  "website": "spinach.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI meeting assistant for product and engineering teams capturing decisions and action items and pushing them into Jira, Linear, Notion and Slack.",
+  "problem": "Decisions from standups and planning meetings don't reach tickets and docs.",
+  "products": [
+   {
+    "name": "Spinach AI meeting assistant",
+    "description": "Joins meetings to transcribe and produce summaries, decisions and action items.",
+    "capabilities": [
+     "record meetings",
+     "transcribe calls",
+     "summarize meetings",
+     "extract action items",
+     "capture decisions"
+    ]
+   },
+   {
+    "name": "Ticket and doc automation",
+    "description": "Creates and updates tickets and pages in Jira, Linear, Asana, Notion and Confluence.",
+    "capabilities": [
+     "create tickets from meetings",
+     "update project tickets",
+     "export notes to workspace tools"
+    ]
+   },
+   {
+    "name": "Agile ceremony support",
+    "description": "Standup and sprint-planning summaries posted to Slack/Teams.",
+    "capabilities": [
+     "summarize standups",
+     "post summaries to slack"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "transcribe calls",
+   "summarize meetings",
+   "extract action items",
+   "capture decisions",
+   "create tickets from meetings",
+   "update project tickets",
+   "export notes to workspace tools",
+   "summarize standups",
+   "post summaries to slack"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Slack / Teams",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ASR plus LLM extraction of decisions/tasks mapped to project-management objects.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "Jira",
+   "Linear",
+   "Asana",
+   "Notion",
+   "Confluence",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Built around agile/engineering workflows",
+   "Writes directly into tickets"
+  ],
+  "news": [],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings",
+   "FLOW.decision"
+  ],
+  "model": "point",
+  "unique_angle": "Engineering-team notetaker that writes decisions into tickets.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ city, founders, founding year and funding unknown."
+ },
+ {
+  "cid": "K0887",
+  "name": "Tactiq",
+  "website": "tactiq.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Australia",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Browser-based, bot-free meeting transcription with AI summaries and workflows that feed meeting notes into team tools.",
+  "problem": "Capturing and reusing meeting content requires bots or manual notes.",
+  "products": [
+   {
+    "name": "Tactiq Chrome extension",
+    "description": "Live transcription of Google Meet, Zoom and Teams in the browser without a bot.",
+    "capabilities": [
+     "transcribe meetings live",
+     "record meetings without bot",
+     "highlight transcript moments"
+    ]
+   },
+   {
+    "name": "Tactiq AI",
+    "description": "AI summaries, custom prompts and Q&A over transcripts.",
+    "capabilities": [
+     "summarize meetings",
+     "run reusable prompts",
+     "answer questions over transcripts"
+    ]
+   },
+   {
+    "name": "AI Workflows",
+    "description": "Automations sending notes and tasks to docs, wikis, CRM and ticketing tools.",
+    "capabilities": [
+     "automate meeting follow-ups",
+     "export notes to workspace tools",
+     "create tickets from meetings"
+    ]
+   }
+  ],
+  "capabilities": [
+   "transcribe meetings live",
+   "record meetings without bot",
+   "highlight transcript moments",
+   "summarize meetings",
+   "run reusable prompts",
+   "answer questions over transcripts",
+   "automate meeting follow-ups",
+   "export notes to workspace tools",
+   "create tickets from meetings"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "SMBs",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Browser extension",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Uses platform captions/browser audio for transcription, then LLM summaries and workflow automation.",
+  "integrations": [
+   "Google Meet",
+   "Zoom",
+   "Microsoft Teams",
+   "Notion",
+   "Confluence",
+   "Google Docs",
+   "Jira",
+   "HubSpot",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Lightweight bot-free browser extension",
+   "Workflow automations into many tools"
+  ],
+  "news": [],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Extension-only capture with prompt-driven workflows.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; Australian HQ (city unverified); founders, founding year and funding unknown."
+ },
+ {
+  "cid": "K0727",
+  "name": "Supermemory",
+  "website": "supermemory.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2024,
+  "founders": [
+   "Dhravya Shah"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "seed round reported 2025 (amount unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown; ~$3M seed (2025) recalled from model knowledge, unverified, not used",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Memory and context API that ingests documents, apps and chats into a universal memory layer that AI apps and agents query for personalised, grounded context.",
+  "problem": "LLM apps forget users and lack long-term context across documents and conversations.",
+  "products": [
+   {
+    "name": "Supermemory API",
+    "description": "Memory API to add, search and retrieve memories and documents for AI apps.",
+    "capabilities": [
+     "store long-term memories",
+     "search memories semantically",
+     "ingest documents and urls",
+     "retrieve user context"
+    ]
+   },
+   {
+    "name": "Memory Router",
+    "description": "Drop-in proxy adding persistent memory to existing LLM API calls.",
+    "capabilities": [
+     "inject memory into llm calls",
+     "manage context window"
+    ]
+   },
+   {
+    "name": "Supermemory MCP",
+    "description": "MCP server giving assistants like Claude or Cursor shared persistent memory.",
+    "capabilities": [
+     "expose memory via mcp"
+    ]
+   },
+   {
+    "name": "Connectors",
+    "description": "Syncs content from Google Drive, Notion, OneDrive and similar into memory.",
+    "capabilities": [
+     "sync content from work apps"
+    ]
+   },
+   {
+    "name": "Supermemory app",
+    "description": "Consumer app/extension to save links, notes and chats and chat with them.",
+    "capabilities": [
+     "save web content",
+     "chat with saved knowledge"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store long-term memories",
+   "search memories semantically",
+   "ingest documents and urls",
+   "retrieve user context",
+   "inject memory into llm calls",
+   "manage context window",
+   "expose memory via mcp",
+   "sync content from work apps",
+   "save web content",
+   "chat with saved knowledge"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Hybrid vector/graph memory engine with ingestion, chunking, relationship extraction and retrieval exposed through API, proxy and MCP.",
+  "integrations": [
+   "Google Drive",
+   "Notion",
+   "OneDrive"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source roots and developer mindshare",
+   "Memory Router drop-in proxy",
+   "MCP-native memory"
+  ],
+  "news": [],
+  "primary": "MEM.memory",
+  "categories": [
+   "MEM.memory",
+   "MEM.rag",
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Universal memory API with drop-in router, consumer app and MCP.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founder Dhravya Shah known; 2025 seed (~$3M, investors possibly Susa Ventures and others) recalled but unverified. Founding year approximate; headcount unknown (small team)."
+ },
+ {
+  "cid": "K0493",
+  "name": "Chronus",
+  "website": "chronus.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Mentoring and employee-network software that matches employees for structured peer knowledge transfer and runs employee resource groups.",
+  "problem": "Know-how stays siloed; mentoring and ERG programs are hard to scale and measure.",
+  "products": [
+   {
+    "name": "Chronus Mentoring",
+    "description": "Platform for running mentoring programs with algorithmic matching, guidance and tracking.",
+    "capabilities": [
+     "match mentors and mentees",
+     "run mentoring programs",
+     "track mentoring engagement"
+    ]
+   },
+   {
+    "name": "Chronus Employee Resource Groups",
+    "description": "Software to manage ERGs and employee communities.",
+    "capabilities": [
+     "manage employee resource groups",
+     "host community events"
+    ]
+   },
+   {
+    "name": "Chronus analytics",
+    "description": "Program reporting and outcome measurement.",
+    "capabilities": [
+     "measure program outcomes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "match mentors and mentees",
+   "run mentoring programs",
+   "track mentoring engagement",
+   "manage employee resource groups",
+   "host community events",
+   "measure program outcomes"
+  ],
+  "captures": [
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Algorithmic/AI matching on profiles, skills and goals; limited generative AI.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Combines mentoring with ERG management",
+   "Enterprise program analytics"
+  ],
+  "news": [],
+  "primary": "PEOPLE.experts",
+  "categories": [
+   "PEOPLE.experts",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Mentoring plus ERG platform for enterprise talent programs.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Mentoring programs and people-to-people knowledge transfer software",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; believed Seattle-area HQ; founding year, founders and funding unverified. Human knowledge transfer with AI matching, hence adjacent."
+ },
+ {
+  "cid": "K0495",
+  "name": "Guider",
+  "website": "guider-ai.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI mentoring and coaching platform matching employees to share skills and expertise across the organisation.",
+  "problem": "Organisations struggle to connect employees with colleagues who have relevant skills.",
+  "products": [
+   {
+    "name": "Guider mentoring platform",
+    "description": "Mentoring, coaching and peer-learning programs with AI-powered matching.",
+    "capabilities": [
+     "match mentors and mentees",
+     "run mentoring programs",
+     "run coaching programs",
+     "run peer learning programs"
+    ]
+   },
+   {
+    "name": "Guider analytics",
+    "description": "Program and skills-development reporting.",
+    "capabilities": [
+     "measure program outcomes",
+     "track skills development"
+    ]
+   }
+  ],
+  "capabilities": [
+   "match mentors and mentees",
+   "run mentoring programs",
+   "run coaching programs",
+   "run peer learning programs",
+   "measure program outcomes",
+   "track skills development"
+  ],
+  "captures": [
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "AI matching on skills, goals and profile data.",
+  "integrations": [
+   "Microsoft Teams",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Skills-based AI matching across mentoring and coaching"
+  ],
+  "news": [],
+  "primary": "PEOPLE.experts",
+  "categories": [
+   "PEOPLE.experts",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Skills-driven matching for mentoring and coaching programs.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Mentoring programs and people-to-people knowledge transfer software",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; UK-based (city unverified); founders, founding year, funding and integrations unverified."
+ },
+ {
+  "cid": "K0492",
+  "name": "MentorcliQ",
+  "website": "mentorcliq.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Employee mentoring platform with AI matching that transfers know-how from experienced to newer staff through structured programs.",
+  "problem": "Experienced employees' know-how is not systematically passed on.",
+  "products": [
+   {
+    "name": "MentorcliQ mentoring platform",
+    "description": "Enterprise mentoring programs (onboarding, reverse, group) with matching and guidance.",
+    "capabilities": [
+     "match mentors and mentees",
+     "run mentoring programs",
+     "guide mentoring sessions"
+    ]
+   },
+   {
+    "name": "MentorcliQ analytics",
+    "description": "Program engagement and ROI reporting.",
+    "capabilities": [
+     "measure program outcomes",
+     "track mentoring engagement"
+    ]
+   }
+  ],
+  "capabilities": [
+   "match mentors and mentees",
+   "run mentoring programs",
+   "guide mentoring sessions",
+   "measure program outcomes",
+   "track mentoring engagement"
+  ],
+  "captures": [
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Algorithmic/AI matching on profiles and goals.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Enterprise mentoring focus with program-management services"
+  ],
+  "news": [],
+  "primary": "PEOPLE.experts",
+  "categories": [
+   "PEOPLE.experts",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Enterprise mentoring program management with matching.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Mentoring programs and people-to-people knowledge transfer software",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ city, founders, founding year and funding unverified."
+ },
+ {
+  "cid": "K0497",
+  "name": "Mentorloop",
+  "website": "mentorloop.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Melbourne",
+  "hq_country": "Australia",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Mentoring program software pairing employees so experienced staff pass on know-how, with matching and program reporting.",
+  "problem": "Running mentoring programs manually doesn't scale.",
+  "products": [
+   {
+    "name": "Mentorloop",
+    "description": "Mentoring program platform with smart matching, guidance and reporting.",
+    "capabilities": [
+     "match mentors and mentees",
+     "run mentoring programs",
+     "measure program outcomes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "match mentors and mentees",
+   "run mentoring programs",
+   "measure program outcomes"
+  ],
+  "captures": [
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "HR & L&D",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Rules/algorithmic matching on participant profiles.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Self-serve mentoring program setup"
+  ],
+  "news": [],
+  "primary": "PEOPLE.experts",
+  "categories": [
+   "PEOPLE.experts",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Self-serve mentoring for mid-market organisations.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Mentoring programs and people-to-people knowledge transfer software",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; Melbourne HQ believed; founders, founding year and funding unverified."
+ },
+ {
+  "cid": "K0496",
+  "name": "PushFar",
+  "website": "pushfar.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [
+   "Ed Johnson"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Mentoring and career-progression platform connecting employees for knowledge sharing through matched mentoring programs.",
+  "problem": "Organisations lack scalable ways to connect employees for mentoring and growth.",
+  "products": [
+   {
+    "name": "PushFar mentoring platform",
+    "description": "Mentoring and career-progression software with matching, scheduling and reporting.",
+    "capabilities": [
+     "match mentors and mentees",
+     "run mentoring programs",
+     "schedule mentoring sessions",
+     "measure program outcomes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "match mentors and mentees",
+   "run mentoring programs",
+   "schedule mentoring sessions",
+   "measure program outcomes"
+  ],
+  "captures": [
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "HR & L&D",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Algorithmic matching on goals and skills.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Low-cost mentoring platform with free community tier"
+  ],
+  "news": [],
+  "primary": "PEOPLE.experts",
+  "categories": [
+   "PEOPLE.experts",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Career-progression framing with a public mentoring community.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Mentoring programs and people-to-people knowledge transfer software",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; founder Ed Johnson recalled (unverified); HQ city, founding year and funding unknown."
+ },
+ {
+  "cid": "K0494",
+  "name": "Together",
+  "website": "togetherplatform.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI-matched mentoring platform for peer learning and knowledge transfer inside companies.",
+  "problem": "Companies can't scale mentoring and peer knowledge transfer manually.",
+  "products": [
+   {
+    "name": "Together mentoring platform",
+    "description": "Mentoring, peer-learning and reverse-mentoring programs with AI matching and scheduling.",
+    "capabilities": [
+     "match mentors and mentees",
+     "run mentoring programs",
+     "run peer learning programs",
+     "schedule mentoring sessions"
+    ]
+   },
+   {
+    "name": "Together reporting",
+    "description": "Program engagement and outcome analytics.",
+    "capabilities": [
+     "measure program outcomes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "match mentors and mentees",
+   "run mentoring programs",
+   "run peer learning programs",
+   "schedule mentoring sessions",
+   "measure program outcomes"
+  ],
+  "captures": [
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "AI/algorithmic matching on skills and goals.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Enterprise mentoring with AI matching and HRIS/chat integrations"
+  ],
+  "news": [],
+  "primary": "PEOPLE.experts",
+  "categories": [
+   "PEOPLE.experts",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "AI-matched mentoring for enterprise peer learning.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Mentoring programs and people-to-people knowledge transfer software",
+  "confidence": "low",
+  "sources": [],
+  "notes": "DUPLICATE/MERGE CONFLICT: batch entry mixes two companies. Profiled here as Together (Toronto mentoring platform; website believed togetherplatform.com, not together.ai) because HQ Canada and segment match. Together AI (together.ai, San Francisco AI cloud for open-model fine-tuning/inference; Series B $305M in 2025 per batch note) is a separate company and should get its own cid (adjacent, MEM.models/infra). Mentoring details are model knowledge, unverified."
+ },
+ {
+  "cid": "K0851",
+  "name": "EdgeRunner AI",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Tyler Saltsman"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Air-gapped, on-device AI assistants for military users, built on models tuned with doctrine and organisational knowledge to run without connectivity.",
+  "problem": "Warfighters need trusted AI assistance in disconnected, classified environments.",
+  "products": [
+   {
+    "name": "EdgeRunner on-device assistant",
+    "description": "Offline AI assistant running on laptops/edge devices for military tasks (product naming unverified).",
+    "capabilities": [
+     "run ai offline on edge devices",
+     "answer questions from doctrine",
+     "draft military documents"
+    ]
+   },
+   {
+    "name": "Mission-specific models",
+    "description": "Small language models tuned on military doctrine and role-specific knowledge.",
+    "capabilities": [
+     "fine-tune models on doctrine",
+     "specialize models by role"
+    ]
+   }
+  ],
+  "capabilities": [
+   "run ai offline on edge devices",
+   "answer questions from doctrine",
+   "draft military documents",
+   "fine-tune models on doctrine",
+   "specialize models by role"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Public sector"
+  ],
+  "surfaces": [
+   "Desktop / screen capture",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "On-premise"
+  ],
+  "ai_approach": "Compact domain-tuned language models deployed air-gapped on edge hardware.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Fully air-gapped edge deployment",
+   "Doctrine-tuned military models"
+  ],
+  "news": [],
+  "primary": "VERT.public",
+  "categories": [
+   "VERT.public",
+   "SEARCH.private",
+   "MEM.models"
+  ],
+  "model": "vertical",
+  "unique_angle": "On-device military models rather than cloud-hosted government assistants.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. CEO Tyler Saltsman recalled; website possibly edgerunnerai.com and HQ possibly Seattle (both unverified). Funding, founding year and product names unknown."
+ },
+ {
+  "cid": "K0226",
+  "name": "AI21 Labs",
+  "website": "ai21.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tel Aviv",
+  "hq_country": "Israel",
+  "founded": 2017,
+  "founders": [
+   "Yoav Shoham",
+   "Ori Goshen",
+   "Amnon Shashua"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C 2023 (later rounds/M&A talks unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$336M through Series C extension (2023) recalled from model knowledge; unverified, not used",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 208,
+   "date": "2023-08",
+   "leads": []
+  },
+  "valuation_usd_m": 1400,
+  "investors": [
+   "Google",
+   "Nvidia",
+   "Walden Catalyst",
+   "Pitango",
+   "SCB10X",
+   "b2venture"
+  ],
+  "focus": "Enterprise LLMs (Jamba) and the Maestro agent system that plan and execute grounded tasks over private company documents, deployable in private environments.",
+  "problem": "Enterprises need reliable, grounded LLM answers over private data with private deployment.",
+  "products": [
+   {
+    "name": "Jamba model family",
+    "description": "Hybrid SSM-Transformer long-context open models (Mini, Large, Reasoning 3B).",
+    "capabilities": [
+     "process long-context documents",
+     "generate grounded answers",
+     "run models privately"
+    ]
+   },
+   {
+    "name": "AI21 Maestro",
+    "description": "Agentic system that plans, executes and validates multi-step enterprise tasks with quality guarantees.",
+    "capabilities": [
+     "plan multi-step tasks",
+     "validate outputs against requirements",
+     "orchestrate agents"
+    ]
+   },
+   {
+    "name": "RAG Engine",
+    "description": "Managed document upload, chunking, indexing and retrieval for grounded generation.",
+    "capabilities": [
+     "ingest documents",
+     "retrieve relevant passages",
+     "cite sources in answers"
+    ]
+   },
+   {
+    "name": "AI21 Studio / API",
+    "description": "Developer platform and APIs incl. task-specific models (e.g., contextual answers, summarisation).",
+    "capabilities": [
+     "access models via api",
+     "answer questions from provided context",
+     "summarize documents"
+    ]
+   },
+   {
+    "name": "Wordtune",
+    "description": "Consumer/prosumer AI writing and reading assistant.",
+    "capabilities": [
+     "rewrite text",
+     "summarize documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "process long-context documents",
+   "generate grounded answers",
+   "run models privately",
+   "plan multi-step tasks",
+   "validate outputs against requirements",
+   "orchestrate agents",
+   "ingest documents",
+   "retrieve relevant passages",
+   "cite sources in answers",
+   "access models via api",
+   "answer questions from provided context",
+   "summarize documents",
+   "rewrite text"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Investment & financial firms",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Own hybrid Mamba-Transformer long-context models plus RAG and planning/validation agents (Maestro).",
+  "integrations": [
+   "AWS Bedrock",
+   "Google Cloud Vertex AI",
+   "Microsoft Azure"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Long-context efficient Jamba architecture",
+   "Maestro planning with output validation",
+   "Private/VPC deployment"
+  ],
+  "news": [
+   "2024-03: released Jamba hybrid SSM-Transformer model",
+   "2025-03: launched AI21 Maestro agent system",
+   "2025-10: released Jamba Reasoning 3B (unverified)"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "APPLY.builders",
+   "MEM.models",
+   "SEARCH.private"
+  ],
+  "model": "infra",
+  "unique_angle": "Own long-context models plus validated agentic execution for enterprises.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Series C ($208M, Aug 2023, ~$1.4B valuation) recalled with moderate confidence; total and later events (e.g., reported 2025 acquisition talks) unverified. Cloud marketplace availability recalled, unverified."
+ },
+ {
+  "cid": "K0223",
+  "name": "Anthropic",
+  "website": "anthropic.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Dario Amodei",
+   "Daniela Amodei",
+   "Tom Brown",
+   "Chris Olah",
+   "Sam McCandlish",
+   "Jack Clark",
+   "Jared Kaplan",
+   "Benjamin Mann"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series G (2026) per model knowledge; Series F $13B at $183B (2025-09)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "tens of billions USD across rounds and strategic investments; exact total not computed",
+  "last_round": {
+   "type": "Series G",
+   "amount_usd_m": 30000,
+   "date": "2026-02",
+   "leads": [
+    "GIC",
+    "Coatue"
+   ]
+  },
+  "valuation_usd_m": 380000,
+  "investors": [
+   "Amazon",
+   "Google",
+   "ICONIQ",
+   "Fidelity",
+   "Lightspeed Venture Partners",
+   "Microsoft",
+   "Nvidia",
+   "GIC",
+   "Coatue"
+  ],
+  "focus": "Claude Enterprise grounds Claude in company knowledge via Projects, connectors and MCP, memory and Skills that package company procedures for agents.",
+  "problem": "Employees need an assistant that knows company knowledge and tools securely.",
+  "products": [
+   {
+    "name": "Claude Enterprise / Team",
+    "description": "Workspace plans with SSO, SCIM, audit logs, admin controls and expanded context for organisations.",
+    "capabilities": [
+     "chat with company documents",
+     "manage enterprise admin controls",
+     "enforce data retention controls"
+    ]
+   },
+   {
+    "name": "Projects",
+    "description": "Shared workspaces with uploaded knowledge and custom instructions grounding Claude's answers.",
+    "capabilities": [
+     "ground answers in project knowledge",
+     "share project knowledge with team"
+    ]
+   },
+   {
+    "name": "Connectors and Model Context Protocol (MCP)",
+    "description": "Open protocol and prebuilt connectors linking Claude to Google Workspace, Microsoft 365, Slack, Notion and other systems.",
+    "capabilities": [
+     "connect company apps via mcp",
+     "search across work apps",
+     "act in connected tools"
+    ]
+   },
+   {
+    "name": "Research",
+    "description": "Agentic multi-step research across the web and connected work data with citations.",
+    "capabilities": [
+     "research across internal and web sources",
+     "cite sources in answers"
+    ]
+   },
+   {
+    "name": "Memory",
+    "description": "Persistent memory of work context for Team/Enterprise users (2025).",
+    "capabilities": [
+     "remember work context across chats"
+    ]
+   },
+   {
+    "name": "Agent Skills",
+    "description": "Packaged instructions, scripts and resources encoding company procedures that Claude loads on demand (2025-10).",
+    "capabilities": [
+     "package company procedures as skills",
+     "apply organization workflows"
+    ]
+   },
+   {
+    "name": "Claude Code",
+    "description": "Agentic coding tool that reads and works within company codebases.",
+    "capabilities": [
+     "understand codebases",
+     "answer engineering questions",
+     "write and edit code"
+    ]
+   },
+   {
+    "name": "Claude for Financial Services / Life Sciences",
+    "description": "Vertical offerings connecting Claude to financial data and research/clinical systems (2025).",
+    "capabilities": [
+     "analyze financial data",
+     "draft investment memos",
+     "analyze research documents"
+    ]
+   },
+   {
+    "name": "Claude in Excel / Office file creation",
+    "description": "Creates and edits Excel, PowerPoint and Word files and works inside Excel (beta; details unverified).",
+    "capabilities": [
+     "create office documents",
+     "edit spreadsheets"
+    ]
+   },
+   {
+    "name": "Claude Developer Platform / Agent SDK",
+    "description": "API and SDK to build agents with tools, retrieval and memory.",
+    "capabilities": [
+     "build custom agents",
+     "access models via api"
+    ]
+   },
+   {
+    "name": "Cowork",
+    "description": "Desktop agent that works across a user's local files and apps (2026-01; details unverified).",
+    "capabilities": [
+     "work across local files"
+    ]
+   }
+  ],
+  "capabilities": [
+   "chat with company documents",
+   "manage enterprise admin controls",
+   "enforce data retention controls",
+   "ground answers in project knowledge",
+   "share project knowledge with team",
+   "connect company apps via mcp",
+   "search across work apps",
+   "act in connected tools",
+   "research across internal and web sources",
+   "cite sources in answers",
+   "remember work context across chats",
+   "package company procedures as skills",
+   "apply organization workflows",
+   "understand codebases",
+   "answer engineering questions",
+   "write and edit code",
+   "analyze financial data",
+   "draft investment memos",
+   "analyze research documents",
+   "create office documents",
+   "edit spreadsheets",
+   "build custom agents",
+   "access models via api",
+   "work across local files"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications",
+   "Code & technical systems",
+   "Structured data"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Engineering & R&D",
+   "Investment & financial firms",
+   "AI/ML developers",
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "Browser extension",
+   "Desktop / screen capture",
+   "Microsoft Office add-in",
+   "API / SDK",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Frontier Claude models with long context, tool use via MCP connectors, retrieval over projects/connected apps, memory and Skills for procedures.",
+  "integrations": [
+   "Google Workspace",
+   "Microsoft 365",
+   "Slack",
+   "Notion",
+   "Asana",
+   "Atlassian",
+   "GitHub",
+   "Salesforce",
+   "Box"
+  ],
+  "customers_named": [
+   "Deloitte",
+   "Norges Bank Investment Management",
+   "Bridgewater Associates"
+  ],
+  "differentiators": [
+   "Authored MCP, the open standard for connecting AI to company systems",
+   "Skills package company procedures for agents",
+   "Leading coding agent (Claude Code)"
+  ],
+  "news": [
+   "2024-09: launched Claude Enterprise plan",
+   "2024-11: open-sourced Model Context Protocol",
+   "2025-07: launched Claude for Financial Services",
+   "2025-09: Series F $13B at $183B post-money",
+   "2025-10: launched Agent Skills; Deloitte enterprise-wide rollout announced",
+   "2025-11: Microsoft and Nvidia strategic investments announced",
+   "2026-02: Series G $30B at $380B post-money (model knowledge, verify)"
+  ],
+  "primary": "SEARCH.brain",
+  "categories": [
+   "SEARCH.brain",
+   "SEARCH.search",
+   "MEM.connect",
+   "MEM.memory",
+   "APPLY.builders",
+   "VERT.code",
+   "VERT.finance"
+  ],
+  "model": "suite",
+  "unique_angle": "Model vendor whose MCP standard and Skills make it the connective tissue for company context.",
+  "verra": "partial",
+  "verra_reason": "Enterprise assistant grounded in company files; financial-services drafting and Office document creation.",
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge; only knowledge-AI products profiled. Series G (Feb 2026, $30B at $380B, GIC/Coatue leads) recalled with medium confidence; other funding facts high confidence. Headcount band ~2-4k in 2026 (estimate). Named customers from public announcements. Single-tenant/BYO deployment also via cloud platforms (Bedrock, Vertex) not listed. Profile written neutrally despite authoring model being Claude."
+ },
+ {
+  "cid": "K0221",
+  "name": "Mistral AI",
+  "website": "mistral.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": 2023,
+  "founders": [
+   "Arthur Mensch",
+   "Guillaume Lample",
+   "Timothée Lacroix"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C EUR 1.7B (2025-09) led by ASML",
+  "total_raised_usd_m": null,
+  "total_raised_text": "equity rounds ~EUR 2.8B (seed EUR 105M 2023, Series A EUR 385M 2023, Series B EUR 600M 2024, Series C EUR 1.7B 2025); USD total not computed",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 2000,
+   "date": "2025-09",
+   "leads": [
+    "ASML"
+   ]
+  },
+  "valuation_usd_m": 13700,
+  "investors": [
+   "ASML",
+   "Lightspeed Venture Partners",
+   "Andreessen Horowitz",
+   "General Catalyst",
+   "Nvidia",
+   "Microsoft",
+   "Bpifrance"
+  ],
+  "focus": "Le Chat Enterprise, open-weight models, OCR/document AI and custom training build private assistants and agents over company knowledge, deployable on-prem or sovereign.",
+  "problem": "Enterprises and governments need sovereign, private AI over their own data.",
+  "products": [
+   {
+    "name": "Le Chat Enterprise",
+    "description": "Enterprise assistant with connectors, document libraries, memories, agents and admin; SaaS, private cloud or on-prem (2025-05).",
+    "capabilities": [
+     "search across work apps",
+     "chat with company documents",
+     "build no-code agents",
+     "remember work context across chats"
+    ]
+   },
+   {
+    "name": "Le Chat Libraries and Connectors (MCP)",
+    "description": "Document libraries and MCP-based connectors to company systems such as Google Drive, SharePoint and others.",
+    "capabilities": [
+     "connect company apps via mcp",
+     "ground answers in document libraries"
+    ]
+   },
+   {
+    "name": "Mistral OCR / Document AI",
+    "description": "Document understanding API extracting text, tables and structure from complex documents.",
+    "capabilities": [
+     "parse complex documents",
+     "extract tables from documents"
+    ]
+   },
+   {
+    "name": "Mistral AI Studio (formerly La Plateforme) and Agents API",
+    "description": "Developer platform for models, agents, observability and deployment.",
+    "capabilities": [
+     "build custom agents",
+     "access models via api",
+     "monitor ai applications"
+    ]
+   },
+   {
+    "name": "Custom models and fine-tuning",
+    "description": "Fine-tuning and custom pretraining of models on enterprise data with Mistral's applied AI team.",
+    "capabilities": [
+     "fine-tune models on company data",
+     "pretrain custom models"
+    ]
+   },
+   {
+    "name": "Model family (Mistral Medium/Large, Magistral, Codestral/Devstral, Voxtral)",
+    "description": "Open-weight and commercial models for text, reasoning, code and speech.",
+    "capabilities": [
+     "run models on-premise",
+     "generate code",
+     "transcribe speech"
+    ]
+   },
+   {
+    "name": "Mistral Code",
+    "description": "Enterprise coding assistant deployable on-prem.",
+    "capabilities": [
+     "understand codebases",
+     "write and edit code"
+    ]
+   },
+   {
+    "name": "Mistral Compute",
+    "description": "European AI infrastructure offering (announced 2025).",
+    "capabilities": [
+     "provide sovereign gpu compute"
+    ]
+   }
+  ],
+  "capabilities": [
+   "search across work apps",
+   "chat with company documents",
+   "build no-code agents",
+   "remember work context across chats",
+   "connect company apps via mcp",
+   "ground answers in document libraries",
+   "parse complex documents",
+   "extract tables from documents",
+   "build custom agents",
+   "access models via api",
+   "monitor ai applications",
+   "fine-tune models on company data",
+   "pretrain custom models",
+   "run models on-premise",
+   "generate code",
+   "transcribe speech",
+   "understand codebases",
+   "write and edit code",
+   "provide sovereign gpu compute"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "AI/ML developers",
+   "Public sector",
+   "Investment & financial firms",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Own open-weight and commercial models, OCR, retrieval over libraries/connectors, agents API and custom training; deployable anywhere.",
+  "integrations": [
+   "Google Drive",
+   "SharePoint",
+   "Gmail",
+   "Google Calendar",
+   "Notion",
+   "Atlassian"
+  ],
+  "customers_named": [
+   "BNP Paribas",
+   "AXA",
+   "CMA CGM",
+   "Stellantis",
+   "ASML"
+  ],
+  "differentiators": [
+   "European sovereignty with full on-prem deployment",
+   "Open-weight models plus custom training services",
+   "Strong OCR/document AI"
+  ],
+  "news": [
+   "2025-03: launched Mistral OCR",
+   "2025-05: launched Le Chat Enterprise",
+   "2025-06: announced Mistral Compute",
+   "2025-09: Series C EUR 1.7B led by ASML at ~EUR 11.7B valuation",
+   "2025-10: launched Mistral AI Studio (unverified month)"
+  ],
+  "primary": "SEARCH.private",
+  "categories": [
+   "SEARCH.private",
+   "SEARCH.brain",
+   "MEM.models",
+   "MEM.ingest",
+   "APPLY.builders",
+   "VERT.code"
+  ],
+  "model": "suite",
+  "unique_angle": "Sovereign, on-prem-deployable model vendor with custom training.",
+  "verra": "partial",
+  "verra_reason": "Private/on-prem assistant over company document libraries; custom models on company data.",
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge; only knowledge-AI products profiled. USD figures converted from EUR (Series C EUR 1.7B ~= $2.0B; valuation EUR 11.7B ~= $13.7B) and approximate. Headcount band estimate. Connector list and Studio launch month unverified; customers from public announcements."
  }
 ]

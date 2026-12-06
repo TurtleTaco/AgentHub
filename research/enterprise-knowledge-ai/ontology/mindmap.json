@@ -1,0 +1,2220 @@
+{
+ "domains": [
+  {
+   "id": "FLOW",
+   "name": "Workflow & Process Capture",
+   "def": "Learn how work is actually done.",
+   "stage": "Capture",
+   "color": "#e08a2e",
+   "count": 123,
+   "primary_count": 82,
+   "categories": [
+    {
+     "id": "FLOW.mining",
+     "name": "Process mining & intelligence",
+     "def": "Reconstruct processes from system event logs.",
+     "count": 19,
+     "primary_count": 12
+    },
+    {
+     "id": "FLOW.model",
+     "name": "Process & enterprise architecture models",
+     "def": "Process-modeling, BPM and enterprise-architecture repositories that document how the business is designed to run.",
+     "count": 14,
+     "primary_count": 14
+    },
+    {
+     "id": "FLOW.task",
+     "name": "Task mining & activity capture",
+     "def": "Capture desktop, screen or camera activity to see how people actually work.",
+     "count": 31,
+     "primary_count": 12
+    },
+    {
+     "id": "FLOW.sop",
+     "name": "SOP & how-to documentation",
+     "def": "Turn recorded work into step-by-step guides and SOPs.",
+     "count": 59,
+     "primary_count": 23
+    },
+    {
+     "id": "FLOW.dap",
+     "name": "Digital adoption & in-app guidance",
+     "def": "Overlay process knowledge inside apps; capture usage.",
+     "count": 19,
+     "primary_count": 9
+    },
+    {
+     "id": "FLOW.observe",
+     "name": "Learn-by-observation agents",
+     "def": "Watch workflows and turn them into agents or automations.",
+     "count": 14,
+     "primary_count": 9
+    },
+    {
+     "id": "FLOW.decision",
+     "name": "Decision traces & context graphs",
+     "def": "Capture why decisions were made, as reusable context.",
+     "count": 7,
+     "primary_count": 3
+    }
+   ]
+  },
+  {
+   "id": "PEOPLE",
+   "name": "Tacit & Expert Knowledge",
+   "def": "Get know-how out of people's heads.",
+   "stage": "Capture",
+   "color": "#d05fa8",
+   "count": 165,
+   "primary_count": 102,
+   "categories": [
+    {
+     "id": "PEOPLE.experts",
+     "name": "Expertise location & skills graphs",
+     "def": "Find who knows what; skills and expertise inference.",
+     "count": 34,
+     "primary_count": 17
+    },
+    {
+     "id": "PEOPLE.elicit",
+     "name": "Knowledge elicitation & retention",
+     "def": "AI interviews and capture of expert know-how before people leave.",
+     "count": 24,
+     "primary_count": 2
+    },
+    {
+     "id": "PEOPLE.frontline",
+     "name": "Frontline, field & industrial know-how",
+     "def": "Capture technician and operator knowledge; guide work on the floor.",
+     "count": 57,
+     "primary_count": 39
+    },
+    {
+     "id": "PEOPLE.learning",
+     "name": "Onboarding & learning from company knowledge",
+     "def": "Generate training and onboarding from internal knowledge.",
+     "count": 78,
+     "primary_count": 28
+    },
+    {
+     "id": "PEOPLE.community",
+     "name": "Internal Q&A & video knowledge",
+     "def": "Internal Q&A communities and video-based knowledge capture.",
+     "count": 19,
+     "primary_count": 6
+    },
+    {
+     "id": "PEOPLE.twins",
+     "name": "Expert & employee digital twins",
+     "def": "AI clones that answer in a specific person's voice, knowledge and judgement.",
+     "count": 6,
+     "primary_count": 6
+    },
+    {
+     "id": "PEOPLE.rules",
+     "name": "Codified expert rules & reasoning",
+     "def": "Expert systems, business-rules engines and neuro-symbolic reasoning that encode expert decisions.",
+     "count": 4,
+     "primary_count": 4
+    }
+   ]
+  },
+  {
+   "id": "CONV",
+   "name": "Conversations & Communications",
+   "def": "Turn what is said into reusable knowledge.",
+   "stage": "Capture",
+   "color": "#c2a01e",
+   "count": 128,
+   "primary_count": 94,
+   "categories": [
+    {
+     "id": "CONV.meetings",
+     "name": "Meeting memory & notes",
+     "def": "Record, summarise and make meetings searchable as org memory.",
+     "count": 48,
+     "primary_count": 25
+    },
+    {
+     "id": "CONV.revenue",
+     "name": "Customer conversation intelligence",
+     "def": "Mine sales/customer calls for knowledge and insight.",
+     "count": 56,
+     "primary_count": 38
+    },
+    {
+     "id": "CONV.voc",
+     "name": "Voice of customer & research memory",
+     "def": "Distil tickets, feedback and user-research interviews into reusable insight.",
+     "count": 44,
+     "primary_count": 26
+    },
+    {
+     "id": "CONV.comms",
+     "name": "Email & chat knowledge mining",
+     "def": "Extract knowledge and decisions from email, Slack and Teams.",
+     "count": 15,
+     "primary_count": 2
+    },
+    {
+     "id": "CONV.relations",
+     "name": "Relationship intelligence",
+     "def": "Who-knows-whom graphs mined from email, calendar and CRM activity.",
+     "count": 3,
+     "primary_count": 3
+    }
+   ]
+  },
+  {
+   "id": "KB",
+   "name": "Knowledge Bases & Content",
+   "def": "Curate, verify and keep company knowledge fresh.",
+   "stage": "Structure",
+   "color": "#8a5cf0",
+   "count": 165,
+   "primary_count": 77,
+   "categories": [
+    {
+     "id": "KB.wiki",
+     "name": "AI knowledge bases & wikis",
+     "def": "Knowledge bases with AI authoring, verification and answers.",
+     "count": 42,
+     "primary_count": 19
+    },
+    {
+     "id": "KB.quality",
+     "name": "Knowledge quality & governance",
+     "def": "Detect stale, duplicate, conflicting or risky content before AI uses it.",
+     "count": 31,
+     "primary_count": 1
+    },
+    {
+     "id": "KB.intranet",
+     "name": "Intranets & employee experience",
+     "def": "Employee portals and comms with AI search and answers.",
+     "count": 37,
+     "primary_count": 27
+    },
+    {
+     "id": "KB.support",
+     "name": "Support knowledge management",
+     "def": "Agent-facing knowledge (KCS) for contact centres and service teams.",
+     "count": 57,
+     "primary_count": 16
+    },
+    {
+     "id": "KB.docs",
+     "name": "Product docs & developer knowledge",
+     "def": "Docs platforms and AI answer bots over product documentation.",
+     "count": 24,
+     "primary_count": 14
+    }
+   ]
+  },
+  {
+   "id": "DATA",
+   "name": "Data, Semantics & Ontologies",
+   "def": "Model what the business's data means.",
+   "stage": "Structure",
+   "color": "#17a398",
+   "count": 157,
+   "primary_count": 94,
+   "categories": [
+    {
+     "id": "DATA.graph",
+     "name": "Knowledge graphs & graph databases",
+     "def": "Store entities and relationships as a graph for AI.",
+     "count": 63,
+     "primary_count": 19
+    },
+    {
+     "id": "DATA.ontology",
+     "name": "Ontology & operational twin platforms",
+     "def": "Model the enterprise as objects, links and actions (Palantir class).",
+     "count": 33,
+     "primary_count": 4
+    },
+    {
+     "id": "DATA.semantic",
+     "name": "Semantic layers & metrics",
+     "def": "Governed business definitions and metrics that ground AI answers.",
+     "count": 26,
+     "primary_count": 5
+    },
+    {
+     "id": "DATA.catalog",
+     "name": "AI data catalogs & master data",
+     "def": "Metadata, lineage, glossaries and golden records that tell AI what data means.",
+     "count": 51,
+     "primary_count": 33
+    },
+    {
+     "id": "DATA.context",
+     "name": "Business context for data agents",
+     "def": "Context layers that make text-to-SQL and analytics agents accurate.",
+     "count": 47,
+     "primary_count": 20
+    },
+    {
+     "id": "DATA.decision",
+     "name": "Decision intelligence",
+     "def": "Model business decisions and recommend actions from enterprise data.",
+     "count": 29,
+     "primary_count": 13
+    }
+   ]
+  },
+  {
+   "id": "MEM",
+   "name": "Context, Memory & RAG Infrastructure",
+   "def": "Plumbing that feeds company knowledge into models and agents.",
+   "stage": "Structure",
+   "color": "#7c8ea3",
+   "count": 216,
+   "primary_count": 119,
+   "categories": [
+    {
+     "id": "MEM.ingest",
+     "name": "Document & media ingestion",
+     "def": "Parse documents and transcribe audio/video into AI-ready knowledge.",
+     "count": 72,
+     "primary_count": 29
+    },
+    {
+     "id": "MEM.rag",
+     "name": "Retrieval platforms & embedding models",
+     "def": "Managed retrieval, embeddings, reranking and grounded generation over company data.",
+     "count": 88,
+     "primary_count": 28
+    },
+    {
+     "id": "MEM.memory",
+     "name": "Agent memory & context engineering",
+     "def": "Long-term memory and context assembly for agents.",
+     "count": 22,
+     "primary_count": 10
+    },
+    {
+     "id": "MEM.vector",
+     "name": "Vector databases & search engines",
+     "def": "Store and retrieve embeddings at scale.",
+     "count": 30,
+     "primary_count": 19
+    },
+    {
+     "id": "MEM.connect",
+     "name": "Connectors & integration layers",
+     "def": "Pipe company apps' data into AI with permissions.",
+     "count": 37,
+     "primary_count": 13
+    },
+    {
+     "id": "MEM.models",
+     "name": "Custom models from company data",
+     "def": "Fine-tune, distil or train models on enterprise knowledge.",
+     "count": 60,
+     "primary_count": 17
+    },
+    {
+     "id": "MEM.govern",
+     "name": "AI access governance & safety",
+     "def": "Permission-aware pipelines and oversharing controls so AI reveals only what each user may see.",
+     "count": 3,
+     "primary_count": 3
+    }
+   ]
+  },
+  {
+   "id": "SEARCH",
+   "name": "Enterprise Search & Company Brain",
+   "def": "Ask anything about the company and get a grounded answer.",
+   "stage": "Put to work",
+   "color": "#3d7be0",
+   "count": 142,
+   "primary_count": 52,
+   "categories": [
+    {
+     "id": "SEARCH.search",
+     "name": "Enterprise search & answer engines",
+     "def": "Permission-aware search and cited answers across company apps.",
+     "count": 73,
+     "primary_count": 22
+    },
+    {
+     "id": "SEARCH.brain",
+     "name": "Work-AI assistants / company brain",
+     "def": "Chat assistants and agents that know the whole company's knowledge.",
+     "count": 43,
+     "primary_count": 7
+    },
+    {
+     "id": "SEARCH.private",
+     "name": "Private & sovereign AI workspaces",
+     "def": "Single-tenant, on-prem or sovereign assistants (incl. national model labs) with model choice and governance.",
+     "count": 38,
+     "primary_count": 15
+    },
+    {
+     "id": "SEARCH.selfserve",
+     "name": "Employee self-service answers",
+     "def": "HR, IT and policy answers for employees in Slack/Teams/portals.",
+     "count": 29,
+     "primary_count": 8
+    }
+   ]
+  },
+  {
+   "id": "OUT",
+   "name": "Answering Outsiders",
+   "def": "Use company knowledge to answer customers, buyers and auditors.",
+   "stage": "Put to work",
+   "color": "#d64545",
+   "count": 192,
+   "primary_count": 135,
+   "categories": [
+    {
+     "id": "OUT.rfp",
+     "name": "RFP & proposal response",
+     "def": "Answer RFPs/RFIs and draft proposals from a company knowledge library.",
+     "count": 66,
+     "primary_count": 54
+    },
+    {
+     "id": "OUT.security",
+     "name": "Security questionnaires, DDQs & trust centres",
+     "def": "Answer security and due-diligence questionnaires from approved knowledge.",
+     "count": 33,
+     "primary_count": 15
+    },
+    {
+     "id": "OUT.sales",
+     "name": "Sales enablement knowledge",
+     "def": "Product and competitive knowledge served to sellers in context.",
+     "count": 29,
+     "primary_count": 15
+    },
+    {
+     "id": "OUT.brand",
+     "name": "Brand & product knowledge for content",
+     "def": "Generate on-brand content grounded in company voice and product facts.",
+     "count": 21,
+     "primary_count": 11
+    },
+    {
+     "id": "OUT.support",
+     "name": "Customer-facing knowledge agents",
+     "def": "Support agents that answer customers from company knowledge and policies.",
+     "count": 81,
+     "primary_count": 40
+    }
+   ]
+  },
+  {
+   "id": "APPLY",
+   "name": "Knowledge-grounded Work & Agents",
+   "def": "Turn company knowledge into finished work and actions.",
+   "stage": "Put to work",
+   "color": "#2fbf8f",
+   "count": 207,
+   "primary_count": 44,
+   "categories": [
+    {
+     "id": "APPLY.draft",
+     "name": "Deliverables drafted from past work",
+     "def": "Draft documents, decks and models in the company's style from its own past work.",
+     "count": 55,
+     "primary_count": 6
+    },
+    {
+     "id": "APPLY.builders",
+     "name": "Agent builders on company knowledge",
+     "def": "Build agents and workflows grounded in company knowledge.",
+     "count": 96,
+     "primary_count": 18
+    },
+    {
+     "id": "APPLY.workers",
+     "name": "Digital workers trained on SOPs",
+     "def": "Agents that execute internal processes the way the company does.",
+     "count": 56,
+     "primary_count": 6
+    },
+    {
+     "id": "APPLY.services",
+     "name": "Forward-deployed knowledge services",
+     "def": "Services firms that embed to distil enterprise knowledge into AI systems.",
+     "count": 29,
+     "primary_count": 14
+    }
+   ]
+  },
+  {
+   "id": "VERT",
+   "name": "Vertical Institutional Memory",
+   "def": "Knowledge AI built for one industry.",
+   "stage": "Put to work",
+   "color": "#a0703f",
+   "count": 183,
+   "primary_count": 92,
+   "categories": [
+    {
+     "id": "VERT.ps",
+     "name": "Consulting & professional services",
+     "def": "Institutional memory for consulting, advisory and services firms (Verra).",
+     "count": 23,
+     "primary_count": 11
+    },
+    {
+     "id": "VERT.finance",
+     "name": "Financial services & real estate memory",
+     "def": "Deal, portfolio, banking and property knowledge for investment, banking and real-estate firms.",
+     "count": 32,
+     "primary_count": 18
+    },
+    {
+     "id": "VERT.code",
+     "name": "Software engineering & IT ops knowledge",
+     "def": "Codebase understanding, internal docs, incidents and engineering Q&A.",
+     "count": 20,
+     "primary_count": 14
+    },
+    {
+     "id": "VERT.aec",
+     "name": "AEC & construction projects",
+     "def": "Project documents, specs and lessons learned for builders and engineers.",
+     "count": 14,
+     "primary_count": 10
+    },
+    {
+     "id": "VERT.industrial",
+     "name": "Manufacturing, energy & industrial",
+     "def": "Engineering, maintenance and operations knowledge for industrial firms.",
+     "count": 55,
+     "primary_count": 15
+    },
+    {
+     "id": "VERT.rnd",
+     "name": "R&D, life sciences & healthcare",
+     "def": "Research, regulatory and clinical-operations knowledge.",
+     "count": 24,
+     "primary_count": 19
+    },
+    {
+     "id": "VERT.public",
+     "name": "Government & defense",
+     "def": "Institutional knowledge for public-sector and defense organisations.",
+     "count": 25,
+     "primary_count": 5
+    }
+   ]
+  }
+ ],
+ "domain_ids": [
+  "FLOW",
+  "PEOPLE",
+  "CONV",
+  "KB",
+  "DATA",
+  "MEM",
+  "SEARCH",
+  "OUT",
+  "APPLY",
+  "VERT"
+ ],
+ "domain_matrix": {
+  "FLOW": {
+   "FLOW": 123,
+   "PEOPLE": 46,
+   "CONV": 8,
+   "KB": 22,
+   "DATA": 18,
+   "MEM": 9,
+   "SEARCH": 1,
+   "OUT": 6,
+   "APPLY": 24,
+   "VERT": 19
+  },
+  "PEOPLE": {
+   "FLOW": 46,
+   "PEOPLE": 165,
+   "CONV": 14,
+   "KB": 39,
+   "DATA": 11,
+   "MEM": 6,
+   "SEARCH": 10,
+   "OUT": 19,
+   "APPLY": 9,
+   "VERT": 50
+  },
+  "CONV": {
+   "FLOW": 8,
+   "PEOPLE": 14,
+   "CONV": 128,
+   "KB": 22,
+   "DATA": 9,
+   "MEM": 11,
+   "SEARCH": 21,
+   "OUT": 20,
+   "APPLY": 11,
+   "VERT": 9
+  },
+  "KB": {
+   "FLOW": 22,
+   "PEOPLE": 39,
+   "CONV": 22,
+   "KB": 165,
+   "DATA": 8,
+   "MEM": 20,
+   "SEARCH": 44,
+   "OUT": 58,
+   "APPLY": 12,
+   "VERT": 17
+  },
+  "DATA": {
+   "FLOW": 18,
+   "PEOPLE": 11,
+   "CONV": 9,
+   "KB": 8,
+   "DATA": 157,
+   "MEM": 42,
+   "SEARCH": 13,
+   "OUT": 3,
+   "APPLY": 17,
+   "VERT": 31
+  },
+  "MEM": {
+   "FLOW": 9,
+   "PEOPLE": 6,
+   "CONV": 11,
+   "KB": 20,
+   "DATA": 42,
+   "MEM": 216,
+   "SEARCH": 42,
+   "OUT": 13,
+   "APPLY": 64,
+   "VERT": 35
+  },
+  "SEARCH": {
+   "FLOW": 1,
+   "PEOPLE": 10,
+   "CONV": 21,
+   "KB": 44,
+   "DATA": 13,
+   "MEM": 42,
+   "SEARCH": 142,
+   "OUT": 27,
+   "APPLY": 58,
+   "VERT": 35
+  },
+  "OUT": {
+   "FLOW": 6,
+   "PEOPLE": 19,
+   "CONV": 20,
+   "KB": 58,
+   "DATA": 3,
+   "MEM": 13,
+   "SEARCH": 27,
+   "OUT": 192,
+   "APPLY": 60,
+   "VERT": 29
+  },
+  "APPLY": {
+   "FLOW": 24,
+   "PEOPLE": 9,
+   "CONV": 11,
+   "KB": 12,
+   "DATA": 17,
+   "MEM": 64,
+   "SEARCH": 58,
+   "OUT": 60,
+   "APPLY": 207,
+   "VERT": 59
+  },
+  "VERT": {
+   "FLOW": 19,
+   "PEOPLE": 50,
+   "CONV": 9,
+   "KB": 17,
+   "DATA": 31,
+   "MEM": 35,
+   "SEARCH": 35,
+   "OUT": 29,
+   "APPLY": 59,
+   "VERT": 183
+  }
+ },
+ "pairs": [
+  {
+   "a": "PEOPLE.frontline",
+   "b": "VERT.industrial",
+   "count": 39
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "MEM.rag",
+   "count": 33
+  },
+  {
+   "a": "KB.support",
+   "b": "OUT.support",
+   "count": 33
+  },
+  {
+   "a": "APPLY.draft",
+   "b": "OUT.rfp",
+   "count": 32
+  },
+  {
+   "a": "MEM.ingest",
+   "b": "MEM.rag",
+   "count": 26
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "SEARCH.brain",
+   "count": 22
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "SEARCH.private",
+   "count": 22
+  },
+  {
+   "a": "OUT.rfp",
+   "b": "OUT.security",
+   "count": 22
+  },
+  {
+   "a": "DATA.context",
+   "b": "DATA.semantic",
+   "count": 20
+  },
+  {
+   "a": "FLOW.sop",
+   "b": "PEOPLE.frontline",
+   "count": 20
+  },
+  {
+   "a": "SEARCH.brain",
+   "b": "SEARCH.search",
+   "count": 19
+  },
+  {
+   "a": "PEOPLE.frontline",
+   "b": "PEOPLE.learning",
+   "count": 18
+  },
+  {
+   "a": "MEM.rag",
+   "b": "MEM.vector",
+   "count": 18
+  },
+  {
+   "a": "FLOW.sop",
+   "b": "PEOPLE.learning",
+   "count": 18
+  },
+  {
+   "a": "DATA.catalog",
+   "b": "DATA.context",
+   "count": 17
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "MEM.models",
+   "count": 17
+  },
+  {
+   "a": "DATA.catalog",
+   "b": "DATA.graph",
+   "count": 16
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "OUT.support",
+   "count": 15
+  },
+  {
+   "a": "FLOW.sop",
+   "b": "VERT.industrial",
+   "count": 15
+  },
+  {
+   "a": "DATA.graph",
+   "b": "MEM.rag",
+   "count": 15
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "MEM.ingest",
+   "count": 15
+  },
+  {
+   "a": "CONV.meetings",
+   "b": "CONV.revenue",
+   "count": 15
+  },
+  {
+   "a": "APPLY.draft",
+   "b": "VERT.ps",
+   "count": 14
+  },
+  {
+   "a": "APPLY.builders",
+   "b": "SEARCH.search",
+   "count": 14
+  },
+  {
+   "a": "OUT.support",
+   "b": "SEARCH.selfserve",
+   "count": 14
+  },
+  {
+   "a": "MEM.connect",
+   "b": "MEM.rag",
+   "count": 14
+  },
+  {
+   "a": "MEM.models",
+   "b": "MEM.rag",
+   "count": 14
+  },
+  {
+   "a": "CONV.revenue",
+   "b": "CONV.voc",
+   "count": 13
+  },
+  {
+   "a": "MEM.rag",
+   "b": "SEARCH.private",
+   "count": 13
+  },
+  {
+   "a": "PEOPLE.experts",
+   "b": "PEOPLE.learning",
+   "count": 12
+  },
+  {
+   "a": "KB.docs",
+   "b": "OUT.support",
+   "count": 11
+  },
+  {
+   "a": "MEM.rag",
+   "b": "SEARCH.search",
+   "count": 11
+  },
+  {
+   "a": "MEM.connect",
+   "b": "MEM.ingest",
+   "count": 11
+  },
+  {
+   "a": "KB.wiki",
+   "b": "SEARCH.search",
+   "count": 10
+  },
+  {
+   "a": "KB.support",
+   "b": "SEARCH.selfserve",
+   "count": 10
+  },
+  {
+   "a": "KB.support",
+   "b": "PEOPLE.frontline",
+   "count": 10
+  },
+  {
+   "a": "FLOW.dap",
+   "b": "PEOPLE.learning",
+   "count": 10
+  },
+  {
+   "a": "DATA.graph",
+   "b": "DATA.ontology",
+   "count": 10
+  },
+  {
+   "a": "MEM.models",
+   "b": "SEARCH.private",
+   "count": 10
+  },
+  {
+   "a": "OUT.rfp",
+   "b": "VERT.public",
+   "count": 10
+  }
+ ],
+ "catRows": [
+  {
+   "id": "FLOW.mining",
+   "name": "Process mining & intelligence",
+   "domain": "FLOW",
+   "players": 19,
+   "primary_players": 12,
+   "specialists": 6,
+   "primary_raised_usd_m": 2403.0
+  },
+  {
+   "id": "FLOW.model",
+   "name": "Process & enterprise architecture models",
+   "domain": "FLOW",
+   "players": 14,
+   "primary_players": 14,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "FLOW.task",
+   "name": "Task mining & activity capture",
+   "domain": "FLOW",
+   "players": 31,
+   "primary_players": 12,
+   "specialists": 5,
+   "primary_raised_usd_m": 840
+  },
+  {
+   "id": "FLOW.sop",
+   "name": "SOP & how-to documentation",
+   "domain": "FLOW",
+   "players": 59,
+   "primary_players": 23,
+   "specialists": 4,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "FLOW.dap",
+   "name": "Digital adoption & in-app guidance",
+   "domain": "FLOW",
+   "players": 19,
+   "primary_players": 9,
+   "specialists": 1,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "FLOW.observe",
+   "name": "Learn-by-observation agents",
+   "domain": "FLOW",
+   "players": 14,
+   "primary_players": 9,
+   "specialists": 0,
+   "primary_raised_usd_m": 433.8
+  },
+  {
+   "id": "FLOW.decision",
+   "name": "Decision traces & context graphs",
+   "domain": "FLOW",
+   "players": 7,
+   "primary_players": 3,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "PEOPLE.experts",
+   "name": "Expertise location & skills graphs",
+   "domain": "PEOPLE",
+   "players": 34,
+   "primary_players": 17,
+   "specialists": 3,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "PEOPLE.elicit",
+   "name": "Knowledge elicitation & retention",
+   "domain": "PEOPLE",
+   "players": 24,
+   "primary_players": 2,
+   "specialists": 1,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "PEOPLE.frontline",
+   "name": "Frontline, field & industrial know-how",
+   "domain": "PEOPLE",
+   "players": 57,
+   "primary_players": 39,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "PEOPLE.learning",
+   "name": "Onboarding & learning from company knowledge",
+   "domain": "PEOPLE",
+   "players": 78,
+   "primary_players": 28,
+   "specialists": 11,
+   "primary_raised_usd_m": 1556
+  },
+  {
+   "id": "PEOPLE.community",
+   "name": "Internal Q&A & video knowledge",
+   "domain": "PEOPLE",
+   "players": 19,
+   "primary_players": 6,
+   "specialists": 0,
+   "primary_raised_usd_m": 203
+  },
+  {
+   "id": "PEOPLE.twins",
+   "name": "Expert & employee digital twins",
+   "domain": "PEOPLE",
+   "players": 6,
+   "primary_players": 6,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "PEOPLE.rules",
+   "name": "Codified expert rules & reasoning",
+   "domain": "PEOPLE",
+   "players": 4,
+   "primary_players": 4,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "CONV.meetings",
+   "name": "Meeting memory & notes",
+   "domain": "CONV",
+   "players": 48,
+   "primary_players": 25,
+   "specialists": 13,
+   "primary_raised_usd_m": 148
+  },
+  {
+   "id": "CONV.revenue",
+   "name": "Customer conversation intelligence",
+   "domain": "CONV",
+   "players": 56,
+   "primary_players": 38,
+   "specialists": 8,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "CONV.voc",
+   "name": "Voice of customer & research memory",
+   "domain": "CONV",
+   "players": 44,
+   "primary_players": 26,
+   "specialists": 15,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "CONV.comms",
+   "name": "Email & chat knowledge mining",
+   "domain": "CONV",
+   "players": 15,
+   "primary_players": 2,
+   "specialists": 0,
+   "primary_raised_usd_m": 2.2
+  },
+  {
+   "id": "CONV.relations",
+   "name": "Relationship intelligence",
+   "domain": "CONV",
+   "players": 3,
+   "primary_players": 3,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "KB.wiki",
+   "name": "AI knowledge bases & wikis",
+   "domain": "KB",
+   "players": 42,
+   "primary_players": 19,
+   "specialists": 2,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "KB.quality",
+   "name": "Knowledge quality & governance",
+   "domain": "KB",
+   "players": 31,
+   "primary_players": 1,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "KB.intranet",
+   "name": "Intranets & employee experience",
+   "domain": "KB",
+   "players": 37,
+   "primary_players": 27,
+   "specialists": 11,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "KB.support",
+   "name": "Support knowledge management",
+   "domain": "KB",
+   "players": 57,
+   "primary_players": 16,
+   "specialists": 1,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "KB.docs",
+   "name": "Product docs & developer knowledge",
+   "domain": "KB",
+   "players": 24,
+   "primary_players": 14,
+   "specialists": 1,
+   "primary_raised_usd_m": 21.3
+  },
+  {
+   "id": "DATA.graph",
+   "name": "Knowledge graphs & graph databases",
+   "domain": "DATA",
+   "players": 63,
+   "primary_players": 19,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "DATA.ontology",
+   "name": "Ontology & operational twin platforms",
+   "domain": "DATA",
+   "players": 33,
+   "primary_players": 4,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "DATA.semantic",
+   "name": "Semantic layers & metrics",
+   "domain": "DATA",
+   "players": 26,
+   "primary_players": 5,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "DATA.catalog",
+   "name": "AI data catalogs & master data",
+   "domain": "DATA",
+   "players": 51,
+   "primary_players": 33,
+   "specialists": 7,
+   "primary_raised_usd_m": 1142
+  },
+  {
+   "id": "DATA.context",
+   "name": "Business context for data agents",
+   "domain": "DATA",
+   "players": 47,
+   "primary_players": 20,
+   "specialists": 2,
+   "primary_raised_usd_m": 105.1
+  },
+  {
+   "id": "DATA.decision",
+   "name": "Decision intelligence",
+   "domain": "DATA",
+   "players": 29,
+   "primary_players": 13,
+   "specialists": 2,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "MEM.ingest",
+   "name": "Document & media ingestion",
+   "domain": "MEM",
+   "players": 72,
+   "primary_players": 29,
+   "specialists": 14,
+   "primary_raised_usd_m": 266
+  },
+  {
+   "id": "MEM.rag",
+   "name": "Retrieval platforms & embedding models",
+   "domain": "MEM",
+   "players": 88,
+   "primary_players": 28,
+   "specialists": 0,
+   "primary_raised_usd_m": 681.2
+  },
+  {
+   "id": "MEM.memory",
+   "name": "Agent memory & context engineering",
+   "domain": "MEM",
+   "players": 22,
+   "primary_players": 10,
+   "specialists": 3,
+   "primary_raised_usd_m": 34
+  },
+  {
+   "id": "MEM.vector",
+   "name": "Vector databases & search engines",
+   "domain": "MEM",
+   "players": 30,
+   "primary_players": 19,
+   "specialists": 5,
+   "primary_raised_usd_m": 512.5
+  },
+  {
+   "id": "MEM.connect",
+   "name": "Connectors & integration layers",
+   "domain": "MEM",
+   "players": 37,
+   "primary_players": 13,
+   "specialists": 5,
+   "primary_raised_usd_m": 193
+  },
+  {
+   "id": "MEM.models",
+   "name": "Custom models from company data",
+   "domain": "MEM",
+   "players": 60,
+   "primary_players": 17,
+   "specialists": 6,
+   "primary_raised_usd_m": 1127.5
+  },
+  {
+   "id": "MEM.govern",
+   "name": "AI access governance & safety",
+   "domain": "MEM",
+   "players": 3,
+   "primary_players": 3,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "SEARCH.search",
+   "name": "Enterprise search & answer engines",
+   "domain": "SEARCH",
+   "players": 73,
+   "primary_players": 22,
+   "specialists": 1,
+   "primary_raised_usd_m": 61.0
+  },
+  {
+   "id": "SEARCH.brain",
+   "name": "Work-AI assistants / company brain",
+   "domain": "SEARCH",
+   "players": 43,
+   "primary_players": 7,
+   "specialists": 0,
+   "primary_raised_usd_m": 2.7
+  },
+  {
+   "id": "SEARCH.private",
+   "name": "Private & sovereign AI workspaces",
+   "domain": "SEARCH",
+   "players": 38,
+   "primary_players": 15,
+   "specialists": 0,
+   "primary_raised_usd_m": 3.0
+  },
+  {
+   "id": "SEARCH.selfserve",
+   "name": "Employee self-service answers",
+   "domain": "SEARCH",
+   "players": 29,
+   "primary_players": 8,
+   "specialists": 1,
+   "primary_raised_usd_m": 315
+  },
+  {
+   "id": "OUT.rfp",
+   "name": "RFP & proposal response",
+   "domain": "OUT",
+   "players": 66,
+   "primary_players": 54,
+   "specialists": 5,
+   "primary_raised_usd_m": 117.5
+  },
+  {
+   "id": "OUT.security",
+   "name": "Security questionnaires, DDQs & trust centres",
+   "domain": "OUT",
+   "players": 33,
+   "primary_players": 15,
+   "specialists": 9,
+   "primary_raised_usd_m": 841.5
+  },
+  {
+   "id": "OUT.sales",
+   "name": "Sales enablement knowledge",
+   "domain": "OUT",
+   "players": 29,
+   "primary_players": 15,
+   "specialists": 2,
+   "primary_raised_usd_m": 4.5
+  },
+  {
+   "id": "OUT.brand",
+   "name": "Brand & product knowledge for content",
+   "domain": "OUT",
+   "players": 21,
+   "primary_players": 11,
+   "specialists": 3,
+   "primary_raised_usd_m": 290
+  },
+  {
+   "id": "OUT.support",
+   "name": "Customer-facing knowledge agents",
+   "domain": "OUT",
+   "players": 81,
+   "primary_players": 40,
+   "specialists": 9,
+   "primary_raised_usd_m": 601
+  },
+  {
+   "id": "APPLY.draft",
+   "name": "Deliverables drafted from past work",
+   "domain": "APPLY",
+   "players": 55,
+   "primary_players": 6,
+   "specialists": 0,
+   "primary_raised_usd_m": 337
+  },
+  {
+   "id": "APPLY.builders",
+   "name": "Agent builders on company knowledge",
+   "domain": "APPLY",
+   "players": 96,
+   "primary_players": 18,
+   "specialists": 0,
+   "primary_raised_usd_m": 850.8
+  },
+  {
+   "id": "APPLY.workers",
+   "name": "Digital workers trained on SOPs",
+   "domain": "APPLY",
+   "players": 56,
+   "primary_players": 6,
+   "specialists": 0,
+   "primary_raised_usd_m": 61
+  },
+  {
+   "id": "APPLY.services",
+   "name": "Forward-deployed knowledge services",
+   "domain": "APPLY",
+   "players": 29,
+   "primary_players": 14,
+   "specialists": 3,
+   "primary_raised_usd_m": 202
+  },
+  {
+   "id": "VERT.ps",
+   "name": "Consulting & professional services",
+   "domain": "VERT",
+   "players": 23,
+   "primary_players": 11,
+   "specialists": 1,
+   "primary_raised_usd_m": 17.9
+  },
+  {
+   "id": "VERT.finance",
+   "name": "Financial services & real estate memory",
+   "domain": "VERT",
+   "players": 32,
+   "primary_players": 18,
+   "specialists": 2,
+   "primary_raised_usd_m": 80.2
+  },
+  {
+   "id": "VERT.code",
+   "name": "Software engineering & IT ops knowledge",
+   "domain": "VERT",
+   "players": 20,
+   "primary_players": 14,
+   "specialists": 1,
+   "primary_raised_usd_m": 461.3
+  },
+  {
+   "id": "VERT.aec",
+   "name": "AEC & construction projects",
+   "domain": "VERT",
+   "players": 14,
+   "primary_players": 10,
+   "specialists": 2,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "VERT.industrial",
+   "name": "Manufacturing, energy & industrial",
+   "domain": "VERT",
+   "players": 55,
+   "primary_players": 15,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "VERT.rnd",
+   "name": "R&D, life sciences & healthcare",
+   "domain": "VERT",
+   "players": 24,
+   "primary_players": 19,
+   "specialists": 2,
+   "primary_raised_usd_m": 0
+  },
+  {
+   "id": "VERT.public",
+   "name": "Government & defense",
+   "domain": "VERT",
+   "players": 25,
+   "primary_players": 5,
+   "specialists": 0,
+   "primary_raised_usd_m": 0
+  }
+ ],
+ "stats": {
+  "by_region": [
+   [
+    "North America",
+    493
+   ],
+   [
+    "Europe",
+    244
+   ],
+   [
+    "Asia-Pacific",
+    77
+   ],
+   [
+    "Middle East & Africa",
+    23
+   ],
+   [
+    "Latin America",
+    3
+   ],
+   [
+    "Other/Unknown",
+    51
+   ]
+  ],
+  "by_country": [
+   [
+    "United States",
+    470
+   ],
+   [
+    "United Kingdom",
+    66
+   ],
+   [
+    "Germany",
+    52
+   ],
+   [
+    "Unknown",
+    51
+   ],
+   [
+    "France",
+    39
+   ],
+   [
+    "Canada",
+    23
+   ],
+   [
+    "Australia",
+    23
+   ],
+   [
+    "Israel",
+    21
+   ],
+   [
+    "Japan",
+    19
+   ],
+   [
+    "Netherlands",
+    16
+   ],
+   [
+    "India",
+    13
+   ],
+   [
+    "Switzerland",
+    11
+   ],
+   [
+    "Norway",
+    9
+   ],
+   [
+    "China",
+    9
+   ],
+   [
+    "Belgium",
+    8
+   ],
+   [
+    "Finland",
+    7
+   ],
+   [
+    "Sweden",
+    6
+   ],
+   [
+    "South Korea",
+    6
+   ],
+   [
+    "Denmark",
+    5
+   ],
+   [
+    "Italy",
+    5
+   ],
+   [
+    "Poland",
+    4
+   ],
+   [
+    "Ireland",
+    4
+   ],
+   [
+    "Singapore",
+    3
+   ],
+   [
+    "New Zealand",
+    3
+   ],
+   [
+    "Czech Republic",
+    2
+   ],
+   [
+    "Austria",
+    2
+   ],
+   [
+    "Brazil",
+    2
+   ],
+   [
+    "Bulgaria",
+    2
+   ],
+   [
+    "Spain",
+    2
+   ],
+   [
+    "Luxembourg",
+    1
+   ],
+   [
+    "Taiwan",
+    1
+   ],
+   [
+    "Argentina",
+    1
+   ],
+   [
+    "Jordan",
+    1
+   ],
+   [
+    "Greece",
+    1
+   ],
+   [
+    "Romania",
+    1
+   ],
+   [
+    "Lithuania",
+    1
+   ],
+   [
+    "United Arab Emirates",
+    1
+   ]
+  ],
+  "by_stage": [
+   [
+    "Bootstrapped",
+    16
+   ],
+   [
+    "Pre-seed/Seed",
+    82
+   ],
+   [
+    "Series A",
+    75
+   ],
+   [
+    "Series B",
+    62
+   ],
+   [
+    "Series C",
+    21
+   ],
+   [
+    "Series D+",
+    48
+   ],
+   [
+    "Growth/PE",
+    43
+   ],
+   [
+    "Public",
+    49
+   ],
+   [
+    "Subsidiary/Acquired",
+    78
+   ],
+   [
+    "Unknown",
+    417
+   ]
+  ],
+  "by_employees": [
+   [
+    "1-10",
+    37
+   ],
+   [
+    "11-50",
+    125
+   ],
+   [
+    "51-200",
+    77
+   ],
+   [
+    "201-500",
+    58
+   ],
+   [
+    "501-1000",
+    31
+   ],
+   [
+    "1001-5000",
+    43
+   ],
+   [
+    "5001+",
+    37
+   ],
+   [
+    "Unknown",
+    483
+   ]
+  ],
+  "by_founded": [
+   [
+    1847,
+    1
+   ],
+   [
+    1899,
+    1
+   ],
+   [
+    1935,
+    1
+   ],
+   [
+    1963,
+    1
+   ],
+   [
+    1967,
+    1
+   ],
+   [
+    1975,
+    1
+   ],
+   [
+    1976,
+    1
+   ],
+   [
+    1981,
+    2
+   ],
+   [
+    1982,
+    1
+   ],
+   [
+    1983,
+    1
+   ],
+   [
+    1984,
+    3
+   ],
+   [
+    1985,
+    3
+   ],
+   [
+    1987,
+    1
+   ],
+   [
+    1989,
+    3
+   ],
+   [
+    1990,
+    1
+   ],
+   [
+    1991,
+    2
+   ],
+   [
+    1992,
+    1
+   ],
+   [
+    1993,
+    2
+   ],
+   [
+    1995,
+    3
+   ],
+   [
+    1997,
+    2
+   ],
+   [
+    1998,
+    2
+   ],
+   [
+    1999,
+    4
+   ],
+   [
+    2000,
+    6
+   ],
+   [
+    2001,
+    4
+   ],
+   [
+    2002,
+    7
+   ],
+   [
+    2003,
+    6
+   ],
+   [
+    2004,
+    3
+   ],
+   [
+    2005,
+    8
+   ],
+   [
+    2006,
+    7
+   ],
+   [
+    2007,
+    14
+   ],
+   [
+    2008,
+    8
+   ],
+   [
+    2009,
+    9
+   ],
+   [
+    2010,
+    6
+   ],
+   [
+    2011,
+    22
+   ],
+   [
+    2012,
+    21
+   ],
+   [
+    2013,
+    22
+   ],
+   [
+    2014,
+    32
+   ],
+   [
+    2015,
+    28
+   ],
+   [
+    2016,
+    39
+   ],
+   [
+    2017,
+    32
+   ],
+   [
+    2018,
+    27
+   ],
+   [
+    2019,
+    21
+   ],
+   [
+    2020,
+    33
+   ],
+   [
+    2021,
+    22
+   ],
+   [
+    2022,
+    26
+   ],
+   [
+    2023,
+    63
+   ],
+   [
+    2024,
+    17
+   ],
+   [
+    2025,
+    4
+   ],
+   [
+    2026,
+    1
+   ]
+  ],
+  "by_source": [
+   [
+    "Documents & content",
+    611
+   ],
+   [
+    "Structured data",
+    311
+   ],
+   [
+    "Workflows & screen activity",
+    127
+   ],
+   [
+    "Conversations & communications",
+    184
+   ],
+   [
+    "People / tacit expertise",
+    123
+   ],
+   [
+    "Code & technical systems",
+    59
+   ],
+   [
+    "Customer interactions",
+    166
+   ]
+  ],
+  "by_lifecycle": [
+   [
+    "Capture",
+    278
+   ],
+   [
+    "Structure",
+    290
+   ],
+   [
+    "Put to work",
+    323
+   ]
+  ],
+  "by_model": [
+   [
+    "point",
+    403
+   ],
+   [
+    "infra",
+    133
+   ],
+   [
+    "platform",
+    126
+   ],
+   [
+    "vertical",
+    117
+   ],
+   [
+    "suite",
+    90
+   ],
+   [
+    "services",
+    22
+   ]
+  ]
+ },
+ "verra": {
+  "cid": "K0184",
+  "funnel": [
+   {
+    "label": "Answers from company knowledge",
+    "cids": [
+     "K0110",
+     "K0790",
+     "K0808",
+     "K0733",
+     "K0216",
+     "K0039",
+     "K0046",
+     "K0062",
+     "K0213",
+     "K0125",
+     "K0660",
+     "K0229",
+     "K0287",
+     "K0247",
+     "K0248",
+     "K0245",
+     "K0244",
+     "K0241",
+     "K0243",
+     "K0323",
+     "K0314",
+     "K0318",
+     "K0317",
+     "K0288",
+     "K0283",
+     "K0277",
+     "K0281",
+     "K0279",
+     "K0282",
+     "K0278",
+     "K1004",
+     "K0200",
+     "K0234",
+     "K0235",
+     "K0236",
+     "K0237",
+     "K0779",
+     "K0778",
+     "K0777",
+     "K0799",
+     "K0800",
+     "K0796",
+     "K0343",
+     "K0363",
+     "K0649",
+     "K0648",
+     "K0157",
+     "K0786",
+     "K0811",
+     "K0002",
+     "K0128",
+     "K0143",
+     "K0040",
+     "K0101",
+     "K0184",
+     "K0124",
+     "K0140",
+     "K0064",
+     "K0730",
+     "K0981",
+     "K0969",
+     "K1012",
+     "K0774",
+     "K0347",
+     "K0348",
+     "K0667",
+     "K0004",
+     "K0850",
+     "K0848",
+     "K0498",
+     "K0708",
+     "K0059",
+     "K0179",
+     "K0092",
+     "K0704",
+     "K0701",
+     "K0694",
+     "K1001",
+     "K1000",
+     "K0748",
+     "K0745",
+     "K0746",
+     "K0747",
+     "K0196",
+     "K0996",
+     "K0232",
+     "K0233",
+     "K0217",
+     "K0103",
+     "K0204",
+     "K1031",
+     "K0205",
+     "K0583",
+     "K0576",
+     "K0604",
+     "K0148",
+     "K0219",
+     "K1036",
+     "K0714",
+     "K0199",
+     "K0177",
+     "K0194",
+     "K0009",
+     "K0013",
+     "K0016",
+     "K0048",
+     "K0049",
+     "K0051",
+     "K0061",
+     "K0081",
+     "K0082",
+     "K0985",
+     "K0106",
+     "K0075",
+     "K0131",
+     "K1045",
+     "K0113",
+     "K0794",
+     "K0973",
+     "K0598",
+     "K0599",
+     "K0597",
+     "K0600",
+     "K0260",
+     "K0267",
+     "K0266",
+     "K0268",
+     "K0479",
+     "K0112",
+     "K0117",
+     "K0297",
+     "K0292",
+     "K0286",
+     "K0706",
+     "K0198",
+     "K0197",
+     "K1009",
+     "K0068",
+     "K0116",
+     "K0029",
+     "K0060",
+     "K0063",
+     "K0089",
+     "K0156",
+     "K0168",
+     "K1054",
+     "K0605",
+     "K1047",
+     "K0270",
+     "K0239",
+     "K1011",
+     "K1010",
+     "K0606",
+     "K0218",
+     "K0214",
+     "K0215",
+     "K0553",
+     "K0707",
+     "K0056",
+     "K0722",
+     "K0776",
+     "K0823",
+     "K0006",
+     "K0123",
+     "K0136",
+     "K0727",
+     "K0222",
+     "K0718",
+     "K1022",
+     "K0825",
+     "K0120",
+     "K0276",
+     "K0721",
+     "K0228",
+     "K0230",
+     "K0720",
+     "K0035",
+     "K0037",
+     "K0070",
+     "K0791",
+     "K0792",
+     "K0111",
+     "K0145",
+     "K0831",
+     "K0815",
+     "K0225",
+     "K0031",
+     "K0211",
+     "K0280",
+     "K0367",
+     "K0093",
+     "K0052",
+     "K0180",
+     "K0782",
+     "K0050",
+     "K0780",
+     "K0784",
+     "K0783",
+     "K0719",
+     "K0716",
+     "K1052",
+     "K0715",
+     "K0798",
+     "K0797",
+     "K0003",
+     "K0095",
+     "K0795",
+     "K0749",
+     "K0732",
+     "K0980",
+     "K0086",
+     "K0134",
+     "K0331",
+     "K0735",
+     "K0065",
+     "K1005",
+     "K0265",
+     "K0008",
+     "K0734",
+     "K0209",
+     "K0207",
+     "K0272",
+     "K0220",
+     "K0206",
+     "K0588",
+     "K1014",
+     "K0251",
+     "K0155",
+     "K0164",
+     "K0284",
+     "K0285",
+     "K0442",
+     "K0149",
+     "K0439",
+     "K1008",
+     "K1021",
+     "K1044",
+     "K1029",
+     "K0210",
+     "K0208",
+     "K0227",
+     "K1038",
+     "K1033",
+     "K1050",
+     "K1034",
+     "K1035",
+     "K1037",
+     "K1049",
+     "K1055",
+     "K0212",
+     "K0375",
+     "K0710",
+     "K0736",
+     "K0761",
+     "K0762",
+     "K0772",
+     "K0771",
+     "K0591",
+     "K0805",
+     "K0804",
+     "K1059",
+     "K1058"
+    ]
+   },
+   {
+    "label": "+ drafts deliverables from past work",
+    "cids": [
+     "K0110",
+     "K0039",
+     "K0046",
+     "K0002",
+     "K0128",
+     "K0143",
+     "K0101",
+     "K0184",
+     "K0124",
+     "K0140",
+     "K0092",
+     "K0113",
+     "K0006",
+     "K0037",
+     "K0070",
+     "K0145",
+     "K0831",
+     "K0031",
+     "K0134",
+     "K0209",
+     "K0155",
+     "K0164"
+    ]
+   },
+   {
+    "label": "+ built for professional-services firms",
+    "cids": [
+     "K0110",
+     "K0039",
+     "K0046",
+     "K0002",
+     "K0128",
+     "K0143",
+     "K0101",
+     "K0184",
+     "K0124",
+     "K0140",
+     "K0092",
+     "K0113",
+     "K0134",
+     "K0164"
+    ]
+   },
+   {
+    "label": "+ works inside Word / Excel / PowerPoint",
+    "cids": [
+     "K0184",
+     "K0140",
+     "K0113",
+     "K0134",
+     "K0164"
+    ]
+   },
+   {
+    "label": "+ single-tenant or on-prem",
+    "cids": [
+     "K0184"
+    ]
+   }
+  ]
+ }
+}

@@ -1076,8 +1076,7 @@
   ],
   "news": [
    "2024-08: added AGPL open-source license option for Elasticsearch",
-   "2025-10: acquired Jina AI (embeddings, rerankers, small LMs)",
-   "2025: launched Agent Builder for building agents over Elasticsearch data (month unverified)"
+   "2025-10: acquired Jina AI (embeddings, rerankers, small LMs)"
   ],
   "primary": "MEM.vector",
   "categories": [
@@ -3737,5 +3736,923 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Duplicate: MarkLogic is now a product line of Progress Software and is profiled under K0588; marked scope 'out' to avoid double counting (merge into K0588). Acquired by Progress Feb 2023 (~$355M). Founders and founding year from model knowledge."
+ },
+ {
+  "cid": "K0613",
+  "name": "Strategy (formerly MicroStrategy)",
+  "website": "strategy.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tysons Corner",
+  "hq_country": "United States",
+  "founded": 1989,
+  "founders": [
+   "Michael Saylor",
+   "Sanju Bansal"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NASDAQ: MSTR",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Encodes governed business definitions, metrics and relationships in a semantic graph/universal semantic layer (Mosaic) that feeds AI assistants and BI tools.",
+  "problem": "AI and BI tools give inconsistent answers without shared, governed business definitions.",
+  "products": [
+   {
+    "name": "Strategy Mosaic",
+    "description": "Universal semantic layer modeling business entities and metrics once and serving them to any BI tool, AI agent or app.",
+    "capabilities": [
+     "define governed business metrics",
+     "model business entities",
+     "serve semantic layer to bi and ai",
+     "auto-generate semantic models with ai"
+    ]
+   },
+   {
+    "name": "Strategy One / Semantic Graph",
+    "description": "Enterprise BI platform built on a semantic graph of governed objects, security and lineage.",
+    "capabilities": [
+     "maintain semantic graph",
+     "enforce row-level security",
+     "build dashboards"
+    ]
+   },
+   {
+    "name": "Strategy Auto (AI assistants)",
+    "description": "AI bots answering natural-language data questions grounded in the semantic graph.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate sql from semantic model",
+     "explain metrics"
+    ]
+   },
+   {
+    "name": "HyperIntelligence",
+    "description": "Contextual cards surfacing governed data inside apps and browsers.",
+    "capabilities": [
+     "surface data cards in apps"
+    ]
+   }
+  ],
+  "capabilities": [
+   "define governed business metrics",
+   "model business entities",
+   "serve semantic layer to bi and ai",
+   "auto-generate semantic models with ai",
+   "maintain semantic graph",
+   "enforce row-level security",
+   "build dashboards",
+   "answer data questions in natural language",
+   "generate sql from semantic model",
+   "explain metrics",
+   "surface data cards in apps"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Mobile / wearable",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "LLMs query and generate over a governed semantic graph so answers use certified metrics and security.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "Power BI",
+   "Tableau",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Decades-old enterprise semantic graph with large installed base",
+   "Mosaic sold standalone to non-Strategy BI users"
+  ],
+  "news": [
+   "2025-02: rebranded from MicroStrategy to Strategy"
+  ],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "suite",
+  "unique_angle": "BI incumbent repackaging its semantic graph as a universal layer for AI.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Profiles only semantic-layer/AI products (company is also a bitcoin treasury vehicle). Employees approximate (~1,500). Mosaic announced 2025 (month unverified, likely spring 2025). HQ Tysons Corner, VA."
+ },
+ {
+  "cid": "K0614",
+  "name": "AtScale",
+  "website": "atscale.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Boston",
+  "hq_country": "United States",
+  "founded": 2013,
+  "founders": [
+   "Dave Mariani"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series D reported (verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$120M+ total across rounds reported (unverified)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Universal semantic layer encoding business metrics, hierarchies and definitions so BI tools and LLM agents query enterprise data consistently.",
+  "problem": "Inconsistent metric definitions across BI tools and unreliable LLM text-to-SQL.",
+  "products": [
+   {
+    "name": "AtScale Semantic Layer Platform",
+    "description": "Virtual semantic layer over cloud warehouses with OLAP-style modeling, aggregate acceleration and governance.",
+    "capabilities": [
+     "define governed business metrics",
+     "model business entities",
+     "accelerate queries with aggregates",
+     "serve semantic layer to bi and ai"
+    ]
+   },
+   {
+    "name": "SML (Semantic Modeling Language)",
+    "description": "Open-source, code-first language for semantic models with reusable models (open-sourced 2024).",
+    "capabilities": [
+     "define semantic models as code",
+     "reuse semantic model libraries"
+    ]
+   },
+   {
+    "name": "AtScale GenAI / AI-Link / MCP",
+    "description": "Natural-language query and LLM/agent access grounded in the semantic layer (incl. MCP server, verify).",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate sql from semantic model",
+     "expose data via mcp"
+    ]
+   }
+  ],
+  "capabilities": [
+   "define governed business metrics",
+   "model business entities",
+   "accelerate queries with aggregates",
+   "serve semantic layer to bi and ai",
+   "define semantic models as code",
+   "reuse semantic model libraries",
+   "answer data questions in natural language",
+   "generate sql from semantic model",
+   "expose data via mcp"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "LLMs generate queries against semantic-model objects rather than raw tables, improving text-to-SQL accuracy.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "Power BI",
+   "Tableau",
+   "Excel"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Long-standing enterprise semantic layer with Excel/Power BI live connectivity",
+   "Open-source SML"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "infra",
+  "unique_angle": "Enterprise OLAP-style semantic layer with open modeling language.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founded 2013 by Dave Mariani (other co-founders not listed). HQ Boston (earlier San Mateo). Funding details (Series D ~2020?) unverified, totals null. Headcount bin estimate."
+ },
+ {
+  "cid": "K0615",
+  "name": "Cube",
+  "website": "cube.dev",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Artyom Keydunov",
+   "Pavel Tiunov"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B reported (2022, verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A ~$15.5M + Series B ~$25M reported; total unverified",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Decibel",
+   "Bain Capital Ventures"
+  ],
+  "focus": "Universal semantic layer (open-source Cube Core) defining governed metrics and entities, with AI agents answering data questions through those definitions.",
+  "problem": "AI and BI give inconsistent or wrong answers without a shared metrics layer.",
+  "products": [
+   {
+    "name": "Cube Core (open source)",
+    "description": "Open-source semantic layer with data modeling, caching, access control and SQL/REST/GraphQL APIs.",
+    "capabilities": [
+     "define governed business metrics",
+     "model business entities",
+     "cache query results",
+     "serve semantic layer to bi and ai",
+     "enforce row-level security"
+    ]
+   },
+   {
+    "name": "Cube Cloud",
+    "description": "Managed semantic layer with IDE, BI integrations and enterprise governance.",
+    "capabilities": [
+     "define semantic models as code",
+     "sync semantic layer to bi tools"
+    ]
+   },
+   {
+    "name": "Cube D3 / AI agents",
+    "description": "Agentic analytics: AI data analyst and data engineer agents grounded in the semantic layer (2025).",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate sql from semantic model",
+     "build semantic models with ai"
+    ]
+   },
+   {
+    "name": "Cube AI API / MCP",
+    "description": "APIs and MCP server exposing semantic layer to LLM apps and agents.",
+    "capabilities": [
+     "expose data via mcp"
+    ]
+   }
+  ],
+  "capabilities": [
+   "define governed business metrics",
+   "model business entities",
+   "cache query results",
+   "serve semantic layer to bi and ai",
+   "enforce row-level security",
+   "define semantic models as code",
+   "sync semantic layer to bi tools",
+   "answer data questions in natural language",
+   "generate sql from semantic model",
+   "build semantic models with ai",
+   "expose data via mcp"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "LLM agents plan and query via semantic-layer objects with governance, rather than raw SQL over tables.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "Tableau",
+   "Power BI",
+   "Excel",
+   "LangChain"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Popular open-source semantic layer",
+   "Agentic analytics built on its own semantic layer"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source semantic layer turned agentic analytics platform.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders and founding year fairly confident. Funding amounts/leads recalled with low confidence; totals null. D3 naming/launch (2025) moderately confident. Headcount estimate."
+ },
+ {
+  "cid": "K0616",
+  "name": "dbt Labs (dbt Semantic Layer)",
+  "website": "getdbt.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Philadelphia",
+  "hq_country": "United States",
+  "founded": 2016,
+  "founders": [
+   "Tristan Handy",
+   "Drew Banin",
+   "Connor McArthur"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series D (2022); merger with Fivetran announced 2025-10",
+  "total_raised_usd_m": 414,
+  "total_raised_text": "~$414M total incl. $222M Series D (model knowledge)",
+  "last_round": {
+   "type": "Series D",
+   "amount_usd_m": 222,
+   "date": "2022-02",
+   "leads": [
+    "Altimeter Capital"
+   ]
+  },
+  "valuation_usd_m": 4200,
+  "investors": [
+   "Altimeter Capital",
+   "Andreessen Horowitz",
+   "Sequoia Capital",
+   "Amplify Partners",
+   "Databricks Ventures",
+   "Snowflake Ventures",
+   "Salesforce Ventures"
+  ],
+  "focus": "Data transformation platform whose Semantic Layer (MetricFlow) encodes shared business metric definitions in code and exposes them, with lineage and docs, to BI and AI agents.",
+  "problem": "Teams and AI tools compute the same business metrics differently.",
+  "products": [
+   {
+    "name": "dbt Semantic Layer / MetricFlow",
+    "description": "Metric definitions in code compiled into SQL and served via APIs to BI and AI tools; MetricFlow open-sourced.",
+    "capabilities": [
+     "define governed business metrics",
+     "define semantic models as code",
+     "serve semantic layer to bi and ai",
+     "generate sql from semantic model"
+    ]
+   },
+   {
+    "name": "dbt MCP server",
+    "description": "Exposes models, metrics, lineage and docs to AI agents via Model Context Protocol.",
+    "capabilities": [
+     "expose data via mcp",
+     "provide lineage context to agents"
+    ]
+   },
+   {
+    "name": "dbt Catalog (Explorer)",
+    "description": "Catalog of models, lineage, documentation and ownership across projects.",
+    "capabilities": [
+     "catalog data assets",
+     "track data lineage",
+     "document data models"
+    ]
+   },
+   {
+    "name": "dbt Copilot",
+    "description": "AI that generates documentation, tests, models and semantic definitions.",
+    "capabilities": [
+     "generate data documentation",
+     "generate tests and models",
+     "build semantic models with ai"
+    ]
+   },
+   {
+    "name": "dbt platform (Core, Fusion engine, Canvas)",
+    "description": "SQL transformation framework and managed platform; Fusion engine adds faster compilation and SQL comprehension.",
+    "capabilities": [
+     "transform data with sql",
+     "validate sql semantics"
+    ]
+   }
+  ],
+  "capabilities": [
+   "define governed business metrics",
+   "define semantic models as code",
+   "serve semantic layer to bi and ai",
+   "generate sql from semantic model",
+   "expose data via mcp",
+   "provide lineage context to agents",
+   "catalog data assets",
+   "track data lineage",
+   "document data models",
+   "generate data documentation",
+   "generate tests and models",
+   "build semantic models with ai",
+   "transform data with sql",
+   "validate sql semantics"
+  ],
+  "captures": [
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Version-controlled semantic and lineage metadata supplied to LLM agents (MCP) to ground text-to-SQL and data reasoning.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "Amazon Redshift",
+   "Tableau",
+   "Power BI",
+   "Hex"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "De facto standard for analytics engineering; metrics live next to transformation code"
+  ],
+  "news": [
+   "2025-05: launched dbt Fusion engine",
+   "2025-10: announced all-stock merger with Fivetran (closing unverified)"
+  ],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context",
+   "DATA.catalog"
+  ],
+  "model": "infra",
+  "unique_angle": "Metrics-as-code inside the dominant transformation workflow.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding/valuation fairly confident. Fivetran merger announced Oct 2025; status kept 'active' as closing and post-merger structure unverified. MetricFlow open-sourced (Apache 2.0) 2025 (unverified). Headcount approximate."
+ },
+ {
+  "cid": "K0620",
+  "name": "Honeydew",
+  "website": "honeydew.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [
+   "David Krakov"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Semantic layer native to Snowflake that defines business entities, metrics and logic once and serves them to BI tools and AI agents.",
+  "problem": "Business logic is duplicated across BI tools, making AI and dashboards inconsistent.",
+  "products": [
+   {
+    "name": "Honeydew semantic layer",
+    "description": "Snowflake-native modeling of entities, relationships and metrics with git-backed definitions, served via SQL interface.",
+    "capabilities": [
+     "define governed business metrics",
+     "model business entities",
+     "define semantic models as code",
+     "serve semantic layer to bi and ai"
+    ]
+   },
+   {
+    "name": "Honeydew AI / agent integrations",
+    "description": "Grounds Snowflake Cortex and other LLM agents in semantic definitions (incl. MCP, unverified).",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate sql from semantic model",
+     "expose data via mcp"
+    ]
+   }
+  ],
+  "capabilities": [
+   "define governed business metrics",
+   "model business entities",
+   "define semantic models as code",
+   "serve semantic layer to bi and ai",
+   "answer data questions in natural language",
+   "generate sql from semantic model",
+   "expose data via mcp"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLMs query governed semantic objects compiled to Snowflake SQL.",
+  "integrations": [
+   "Snowflake",
+   "Tableau",
+   "Power BI",
+   "Sigma",
+   "Looker",
+   "dbt"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Runs natively inside Snowflake"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "infra",
+  "unique_angle": "Snowflake-native semantic layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founder David Krakov (CEO) moderately confident; co-founders, HQ (US/Israel?), founding year (~2022), funding and headcount unknown."
+ },
+ {
+  "cid": "K0621",
+  "name": "Kyligence",
+  "website": "kyligence.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Shanghai",
+  "hq_country": "China",
+  "founded": 2016,
+  "founders": [
+   "Luke Han",
+   "Yang Li"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series D reported (verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "OLAP engine and metrics store (Kyligence Zen) unifying business metric definitions, with an AI copilot/data agent answering business questions over them.",
+  "problem": "Metric definitions are fragmented, making self-service analytics and AI answers unreliable.",
+  "products": [
+   {
+    "name": "Kyligence Enterprise",
+    "description": "Commercial Apache Kylin-based OLAP engine with precomputation for sub-second analytics on large data.",
+    "capabilities": [
+     "accelerate queries with aggregates",
+     "model olap cubes"
+    ]
+   },
+   {
+    "name": "Kyligence Zen (metrics store)",
+    "description": "Metrics platform to define, catalog and govern business metrics.",
+    "capabilities": [
+     "define governed business metrics",
+     "catalog metrics",
+     "serve semantic layer to bi and ai"
+    ]
+   },
+   {
+    "name": "Kyligence Copilot / AI data agent",
+    "description": "AI assistant answering business questions and explaining metric changes from the metrics store.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "explain metric changes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "accelerate queries with aggregates",
+   "model olap cubes",
+   "define governed business metrics",
+   "catalog metrics",
+   "serve semantic layer to bi and ai",
+   "answer data questions in natural language",
+   "explain metric changes"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "LLM copilot grounded in a governed metrics store and OLAP model.",
+  "integrations": [
+   "Power BI",
+   "Tableau",
+   "Excel"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Created by Apache Kylin originators",
+   "Strong in Chinese banking/finance (unverified)"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "infra",
+  "unique_angle": "Kylin-based metrics store with AI copilot, China-centric.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Shanghai + San Jose presence. Founders Luke Han (CEO) and Yang Li moderately confident. Funding totals unknown; headcount unknown. Customer focus on financial services unverified."
+ },
+ {
+  "cid": "K0618",
+  "name": "Kyvos Insights",
+  "website": "kyvosinsights.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Los Gatos",
+  "hq_country": "United States",
+  "founded": 2014,
+  "founders": [
+   "Praveen Kankariya"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Backed by Impetus Technologies (verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Semantic layer and OLAP acceleration giving GenAI and BI a governed business model of enterprise data with fast querying at scale.",
+  "problem": "Slow, inconsistent analytics on massive data and ungoverned AI querying.",
+  "products": [
+   {
+    "name": "Kyvos semantic layer / OLAP",
+    "description": "Cloud-scale semantic layer with pre-aggregated OLAP for sub-second queries across BI tools.",
+    "capabilities": [
+     "define governed business metrics",
+     "model business entities",
+     "accelerate queries with aggregates",
+     "serve semantic layer to bi and ai"
+    ]
+   },
+   {
+    "name": "Kyvos Gen AI",
+    "description": "Conversational analytics grounded in the semantic layer (naming unverified).",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate sql from semantic model"
+    ]
+   }
+  ],
+  "capabilities": [
+   "define governed business metrics",
+   "model business entities",
+   "accelerate queries with aggregates",
+   "serve semantic layer to bi and ai",
+   "answer data questions in natural language",
+   "generate sql from semantic model"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "LLM natural-language querying constrained by a governed semantic/OLAP model.",
+  "integrations": [
+   "Power BI",
+   "Tableau",
+   "Excel",
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "OLAP-scale acceleration on very large datasets"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "infra",
+  "unique_angle": "Big-data OLAP acceleration plus semantic layer for AI.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founder Praveen Kankariya (Impetus) moderately confident; funding structure unclear (stage Unknown). Headcount unknown. Gen AI product naming unverified."
+ },
+ {
+  "cid": "K0624",
+  "name": "Steep",
+  "website": "steep.app",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Stockholm",
+  "hq_country": "Sweden",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Metrics platform where teams define governed business metrics once and explore them without SQL, drawing on semantic layers.",
+  "problem": "Business users can't self-serve trustworthy metrics without analysts.",
+  "products": [
+   {
+    "name": "Steep metrics platform",
+    "description": "Metric catalog and exploration UI connected to warehouses and semantic layers, with AI summaries/insights (unverified).",
+    "capabilities": [
+     "catalog metrics",
+     "define governed business metrics",
+     "explore metrics without sql",
+     "summarize metric changes with ai"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog metrics",
+   "define governed business metrics",
+   "explore metrics without sql",
+   "summarize metric changes with ai"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Metrics-first semantic layer with optional AI-generated insights (unverified).",
+  "integrations": [
+   "Snowflake",
+   "Google BigQuery",
+   "dbt",
+   "Cube"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Metrics-first UI for business users instead of dashboards"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic"
+  ],
+  "model": "point",
+  "unique_angle": "Business-user metrics catalog rather than developer semantic layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founders, founding year, funding, headcount unknown. AI features and integration list unverified."
  }
 ]

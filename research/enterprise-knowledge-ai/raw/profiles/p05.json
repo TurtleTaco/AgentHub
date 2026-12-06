@@ -590,9 +590,7 @@
    "Arc Graph ties content to audience and performance data",
    "Deep Microsoft and Salesforce ecosystem ties"
   ],
-  "news": [
-   "2025: Reported acquisition by Microsoft (month unverified)"
-  ],
+  "news": [],
   "primary": "OUT.brand",
   "categories": [
    "OUT.brand",
@@ -606,7 +604,7 @@
   "ontology_gap": null,
   "confidence": "medium",
   "sources": [],
-  "notes": "Model knowledge. Microsoft acquisition (2025) flagged in batch and recalled but unverified; set status acquired provisionally. Co-founder list incomplete; employee count unknown; integration list partly unverified. News date lacks month."
+  "notes": "Model knowledge. Microsoft acquisition (2025) flagged in batch and recalled but unverified; set status acquired provisionally. Co-founder list incomplete; employee count unknown; integration list partly unverified. Acquisition month unknown, so omitted from news."
  },
  {
   "cid": "K0674",
@@ -1931,5 +1929,2969 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge only; founder/HQ (California, unverified), funding and headcount unknown."
+ },
+ {
+  "cid": "K0844",
+  "name": "Noble.AI",
+  "website": "noble.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Matthew C. Levy"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Reasons over a chemical or materials company's internal experimental data, simulations and research documents with science-based AI to accelerate R&D decisions.",
+  "problem": "Materials R&D is slow because internal data and know-how are fragmented and small-sample.",
+  "products": [
+   {
+    "name": "Noble AI R&D platform",
+    "description": "Science-based AI combining physics/chemistry priors with internal lab data to guide experiments.",
+    "capabilities": [
+     "unify lab and simulation data",
+     "predict material properties",
+     "recommend next experiments"
+    ]
+   },
+   {
+    "name": "R&D knowledge assistant",
+    "description": "Generative assistant answering questions over internal research reports and data.",
+    "capabilities": [
+     "answer questions over research documents",
+     "summarize past research"
+    ]
+   }
+  ],
+  "capabilities": [
+   "unify lab and simulation data",
+   "predict material properties",
+   "recommend next experiments",
+   "answer questions over research documents",
+   "summarize past research"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Manufacturing & field operations"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Hybrid science-informed ML for small data plus LLM retrieval over internal research corpora.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Science-informed models for small R&D datasets"
+  ],
+  "news": [],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd",
+   "MEM.models"
+  ],
+  "model": "vertical",
+  "unique_angle": "Physics/chemistry-informed AI over proprietary R&D data",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; founding year, funding, customers and current product names unverified."
+ },
+ {
+  "cid": "K0786",
+  "name": "Chonkie",
+  "website": "chonkie.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2024,
+  "founders": [
+   "Shreyash Nigam",
+   "Bhavnick Minhas"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator-backed (batch unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Open-source and hosted chunking that splits company documents into retrieval-ready chunks and pipes them to vector stores for RAG pipelines.",
+  "problem": "Poor chunking degrades retrieval quality and RAG answers.",
+  "products": [
+   {
+    "name": "Chonkie (open source)",
+    "description": "Lightweight Python/TypeScript chunking library with token, sentence, recursive, semantic, late, code and neural chunkers.",
+    "capabilities": [
+     "chunk documents",
+     "semantic chunking",
+     "chunk source code",
+     "refine chunks with overlap and embeddings"
+    ]
+   },
+   {
+    "name": "Chonkie Cloud API",
+    "description": "Hosted chunking and document-processing API.",
+    "capabilities": [
+     "chunk documents via api",
+     "parse documents"
+    ]
+   },
+   {
+    "name": "Handshakes / integrations",
+    "description": "Connectors that write chunks and embeddings into vector databases.",
+    "capabilities": [
+     "write chunks to vector databases",
+     "generate embeddings"
+    ]
+   }
+  ],
+  "capabilities": [
+   "chunk documents",
+   "semantic chunking",
+   "chunk source code",
+   "refine chunks with overlap and embeddings",
+   "chunk documents via api",
+   "parse documents",
+   "write chunks to vector databases",
+   "generate embeddings"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Rule-based and embedding/neural chunking algorithms optimised for speed and retrieval quality.",
+  "integrations": [
+   "Pinecone",
+   "Qdrant",
+   "Chroma",
+   "Weaviate",
+   "Turbopuffer",
+   "OpenAI"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Fast, minimal-dependency chunking library",
+   "Broad chunker variety in one package"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Chunking-only specialist, lighter than full parsing platforms",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founders/YC batch and funding unverified; integration list indicative."
+ },
+ {
+  "cid": "K0373",
+  "name": "Swimm",
+  "website": "swimm.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tel Aviv",
+  "hq_country": "Israel",
+  "founded": 2019,
+  "founders": [
+   "Oren Toledano",
+   "Tom Ahi Dror",
+   "Omer Rosenbaum",
+   "Gilad Navot"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A $27.6M (2021, Insight Partners)",
+  "total_raised_usd_m": 33.3,
+  "total_raised_text": "$5.7M seed + $27.6M Series A; model knowledge",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 27.6,
+   "date": "2021-11",
+   "leads": [
+    "Insight Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Insight Partners",
+   "Pitango",
+   "TLV Partners"
+  ],
+  "focus": "Captures developers' code knowledge in code-coupled documentation and AI-extracted understanding of legacy systems (incl. COBOL business rules), answering engineers' questions in the IDE.",
+  "problem": "Code knowledge is lost when developers leave; legacy systems are undocumented.",
+  "products": [
+   {
+    "name": "Swimm Docs",
+    "description": "Documentation coupled to code snippets, auto-synced as code changes.",
+    "capabilities": [
+     "write code-coupled docs",
+     "auto-sync docs with code",
+     "detect outdated docs"
+    ]
+   },
+   {
+    "name": "/ask Swimm",
+    "description": "AI chat answering questions using the codebase plus team documentation.",
+    "capabilities": [
+     "answer code questions",
+     "explain code flows"
+    ]
+   },
+   {
+    "name": "Swimm application understanding (legacy/mainframe)",
+    "description": "AI analysis of COBOL and legacy apps that extracts business rules and generates documentation.",
+    "capabilities": [
+     "extract business rules from cobol",
+     "document legacy systems",
+     "map program flows"
+    ]
+   },
+   {
+    "name": "IDE plugins",
+    "description": "Docs and AI answers surfaced next to code in VS Code and JetBrains.",
+    "capabilities": [
+     "surface docs in ide"
+    ]
+   }
+  ],
+  "capabilities": [
+   "write code-coupled docs",
+   "auto-sync docs with code",
+   "detect outdated docs",
+   "answer code questions",
+   "explain code flows",
+   "extract business rules from cobol",
+   "document legacy systems",
+   "map program flows",
+   "surface docs in ide"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Static analysis of code plus LLMs with retrieval over code and human-written docs; deterministic code coupling keeps docs current.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "Azure DevOps",
+   "VS Code",
+   "JetBrains"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Docs stay in sync with code automatically",
+   "Deterministic COBOL/legacy business-rule extraction"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "KB.docs",
+   "PEOPLE.elicit"
+  ],
+  "model": "point",
+  "unique_angle": "Living, code-coupled documentation and legacy business-rule extraction",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding round dates/amounts recalled; 2025 shift toward mainframe application understanding (month unverified)."
+ },
+ {
+  "cid": "K1042",
+  "name": "StackSpot (Zup)",
+  "website": "stackspot.com",
+  "scope": "core",
+  "status": "active",
+  "parent": "Itaú Unibanco (via Zup Innovation)",
+  "hq_city": null,
+  "hq_country": "Brazil",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Product of Zup Innovation, owned by Itaú Unibanco",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Grounds an AI code assistant and agents in company knowledge sources (internal docs, APIs, standards, stacks) so generated code follows each organisation's own patterns.",
+  "problem": "Generic coding assistants ignore internal standards, architecture and platform knowledge.",
+  "products": [
+   {
+    "name": "StackSpot AI",
+    "description": "Contextualised code assistant using Knowledge Sources, Quick Commands and Stacks inside IDEs.",
+    "capabilities": [
+     "ground code generation in knowledge sources",
+     "run quick commands",
+     "answer code questions",
+     "generate code"
+    ]
+   },
+   {
+    "name": "StackSpot Agents",
+    "description": "Custom agents configured with company knowledge sources and tools.",
+    "capabilities": [
+     "build custom agents",
+     "attach knowledge sources to agents"
+    ]
+   },
+   {
+    "name": "StackSpot EDP",
+    "description": "Enterprise developer platform with reusable stacks, plugins and templates.",
+    "capabilities": [
+     "reuse internal stacks",
+     "scaffold projects from templates",
+     "standardize architecture"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ground code generation in knowledge sources",
+   "run quick commands",
+   "answer code questions",
+   "generate code",
+   "build custom agents",
+   "attach knowledge sources to agents",
+   "reuse internal stacks",
+   "scaffold projects from templates",
+   "standardize architecture"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs with RAG over organisation-curated knowledge sources and reusable prompt commands.",
+  "integrations": [
+   "VS Code",
+   "JetBrains"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Knowledge sources curated per organisation",
+   "Bank-backed (Itaú) with Latin American enterprise base"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "APPLY.builders"
+  ],
+  "model": "platform",
+  "unique_angle": "Latin American developer platform contextualising AI with internal knowledge sources",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Zup founded 2011 (Uberlandia), Itaú acquired control 2019; employee bin refers to Zup (unverified). HQ city unverified; founded left null (product ~2022)."
+ },
+ {
+  "cid": "K1027",
+  "name": "Zencoder",
+  "website": "zencoder.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Andrew Filev"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Coding agents that build deep understanding of a company's repositories (Repo Grokking) and shared custom agents to generate, test and review code in IDEs.",
+  "problem": "Coding assistants lack full-repository context, producing wrong or non-idiomatic code.",
+  "products": [
+   {
+    "name": "Repo Grokking",
+    "description": "Indexes and analyses entire repositories to give agents structural codebase context.",
+    "capabilities": [
+     "index repositories",
+     "map code structure",
+     "retrieve codebase context"
+    ]
+   },
+   {
+    "name": "Coding & unit-test agents",
+    "description": "IDE agents that implement changes and generate unit tests.",
+    "capabilities": [
+     "generate code",
+     "generate unit tests",
+     "fix bugs"
+    ]
+   },
+   {
+    "name": "Zen Agents",
+    "description": "Custom agents (2025) that teams configure and share across the organisation.",
+    "capabilities": [
+     "build custom agents",
+     "share agents across teams"
+    ]
+   },
+   {
+    "name": "Zentester",
+    "description": "AI QA agent (2025) for end-to-end testing.",
+    "capabilities": [
+     "generate end-to-end tests"
+    ]
+   }
+  ],
+  "capabilities": [
+   "index repositories",
+   "map code structure",
+   "retrieve codebase context",
+   "generate code",
+   "generate unit tests",
+   "fix bugs",
+   "build custom agents",
+   "share agents across teams",
+   "generate end-to-end tests"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs plus proprietary repository analysis and agent pipelines with tool use/MCP.",
+  "integrations": [
+   "VS Code",
+   "JetBrains",
+   "GitHub",
+   "Jira"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Repo Grokking whole-repo context",
+   "Founder of Wrike"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "APPLY.builders"
+  ],
+  "model": "point",
+  "unique_angle": "General coding agents with repository context, not a knowledge product",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; HQ, funding and headcount unverified (team partly in Ukraine). Coding assistant: adjacent to knowledge AI."
+ },
+ {
+  "cid": "K0491",
+  "name": "CodeScene",
+  "website": "codescene.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Malmö",
+  "hq_country": "Sweden",
+  "founded": 2015,
+  "founders": [
+   "Adam Tornhill"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Mines version-control history to map who knows which code, simulate knowledge loss when engineers leave, and prioritise technical debt via code health.",
+  "problem": "Engineering leaders cannot see knowledge concentration and offboarding risk in codebases.",
+  "products": [
+   {
+    "name": "CodeScene behavioral code analysis",
+    "description": "Analyses git history and code to find hotspots, code health and technical-debt priorities.",
+    "capabilities": [
+     "measure code health",
+     "identify hotspots",
+     "prioritize technical debt",
+     "analyze team coupling"
+    ]
+   },
+   {
+    "name": "Knowledge distribution & offboarding simulation",
+    "description": "Maps knowledge ownership per author/team and simulates impact of departures.",
+    "capabilities": [
+     "map code knowledge ownership",
+     "simulate developer offboarding",
+     "identify knowledge islands"
+    ]
+   },
+   {
+    "name": "CodeScene ACE",
+    "description": "AI auto-refactoring that improves code health inside the IDE.",
+    "capabilities": [
+     "auto-refactor code with ai"
+    ]
+   },
+   {
+    "name": "IDE extension & PR checks",
+    "description": "Code health feedback in IDEs and pull requests.",
+    "capabilities": [
+     "review pull requests for code health"
+    ]
+   }
+  ],
+  "capabilities": [
+   "measure code health",
+   "identify hotspots",
+   "prioritize technical debt",
+   "analyze team coupling",
+   "map code knowledge ownership",
+   "simulate developer offboarding",
+   "identify knowledge islands",
+   "auto-refactor code with ai",
+   "review pull requests for code health"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Behavioral analytics on version-control metadata plus static analysis; LLM-based refactoring validated by code-health metrics.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "Azure DevOps",
+   "Jira",
+   "VS Code"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Quantifies bus factor and knowledge loss from git history",
+   "Research-backed code health metric"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "PEOPLE.experts"
+  ],
+  "model": "point",
+  "unique_angle": "Measures code-knowledge risk from history rather than generating docs",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; funding and headcount unknown."
+ },
+ {
+  "cid": "K0868",
+  "name": "CodeRabbit",
+  "website": "coderabbit.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Harjot Gill",
+   "Gur Singh"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $60M (Sep 2025) at $550M valuation",
+  "total_raised_usd_m": 88,
+  "total_raised_text": "Reported ~$88M total after $60M Series B; model knowledge",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 60,
+   "date": "2025-09",
+   "leads": [
+    "Scale Venture Partners"
+   ]
+  },
+  "valuation_usd_m": 550,
+  "investors": [
+   "Scale Venture Partners",
+   "CRV",
+   "NVentures (NVIDIA)"
+  ],
+  "focus": "AI code review that builds codebase graphs and accumulates team-specific review 'learnings', applying a team's conventions to every pull request.",
+  "problem": "Manual code review is slow and inconsistent with team standards.",
+  "products": [
+   {
+    "name": "CodeRabbit PR reviews",
+    "description": "Automated line-by-line pull request reviews with summaries and chat.",
+    "capabilities": [
+     "review pull requests",
+     "summarize code changes",
+     "chat about pull requests"
+    ]
+   },
+   {
+    "name": "Learnings",
+    "description": "Captures reviewer feedback and preferences as reusable team rules.",
+    "capabilities": [
+     "learn team review preferences",
+     "apply custom review rules"
+    ]
+   },
+   {
+    "name": "Code graph analysis",
+    "description": "Builds dependency graphs and pulls linked issues/context into reviews.",
+    "capabilities": [
+     "analyze code dependencies",
+     "link issues to reviews"
+    ]
+   },
+   {
+    "name": "IDE extension & CLI",
+    "description": "Reviews in VS Code-family editors and the terminal (2025).",
+    "capabilities": [
+     "review code in ide",
+     "review code in cli"
+    ]
+   }
+  ],
+  "capabilities": [
+   "review pull requests",
+   "summarize code changes",
+   "chat about pull requests",
+   "learn team review preferences",
+   "apply custom review rules",
+   "analyze code dependencies",
+   "link issues to reviews",
+   "review code in ide",
+   "review code in cli"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Multi-LLM review pipeline with code graph context, static analyzers and learned team preferences.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Azure DevOps",
+   "Bitbucket",
+   "Jira",
+   "Linear"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Widely adopted PR review bot",
+   "Learns team-specific review conventions"
+  ],
+  "news": [
+   "2024-08: $16M Series A led by CRV",
+   "2025-09: $60M Series B led by Scale Venture Partners at $550M valuation"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code"
+  ],
+  "model": "point",
+  "unique_angle": "Review bot that accumulates team review knowledge as learnings",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; totals and investors recalled, verify. Headcount unknown. Code review is adjacent to knowledge AI."
+ },
+ {
+  "cid": "K0856",
+  "name": "Augment Code",
+  "website": "augmentcode.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Palo Alto",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Igor Ostrovsky",
+   "Guy Gur-Ari"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $227M (Apr 2024) at $977M valuation",
+  "total_raised_usd_m": 252,
+  "total_raised_text": "$25M Series A + $227M Series B; model knowledge",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 227,
+   "date": "2024-04",
+   "leads": []
+  },
+  "valuation_usd_m": 977,
+  "investors": [
+   "Sutter Hill Ventures",
+   "Index Ventures",
+   "Innovation Endeavors",
+   "Lightspeed Venture Partners",
+   "Meritech Capital"
+  ],
+  "focus": "Context Engine indexes a company's entire codebase, history and docs in real time to ground coding agents, chat and completions in large enterprise codebases.",
+  "problem": "AI coding tools fail on large, complex enterprise codebases lacking context.",
+  "products": [
+   {
+    "name": "Context Engine",
+    "description": "Real-time semantic index of codebases, dependencies, history and docs; exposed to agents (incl. MCP).",
+    "capabilities": [
+     "index large codebases",
+     "retrieve relevant code context",
+     "serve context to external agents"
+    ]
+   },
+   {
+    "name": "Augment Agent",
+    "description": "IDE agent (VS Code, JetBrains) with memories that plans and implements multi-file changes.",
+    "capabilities": [
+     "implement multi-file changes",
+     "remember user preferences",
+     "run tools and terminals"
+    ]
+   },
+   {
+    "name": "Remote Agents & Auggie CLI",
+    "description": "Cloud agents and terminal agent running tasks in parallel.",
+    "capabilities": [
+     "run cloud coding agents",
+     "automate tasks from cli"
+    ]
+   },
+   {
+    "name": "Chat, Next Edit & completions",
+    "description": "Codebase-aware chat, next-edit suggestions and code completions.",
+    "capabilities": [
+     "answer code questions",
+     "suggest next edits",
+     "complete code"
+    ]
+   },
+   {
+    "name": "Code Review",
+    "description": "Context-aware AI pull request review (2025).",
+    "capabilities": [
+     "review pull requests"
+    ]
+   }
+  ],
+  "capabilities": [
+   "index large codebases",
+   "retrieve relevant code context",
+   "serve context to external agents",
+   "implement multi-file changes",
+   "remember user preferences",
+   "run tools and terminals",
+   "run cloud coding agents",
+   "automate tasks from cli",
+   "answer code questions",
+   "suggest next edits",
+   "complete code",
+   "review pull requests"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Proprietary retrieval/embedding models for code context feeding frontier LLMs (e.g., Claude, GPT); no training on customer code.",
+  "integrations": [
+   "VS Code",
+   "JetBrains",
+   "GitHub",
+   "Jira",
+   "Linear",
+   "Notion",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Context engine built for very large codebases",
+   "Context available to other agents via MCP"
+  ],
+  "news": [
+   "2025-04: Launched Augment Agent with memories"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "MEM.memory"
+  ],
+  "model": "point",
+  "unique_angle": "Codebase context engine as core product, not just an editor",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Series B investors listed without lead attribution; CEO Scott Dietzen; headcount unknown."
+ },
+ {
+  "cid": "K0858",
+  "name": "Driver AI",
+  "website": "driver.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Generates technical documentation, architecture overviews and onboarding guides from source code, giving engineers and coding agents codebase knowledge.",
+  "problem": "Engineers waste time understanding undocumented, unfamiliar codebases.",
+  "products": [
+   {
+    "name": "Driver documentation generation",
+    "description": "Auto-generates codebase-wide docs: architecture overviews, module explanations, onboarding guides.",
+    "capabilities": [
+     "generate documentation from code",
+     "explain architecture",
+     "create onboarding guides"
+    ]
+   },
+   {
+    "name": "Codebase context for agents",
+    "description": "Exposes generated codebase knowledge to AI coding agents and chat.",
+    "capabilities": [
+     "serve codebase context to agents",
+     "answer code questions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate documentation from code",
+   "explain architecture",
+   "create onboarding guides",
+   "serve codebase context to agents",
+   "answer code questions"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Static code analysis combined with LLM summarisation to produce structured, hierarchical documentation.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Whole-codebase documentation generation"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "KB.docs"
+  ],
+  "model": "point",
+  "unique_angle": "Generated codebase documentation as the product",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; founders, HQ (possibly Austin), funding and headcount unverified."
+ },
+ {
+  "cid": "K0854",
+  "name": "Greptile",
+  "website": "greptile.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Daksh Gupta",
+   "Soohoon Choi",
+   "Vaishant Kameswaran"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Seed (Initialized, 2024); Series A led by Benchmark (2025, reported)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$4M seed (2024) plus 2025 Series A (amount unverified)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": null,
+   "date": null,
+   "leads": [
+    "Benchmark"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Benchmark",
+   "Initialized Capital",
+   "Y Combinator"
+  ],
+  "focus": "Builds a graph of a company's codebase to power context-aware AI code review and codebase Q&A, learning team standards from past review comments.",
+  "problem": "Reviewers and tools miss bugs because they lack whole-codebase context.",
+  "products": [
+   {
+    "name": "Greptile AI code review",
+    "description": "PR review bot using full codebase graph; learns team rules from feedback.",
+    "capabilities": [
+     "review pull requests",
+     "learn team coding standards",
+     "detect bugs across files"
+    ]
+   },
+   {
+    "name": "Greptile API",
+    "description": "API to index repositories and query codebase context for custom tools.",
+    "capabilities": [
+     "index repositories",
+     "answer code questions via api"
+    ]
+   },
+   {
+    "name": "Codebase chat",
+    "description": "Web chat for questions about indexed repositories.",
+    "capabilities": [
+     "answer code questions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "review pull requests",
+   "learn team coding standards",
+   "detect bugs across files",
+   "index repositories",
+   "answer code questions via api",
+   "answer code questions"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Code graph construction plus LLM agents traversing the graph; feedback-driven rule learning.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Slack",
+   "Jira"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Full codebase graph for reviews",
+   "Self-hostable option"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code"
+  ],
+  "model": "point",
+  "unique_angle": "Graph-based whole-repo understanding applied to review and API",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; YC W24. Series A (Benchmark) recalled from 2025 reports; amount/valuation unverified."
+ },
+ {
+  "cid": "K0860",
+  "name": "CodeSee (GitKraken)",
+  "website": "codesee.io",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "GitKraken",
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Shanea Leven"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Venture-backed; acquired by GitKraken (2024, reported)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Maps codebases into visual architecture and dependency knowledge to speed developer onboarding, code review and understanding.",
+  "problem": "Developers struggle to understand codebase structure and change impact.",
+  "products": [
+   {
+    "name": "CodeSee Maps",
+    "description": "Auto-generated visual maps of codebase architecture and dependencies.",
+    "capabilities": [
+     "visualize codebase architecture",
+     "map dependencies"
+    ]
+   },
+   {
+    "name": "Review Maps",
+    "description": "Visual pull request review showing impacted files and flows.",
+    "capabilities": [
+     "visualize change impact",
+     "review pull requests visually"
+    ]
+   },
+   {
+    "name": "Tours",
+    "description": "Guided walkthroughs of code paths for onboarding.",
+    "capabilities": [
+     "create code onboarding tours"
+    ]
+   }
+  ],
+  "capabilities": [
+   "visualize codebase architecture",
+   "map dependencies",
+   "visualize change impact",
+   "review pull requests visually",
+   "create code onboarding tours"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Static analysis-driven code mapping with AI-assisted explanations.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "GitKraken"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Visual codebase maps for onboarding"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Visual code maps rather than text Q&A",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; GitKraken acquisition (2024) flagged in batch, unverified; co-founders and funding unverified."
+ },
+ {
+  "cid": "K0859",
+  "name": "Sourcebot",
+  "website": "sourcebot.dev",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": 2024,
+  "founders": [
+   "Brendan Kellam",
+   "Michael Sukkarieh"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator-backed (batch unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Open-source, self-hosted code search across an organisation's repositories with AI answers that cite code, giving engineers and agents shared code knowledge.",
+  "problem": "Engineers cannot quickly find and understand code across many repositories.",
+  "products": [
+   {
+    "name": "Sourcebot code search",
+    "description": "Self-hosted fast regex/symbol search across GitHub, GitLab, Bitbucket and Gitea repos.",
+    "capabilities": [
+     "search code across repositories",
+     "navigate symbols",
+     "self-host deployment"
+    ]
+   },
+   {
+    "name": "Ask Sourcebot",
+    "description": "AI Q&A over indexed code with inline citations.",
+    "capabilities": [
+     "answer code questions with citations"
+    ]
+   },
+   {
+    "name": "MCP server",
+    "description": "Exposes code search to AI coding agents.",
+    "capabilities": [
+     "serve code search to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "search code across repositories",
+   "navigate symbols",
+   "self-host deployment",
+   "answer code questions with citations",
+   "serve code search to agents"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Multi-tenant SaaS",
+   "Bring your own model"
+  ],
+  "ai_approach": "Trigram (Zoekt) code index plus LLM agent answering with cited code; any model provider.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "Gitea"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source self-hosted alternative to Sourcegraph"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "SEARCH.search"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source, self-hosted code search plus AI answers",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founders, YC batch, HQ and funding unverified."
+ },
+ {
+  "cid": "K0852",
+  "name": "Sourcegraph",
+  "website": "sourcegraph.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2013,
+  "founders": [
+   "Quinn Slack",
+   "Beyang Liu"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series D $125M (Jul 2021) at $2.625B valuation",
+  "total_raised_usd_m": 248,
+  "total_raised_text": "Reported cumulative ~$248M through Series D; model knowledge",
+  "last_round": {
+   "type": "Series D",
+   "amount_usd_m": 125,
+   "date": "2021-07",
+   "leads": [
+    "Andreessen Horowitz"
+   ]
+  },
+  "valuation_usd_m": 2625,
+  "investors": [
+   "Andreessen Horowitz",
+   "Sequoia Capital",
+   "Redpoint Ventures",
+   "Craft Ventures",
+   "Goldcrest Capital"
+  ],
+  "focus": "Indexes an organisation's entire codebase for universal code search, navigation and AI answers, and feeds that context to coding assistants and agents.",
+  "problem": "Large organisations cannot find, understand or change code across thousands of repositories.",
+  "products": [
+   {
+    "name": "Code Search",
+    "description": "Universal search and precise navigation across all repositories and code hosts.",
+    "capabilities": [
+     "search code across repositories",
+     "navigate code precisely",
+     "find references"
+    ]
+   },
+   {
+    "name": "Deep Search",
+    "description": "Agentic code search answering complex questions about the codebase (2025).",
+    "capabilities": [
+     "answer complex code questions",
+     "research codebase with agents"
+    ]
+   },
+   {
+    "name": "Cody",
+    "description": "Enterprise AI coding assistant using Sourcegraph code context.",
+    "capabilities": [
+     "answer code questions",
+     "generate code",
+     "retrieve codebase context"
+    ]
+   },
+   {
+    "name": "Amp",
+    "description": "Agentic coding tool (2025) for autonomous multi-step coding.",
+    "capabilities": [
+     "implement multi-file changes",
+     "run coding agents"
+    ]
+   },
+   {
+    "name": "Batch Changes & Code Insights",
+    "description": "Large-scale automated code changes and codebase analytics dashboards.",
+    "capabilities": [
+     "automate large-scale code changes",
+     "track codebase metrics"
+    ]
+   },
+   {
+    "name": "MCP server / API",
+    "description": "Exposes code search and context to external agents.",
+    "capabilities": [
+     "serve code context to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "search code across repositories",
+   "navigate code precisely",
+   "find references",
+   "answer complex code questions",
+   "research codebase with agents",
+   "answer code questions",
+   "generate code",
+   "retrieve codebase context",
+   "implement multi-file changes",
+   "run coding agents",
+   "automate large-scale code changes",
+   "track codebase metrics",
+   "serve code context to agents"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Code-graph search index and precise code intelligence supplying retrieval context to multiple LLMs; agentic search.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "Perforce",
+   "Azure DevOps",
+   "VS Code",
+   "JetBrains"
+  ],
+  "customers_named": [
+   "Uber",
+   "Indeed",
+   "Reddit"
+  ],
+  "differentiators": [
+   "Mature enterprise code search across all hosts",
+   "Code graph context for AI agents"
+  ],
+  "news": [
+   "2025-05: Launched Amp agentic coding tool",
+   "2025-07: Discontinued Cody Free/Pro to focus on enterprise"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "SEARCH.search"
+  ],
+  "model": "platform",
+  "unique_angle": "Enterprise-scale universal code search as the knowledge foundation",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding totals and named customers recalled, verify. Amp reportedly spun out as separate company late 2025 (unverified)."
+ },
+ {
+  "cid": "K0869",
+  "name": "Moderne",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Jonathan Schneider",
+   "Olga Kundzich"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Builds a lossless semantic model of a company's codebases to drive large-scale automated refactoring, migrations and AI code insight across thousands of repositories.",
+  "problem": "Enterprises cannot safely modernise and migrate code across thousands of repositories.",
+  "products": [
+   {
+    "name": "OpenRewrite",
+    "description": "Open-source auto-refactoring engine with recipes for framework and language migrations.",
+    "capabilities": [
+     "automate code migrations",
+     "apply refactoring recipes"
+    ]
+   },
+   {
+    "name": "Moderne Platform",
+    "description": "Multi-repo platform running recipes and analytics over Lossless Semantic Trees.",
+    "capabilities": [
+     "build lossless semantic trees",
+     "run changes across repositories",
+     "analyze codebase impact"
+    ]
+   },
+   {
+    "name": "Moddy",
+    "description": "Multi-repo AI agent that queries and transforms code using the semantic model.",
+    "capabilities": [
+     "answer cross-repository code questions",
+     "generate refactoring recipes"
+    ]
+   },
+   {
+    "name": "Moderne CLI / DX",
+    "description": "CLI and self-hosted options for running Moderne locally or on-prem.",
+    "capabilities": [
+     "run refactoring locally"
+    ]
+   }
+  ],
+  "capabilities": [
+   "automate code migrations",
+   "apply refactoring recipes",
+   "build lossless semantic trees",
+   "run changes across repositories",
+   "analyze codebase impact",
+   "answer cross-repository code questions",
+   "generate refactoring recipes",
+   "run refactoring locally"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Deterministic type-attributed semantic code model (LST) with recipe engine; LLM agent uses model for accurate insights.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "Azure DevOps"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Lossless semantic tree with full type attribution",
+   "Creator of OpenRewrite"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "DATA.graph"
+  ],
+  "model": "platform",
+  "unique_angle": "Deterministic semantic code model for mass refactoring, not chat",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Website (moderne.ai / moderne.io) not confirmed, left null; HQ, funding and headcount unverified."
+ },
+ {
+  "cid": "K0855",
+  "name": "Cognition (DeepWiki, Devin)",
+  "website": "cognition.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Scott Wu",
+   "Steven Hao",
+   "Walden Yan"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Late-stage venture: $400M+ at $10.2B (Sep 2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "$21M (Mar 2024) + $175M at $2B (2024) + $400M+ (Sep 2025): ~$600M+; model knowledge",
+  "last_round": {
+   "type": "Late-stage",
+   "amount_usd_m": 400,
+   "date": "2025-09",
+   "leads": [
+    "Founders Fund"
+   ]
+  },
+  "valuation_usd_m": 10200,
+  "investors": [
+   "Founders Fund",
+   "Lux Capital",
+   "8VC",
+   "Elad Gil"
+  ],
+  "focus": "DeepWiki auto-generates wikis and Q&A from a company's repositories; Devin and Windsurf agents act on that codebase knowledge to build and change software.",
+  "problem": "Engineering teams lack documentation and capacity to understand and change large codebases.",
+  "products": [
+   {
+    "name": "Devin",
+    "description": "Autonomous AI software engineer working on tickets in its own environment.",
+    "capabilities": [
+     "implement tickets autonomously",
+     "migrate legacy code",
+     "open pull requests"
+    ]
+   },
+   {
+    "name": "DeepWiki",
+    "description": "Auto-generated, continuously updated wikis with diagrams for repositories; free for public repos.",
+    "capabilities": [
+     "generate repository wikis",
+     "diagram architecture",
+     "answer code questions"
+    ]
+   },
+   {
+    "name": "Ask Devin / Devin Search",
+    "description": "Codebase Q&A grounded in indexed repos and DeepWiki.",
+    "capabilities": [
+     "answer code questions with citations"
+    ]
+   },
+   {
+    "name": "Windsurf",
+    "description": "AI IDE with Cascade agent and SWE models (acquired Jul 2025); Codemaps visual code understanding.",
+    "capabilities": [
+     "generate code",
+     "run agentic coding in ide",
+     "map code visually"
+    ]
+   },
+   {
+    "name": "DeepWiki MCP server",
+    "description": "Exposes repository wikis and Q&A to other agents.",
+    "capabilities": [
+     "serve codebase knowledge to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "implement tickets autonomously",
+   "migrate legacy code",
+   "open pull requests",
+   "generate repository wikis",
+   "diagram architecture",
+   "answer code questions",
+   "answer code questions with citations",
+   "generate code",
+   "run agentic coding in ide",
+   "map code visually",
+   "serve codebase knowledge to agents"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Agentic systems on frontier LLMs plus in-house SWE models; repository indexing feeds DeepWiki and agent context.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Slack",
+   "Jira",
+   "Linear"
+  ],
+  "customers_named": [
+   "Goldman Sachs",
+   "Nubank"
+  ],
+  "differentiators": [
+   "DeepWiki codebase documentation at scale",
+   "Autonomous agent plus IDE (Windsurf)"
+  ],
+  "news": [
+   "2025-04: Launched DeepWiki",
+   "2025-07: Acquired Windsurf",
+   "2025-09: Raised $400M+ at $10.2B valuation"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "APPLY.workers",
+   "KB.docs"
+  ],
+  "model": "platform",
+  "unique_angle": "Auto-generated repo wikis feeding autonomous coding agents",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; round totals recalled, verify. Named customers from public announcements (unverified). Coding agents are adjacent; DeepWiki is the knowledge-capture piece."
+ },
+ {
+  "cid": "K0867",
+  "name": "Factory",
+  "website": "factory.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Matan Grinberg",
+   "Eno Reyes"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $50M (Sep 2025) at ~$300M valuation",
+  "total_raised_usd_m": 70,
+  "total_raised_text": "$5M seed + $15M Series A + $50M Series B; model knowledge",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 50,
+   "date": "2025-09",
+   "leads": [
+    "NEA",
+    "Sequoia Capital",
+    "NVIDIA",
+    "J.P. Morgan"
+   ]
+  },
+  "valuation_usd_m": 300,
+  "investors": [
+   "Sequoia Capital",
+   "NEA",
+   "NVIDIA",
+   "J.P. Morgan"
+  ],
+  "focus": "Coding agents (Droids) that ingest an organisation's code, tickets, docs and incidents as engineering context to build, review, document and maintain software.",
+  "problem": "Engineering work is slowed by context scattered across code, tickets, docs and incidents.",
+  "products": [
+   {
+    "name": "Code Droid",
+    "description": "Agent that implements features and fixes from tickets with org context.",
+    "capabilities": [
+     "implement tickets autonomously",
+     "open pull requests"
+    ]
+   },
+   {
+    "name": "Knowledge Droid",
+    "description": "Agent that researches codebase and docs to answer questions and write documentation.",
+    "capabilities": [
+     "answer engineering questions",
+     "generate technical documentation"
+    ]
+   },
+   {
+    "name": "Reliability Droid",
+    "description": "Incident-response agent that triages alerts using logs and code context.",
+    "capabilities": [
+     "triage incidents",
+     "perform root cause analysis"
+    ]
+   },
+   {
+    "name": "Product Droid",
+    "description": "Agent that turns requirements into specs and tickets.",
+    "capabilities": [
+     "write product specs",
+     "create tickets"
+    ]
+   },
+   {
+    "name": "Droid CLI & web workspace",
+    "description": "Terminal agent and web workspace integrating GitHub, Jira, Linear, Notion, Slack, Sentry.",
+    "capabilities": [
+     "run agents from cli",
+     "ingest org engineering context"
+    ]
+   }
+  ],
+  "capabilities": [
+   "implement tickets autonomously",
+   "open pull requests",
+   "answer engineering questions",
+   "generate technical documentation",
+   "triage incidents",
+   "perform root cause analysis",
+   "write product specs",
+   "create tickets",
+   "run agents from cli",
+   "ingest org engineering context"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Model-agnostic agent harness over frontier LLMs with proprietary code retrieval and org-context integrations.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Jira",
+   "Linear",
+   "Notion",
+   "Slack",
+   "Sentry",
+   "PagerDuty"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Agents spanning code, docs, incidents and specs",
+   "Strong agent-harness benchmark results"
+  ],
+  "news": [
+   "2025-09: $50M Series B (NEA, Sequoia, NVIDIA, J.P. Morgan)"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "APPLY.workers"
+  ],
+  "model": "platform",
+  "unique_angle": "Org-wide engineering context across SDLC tools feeding multiple agent roles",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; round sizes and valuation recalled, verify; headcount approximate."
+ },
+ {
+  "cid": "K0862",
+  "name": "Qodo",
+  "website": "qodo.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tel Aviv",
+  "hq_country": "Israel",
+  "founded": 2022,
+  "founders": [
+   "Itamar Friedman",
+   "Dedy Kredo"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A $40M (Sep 2024); formerly CodiumAI",
+  "total_raised_usd_m": 50,
+  "total_raised_text": "$11M seed (2023) + $40M Series A (2024), reported ~$50M; model knowledge",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 40,
+   "date": "2024-09",
+   "leads": [
+    "Susa Ventures",
+    "Square Peg"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Susa Ventures",
+   "Square Peg",
+   "TLV Partners",
+   "Vine Ventures"
+  ],
+  "focus": "Code-integrity agents grounded in a context engine over an organisation's repositories, PR history and best practices to review, test and generate code.",
+  "problem": "AI-generated code ships bugs and violates organisational standards.",
+  "products": [
+   {
+    "name": "Qodo Merge",
+    "description": "PR review agent (built on open-source PR-Agent) applying org best practices learned from PR history.",
+    "capabilities": [
+     "review pull requests",
+     "learn best practices from pr history",
+     "summarize code changes"
+    ]
+   },
+   {
+    "name": "Qodo Gen",
+    "description": "IDE agent for code and test generation with codebase awareness.",
+    "capabilities": [
+     "generate code",
+     "generate unit tests",
+     "answer code questions"
+    ]
+   },
+   {
+    "name": "Qodo Aware",
+    "description": "Context engine indexing many repositories for deep multi-repo research (2025).",
+    "capabilities": [
+     "index multiple repositories",
+     "research codebase with agents",
+     "serve context to agents"
+    ]
+   },
+   {
+    "name": "Qodo Command / CLI",
+    "description": "Terminal and CI agents for custom code workflows.",
+    "capabilities": [
+     "run agents in ci",
+     "build custom code agents"
+    ]
+   },
+   {
+    "name": "Qodo Embed",
+    "description": "Code embedding models for retrieval.",
+    "capabilities": [
+     "embed code for retrieval"
+    ]
+   }
+  ],
+  "capabilities": [
+   "review pull requests",
+   "learn best practices from pr history",
+   "summarize code changes",
+   "generate code",
+   "generate unit tests",
+   "answer code questions",
+   "index multiple repositories",
+   "research codebase with agents",
+   "serve context to agents",
+   "run agents in ci",
+   "build custom code agents",
+   "embed code for retrieval"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Multi-agent code-integrity workflows on multiple LLMs with own code embeddings and multi-repo context engine.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "VS Code",
+   "JetBrains"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Focus on code integrity and testing",
+   "Open-source PR-Agent heritage",
+   "Own code embedding model"
+  ],
+  "news": [
+   "2024-09: Raised $40M Series A and rebranded from CodiumAI to Qodo"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code"
+  ],
+  "model": "point",
+  "unique_angle": "Quality/review-first agents with org best-practice learning",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; investor leads and Qodo Aware launch date recalled, verify."
+ },
+ {
+  "cid": "K0866",
+  "name": "Cursor (Anysphere)",
+  "website": "cursor.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Michael Truell",
+   "Sualeh Asif",
+   "Arvid Lunnemark",
+   "Aman Sanger"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "$2.3B round (Nov 2025) at $29.3B valuation",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Sum of reported rounds (2023 seed through $900M Jun 2025 and $2.3B Nov 2025) ~$3.3B+; model knowledge",
+  "last_round": {
+   "type": "Series D",
+   "amount_usd_m": 2300,
+   "date": "2025-11",
+   "leads": [
+    "Accel",
+    "Coatue"
+   ]
+  },
+  "valuation_usd_m": 29300,
+  "investors": [
+   "Thrive Capital",
+   "Andreessen Horowitz",
+   "Accel",
+   "Coatue",
+   "OpenAI Startup Fund"
+  ],
+  "focus": "AI code editor that indexes a team's codebase, rules and memories to ground code generation, agents and answers in the team's own code and conventions.",
+  "problem": "Developers want AI that writes correct code within their own codebase conventions.",
+  "products": [
+   {
+    "name": "Cursor editor & Agent",
+    "description": "AI-native IDE with agent mode for multi-file changes using codebase context.",
+    "capabilities": [
+     "generate code",
+     "implement multi-file changes",
+     "answer code questions"
+    ]
+   },
+   {
+    "name": "Codebase indexing",
+    "description": "Semantic index of the repository for retrieval in chat and agents.",
+    "capabilities": [
+     "index codebase semantically",
+     "retrieve relevant code context"
+    ]
+   },
+   {
+    "name": "Rules & Memories",
+    "description": "Project/team rules and auto-generated memories encoding conventions.",
+    "capabilities": [
+     "encode team coding rules",
+     "remember project conventions"
+    ]
+   },
+   {
+    "name": "Tab",
+    "description": "Custom next-action prediction model for completions.",
+    "capabilities": [
+     "predict next edits"
+    ]
+   },
+   {
+    "name": "Background / cloud agents",
+    "description": "Agents running tasks asynchronously in cloud environments.",
+    "capabilities": [
+     "run cloud coding agents"
+    ]
+   },
+   {
+    "name": "Bugbot",
+    "description": "AI pull request review.",
+    "capabilities": [
+     "review pull requests"
+    ]
+   },
+   {
+    "name": "Composer model & CLI",
+    "description": "In-house agentic coding model (2025) and terminal agent.",
+    "capabilities": [
+     "run agents from cli"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate code",
+   "implement multi-file changes",
+   "answer code questions",
+   "index codebase semantically",
+   "retrieve relevant code context",
+   "encode team coding rules",
+   "remember project conventions",
+   "predict next edits",
+   "run cloud coding agents",
+   "review pull requests",
+   "run agents from cli"
+  ],
+  "captures": [
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Desktop / screen capture",
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Bring your own model"
+  ],
+  "ai_approach": "Mix of frontier LLMs and in-house models (Tab, Composer) with retrieval over embedded codebase index and rules.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Slack",
+   "Linear"
+  ],
+  "customers_named": [
+   "Stripe",
+   "Coinbase"
+  ],
+  "differentiators": [
+   "Fastest-growing AI coding product",
+   "In-house models plus frontier LLMs"
+  ],
+  "news": [
+   "2025-06: Raised $900M at $9.9B valuation",
+   "2025-10: Launched Cursor 2.0 with Composer model",
+   "2025-11: Raised $2.3B at $29.3B valuation"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code"
+  ],
+  "model": "platform",
+  "unique_angle": "General-purpose AI IDE; codebase knowledge is supporting feature",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; round labels approximate (stage set Series D+ as late-stage proxy); named customers from public statements, verify. Adjacent: coding tool, not knowledge capture."
+ },
+ {
+  "cid": "K0864",
+  "name": "GitHub Copilot (Microsoft)",
+  "website": "github.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": "Microsoft",
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2008,
+  "founders": [
+   "Tom Preston-Werner",
+   "Chris Wanstrath",
+   "PJ Hyett",
+   "Scott Chacon"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": 228000,
+  "stage": "Public",
+  "stage_raw": "Microsoft (NASDAQ: MSFT); GitHub acquired 2018",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Coding assistant grounding answers and agents in an organisation's repositories, custom instructions and Copilot Spaces of curated code and docs.",
+  "problem": "Developers need AI help that knows their organisation's code and documentation.",
+  "products": [
+   {
+    "name": "Copilot code completion & Chat",
+    "description": "IDE and github.com assistant for completions and codebase-aware chat.",
+    "capabilities": [
+     "complete code",
+     "answer code questions",
+     "explain code"
+    ]
+   },
+   {
+    "name": "Copilot Spaces",
+    "description": "Curated collections of code, docs and notes that ground Copilot answers (replacing knowledge bases).",
+    "capabilities": [
+     "curate knowledge spaces",
+     "ground answers in team docs"
+    ]
+   },
+   {
+    "name": "Repository indexing & custom instructions",
+    "description": "Semantic repo indexing plus org/repo instruction files encoding conventions.",
+    "capabilities": [
+     "index repositories",
+     "encode team coding rules"
+    ]
+   },
+   {
+    "name": "Copilot coding agent",
+    "description": "Asynchronous agent that works issues and opens PRs (2025).",
+    "capabilities": [
+     "implement tickets autonomously",
+     "open pull requests"
+    ]
+   },
+   {
+    "name": "Copilot code review",
+    "description": "AI pull request review on GitHub.",
+    "capabilities": [
+     "review pull requests"
+    ]
+   },
+   {
+    "name": "Extensions & MCP",
+    "description": "Connects Copilot to third-party tools and knowledge via extensions and MCP.",
+    "capabilities": [
+     "connect external tools via mcp"
+    ]
+   }
+  ],
+  "capabilities": [
+   "complete code",
+   "answer code questions",
+   "explain code",
+   "curate knowledge spaces",
+   "ground answers in team docs",
+   "index repositories",
+   "encode team coding rules",
+   "implement tickets autonomously",
+   "open pull requests",
+   "review pull requests",
+   "connect external tools via mcp"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Bring your own model"
+  ],
+  "ai_approach": "Multi-model (OpenAI, Anthropic, Google) assistants with GitHub repository indexing and retrieval; agents run in GitHub Actions.",
+  "integrations": [
+   "VS Code",
+   "Visual Studio",
+   "JetBrains",
+   "Xcode",
+   "Microsoft Teams",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Native to GitHub's code hosting and workflow",
+   "Largest installed base of AI coding assistant"
+  ],
+  "news": [
+   "2025-05: Launched Copilot coding agent",
+   "2025-10: Announced Agent HQ for third-party coding agents"
+  ],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "SEARCH.brain"
+  ],
+  "model": "suite",
+  "unique_angle": "Knowledge grounding native to the code host itself",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Incumbent; only Copilot profiled. Employee count is Microsoft's (approx). Spaces replacing knowledge bases and Agent HQ date from model knowledge, verify."
+ },
+ {
+  "cid": "K0861",
+  "name": "Tabnine",
+  "website": "tabnine.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tel Aviv",
+  "hq_country": "Israel",
+  "founded": 2013,
+  "founders": [
+   "Dror Weiss",
+   "Eran Yahav"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $25M (Nov 2023); formerly Codota",
+  "total_raised_usd_m": 55,
+  "total_raised_text": "Reported ~$55M total after Series B; model knowledge",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 25,
+   "date": "2023-11",
+   "leads": [
+    "Telstra Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Telstra Ventures",
+   "Atlassian Ventures",
+   "Elaia",
+   "Headline",
+   "Khosla Ventures",
+   "TPY Capital"
+  ],
+  "focus": "Enterprise coding assistant personalised with an organisation context engine over private repos, docs and tickets, deployable fully private or air-gapped.",
+  "problem": "Regulated enterprises need AI coding help that knows their code without exposing it.",
+  "products": [
+   {
+    "name": "Tabnine Chat & completions",
+    "description": "IDE assistant for code generation, explanation and completion.",
+    "capabilities": [
+     "complete code",
+     "generate code",
+     "explain code"
+    ]
+   },
+   {
+    "name": "Enterprise Context Engine",
+    "description": "Indexes organisation repos, docs and tools to personalise answers and agents.",
+    "capabilities": [
+     "index organization repositories",
+     "retrieve organizational context",
+     "enforce coding standards"
+    ]
+   },
+   {
+    "name": "Tabnine agents",
+    "description": "Agents for code review, testing, Jira implementation/validation, documentation and onboarding.",
+    "capabilities": [
+     "review pull requests",
+     "generate tests",
+     "implement jira issues",
+     "generate documentation",
+     "onboard developers"
+    ]
+   },
+   {
+    "name": "Provenance & attribution",
+    "description": "Checks generated code against licensed open-source code.",
+    "capabilities": [
+     "check code license provenance"
+    ]
+   }
+  ],
+  "capabilities": [
+   "complete code",
+   "generate code",
+   "explain code",
+   "index organization repositories",
+   "retrieve organizational context",
+   "enforce coding standards",
+   "review pull requests",
+   "generate tests",
+   "implement jira issues",
+   "generate documentation",
+   "onboard developers",
+   "check code license provenance"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Investment & financial firms",
+   "Public sector"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Choice of proprietary or third-party LLMs, retrieval-based personalisation via context engine; private and air-gapped deployment.",
+  "integrations": [
+   "VS Code",
+   "JetBrains",
+   "Eclipse",
+   "Visual Studio",
+   "GitHub",
+   "GitLab",
+   "Bitbucket",
+   "Jira",
+   "Confluence"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Air-gapped/on-prem deployment",
+   "No training on customer code",
+   "Enterprise context engine"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "SEARCH.private"
+  ],
+  "model": "point",
+  "unique_angle": "Privacy-first, air-gappable assistant with org context",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; total funding and investor list recalled, verify."
+ },
+ {
+  "cid": "K0899",
+  "name": "Aware",
+  "website": "awarehq.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "Mimecast",
+  "hq_city": "Columbus",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Jeff Schumann"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Series C $60M (2022, Goldman Sachs Asset Management); acquired by Mimecast (2024)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series C $60M plus earlier rounds (total unverified)",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 60,
+   "date": null,
+   "leads": [
+    "Goldman Sachs Asset Management"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Goldman Sachs Asset Management"
+  ],
+  "focus": "Mines Slack, Teams, Zoom and other collaboration data for insights, sentiment and knowledge signals plus risk, compliance and retention governance.",
+  "problem": "Collaboration data holds insight and risk that organisations cannot see or govern.",
+  "products": [
+   {
+    "name": "Aware Contextual Intelligence Platform",
+    "description": "Ingests and normalises collaboration messages across platforms for analysis.",
+    "capabilities": [
+     "ingest collaboration messages",
+     "normalize chat data across platforms"
+    ]
+   },
+   {
+    "name": "Insights / Spotlight",
+    "description": "Analytics on employee sentiment, topics and organisational signals from conversations.",
+    "capabilities": [
+     "analyze employee sentiment",
+     "surface conversation topics",
+     "identify knowledge signals"
+    ]
+   },
+   {
+    "name": "Risk & compliance (Signal)",
+    "description": "Detects data leakage, toxicity and policy violations in chat.",
+    "capabilities": [
+     "detect data leakage in chat",
+     "detect policy violations",
+     "flag toxic behavior"
+    ]
+   },
+   {
+    "name": "Archive & eDiscovery",
+    "description": "Retention, legal hold and search across collaboration history.",
+    "capabilities": [
+     "archive collaboration data",
+     "search chat history for ediscovery"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest collaboration messages",
+   "normalize chat data across platforms",
+   "analyze employee sentiment",
+   "surface conversation topics",
+   "identify knowledge signals",
+   "detect data leakage in chat",
+   "detect policy violations",
+   "flag toxic behavior",
+   "archive collaboration data",
+   "search chat history for ediscovery"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "HR & L&D",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "NLP and ML models over normalised collaboration data for sentiment, topic and risk classification.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Zoom",
+   "Webex",
+   "Workplace from Meta"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Cross-platform collaboration data normalisation",
+   "Now part of Mimecast human-risk platform"
+  ],
+  "news": [
+   "2024-08: Acquired by Mimecast"
+  ],
+  "primary": "CONV.comms",
+  "categories": [
+   "CONV.comms",
+   "KB.quality"
+  ],
+  "model": "point",
+  "unique_angle": "Governance-led collaboration mining rather than knowledge reuse",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Series C year 2022, month unknown (date left null); Mimecast acquisition month recalled, verify. Mostly governance/security, hence adjacent."
+ },
+ {
+  "cid": "K0803",
+  "name": "Norm Ai",
+  "website": "norm.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "John Nay"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $48M (Mar 2025, Coatue)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series B $48M led by Coatue plus earlier rounds; later 2025 strategic funding reported (unverified)",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 48,
+   "date": "2025-03",
+   "leads": [
+    "Coatue"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Coatue",
+   "Craft Ventures"
+  ],
+  "focus": "Converts regulations and a financial firm's internal policies into compliance agents that review marketing, communications and transactions the way the firm's compliance team would.",
+  "problem": "Compliance review is manual, slow and inconsistent as regulations and policies grow.",
+  "products": [
+   {
+    "name": "Regulatory & policy AI agents",
+    "description": "Agents encoding regulations and firm policies that review work products for compliance.",
+    "capabilities": [
+     "encode policies as agents",
+     "review marketing for compliance",
+     "flag regulatory issues",
+     "explain compliance decisions"
+    ]
+   },
+   {
+    "name": "Compliance agent builder",
+    "description": "Tools for compliance teams to turn internal policies into executable review agents.",
+    "capabilities": [
+     "convert policies to agents",
+     "update agents when rules change"
+    ]
+   },
+   {
+    "name": "Workflow integrations",
+    "description": "Embeds compliance checks into firm review and approval workflows.",
+    "capabilities": [
+     "embed compliance checks in workflows"
+    ]
+   }
+  ],
+  "capabilities": [
+   "encode policies as agents",
+   "review marketing for compliance",
+   "flag regulatory issues",
+   "explain compliance decisions",
+   "convert policies to agents",
+   "update agents when rules change",
+   "embed compliance checks in workflows"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "LLM agent networks with policies decomposed into structured logic; human-auditable reasoning traces.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Policy-to-agent translation for regulated firms",
+   "Strong financial-services investor and customer base"
+  ],
+  "news": [
+   "2025-03: $48M Series B led by Coatue"
+  ],
+  "primary": "APPLY.workers",
+  "categories": [
+   "APPLY.workers",
+   "VERT.finance"
+  ],
+  "model": "vertical",
+  "unique_angle": "Firm's own policies become auditable compliance agents",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Compliance agents encoding regulations and internal policies",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; total raised and later rounds unverified; headcount approximate. Reported AI-native law firm affiliate (2025) unverified. Compliance, not legal-only."
+ },
+ {
+  "cid": "K0645",
+  "name": "Ellie.ai",
+  "website": "ellie.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Helsinki",
+  "hq_country": "Finland",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Captures how the business works as conceptual data models, business glossary and data product designs, increasingly AI-assisted, to give data and AI teams shared business meaning.",
+  "problem": "Business and data teams lack a shared, documented model of business concepts.",
+  "products": [
+   {
+    "name": "Ellie data modeling",
+    "description": "Collaborative conceptual and logical data modeling tool for business and data teams.",
+    "capabilities": [
+     "model business concepts",
+     "design logical data models",
+     "collaborate on data models"
+    ]
+   },
+   {
+    "name": "Business glossary",
+    "description": "Glossary of business terms linked to model entities.",
+    "capabilities": [
+     "define business terms",
+     "link terms to data models"
+    ]
+   },
+   {
+    "name": "Data product design",
+    "description": "Design and document data products from business requirements.",
+    "capabilities": [
+     "design data products"
+    ]
+   },
+   {
+    "name": "Ellie AI assistant",
+    "description": "Generative assistant drafting models and definitions from text descriptions.",
+    "capabilities": [
+     "generate data models from text",
+     "suggest definitions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "model business concepts",
+   "design logical data models",
+   "collaborate on data models",
+   "define business terms",
+   "link terms to data models",
+   "design data products",
+   "generate data models from text",
+   "suggest definitions"
+  ],
+  "captures": [
+   "People / tacit expertise",
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM-assisted generation of conceptual models and glossary entries; exports to catalogs and modeling tools.",
+  "integrations": [
+   "Collibra",
+   "Microsoft Purview",
+   "Snowflake",
+   "dbt"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Business-friendly conceptual modeling",
+   "Glossary-first data design"
+  ],
+  "news": [],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.ontology"
+  ],
+  "model": "point",
+  "unique_angle": "Conceptual business modeling upstream of catalogs and semantic layers",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Conceptual business data modeling (entity models, glossary-first design)",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founders, founding year, funding unverified; integrations indicative."
+ },
+ {
+  "cid": "K0755",
+  "name": "Nango",
+  "website": "nango.dev",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Robin Guldener",
+   "Bastien Beurier"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator W23; seed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Open-source integration infrastructure that syncs customer SaaS data and exposes actions so AI products can ingest company knowledge and act via tools.",
+  "problem": "Building and maintaining hundreds of SaaS integrations for AI products is costly.",
+  "products": [
+   {
+    "name": "Nango Auth",
+    "description": "Managed OAuth and API-key auth for hundreds of APIs.",
+    "capabilities": [
+     "manage oauth connections",
+     "refresh api credentials"
+    ]
+   },
+   {
+    "name": "Syncs",
+    "description": "Continuous data syncs from SaaS apps (e.g., for RAG ingestion).",
+    "capabilities": [
+     "sync saas data",
+     "detect data changes"
+    ]
+   },
+   {
+    "name": "Actions / tool calls",
+    "description": "Write operations exposed as tools for AI agents, incl. MCP server.",
+    "capabilities": [
+     "expose api actions as agent tools",
+     "serve tools via mcp"
+    ]
+   },
+   {
+    "name": "Webhooks & observability",
+    "description": "Webhook handling, logs and monitoring for integrations.",
+    "capabilities": [
+     "process webhooks",
+     "monitor integrations"
+    ]
+   }
+  ],
+  "capabilities": [
+   "manage oauth connections",
+   "refresh api credentials",
+   "sync saas data",
+   "detect data changes",
+   "expose api actions as agent tools",
+   "serve tools via mcp",
+   "process webhooks",
+   "monitor integrations"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Code-first integration framework (TypeScript functions) with managed auth and syncs; AI-generated integration code.",
+  "integrations": [
+   "Salesforce",
+   "HubSpot",
+   "Google Drive",
+   "Notion",
+   "Slack",
+   "Jira",
+   "Zendesk",
+   "GitHub"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source, code-first integrations",
+   "Positioned for RAG syncs and agent tool calls"
+  ],
+  "news": [],
+  "primary": "MEM.connect",
+  "categories": [
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Developer-owned code-first integrations rather than rigid unified APIs",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; founding year, funding and HQ (Berlin origin) unverified; integrations indicative (vendor claims 500+ APIs). Generic integration infra, so adjacent."
  }
 ]

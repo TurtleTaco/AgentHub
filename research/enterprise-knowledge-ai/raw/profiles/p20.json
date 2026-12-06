@@ -1109,7 +1109,7 @@
    "Qatar Investment Authority",
    "T. Rowe Price"
   ],
-  "focus": "Mines ERP, CRM and other system event logs into a Process Intelligence Graph, then feeds that process context to copilots and AI agents (AgentC) so they act on how the business really runs.",
+  "focus": "Mines ERP and CRM event logs into a Process Intelligence Graph and feeds that process context to copilots and AI agents (AgentC) so they act on how work really runs.",
   "problem": "Companies cannot see or fix how processes really run across fragmented systems, and AI agents lack process context.",
   "products": [
    {
@@ -3506,5 +3506,875 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge only. Current product focus, funding, headcount and customer segments (insurance/finance) unverified."
+ },
+ {
+  "cid": "K0775",
+  "name": "NVIDIA (NeMo Retriever, NV-Ingest)",
+  "website": "nvidia.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Santa Clara",
+  "hq_country": "United States",
+  "founded": 1993,
+  "founders": [
+   "Jensen Huang",
+   "Chris Malachowsky",
+   "Curtis Priem"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NASDAQ: NVDA",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "NeMo Retriever microservices, NV-Ingest extraction and AI-Q/RAG blueprints for ingesting multimodal enterprise documents and building retrieval and research agents on company data.",
+  "problem": "Enterprises need fast, accurate ingestion and retrieval over large multimodal document stores.",
+  "products": [
+   {
+    "name": "NeMo Retriever",
+    "description": "NIM microservices for embedding, reranking and retrieval over enterprise data.",
+    "capabilities": [
+     "embed enterprise documents",
+     "rerank retrieval results"
+    ]
+   },
+   {
+    "name": "NV-Ingest (NeMo Retriever extraction)",
+    "description": "GPU-accelerated pipeline extracting text, tables, charts and images from PDFs and office files.",
+    "capabilities": [
+     "parse pdfs tables and charts",
+     "chunk documents at scale"
+    ]
+   },
+   {
+    "name": "AI-Q and RAG blueprints",
+    "description": "Reference architectures for enterprise RAG and research/reasoning agents over internal data.",
+    "capabilities": [
+     "deploy reference rag pipelines",
+     "build enterprise research agents"
+    ]
+   },
+   {
+    "name": "NeMo Customizer / NeMo framework",
+    "description": "Tools to fine-tune and customize models on enterprise data.",
+    "capabilities": [
+     "fine-tune models on enterprise data"
+    ]
+   },
+   {
+    "name": "NeMo Guardrails",
+    "description": "Programmable guardrails for LLM apps.",
+    "capabilities": [
+     "enforce answer guardrails"
+    ]
+   },
+   {
+    "name": "NeMo Agent Toolkit",
+    "description": "Open-source toolkit to connect, profile and optimize agent workflows.",
+    "capabilities": [
+     "profile agent workflows"
+    ]
+   },
+   {
+    "name": "cuVS",
+    "description": "GPU-accelerated vector search library.",
+    "capabilities": [
+     "accelerate vector search on gpus"
+    ]
+   },
+   {
+    "name": "NVIDIA AI Data Platform",
+    "description": "Reference design with storage partners embedding AI retrieval into enterprise storage.",
+    "capabilities": [
+     "embed ai retrieval into storage systems"
+    ]
+   }
+  ],
+  "capabilities": [
+   "embed enterprise documents",
+   "rerank retrieval results",
+   "parse pdfs tables and charts",
+   "chunk documents at scale",
+   "deploy reference rag pipelines",
+   "build enterprise research agents",
+   "fine-tune models on enterprise data",
+   "enforce answer guardrails",
+   "profile agent workflows",
+   "accelerate vector search on gpus",
+   "embed ai retrieval into storage systems"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Containerized GPU-optimized models (NIMs) for extraction, embedding and reranking, composed via open blueprints.",
+  "integrations": [
+   "Milvus",
+   "Elasticsearch"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "GPU-optimized extraction and retrieval at scale",
+   "Open blueprints adopted by storage and platform partners"
+  ],
+  "news": [
+   "2025-03: introduced AI-Q blueprint and AI Data Platform at GTC (unverified details)",
+   "2025: acquired Gretel (synthetic data), reported"
+  ],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "MEM.rag",
+   "MEM.models",
+   "MEM.vector"
+  ],
+  "model": "suite",
+  "unique_angle": "Hardware vendor supplying GPU-accelerated ingestion/retrieval components.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Profiled only for NeMo Retriever / RAG products. Employees ~36k company-wide. Integration list partial."
+ },
+ {
+  "cid": "K0664",
+  "name": "GigaSpaces (eRAG)",
+  "website": "gigaspaces.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Israel",
+  "founded": 2000,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "private, VC/strategic-backed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "eRAG semantic reasoning layer that maps structured enterprise databases so LLMs can answer natural-language business questions accurately across them.",
+  "problem": "LLMs cannot reliably answer questions over complex structured enterprise databases.",
+  "products": [
+   {
+    "name": "eRAG",
+    "description": "GenAI layer building a semantic model over relational databases for natural-language Q&A.",
+    "capabilities": [
+     "translate natural language to database queries",
+     "build semantic layer over databases",
+     "answer questions across multiple databases"
+    ]
+   },
+   {
+    "name": "Smart DIH",
+    "description": "Digital integration hub serving real-time data APIs from systems of record.",
+    "capabilities": [
+     "serve real-time data apis"
+    ]
+   },
+   {
+    "name": "XAP",
+    "description": "In-memory computing platform.",
+    "capabilities": [
+     "run in-memory data processing"
+    ]
+   }
+  ],
+  "capabilities": [
+   "translate natural language to database queries",
+   "build semantic layer over databases",
+   "answer questions across multiple databases",
+   "serve real-time data apis",
+   "run in-memory data processing"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Metadata-driven semantic reasoning layer plus LLM text-to-SQL over live databases.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Built on long in-memory data platform heritage"
+  ],
+  "news": [],
+  "primary": "DATA.context",
+  "categories": [
+   "DATA.context",
+   "DATA.semantic",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Database-vendor heritage applied to structured-data RAG.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ (New York corporate vs Israel R&D) ambiguous; eRAG launch (2024) unverified; founders, funding and headcount unknown."
+ },
+ {
+  "cid": "K0665",
+  "name": "K2view (GenAI Data Fusion)",
+  "website": "k2view.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Israel",
+  "founded": 2009,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "private, VC-backed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Entity-based data products (micro-databases per customer) that unify fragmented enterprise data and feed real-time customer context to GenAI apps via RAG.",
+  "problem": "GenAI apps lack accurate, real-time, privacy-safe customer data from siloed systems.",
+  "products": [
+   {
+    "name": "GenAI Data Fusion",
+    "description": "RAG over structured entity data injecting real-time customer context into LLM prompts.",
+    "capabilities": [
+     "retrieve real-time customer data for llms",
+     "mask sensitive data in prompts"
+    ]
+   },
+   {
+    "name": "K2view Data Product Platform",
+    "description": "Entity-based micro-database platform unifying data across systems.",
+    "capabilities": [
+     "unify data by business entity",
+     "serve data products via apis"
+    ]
+   },
+   {
+    "name": "Test Data Management and Data Masking",
+    "description": "Provisioning and masking of test data.",
+    "capabilities": [
+     "provision test data",
+     "mask sensitive data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "retrieve real-time customer data for llms",
+   "mask sensitive data in prompts",
+   "unify data by business entity",
+   "serve data products via apis",
+   "provision test data",
+   "mask sensitive data"
+  ],
+  "captures": [
+   "Structured data",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Entity-centric data integration supplying structured context to LLMs at query time.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Per-entity micro-database architecture"
+  ],
+  "news": [],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "DATA.context",
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Structured, entity-based RAG for customer-facing GenAI.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ (US vs Israel), founders, funding and headcount unverified."
+ },
+ {
+  "cid": "K0705",
+  "name": "Vectorize",
+  "website": "vectorize.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Chris Latimer"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "seed (amount unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "RAG pipeline platform that connects enterprise sources, extracts and chunks documents, and keeps vector indexes fresh so agents retrieve current company knowledge.",
+  "problem": "Keeping vector indexes accurate and fresh across many sources is hard.",
+  "products": [
+   {
+    "name": "Vectorize RAG pipelines",
+    "description": "Managed pipelines from source connectors through extraction, chunking, embedding into vector databases.",
+    "capabilities": [
+     "connect unstructured data sources",
+     "extract and chunk documents",
+     "keep vector indexes fresh"
+    ]
+   },
+   {
+    "name": "RAG evaluation",
+    "description": "Experiments comparing embedding models and chunking strategies on your data.",
+    "capabilities": [
+     "compare chunking and embedding strategies"
+    ]
+   },
+   {
+    "name": "Iris extraction",
+    "description": "Document extraction model for complex files.",
+    "capabilities": [
+     "extract text from complex documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "connect unstructured data sources",
+   "extract and chunk documents",
+   "keep vector indexes fresh",
+   "compare chunking and embedding strategies",
+   "extract text from complex documents"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Managed ETL for embeddings with evaluation-driven pipeline configuration.",
+  "integrations": [
+   "Pinecone",
+   "Elasticsearch",
+   "Google Drive",
+   "Confluence"
+  ],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "MEM.connect",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Evaluation-driven RAG pipeline configuration and freshness.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. ~$3.6M seed (True Ventures) recalled but unverified; HQ city, co-founders and any 2025 agent-memory product unverified; integrations representative."
+ },
+ {
+  "cid": "K0717",
+  "name": "EyeLevel.ai (GroundX)",
+  "website": "eyelevel.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "GroundX RAG platform using vision models to parse complex enterprise documents (tables, figures, forms) for accurate retrieval, with on-prem deployment.",
+  "problem": "Standard parsing fails on complex documents, causing inaccurate RAG answers.",
+  "products": [
+   {
+    "name": "GroundX Ingest (X-Ray)",
+    "description": "Vision-model document ingestion that understands layout, tables and figures.",
+    "capabilities": [
+     "parse complex documents with vision models",
+     "chunk and index documents"
+    ]
+   },
+   {
+    "name": "GroundX Search",
+    "description": "Retrieval API returning grounded context for LLMs.",
+    "capabilities": [
+     "retrieve grounded context for llms"
+    ]
+   },
+   {
+    "name": "GroundX On-Prem",
+    "description": "Self-hosted deployment of the GroundX stack.",
+    "capabilities": [
+     "deploy rag stack on-premise"
+    ]
+   }
+  ],
+  "capabilities": [
+   "parse complex documents with vision models",
+   "chunk and index documents",
+   "retrieve grounded context for llms",
+   "deploy rag stack on-premise"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Fine-tuned vision models for document understanding feeding a retrieval engine.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Vision-first ingestion for complex enterprise documents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ city, founders (CEO Neil Katz recalled, unverified), founding year, funding and headcount unknown."
+ },
+ {
+  "cid": "K0203",
+  "name": "Nuclia",
+  "website": "nuclia.com",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Progress Software",
+  "hq_city": "Barcelona",
+  "hq_country": "Spain",
+  "founded": 2019,
+  "founders": [
+   "Eudald Camprubí",
+   "Ramon Navarro Bosch"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "acquired by Progress Software (2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Agentic RAG-as-a-service that indexes unstructured company content (documents, video, audio) for AI search and generative answers; now Progress Agentic RAG.",
+  "problem": "Companies need search and answers across unstructured multimedia content without building RAG stacks.",
+  "products": [
+   {
+    "name": "Nuclia RAG-as-a-Service / Progress Agentic RAG",
+    "description": "Managed platform indexing documents, audio and video for semantic search and generative answers.",
+    "capabilities": [
+     "index documents audio and video",
+     "run semantic search",
+     "generate cited answers",
+     "transcribe media for search"
+    ]
+   },
+   {
+    "name": "NucliaDB (open source)",
+    "description": "Open-source database for unstructured data combining vector, keyword and graph indexes.",
+    "capabilities": [
+     "store vectors and text indexes",
+     "build knowledge graphs from content"
+    ]
+   },
+   {
+    "name": "Nuclia search widget and Desktop sync",
+    "description": "Embeddable search/answer widget and sync agent for local and cloud sources.",
+    "capabilities": [
+     "embed search widget",
+     "sync files from local and cloud sources"
+    ]
+   }
+  ],
+  "capabilities": [
+   "index documents audio and video",
+   "run semantic search",
+   "generate cited answers",
+   "transcribe media for search",
+   "store vectors and text indexes",
+   "build knowledge graphs from content",
+   "embed search widget",
+   "sync files from local and cloud sources"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Multimodal ingestion with transcription, hybrid vector/keyword/graph retrieval and LLM generation, model-agnostic.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Multimedia (audio/video) indexing",
+   "Open-source NucliaDB core"
+  ],
+  "news": [
+   "2025-06: acquired by Progress Software (unverified month); relaunched as Progress Agentic RAG"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "MEM.ingest",
+   "MEM.vector",
+   "SEARCH.search"
+  ],
+  "model": "infra",
+  "unique_angle": "Multimodal RAG-as-a-service now inside Progress portfolio.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Acquisition price (~$50M) and date unverified; pre-acquisition funding unknown; headcount bin inferred."
+ },
+ {
+  "cid": "K0785",
+  "name": "Giskard",
+  "website": "giskard.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": 2021,
+  "founders": [
+   "Alexandre Combessie",
+   "Jean-Marie John-Mathews",
+   "Andrei Avtomonov"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "seed plus EU grants (amounts unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "LLM testing platform with a RAG evaluation toolkit and continuous red-teaming that detect hallucinations, retrieval failures and vulnerabilities in knowledge agents.",
+  "problem": "Enterprises need to test AI agents for hallucinations and security failures before and after launch.",
+  "products": [
+   {
+    "name": "Giskard open-source library",
+    "description": "Scans ML and LLM apps for vulnerabilities, bias and hallucinations.",
+    "capabilities": [
+     "scan llm apps for vulnerabilities",
+     "detect hallucinations"
+    ]
+   },
+   {
+    "name": "RAG Evaluation Toolkit (RAGET)",
+    "description": "Generates test sets from a knowledge base and scores RAG components.",
+    "capabilities": [
+     "generate rag test sets from knowledge base",
+     "evaluate rag components"
+    ]
+   },
+   {
+    "name": "Giskard Hub",
+    "description": "Enterprise platform for collaborative testing and continuous red-teaming of agents.",
+    "capabilities": [
+     "run continuous red teaming",
+     "manage test suites collaboratively"
+    ]
+   },
+   {
+    "name": "Phare benchmark",
+    "description": "Independent LLM safety and hallucination benchmark.",
+    "capabilities": [
+     "benchmark llm safety"
+    ]
+   }
+  ],
+  "capabilities": [
+   "scan llm apps for vulnerabilities",
+   "detect hallucinations",
+   "generate rag test sets from knowledge base",
+   "evaluate rag components",
+   "run continuous red teaming",
+   "manage test suites collaboratively",
+   "benchmark llm safety"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Automated adversarial test generation and LLM-as-judge evaluation over agent outputs and knowledge bases.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "European, open-source-rooted testing with red-teaming focus"
+  ],
+  "news": [],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Red-teaming plus knowledge-base-derived RAG test generation.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "AI evaluation, hallucination detection and observability for RAG/agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Mapped to MEM.rag as nearest category. Funding, headcount and Phare timing (2025) unverified."
+ },
+ {
+  "cid": "K0781",
+  "name": "Cleanlab",
+  "website": "cleanlab.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Curtis Northcutt",
+   "Anish Athalye",
+   "Jonas Mueller"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2023)",
+  "total_raised_usd_m": 30,
+  "total_raised_text": "seed ~$5M + Series A $25M (model knowledge)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 25,
+   "date": "2023-10",
+   "leads": [
+    "Menlo Ventures",
+    "TQ Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Menlo Ventures",
+   "TQ Ventures",
+   "Bain Capital Ventures"
+  ],
+  "focus": "Trustworthiness scoring and remediation that detect bad answers from RAG agents and let experts fill the underlying knowledge gaps.",
+  "problem": "RAG agents give wrong answers when company knowledge is missing or retrieval fails.",
+  "products": [
+   {
+    "name": "Trustworthy Language Model (TLM)",
+    "description": "Scores trustworthiness of any LLM response to flag likely hallucinations.",
+    "capabilities": [
+     "score answer trustworthiness",
+     "detect hallucinations"
+    ]
+   },
+   {
+    "name": "Cleanlab Codex / AI Platform",
+    "description": "Detects knowledge gaps and bad responses in AI agents and lets SMEs supply corrected answers.",
+    "capabilities": [
+     "detect knowledge gaps in rag agents",
+     "let experts remediate answers",
+     "guardrail bad responses"
+    ]
+   },
+   {
+    "name": "Cleanlab Studio",
+    "description": "Automated data quality for ML datasets.",
+    "capabilities": [
+     "detect label errors",
+     "clean datasets automatically"
+    ]
+   },
+   {
+    "name": "cleanlab (open source)",
+    "description": "Open-source data-centric AI library.",
+    "capabilities": [
+     "find data issues in datasets"
+    ]
+   }
+  ],
+  "capabilities": [
+   "score answer trustworthiness",
+   "detect hallucinations",
+   "detect knowledge gaps in rag agents",
+   "let experts remediate answers",
+   "guardrail bad responses",
+   "detect label errors",
+   "clean datasets automatically",
+   "find data issues in datasets"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Uncertainty estimation over LLM outputs (TLM) plus human-in-the-loop remediation of knowledge gaps.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Uncertainty quantification research lineage (MIT)",
+   "Closes the loop by routing gaps to SMEs"
+  ],
+  "news": [],
+  "primary": "KB.quality",
+  "categories": [
+   "KB.quality",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Turns detected bad answers into expert-supplied knowledge fixes.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "AI evaluation, hallucination detection and observability for RAG/agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Codex naming/timing (2025) unverified; Bain Capital Ventures seed participation unverified."
  }
 ]

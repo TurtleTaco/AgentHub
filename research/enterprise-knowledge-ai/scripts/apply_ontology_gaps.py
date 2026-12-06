@@ -10,15 +10,36 @@ import json, glob, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RULES = [  # (regex on gap text, category, make primary)
-    (r"twin|clone|digital (copy|double)|in their voice", "PEOPLE.twins", True),
+    (r"process[- ]model|bpm|enterprise architecture|digital twin of (the )?organi[sz]ation|operating[- ]model|org[- ]design", "FLOW.model", True),
+    (r"(expert|employee|person|individual|people).{0,30}(twin|clone)|(twin|clone).{0,30}(expert|employee|person|individual)|in their voice", "PEOPLE.twins", True),
+    (r"computer[- ]vision|camera|video analytics of (work|assembly)", "FLOW.task", False),
+    (r"\bbank", "VERT.finance", True),
     (r"expert[- ]system|codified expert|rule[- ]based|neuro-symbolic|rules? (and|&) policy|reasoning engine", "PEOPLE.rules", True),
     (r"relationship intel|network graph|who[- ]knows[- ]whom|relationship graph", "CONV.relations", True),
     (r"oversharing|need-to-know|access governance|ai (data )?security|ai firewall|permission-aware|guardrail", "MEM.govern", True),
+    (r"insights? (/|and|&)? ?market[- ]research|insights teams", "CONV.voc", True),
     (r"research repositor|user research|ux research|feedback|roadmap|voice of (the )?customer", "CONV.voc", True),
     (r"\bsre\b|incident|on-?call|observability", "VERT.code", True),
     (r"real estate|property|propert(y|ies)", "VERT.finance", True),
     (r"federated quer|data-access layer|live data access", "MEM.connect", True),
     (r"sovereign|national (model|llm|lab)", "SEARCH.private", True),
+    (r"simulation|physics", ["VERT.industrial", "MEM.models"], True),
+    (r"insurance|underwriting", "VERT.finance", True),
+    (r"mentoring|people-to-people|person-to-person", "PEOPLE.elicit", True),
+    (r"compliance (polic|agent)|policy agent|regulations", "APPLY.workers", True),
+    (r"(conceptual|business) data model", "DATA.ontology", True),
+    (r"contact[- ]cent|agent guidance|agent assist", "KB.support", True),
+    (r"brand|terminology", "OUT.brand", True),
+    (r"evaluation|hallucination", "MEM.govern", True),
+    (r"business rules|decision logic", "PEOPLE.rules", True),
+    (r"embedding|rerank", "MEM.rag", True),
+    (r"legacy (system|code)|moderni[sz]ation", "VERT.code", True),
+    (r"master data|entity resolution|golden record", "DATA.catalog", True),
+    (r"requirements", "VERT.industrial", True),
+    (r"redaction|de-identification|sensitive-data", "MEM.govern", True),
+    (r"speech|audio|conversation-understanding", "MEM.ingest", True),
+    (r"opportunity discovery|transformation diagnostic", "FLOW.mining", True),
+    (r"content management|document repositor", "KB.wiki", False),
 ]
 
 out, unmatched = {}, []
@@ -32,10 +53,11 @@ for f in sorted(glob.glob(os.path.join(ROOT, "raw", "profiles", "*.json"))):
             unmatched.append((r.get("cid"), r.get("name"), gap))
             continue
         cat, prim = hit
+        cats = cat if isinstance(cat, list) else [cat]
         o = out.setdefault(r["cid"], {"add_categories": []})
-        o["add_categories"].append(cat)
+        o["add_categories"] += cats
         if prim:
-            o["primary"] = cat
+            o["primary"] = cats[0]
 man_path = os.path.join(ROOT, "data", "overrides_manual.json")
 if os.path.exists(man_path):
     for cid, o in json.load(open(man_path)).items():

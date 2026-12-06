@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Enterprise Knowledge AI Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* VOICE work: a research atlas shown to colleagues; terse, dense, ordered
+   IDEA an analyst's market map binder: tabbed sections, one exhibit per panel, a profile drawer
+   PICTURE the clickable mind map (market > domain > category > company) and the overlap heatmap
+   COLOUR cool paper ground, deep ink, one working blue, rust marks what matters; domain hues on marks only
+   TYPE IBM Plex Sans Condensed display + IBM Plex Sans text + Plex Mono for figures (matches the Legal AI Atlas)
+   LAYOUT sticky tab bar; single column of panels; 2-3 up grids that stack below 600px; drawer on the right */
+:root {
+  --bg: #f3f5f8; --surface: #ffffff; --surface-2: #f8f9fb; --ink: #142033; --muted: #5a6577; --faint: #8b95a5;
+  --line: #dde2e9; --accent: #1f5fa6; --accent-weak: #e5edf7; --on-accent: #ffffff; --mark: #b4532a; --good: #2f8a4c;
+  --font-display: "IBM Plex Sans Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --radius: 6px; color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e131b; --surface: #151c27; --surface-2: #19212e; --ink: #e5eaf1; --muted: #a0abbc; --faint: #6f7b8e;
+    --line: #273142; --accent: #74a9ec; --accent-weak: #1b293c; --on-accent: #0e131b; --mark: #e39066; --good: #6cc488; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0e131b; --surface: #151c27; --surface-2: #19212e; --ink: #e5eaf1; --muted: #a0abbc; --faint: #6f7b8e;
+  --line: #273142; --accent: #74a9ec; --accent-weak: #1b293c; --on-accent: #0e131b; --mark: #e39066; --good: #6cc488; color-scheme: dark;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html, body { background: var(--bg); color: var(--ink); margin: 0; }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+body { font-family: var(--font-body); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--surface); }
+a { color: var(--accent); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+h1, h2, h3 { font-family: var(--font-display); text-wrap: balance; margin: 0; letter-spacing: 0.005em; }
+.mono { font-family: var(--font-mono); }
+.topbar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: var(--surface); border-bottom: 1px solid var(--line); }
+.topbar-inner { max-width: 1240px; margin: 0 auto; padding-block: 10px 0; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.brand { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.brand h1 { font-size: 22px; font-weight: 700; }
+.brand .asof { color: var(--muted); font-size: 12px; }
+.tabs { display: flex; gap: 2px; overflow-x: auto; margin-top: 6px; scrollbar-width: none; }
+.tabs a { text-decoration: none; color: var(--muted); padding: 8px 12px 10px; border-bottom: 2px solid transparent; white-space: nowrap; font-weight: 500; }
+.tabs a .k { font-family: var(--font-mono); font-size: 11px; color: var(--faint); margin-right: 6px; }
+.tabs a[aria-current="page"] { color: var(--ink); border-bottom-color: var(--accent); }
+main { max-width: 1240px; margin: 0 auto; padding-block: 20px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.view { display: grid; gap: 20px; }
+.view > * { min-width: 0; }
+.lede { color: var(--muted); max-width: 70ch; margin: 2px 0 0; }
+.section { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; min-width: 0; }
+.section h2 { font-size: 17px; font-weight: 600; }
+.section .sub { color: var(--muted); font-size: 13px; margin: 2px 0 12px; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 20px; }
+.grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.kpi { background: var(--surface); padding: 14px 16px; }
+.kpi .v { font-family: var(--font-display); font-size: 28px; font-weight: 600; font-variant-numeric: tabular-nums; line-height: 1.1; }
+.kpi .l { color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.06em; margin-top: 4px; }
+.takeaways { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.takeaways li { display: grid; grid-template-columns: 22px 1fr; gap: 8px; align-items: start; }
+.takeaways li .b { font-family: var(--font-mono); font-size: 12px; color: var(--mark); padding-top: 1px; }
+.takeaways b { font-weight: 600; }
+.bars { display: grid; gap: 4px; }
+.bar-row { display: grid; grid-template-columns: minmax(120px, 230px) 1fr 54px; gap: 10px; align-items: center; background: none; border: 0; padding: 3px 4px; border-radius: 4px; text-align: left; cursor: default; }
+.bar-row.clickable { cursor: pointer; }
+.bar-row.clickable:hover { background: var(--surface-2); }
+.bar-label { font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; display: flex; align-items: center; gap: 6px; min-width: 0; }
+.bar-track { position: relative; height: 12px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+.bar-fill { position: absolute; inset: 0 auto 0 0; border-radius: 3px; }
+.bar-fill.ghost { opacity: 0.32; }
+.bar-val { font-family: var(--font-mono); font-size: 12px; text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; color: var(--muted); font-size: 12px; margin-bottom: 8px; }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { width: 14px; height: 8px; border-radius: 2px; display: inline-block; background: var(--accent); }
+.sw.ghost { opacity: 0.32; }
+.cols { display: flex; align-items: flex-end; gap: 3px; height: 150px; padding-top: 8px; border-bottom: 1px solid var(--line); }
+.col { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: flex-end; height: 100%; min-width: 0; }
+.col .bar { width: 100%; background: var(--accent); border-radius: 2px 2px 0 0; min-height: 1px; }
+.col .cv { font-family: var(--font-mono); font-size: 10px; color: var(--muted); margin-bottom: 2px; }
+.col-labels { display: flex; gap: 3px; margin-top: 4px; }
+.col-labels span { flex: 1; text-align: center; font-family: var(--font-mono); font-size: 10px; color: var(--faint); min-width: 0; overflow: hidden; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { font-weight: 600; color: var(--muted); font-size: 12px; text-transform: uppercase; letter-spacing: 0.04em; background: var(--surface-2); position: sticky; top: 0; z-index: 1; }
+tbody tr { cursor: pointer; }
+tbody tr:hover { background: var(--surface-2); }
+td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.linkish { background: none; border: 0; padding: 0; color: var(--ink); font-weight: 600; cursor: pointer; text-align: left; }
+.linkish:hover { color: var(--accent); }
+.chip { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); white-space: nowrap; color: var(--ink); text-decoration: none; }
+.chip.code { font-family: var(--font-mono); font-size: 11px; }
+.chip.solid { background: var(--accent-weak); border-color: transparent; }
+.chip.btn { cursor: pointer; }
+.chip.btn:hover { border-color: var(--accent); }
+.chips { display: flex; flex-wrap: wrap; gap: 5px; }
+.pill { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
+.pill.acq { color: var(--mark); border-color: currentColor; background: transparent; }
+.pill.hot { color: var(--accent); border-color: currentColor; background: transparent; }
+.pill.low { color: var(--faint); }
+.map-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 20px; align-items: start; }
+@media (max-width: 960px) { .map-layout { grid-template-columns: 1fr; } }
+.map-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 10px; }
+.btn { border: 1px solid var(--line); background: var(--surface); border-radius: 5px; padding: 6px 10px; cursor: pointer; font-size: 13px; min-height: 34px; }
+.btn:hover { border-color: var(--accent); }
+input[type="search"], select { font: inherit; font-size: 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: 5px; padding: 6px 9px; min-width: 0; min-height: 36px; }
+@media (min-width: 700px) { input[type="search"], select { font-size: 13px; } }
+.map-scroll { overflow: auto; max-height: 78vh; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
+#mapSvg text { font-family: var(--font-body); font-size: 12.5px; fill: var(--ink); }
+#mapSvg .n-domain text { font-weight: 600; font-family: var(--font-display); font-size: 14px; }
+#mapSvg .cnt { fill: var(--muted); font-family: var(--font-mono); font-size: 11px; }
+#mapSvg .link { fill: none; stroke-width: 1.4; stroke-opacity: 0.55; }
+#mapSvg .node { cursor: pointer; }
+#mapSvg .node:hover text { text-decoration: underline; }
+#mapSvg .hl circle { stroke: var(--mark); stroke-width: 3; }
+#mapSvg .hl text { fill: var(--mark); font-weight: 600; }
+#mapSvg .sel text { text-decoration: underline; }
+.panel { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 96px); max-height: calc(100vh - 120px); overflow: auto; }
+@media (max-width: 960px) { .panel { position: static; max-height: none; } }
+.panel h3 { font-size: 16px; display: flex; align-items: center; gap: 6px; }
+.panel .def { color: var(--muted); margin: 4px 0 10px; font-size: 13px; }
+.co-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+.co-list li button { width: 100%; display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 8px; text-align: left; background: none; border: 0; padding: 6px; border-radius: 4px; cursor: pointer; }
+.co-list li button:hover { background: var(--surface-2); }
+.co-list .nm { font-weight: 600; }
+.co-list .meta { color: var(--muted); font-size: 12px; font-family: var(--font-mono); text-align: right; white-space: nowrap; }
+.co-list .ua { grid-column: 1 / -1; color: var(--muted); font-size: 12px; }
+.group-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--faint); margin: 12px 0 4px; }
+.mini-cats { display: grid; gap: 3px; }
+.heat-wrap { overflow-x: auto; }
+#heat text { font-family: var(--font-body); font-size: 11.5px; fill: var(--ink); }
+#heat .lab { fill: var(--muted); }
+#heat rect.cell { fill: var(--accent); stroke: var(--surface); stroke-width: 1; cursor: pointer; }
+#heat rect.bg { fill: var(--surface-2); }
+#heat rect.cell:hover, #heat rect.cell.on { stroke: var(--mark); stroke-width: 2; }
+#heat text.cv { font-family: var(--font-mono); font-size: 10.5px; pointer-events: none; }
+.filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 8px; margin-bottom: 10px; }
+.filters label { display: grid; gap: 3px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--faint); }
+.count-line { color: var(--muted); font-size: 12px; margin: 0 0 8px; }
+.backdrop { position: fixed; inset: 0; background: rgba(10, 16, 26, 0.35); z-index: 40; }
+.drawer { position: fixed; top: 0; right: 0; bottom: 0; width: min(560px, 100%); background: var(--surface); border-left: 1px solid var(--line); z-index: 50; overflow-y: auto;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 16px); padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 24px); padding-left: 20px; padding-right: max(20px, env(safe-area-inset-right, 0px)); }
+.drawer .close { position: sticky; top: 0; float: right; }
+.drawer h2 { font-size: 24px; margin-right: 70px; }
+.drawer .tag-line { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin: 0 0 14px; }
+.facts div { background: var(--surface); padding: 8px 10px; }
+.facts dt { font-size: 11px; color: var(--faint); text-transform: uppercase; letter-spacing: 0.05em; }
+.facts dd { margin: 2px 0 0; font-weight: 500; font-variant-numeric: tabular-nums; }
+.dsec { margin: 14px 0; }
+.dsec h4 { font-family: var(--font-display); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+.prod { border-top: 1px solid var(--line); padding: 8px 0; }
+.prod .pn { font-weight: 600; }
+.prod .pd { color: var(--muted); font-size: 13px; margin: 2px 0 6px; }
+.dl { margin: 0; padding-left: 18px; }
+.dl li { margin: 2px 0; }
+.src a { word-break: break-all; font-size: 12px; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; counter-reset: s; }
+.steps li { display: grid; grid-template-columns: 34px 1fr; gap: 10px; align-items: start; }
+.steps li::before { counter-increment: s; content: counter(s); font-family: var(--font-mono); font-size: 13px; width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; background: var(--accent-weak); color: var(--accent); font-weight: 500; }
+.steps b { display: block; }
+.steps span { color: var(--muted); font-size: 13px; }
+.caveats { margin: 0; padding-left: 18px; color: var(--muted); }
+.caveats li { margin: 4px 0; }
+code { font-family: var(--font-mono); font-size: 12px; background: var(--surface-2); padding: 1px 5px; border-radius: 3px; border: 1px solid var(--line); }
+.acq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 10px; }
+.acq { border: 1px solid var(--line); border-radius: var(--radius); padding: 10px 12px; }
+.acq .who { font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
+.acq .who .mono { color: var(--muted); font-weight: 400; font-size: 12px; }
+.acq .chips { margin-top: 6px; }
+/* Verra lens */
+.ref { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
+@media (max-width: 860px) { .ref { grid-template-columns: 1fr; } }
+.ref h2 { font-size: 24px; }
+.ref .one { font-size: 15px; margin: 6px 0 12px; }
+.funnel { display: grid; gap: 8px; }
+.funnel button { display: grid; grid-template-columns: minmax(0, 1fr) 56px; gap: 4px 10px; align-items: center; text-align: left; background: none; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 10px; cursor: pointer; }
+.funnel button:hover, .funnel button.on { border-color: var(--accent); }
+.funnel .fl { font-size: 13px; font-weight: 500; }
+.funnel .fv { font-family: var(--font-display); font-size: 22px; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.funnel .ft { grid-column: 1 / -1; height: 8px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+.funnel .ft i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
+.funnel button:last-child .ft i { background: var(--mark); }
+.sim { display: inline-block; width: 64px; height: 8px; background: var(--surface-2); border-radius: 3px; overflow: hidden; vertical-align: middle; margin-right: 6px; }
+.sim i { display: block; height: 100%; background: var(--accent); }
+.loading { padding: 40px 0; color: var(--muted); }
+@media (max-width: 560px) {
+  .bar-row { grid-template-columns: minmax(90px, 130px) 1fr 44px; }
+  .kpi .v { font-size: 24px; }
+  th, td { padding: 6px 6px; }
+}
+@media (prefers-reduced-motion: no-preference) { .bar-fill { transition: width .3s ease; } }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><h1>Enterprise Knowledge AI Atlas</h1><span class="asof" id="asof">AI that captures what a company knows and distils it into AI</span></div>
+    <nav class="tabs" aria-label="Sections">
+      <a id="tab-overview" href="#overview"><span class="k">01</span>Overview</a>
+      <a id="tab-verra" href="#verra"><span class="k">02</span>Verra lens</a>
+      <a id="tab-map" href="#map"><span class="k">03</span>Mind map</a>
+      <a id="tab-overlap" href="#overlap"><span class="k">04</span>Overlaps &amp; white space</a>
+      <a id="tab-directory" href="#directory"><span class="k">05</span>Company directory</a>
+      <a id="tab-method" href="#method"><span class="k">06</span>Method</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <p class="loading" id="loading">Loading company profiles…</p>
+
+  <!-- OVERVIEW -->
+  <section class="view" id="view-overview" hidden>
+    <div>
+      <h2 style="font-size:20px" id="ovTitle">The enterprise knowledge AI market at a glance</h2>
+      <p class="lede">Every company we could find that captures a company's knowledge (from content, data, workflows, conversations or people) and turns it into AI. Click any bar, node or name.</p>
+    </div>
+    <div class="kpis" id="kpis"></div>
+    <div class="section">
+      <h2>Key takeaways</h2>
+      <p class="sub">What stands out after profiling every company.</p>
+      <ul class="takeaways" id="takeaways"></ul>
+    </div>
+    <div class="section">
+      <h2>Where companies focus</h2>
+      <p class="sub">Companies active in each domain. Solid = main focus. Click a domain to open it in the mind map.</p>
+      <div class="legend"><span><i class="sw"></i>Main focus</span><span><i class="sw ghost"></i>Also active</span></div>
+      <div class="bars" id="domainBars"></div>
+    </div>
+    <div class="grid-2">
+      <div class="section"><h2>Where the knowledge comes from</h2><p class="sub">Companies capturing each source. Most capture more than one.</p><div class="bars" id="sourceBars"></div></div>
+      <div class="section"><h2>Capture, structure, put to work</h2><p class="sub">Companies by lifecycle stage of their main focus.</p><div class="bars" id="stageLife"></div><div class="group-label">Business model</div><div class="bars" id="modelBars"></div></div>
+    </div>
+    <div class="grid-3">
+      <div class="section"><h2>Headquarters by region</h2><p class="sub">Companies profiled</p><div class="bars" id="regionBars"></div></div>
+      <div class="section"><h2>Funding stage</h2><p class="sub">Latest known stage</p><div class="bars" id="stageBars"></div></div>
+      <div class="section"><h2>Team size</h2><p class="sub">Employees, latest estimate</p><div class="bars" id="empBars"></div></div>
+    </div>
+    <div class="grid-2">
+      <div class="section"><h2>Founding years</h2><p class="sub">Companies founded per year</p><div id="foundedCols"></div></div>
+      <div class="section"><h2>Top countries</h2><p class="sub">Companies by HQ country</p><div class="bars" id="countryBars"></div></div>
+    </div>
+    <div class="section">
+      <h2>Most-funded independent companies</h2>
+      <p class="sub">Total disclosed funding (USD). Excludes public companies and acquired brands.</p>
+      <div class="table-wrap"><table><thead><tr><th>#</th><th>Company</th><th>Main focus</th><th>HQ</th><th>Stage</th><th class="r">Raised</th><th class="r">Valuation</th></tr></thead><tbody id="topFunded"></tbody></table></div>
+    </div>
+    <div class="section" id="acqSection">
+      <h2>Consolidation: who is buying</h2>
+      <p class="sub">Acquirers with two or more deals in this dataset.</p>
+      <div class="acq-grid" id="acqGrid"></div>
+    </div>
+  </section>
+
+  <!-- VERRA LENS -->
+  <section class="view" id="view-verra" hidden>
+    <div>
+      <h2 style="font-size:20px">Where Verra sits, and who it competes with</h2>
+      <p class="lede">Verra is the reference company: one vertical slice of this market. Competitors are ranked by how many of Verra's categories they share.</p>
+    </div>
+    <div class="section ref">
+      <div id="verraCard"></div>
+      <div>
+        <h3 style="font-size:16px">How narrow is Verra's niche?</h3>
+        <p class="sub" style="color:var(--muted);font-size:13px;margin:2px 0 10px">Each step adds one of Verra's traits. Click a step to list the companies.</p>
+        <div class="funnel" id="funnel"></div>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="section">
+        <h2>Direct competitors</h2>
+        <p class="sub">Same core job: a firm's own past work turned into answers and deliverables.</p>
+        <ul class="co-list" id="directList"></ul>
+      </div>
+      <div class="section">
+        <h2>Partial overlap</h2>
+        <p class="sub">Share one or two of Verra's jobs, often horizontally or in another vertical.</p>
+        <ul class="co-list" id="partialList"></ul>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Category overlap with Verra</h2>
+      <p class="sub">Companies sharing the most categories with Verra. Bar = share of Verra's categories covered.</p>
+      <div class="table-wrap" style="max-height:60vh"><table><thead><tr><th>Company</th><th>Overlap</th><th>Main focus</th><th>HQ</th><th class="r">Raised</th></tr></thead><tbody id="simBody"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- MIND MAP -->
+  <section class="view" id="view-map" hidden>
+    <div>
+      <h2 style="font-size:20px">Mind map of enterprise knowledge AI</h2>
+      <p class="lede">Market → domain → category → company. Domains run in lifecycle order: capture, structure, put to work. Click a domain, then a category.</p>
+    </div>
+    <div class="map-layout">
+      <div class="section" style="padding:12px">
+        <div class="map-tools">
+          <button class="btn" id="expandAll" type="button">Show all categories</button>
+          <button class="btn" id="collapseAll" type="button">Collapse</button>
+          <input type="search" id="mapFind" list="coNames" placeholder="Find a company on the map…" aria-label="Find a company on the map" style="flex:1;min-width:180px">
+          <datalist id="coNames"></datalist>
+        </div>
+        <div class="map-scroll"><svg id="mapSvg" role="img" aria-label="Mind map of the enterprise knowledge AI market"></svg></div>
+      </div>
+      <aside class="section panel" id="mapPanel" aria-live="polite"></aside>
+    </div>
+  </section>
+
+  <!-- OVERLAP -->
+  <section class="view" id="view-overlap" hidden>
+    <div>
+      <h2 style="font-size:20px">Overlaps, specialists and white space</h2>
+      <p class="lede">Where companies compete head-on, what gets bundled, and which areas have few players.</p>
+    </div>
+    <div class="section">
+      <h2>Domain overlap</h2>
+      <p class="sub">Each cell = companies active in both domains. Darker = more overlap. Click a cell to list them.</p>
+      <div class="heat-wrap"><svg id="heat" role="img" aria-label="Domain overlap heatmap"></svg></div>
+      <div id="heatList" style="margin-top:12px"></div>
+    </div>
+    <div class="grid-2">
+      <div class="section"><h2>Most crowded categories</h2><p class="sub">Active (ghost) and main focus (solid). Click to open.</p><div class="bars" id="crowded"></div></div>
+      <div class="section"><h2>White space: thinnest categories</h2><p class="sub">Fewest companies active. Possible openings.</p><div class="bars" id="niche"></div></div>
+    </div>
+    <div class="grid-2">
+      <div class="section"><h2>Categories most often bundled</h2><p class="sub">Pairs shipped by the same company.</p><div class="bars" id="pairs"></div></div>
+      <div class="section">
+        <h2>Specialists vs platforms</h2>
+        <p class="sub">How many categories each company covers.</p>
+        <div id="breadthCols"></div>
+        <div class="group-label">Broadest platforms</div>
+        <ul class="co-list" id="broadest"></ul>
+      </div>
+    </div>
+    <div class="section">
+      <h2>Unique angles by category</h2>
+      <p class="sub">Pick a category to see how each player sets itself apart.</p>
+      <select id="uaCat" aria-label="Category" style="margin-bottom:10px;max-width:100%"></select>
+      <ul class="co-list" id="uaList"></ul>
+    </div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section class="view" id="view-directory" hidden>
+    <div>
+      <h2 style="font-size:20px">Company directory</h2>
+      <p class="lede">Search and filter every profiled company. Click a row for its full profile and product list.</p>
+    </div>
+    <div class="section">
+      <div class="filters">
+        <label>Search<input type="search" id="fq" placeholder="Name, product, capability…"></label>
+        <label>Domain<select id="fdom"></select></label>
+        <label>Region<select id="freg"></select></label>
+        <label>Stage<select id="fstg"></select></label>
+        <label>Business model<select id="fmod"></select></label>
+        <label>Buyer<select id="fcus"></select></label>
+        <label>Captures from<select id="fsrc"></select></label>
+        <label>Works inside<select id="fsur"></select></label>
+        <label>Sort by<select id="fsort"><option value="name">Name A–Z</option><option value="raised">Funding (high→low)</option><option value="founded">Newest first</option><option value="breadth">Breadth (most categories)</option><option value="verra">Overlap with Verra</option></select></label>
+      </div>
+      <p class="count-line" id="dirCount"></p>
+      <div class="table-wrap" style="max-height:72vh"><table><thead><tr><th>Company</th><th>Main focus</th><th>HQ</th><th class="r">Founded</th><th>Stage</th><th class="r">Raised</th><th>Team</th></tr></thead><tbody id="dirBody"></tbody></table></div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="view" id="view-method" hidden>
+    <div>
+      <h2 style="font-size:20px">How this was built</h2>
+      <p class="lede">A multi-agent research pipeline. Every stage wrote its output to disk so the work can be audited and refreshed.</p>
+    </div>
+    <div class="section"><h2>Pipeline</h2><p class="sub">In order</p><ol class="steps" id="steps"></ol></div>
+    <div class="grid-2">
+      <div class="section"><h2>Ontology</h2><p class="sub">Four facets</p><ul class="caveats" id="ontoFacets"></ul></div>
+      <div class="section"><h2>Caveats</h2><p class="sub">Read before quoting numbers</p><ul class="caveats" id="caveats"></ul></div>
+    </div>
+    <div class="section"><h2>Files on disk</h2><p class="sub">In the repo under <code>research/enterprise-knowledge-ai/</code></p><ul class="caveats" id="files"></ul></div>
+  </section>
+</main>
+
+<div class="backdrop" id="backdrop" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-modal="true" role="dialog" aria-labelledby="dName"></aside>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const DATA = {"asOf":"2026-12-06","domains":[{"id":"FLOW","name":"Workflow & Process Capture","def":"Learn how work is actually done.","stage":"Capture","color":"#e08a2e","count":123,"primary_count":82,"categories":[{"id":"FLOW.mining","name":"Process mining & intelligence","def":"Reconstruct processes from system event logs.","count":19,"primary_count":12},{"id":"FLOW.model","name":"Process & enterprise architecture models","def":"Process-modeling, BPM and enterprise-architecture repositories that document how the business is designed to run.","count":14,"primary_count":14},{"id":"FLOW.task","name":"Task mining & activity capture","def":"Capture desktop, screen or camera activity to see how people actually work.","count":31,"primary_count":12},{"id":"FLOW.sop","name":"SOP & how-to documentation","def":"Turn recorded work into step-by-step guides and SOPs.","count":59,"primary_count":23},{"id":"FLOW.dap","name":"Digital adoption & in-app guidance","def":"Overlay process knowledge inside apps; capture usage.","count":19,"primary_count":9},{"id":"FLOW.observe","name":"Learn-by-observation agents","def":"Watch workflows and turn them into agents or automations.","count":14,"primary_count":9},{"id":"FLOW.decision","name":"Decision traces & context graphs","def":"Capture why decisions were made, as reusable context.","count":7,"primary_count":3}]},{"id":"PEOPLE","name":"Tacit & Expert Knowledge","def":"Get know-how out of people's heads.","stage":"Capture","color":"#d05fa8","count":165,"primary_count":102,"categories":[{"id":"PEOPLE.experts","name":"Expertise location & skills graphs","def":"Find who knows what; skills and expertise inference.","count":34,"primary_count":17},{"id":"PEOPLE.elicit","name":"Knowledge elicitation & retention","def":"AI interviews and capture of expert know-how before people leave.","count":24,"primary_count":2},{"id":"PEOPLE.frontline","name":"Frontline, field & industrial know-how","def":"Capture technician and operator knowledge; guide work on the floor.","count":57,"primary_count":39},{"id":"PEOPLE.learning","name":"Onboarding & learning from company knowledge","def":"Generate training and onboarding from internal knowledge.","count":78,"primary_count":28},{"id":"PEOPLE.community","name":"Internal Q&A & video knowledge","def":"Internal Q&A communities and video-based knowledge capture.","count":19,"primary_count":6},{"id":"PEOPLE.twins","name":"Expert & employee digital twins","def":"AI clones that answer in a specific person's voice, knowledge and judgement.","count":6,"primary_count":6},{"id":"PEOPLE.rules","name":"Codified expert rules & reasoning","def":"Expert systems, business-rules engines and neuro-symbolic reasoning that encode expert decisions.","count":4,"primary_count":4}]},{"id":"CONV","name":"Conversations & Communications","def":"Turn what is said into reusable knowledge.","stage":"Capture","color":"#c2a01e","count":128,"primary_count":94,"categories":[{"id":"CONV.meetings","name":"Meeting memory & notes","def":"Record, summarise and make meetings searchable as org memory.","count":48,"primary_count":25},{"id":"CONV.revenue","name":"Customer conversation intelligence","def":"Mine sales/customer calls for knowledge and insight.","count":56,"primary_count":38},{"id":"CONV.voc","name":"Voice of customer & research memory","def":"Distil tickets, feedback and user-research interviews into reusable insight.","count":44,"primary_count":26},{"id":"CONV.comms","name":"Email & chat knowledge mining","def":"Extract knowledge and decisions from email, Slack and Teams.","count":15,"primary_count":2},{"id":"CONV.relations","name":"Relationship intelligence","def":"Who-knows-whom graphs mined from email, calendar and CRM activity.","count":3,"primary_count":3}]},{"id":"KB","name":"Knowledge Bases & Content","def":"Curate, verify and keep company knowledge fresh.","stage":"Structure","color":"#8a5cf0","count":165,"primary_count":77,"categories":[{"id":"KB.wiki","name":"AI knowledge bases & wikis","def":"Knowledge bases with AI authoring, verification and answers.","count":42,"primary_count":19},{"id":"KB.quality","name":"Knowledge quality & governance","def":"Detect stale, duplicate, conflicting or risky content before AI uses it.","count":31,"primary_count":1},{"id":"KB.intranet","name":"Intranets & employee experience","def":"Employee portals and comms with AI search and answers.","count":37,"primary_count":27},{"id":"KB.support","name":"Support knowledge management","def":"Agent-facing knowledge (KCS) for contact centres and service teams.","count":57,"primary_count":16},{"id":"KB.docs","name":"Product docs & developer knowledge","def":"Docs platforms and AI answer bots over product documentation.","count":24,"primary_count":14}]},{"id":"DATA","name":"Data, Semantics & Ontologies","def":"Model what the business's data means.","stage":"Structure","color":"#17a398","count":157,"primary_count":94,"categories":[{"id":"DATA.graph","name":"Knowledge graphs & graph databases","def":"Store entities and relationships as a graph for AI.","count":63,"primary_count":19},{"id":"DATA.ontology","name":"Ontology & operational twin platforms","def":"Model the enterprise as objects, links and actions (Palantir class).","count":33,"primary_count":4},{"id":"DATA.semantic","name":"Semantic layers & metrics","def":"Governed business definitions and metrics that ground AI answers.","count":26,"primary_count":5},{"id":"DATA.catalog","name":"AI data catalogs & master data","def":"Metadata, lineage, glossaries and golden records that tell AI what data means.","count":51,"primary_count":33},{"id":"DATA.context","name":"Business context for data agents","def":"Context layers that make text-to-SQL and analytics agents accurate.","count":47,"primary_count":20},{"id":"DATA.decision","name":"Decision intelligence","def":"Model business decisions and recommend actions from enterprise data.","count":29,"primary_count":13}]},{"id":"MEM","name":"Context, Memory & RAG Infrastructure","def":"Plumbing that feeds company knowledge into models and agents.","stage":"Structure","color":"#7c8ea3","count":216,"primary_count":119,"categories":[{"id":"MEM.ingest","name":"Document & media ingestion","def":"Parse documents and transcribe audio/video into AI-ready knowledge.","count":72,"primary_count":29},{"id":"MEM.rag","name":"Retrieval platforms & embedding models","def":"Managed retrieval, embeddings, reranking and grounded generation over company data.","count":88,"primary_count":28},{"id":"MEM.memory","name":"Agent memory & context engineering","def":"Long-term memory and context assembly for agents.","count":22,"primary_count":10},{"id":"MEM.vector","name":"Vector databases & search engines","def":"Store and retrieve embeddings at scale.","count":30,"primary_count":19},{"id":"MEM.connect","name":"Connectors & integration layers","def":"Pipe company apps' data into AI with permissions.","count":37,"primary_count":13},{"id":"MEM.models","name":"Custom models from company data","def":"Fine-tune, distil or train models on enterprise knowledge.","count":60,"primary_count":17},{"id":"MEM.govern","name":"AI access governance & safety","def":"Permission-aware pipelines and oversharing controls so AI reveals only what each user may see.","count":3,"primary_count":3}]},{"id":"SEARCH","name":"Enterprise Search & Company Brain","def":"Ask anything about the company and get a grounded answer.","stage":"Put to work","color":"#3d7be0","count":142,"primary_count":52,"categories":[{"id":"SEARCH.search","name":"Enterprise search & answer engines","def":"Permission-aware search and cited answers across company apps.","count":73,"primary_count":22},{"id":"SEARCH.brain","name":"Work-AI assistants / company brain","def":"Chat assistants and agents that know the whole company's knowledge.","count":43,"primary_count":7},{"id":"SEARCH.private","name":"Private & sovereign AI workspaces","def":"Single-tenant, on-prem or sovereign assistants (incl. national model labs) with model choice and governance.","count":38,"primary_count":15},{"id":"SEARCH.selfserve","name":"Employee self-service answers","def":"HR, IT and policy answers for employees in Slack/Teams/portals.","count":29,"primary_count":8}]},{"id":"OUT","name":"Answering Outsiders","def":"Use company knowledge to answer customers, buyers and auditors.","stage":"Put to work","color":"#d64545","count":192,"primary_count":135,"categories":[{"id":"OUT.rfp","name":"RFP & proposal response","def":"Answer RFPs/RFIs and draft proposals from a company knowledge library.","count":66,"primary_count":54},{"id":"OUT.security","name":"Security questionnaires, DDQs & trust centres","def":"Answer security and due-diligence questionnaires from approved knowledge.","count":33,"primary_count":15},{"id":"OUT.sales","name":"Sales enablement knowledge","def":"Product and competitive knowledge served to sellers in context.","count":29,"primary_count":15},{"id":"OUT.brand","name":"Brand & product knowledge for content","def":"Generate on-brand content grounded in company voice and product facts.","count":21,"primary_count":11},{"id":"OUT.support","name":"Customer-facing knowledge agents","def":"Support agents that answer customers from company knowledge and policies.","count":81,"primary_count":40}]},{"id":"APPLY","name":"Knowledge-grounded Work & Agents","def":"Turn company knowledge into finished work and actions.","stage":"Put to work","color":"#2fbf8f","count":207,"primary_count":44,"categories":[{"id":"APPLY.draft","name":"Deliverables drafted from past work","def":"Draft documents, decks and models in the company's style from its own past work.","count":55,"primary_count":6},{"id":"APPLY.builders","name":"Agent builders on company knowledge","def":"Build agents and workflows grounded in company knowledge.","count":96,"primary_count":18},{"id":"APPLY.workers","name":"Digital workers trained on SOPs","def":"Agents that execute internal processes the way the company does.","count":56,"primary_count":6},{"id":"APPLY.services","name":"Forward-deployed knowledge services","def":"Services firms that embed to distil enterprise knowledge into AI systems.","count":29,"primary_count":14}]},{"id":"VERT","name":"Vertical Institutional Memory","def":"Knowledge AI built for one industry.","stage":"Put to work","color":"#a0703f","count":183,"primary_count":92,"categories":[{"id":"VERT.ps","name":"Consulting & professional services","def":"Institutional memory for consulting, advisory and services firms (Verra).","count":23,"primary_count":11},{"id":"VERT.finance","name":"Financial services & real estate memory","def":"Deal, portfolio, banking and property knowledge for investment, banking and real-estate firms.","count":32,"primary_count":18},{"id":"VERT.code","name":"Software engineering & IT ops knowledge","def":"Codebase understanding, internal docs, incidents and engineering Q&A.","count":20,"primary_count":14},{"id":"VERT.aec","name":"AEC & construction projects","def":"Project documents, specs and lessons learned for builders and engineers.","count":14,"primary_count":10},{"id":"VERT.industrial","name":"Manufacturing, energy & industrial","def":"Engineering, maintenance and operations knowledge for industrial firms.","count":55,"primary_count":15},{"id":"VERT.rnd","name":"R&D, life sciences & healthcare","def":"Research, regulatory and clinical-operations knowledge.","count":24,"primary_count":19},{"id":"VERT.public","name":"Government & defense","def":"Institutional knowledge for public-sector and defense organisations.","count":25,"primary_count":5}]}],"domain_ids":["FLOW","PEOPLE","CONV","KB","DATA","MEM","SEARCH","OUT","APPLY","VERT"],"domain_matrix":{"FLOW":{"FLOW":123,"PEOPLE":46,"CONV":8,"KB":22,"DATA":18,"MEM":9,"SEARCH":1,"OUT":6,"APPLY":24,"VERT":19},"PEOPLE":{"FLOW":46,"PEOPLE":165,"CONV":14,"KB":39,"DATA":11,"MEM":6,"SEARCH":10,"OUT":19,"APPLY":9,"VERT":50},"CONV":{"FLOW":8,"PEOPLE":14,"CONV":128,"KB":22,"DATA":9,"MEM":11,"SEARCH":21,"OUT":20,"APPLY":11,"VERT":9},"KB":{"FLOW":22,"PEOPLE":39,"CONV":22,"KB":165,"DATA":8,"MEM":20,"SEARCH":44,"OUT":58,"APPLY":12,"VERT":17},"DATA":{"FLOW":18,"PEOPLE":11,"CONV":9,"KB":8,"DATA":157,"MEM":42,"SEARCH":13,"OUT":3,"APPLY":17,"VERT":31},"MEM":{"FLOW":9,"PEOPLE":6,"CONV":11,"KB":20,"DATA":42,"MEM":216,"SEARCH":42,"OUT":13,"APPLY":64,"VERT":35},"SEARCH":{"FLOW":1,"PEOPLE":10,"CONV":21,"KB":44,"DATA":13,"MEM":42,"SEARCH":142,"OUT":27,"APPLY":58,"VERT":35},"OUT":{"FLOW":6,"PEOPLE":19,"CONV":20,"KB":58,"DATA":3,"MEM":13,"SEARCH":27,"OUT":192,"APPLY":60,"VERT":29},"APPLY":{"FLOW":24,"PEOPLE":9,"CONV":11,"KB":12,"DATA":17,"MEM":64,"SEARCH":58,"OUT":60,"APPLY":207,"VERT":59},"VERT":{"FLOW":19,"PEOPLE":50,"CONV":9,"KB":17,"DATA":31,"MEM":35,"SEARCH":35,"OUT":29,"APPLY":59,"VERT":183}},"pairs":[{"a":"PEOPLE.frontline","b":"VERT.industrial","count":39},{"a":"APPLY.builders","b":"MEM.rag","count":33},{"a":"KB.support","b":"OUT.support","count":33},{"a":"APPLY.draft","b":"OUT.rfp","count":32},{"a":"MEM.ingest","b":"MEM.rag","count":26},{"a":"APPLY.builders","b":"SEARCH.brain","count":22},{"a":"APPLY.builders","b":"SEARCH.private","count":22},{"a":"OUT.rfp","b":"OUT.security","count":22},{"a":"DATA.context","b":"DATA.semantic","count":20},{"a":"FLOW.sop","b":"PEOPLE.frontline","count":20},{"a":"SEARCH.brain","b":"SEARCH.search","count":19},{"a":"PEOPLE.frontline","b":"PEOPLE.learning","count":18},{"a":"MEM.rag","b":"MEM.vector","count":18},{"a":"FLOW.sop","b":"PEOPLE.learning","count":18},{"a":"DATA.catalog","b":"DATA.context","count":17},{"a":"APPLY.builders","b":"MEM.models","count":17},{"a":"DATA.catalog","b":"DATA.graph","count":16},{"a":"APPLY.builders","b":"OUT.support","count":15},{"a":"FLOW.sop","b":"VERT.industrial","count":15},{"a":"DATA.graph","b":"MEM.rag","count":15},{"a":"APPLY.builders","b":"MEM.ingest","count":15},{"a":"CONV.meetings","b":"CONV.revenue","count":15},{"a":"APPLY.draft","b":"VERT.ps","count":14},{"a":"APPLY.builders","b":"SEARCH.search","count":14},{"a":"OUT.support","b":"SEARCH.selfserve","count":14},{"a":"MEM.connect","b":"MEM.rag","count":14},{"a":"MEM.models","b":"MEM.rag","count":14},{"a":"CONV.revenue","b":"CONV.voc","count":13},{"a":"MEM.rag","b":"SEARCH.private","count":13},{"a":"PEOPLE.experts","b":"PEOPLE.learning","count":12},{"a":"KB.docs","b":"OUT.support","count":11},{"a":"MEM.rag","b":"SEARCH.search","count":11},{"a":"MEM.connect","b":"MEM.ingest","count":11},{"a":"KB.wiki","b":"SEARCH.search","count":10},{"a":"KB.support","b":"SEARCH.selfserve","count":10},{"a":"KB.support","b":"PEOPLE.frontline","count":10},{"a":"FLOW.dap","b":"PEOPLE.learning","count":10},{"a":"DATA.graph","b":"DATA.ontology","count":10},{"a":"MEM.models","b":"SEARCH.private","count":10},{"a":"OUT.rfp","b":"VERT.public","count":10}],"catRows":[{"id":"FLOW.mining","name":"Process mining & intelligence","domain":"FLOW","players":19,"primary_players":12,"specialists":6,"primary_raised_usd_m":2403.0},{"id":"FLOW.model","name":"Process & enterprise architecture models","domain":"FLOW","players":14,"primary_players":14,"specialists":0,"primary_raised_usd_m":0},{"id":"FLOW.task","name":"Task mining & activity capture","domain":"FLOW","players":31,"primary_players":12,"specialists":5,"primary_raised_usd_m":840},{"id":"FLOW.sop","name":"SOP & how-to documentation","domain":"FLOW","players":59,"primary_players":23,"specialists":4,"primary_raised_usd_m":0},{"id":"FLOW.dap","name":"Digital adoption & in-app guidance","domain":"FLOW","players":19,"primary_players":9,"specialists":1,"primary_raised_usd_m":0},{"id":"FLOW.observe","name":"Learn-by-observation agents","domain":"FLOW","players":14,"primary_players":9,"specialists":0,"primary_raised_usd_m":433.8},{"id":"FLOW.decision","name":"Decision traces & context graphs","domain":"FLOW","players":7,"primary_players":3,"specialists":0,"primary_raised_usd_m":0},{"id":"PEOPLE.experts","name":"Expertise location & skills graphs","domain":"PEOPLE","players":34,"primary_players":17,"specialists":3,"primary_raised_usd_m":0},{"id":"PEOPLE.elicit","name":"Knowledge elicitation & retention","domain":"PEOPLE","players":24,"primary_players":2,"specialists":1,"primary_raised_usd_m":0},{"id":"PEOPLE.frontline","name":"Frontline, field & industrial know-how","domain":"PEOPLE","players":57,"primary_players":39,"specialists":0,"primary_raised_usd_m":0},{"id":"PEOPLE.learning","name":"Onboarding & learning from company knowledge","domain":"PEOPLE","players":78,"primary_players":28,"specialists":11,"primary_raised_usd_m":1556},{"id":"PEOPLE.community","name":"Internal Q&A & video knowledge","domain":"PEOPLE","players":19,"primary_players":6,"specialists":0,"primary_raised_usd_m":203},{"id":"PEOPLE.twins","name":"Expert & employee digital twins","domain":"PEOPLE","players":6,"primary_players":6,"specialists":0,"primary_raised_usd_m":0},{"id":"PEOPLE.rules","name":"Codified expert rules & reasoning","domain":"PEOPLE","players":4,"primary_players":4,"specialists":0,"primary_raised_usd_m":0},{"id":"CONV.meetings","name":"Meeting memory & notes","domain":"CONV","players":48,"primary_players":25,"specialists":13,"primary_raised_usd_m":148},{"id":"CONV.revenue","name":"Customer conversation intelligence","domain":"CONV","players":56,"primary_players":38,"specialists":8,"primary_raised_usd_m":0},{"id":"CONV.voc","name":"Voice of customer & research memory","domain":"CONV","players":44,"primary_players":26,"specialists":15,"primary_raised_usd_m":0},{"id":"CONV.comms","name":"Email & chat knowledge mining","domain":"CONV","players":15,"primary_players":2,"specialists":0,"primary_raised_usd_m":2.2},{"id":"CONV.relations","name":"Relationship intelligence","domain":"CONV","players":3,"primary_players":3,"specialists":0,"primary_raised_usd_m":0},{"id":"KB.wiki","name":"AI knowledge bases & wikis","domain":"KB","players":42,"primary_players":19,"specialists":2,"primary_raised_usd_m":0},{"id":"KB.quality","name":"Knowledge quality & governance","domain":"KB","players":31,"primary_players":1,"specialists":0,"primary_raised_usd_m":0},{"id":"KB.intranet","name":"Intranets & employee experience","domain":"KB","players":37,"primary_players":27,"specialists":11,"primary_raised_usd_m":0},{"id":"KB.support","name":"Support knowledge management","domain":"KB","players":57,"primary_players":16,"specialists":1,"primary_raised_usd_m":0},{"id":"KB.docs","name":"Product docs & developer knowledge","domain":"KB","players":24,"primary_players":14,"specialists":1,"primary_raised_usd_m":21.3},{"id":"DATA.graph","name":"Knowledge graphs & graph databases","domain":"DATA","players":63,"primary_players":19,"specialists":0,"primary_raised_usd_m":0},{"id":"DATA.ontology","name":"Ontology & operational twin platforms","domain":"DATA","players":33,"primary_players":4,"specialists":0,"primary_raised_usd_m":0},{"id":"DATA.semantic","name":"Semantic layers & metrics","domain":"DATA","players":26,"primary_players":5,"specialists":0,"primary_raised_usd_m":0},{"id":"DATA.catalog","name":"AI data catalogs & master data","domain":"DATA","players":51,"primary_players":33,"specialists":7,"primary_raised_usd_m":1142},{"id":"DATA.context","name":"Business context for data agents","domain":"DATA","players":47,"primary_players":20,"specialists":2,"primary_raised_usd_m":105.1},{"id":"DATA.decision","name":"Decision intelligence","domain":"DATA","players":29,"primary_players":13,"specialists":2,"primary_raised_usd_m":0},{"id":"MEM.ingest","name":"Document & media ingestion","domain":"MEM","players":72,"primary_players":29,"specialists":14,"primary_raised_usd_m":266},{"id":"MEM.rag","name":"Retrieval platforms & embedding models","domain":"MEM","players":88,"primary_players":28,"specialists":0,"primary_raised_usd_m":681.2},{"id":"MEM.memory","name":"Agent memory & context engineering","domain":"MEM","players":22,"primary_players":10,"specialists":3,"primary_raised_usd_m":34},{"id":"MEM.vector","name":"Vector databases & search engines","domain":"MEM","players":30,"primary_players":19,"specialists":5,"primary_raised_usd_m":512.5},{"id":"MEM.connect","name":"Connectors & integration layers","domain":"MEM","players":37,"primary_players":13,"specialists":5,"primary_raised_usd_m":193},{"id":"MEM.models","name":"Custom models from company data","domain":"MEM","players":60,"primary_players":17,"specialists":6,"primary_raised_usd_m":1127.5},{"id":"MEM.govern","name":"AI access governance & safety","domain":"MEM","players":3,"primary_players":3,"specialists":0,"primary_raised_usd_m":0},{"id":"SEARCH.search","name":"Enterprise search & answer engines","domain":"SEARCH","players":73,"primary_players":22,"specialists":1,"primary_raised_usd_m":61.0},{"id":"SEARCH.brain","name":"Work-AI assistants / company brain","domain":"SEARCH","players":43,"primary_players":7,"specialists":0,"primary_raised_usd_m":2.7},{"id":"SEARCH.private","name":"Private & sovereign AI workspaces","domain":"SEARCH","players":38,"primary_players":15,"specialists":0,"primary_raised_usd_m":3.0},{"id":"SEARCH.selfserve","name":"Employee self-service answers","domain":"SEARCH","players":29,"primary_players":8,"specialists":1,"primary_raised_usd_m":315},{"id":"OUT.rfp","name":"RFP & proposal response","domain":"OUT","players":66,"primary_players":54,"specialists":5,"primary_raised_usd_m":117.5},{"id":"OUT.security","name":"Security questionnaires, DDQs & trust centres","domain":"OUT","players":33,"primary_players":15,"specialists":9,"primary_raised_usd_m":841.5},{"id":"OUT.sales","name":"Sales enablement knowledge","domain":"OUT","players":29,"primary_players":15,"specialists":2,"primary_raised_usd_m":4.5},{"id":"OUT.brand","name":"Brand & product knowledge for content","domain":"OUT","players":21,"primary_players":11,"specialists":3,"primary_raised_usd_m":290},{"id":"OUT.support","name":"Customer-facing knowledge agents","domain":"OUT","players":81,"primary_players":40,"specialists":9,"primary_raised_usd_m":601},{"id":"APPLY.draft","name":"Deliverables drafted from past work","domain":"APPLY","players":55,"primary_players":6,"specialists":0,"primary_raised_usd_m":337},{"id":"APPLY.builders","name":"Agent builders on company knowledge","domain":"APPLY","players":96,"primary_players":18,"specialists":0,"primary_raised_usd_m":850.8},{"id":"APPLY.workers","name":"Digital workers trained on SOPs","domain":"APPLY","players":56,"primary_players":6,"specialists":0,"primary_raised_usd_m":61},{"id":"APPLY.services","name":"Forward-deployed knowledge services","domain":"APPLY","players":29,"primary_players":14,"specialists":3,"primary_raised_usd_m":202},{"id":"VERT.ps","name":"Consulting & professional services","domain":"VERT","players":23,"primary_players":11,"specialists":1,"primary_raised_usd_m":17.9},{"id":"VERT.finance","name":"Financial services & real estate memory","domain":"VERT","players":32,"primary_players":18,"specialists":2,"primary_raised_usd_m":80.2},{"id":"VERT.code","name":"Software engineering & IT ops knowledge","domain":"VERT","players":20,"primary_players":14,"specialists":1,"primary_raised_usd_m":461.3},{"id":"VERT.aec","name":"AEC & construction projects","domain":"VERT","players":14,"primary_players":10,"specialists":2,"primary_raised_usd_m":0},{"id":"VERT.industrial","name":"Manufacturing, energy & industrial","domain":"VERT","players":55,"primary_players":15,"specialists":0,"primary_raised_usd_m":0},{"id":"VERT.rnd","name":"R&D, life sciences & healthcare","domain":"VERT","players":24,"primary_players":19,"specialists":2,"primary_raised_usd_m":0},{"id":"VERT.public","name":"Government & defense","domain":"VERT","players":25,"primary_players":5,"specialists":0,"primary_raised_usd_m":0}],"stats":{"by_region":[["North America",493],["Europe",244],["Asia-Pacific",77],["Middle East & Africa",23],["Latin America",3],["Other/Unknown",51]],"by_country":[["United States",470],["United Kingdom",66],["Germany",52],["Unknown",51],["France",39],["Canada",23],["Australia",23],["Israel",21],["Japan",19],["Netherlands",16],["India",13],["Switzerland",11],["Norway",9],["China",9],["Belgium",8],["Finland",7],["Sweden",6],["South Korea",6],["Denmark",5],["Italy",5],["Poland",4],["Ireland",4],["Singapore",3],["New Zealand",3],["Czech Republic",2],["Austria",2],["Brazil",2],["Bulgaria",2],["Spain",2],["Luxembourg",1],["Taiwan",1],["Argentina",1],["Jordan",1],["Greece",1],["Romania",1],["Lithuania",1],["United Arab Emirates",1]],"by_stage":[["Bootstrapped",16],["Pre-seed/Seed",82],["Series A",75],["Series B",62],["Series C",21],["Series D+",48],["Growth/PE",43],["Public",49],["Subsidiary/Acquired",78],["Unknown",417]],"by_employees":[["1-10",37],["11-50",125],["51-200",77],["201-500",58],["501-1000",31],["1001-5000",43],["5001+",37],["Unknown",483]],"by_founded":[[1847,1],[1899,1],[1935,1],[1963,1],[1967,1],[1975,1],[1976,1],[1981,2],[1982,1],[1983,1],[1984,3],[1985,3],[1987,1],[1989,3],[1990,1],[1991,2],[1992,1],[1993,2],[1995,3],[1997,2],[1998,2],[1999,4],[2000,6],[2001,4],[2002,7],[2003,6],[2004,3],[2005,8],[2006,7],[2007,14],[2008,8],[2009,9],[2010,6],[2011,22],[2012,21],[2013,22],[2014,32],[2015,28],[2016,39],[2017,32],[2018,27],[2019,21],[2020,33],[2021,22],[2022,26],[2023,63],[2024,17],[2025,4],[2026,1]],"by_source":[["Documents & content",611],["Structured data",311],["Workflows & screen activity",127],["Conversations & communications",184],["People / tacit expertise",123],["Code & technical systems",59],["Customer interactions",166]],"by_lifecycle":[["Capture",278],["Structure",290],["Put to work",323]],"by_model":[["point",403],["infra",133],["platform",126],["vertical",117],["suite",90],["services",22]]},"acquirers":[{"name":"ServiceNow","items":[{"name":"data.world","cid":"K0584","year":"2025"},{"name":"Moveworks","cid":"K0196","year":"2025"},{"name":"Raytion","cid":"K0985","year":"2024"}]},{"name":"IBM","items":[{"name":"Seek AI","cid":"K0650","year":"2025"},{"name":"MANTA","cid":"K0983","year":null},{"name":"DataStax","cid":"K0772","year":"2024"}]},{"name":"Salesforce","items":[{"name":"Informatica","cid":"K0641","year":"2025"},{"name":"Doti AI","cid":"K0061","year":"2025"},{"name":"Convergence","cid":"K0984","year":"2025"}]},{"name":"Workday","items":[{"name":"Pipedream","cid":"K0754","year":"2025"},{"name":"Flowise","cid":"K0722","year":"2025"}]},{"name":"Databricks","items":[{"name":"MosaicML","cid":"K0981","year":null},{"name":"Lilac","cid":"K0982","year":"2024"}]},{"name":"Zendesk","items":[{"name":"Ultimate","cid":"K0992","year":"2024"},{"name":"Unleash","cid":"K0177","year":"2025"}]},{"name":"SAP","items":[{"name":"WalkMe (SAP)","cid":"K0445","year":"2024"},{"name":"LeanIX (SAP)","cid":"K0683","year":null}]},{"name":"Snowflake","items":[{"name":"TruEra (TruLens)","cid":"K0784","year":"2024"},{"name":"Datavolo","cid":"K0699","year":"2024"}]},{"name":"Atlassian","items":[{"name":"Loom","cid":"K0437","year":null},{"name":"Rewatch","cid":"K0567","year":"2024"}]}],"models":[{"id":"platform","name":"Horizontal AI platform","def":"Broad knowledge AI platform serving many functions."},{"id":"point","name":"Point solution","def":"Focused product for one job or function."},{"id":"vertical","name":"Vertical solution","def":"Built for one industry."},{"id":"suite","name":"Incumbent suite","def":"Established software company adding knowledge AI to an installed base."},{"id":"infra","name":"Infrastructure / API","def":"Components sold to builders."},{"id":"services","name":"AI-native services","def":"Delivers outcomes with people plus AI."}],"customers":["Enterprise-wide (all employees)","IT & knowledge management","Customer support & service","Sales & revenue teams","Marketing & brand teams","Engineering & R&D","Operations & process excellence","HR & L&D","Data & analytics teams","Security & compliance teams","Consulting & professional services","Investment & financial firms","Manufacturing & field operations","AEC & construction","Public sector","SMBs","AI/ML developers"],"surfaces":["Web app","Slack / Teams","Browser extension","Desktop / screen capture","Microsoft Office add-in","Meeting bot","API / SDK","Mobile / wearable","People-delivered service"],"sources":["Documents & content","Structured data","Workflows & screen activity","Conversations & communications","People / tacit expertise","Code & technical systems","Customer interactions"],"takeaways":[],"method":{"steps":[["Define the market","Scope v2: AI that captures a company's own knowledge (content, data, workflows, conversations, people) and distills it into AI. Verra is one vertical instance."],["Discover","Parallel agents, one per segment, plus a global / new-wave sweep. Earlier consulting-only candidates re-screened against the new scope."],["Merge + dedupe","By domain, then normalised name. Duplicates and out-of-scope entries moved to excluded files."],["Profile + tag","Agents profile each company: HQ, founding, headcount, funding, every product and capability; then tag categories, knowledge sources, buyers, surfaces, deployment."],["Ontology","Built bottom-up from capabilities. 10 domains on a Capture → Structure → Put to work lifecycle. Gaps flagged by agents were folded back in."],["Verify","Web-search round on recent funding, new 2025–2026 entrants and doubtful entries."]],"facets":[["Category","What job the product does (52 categories in 10 domains). One primary per company plus every secondary it is active in."],["Captures from","Where the knowledge comes from: documents, data, workflows, conversations, people, code, customer interactions."],["Buyer","Which team buys it."],["Model","Platform, point solution, vertical, incumbent suite, infrastructure or services."],["Verra lens","direct = institutional memory over a firm's past work that drafts deliverables; partial = shares one of Verra's jobs."]],"caveats":["Funding and headcount come from public sources and model knowledge; check before quoting.","Incumbents are profiled only for their knowledge-AI products.","Category tags are judgement calls; secondary tags lean inclusive.","Coverage is broad but not complete; very new or stealth startups are under-counted."],"files":[]},"verra":{"cid":"K0184","funnel":[{"label":"Answers from company knowledge","cids":["K0110","K0790","K0808","K0733","K0216","K0039","K0046","K0062","K0213","K0125","K0660","K0229","K0287","K0247","K0248","K0245","K0244","K0241","K0243","K0323","K0314","K0318","K0317","K0288","K0283","K0277","K0281","K0279","K0282","K0278","K1004","K0200","K0234","K0235","K0236","K0237","K0779","K0778","K0777","K0799","K0800","K0796","K0343","K0363","K0649","K0648","K0157","K0786","K0811","K0002","K0128","K0143","K0040","K0101","K0184","K0124","K0140","K0064","K0730","K0981","K0969","K1012","K0774","K0347","K0348","K0667","K0004","K0850","K0848","K0498","K0708","K0059","K0179","K0092","K0704","K0701","K0694","K1001","K1000","K0748","K0745","K0746","K0747","K0196","K0996","K0232","K0233","K0217","K0103","K0204","K1031","K0205","K0583","K0576","K0604","K0148","K0219","K1036","K0714","K0199","K0177","K0194","K0009","K0013","K0016","K0048","K0049","K0051","K0061","K0081","K0082","K0985","K0106","K0075","K0131","K1045","K0113","K0794","K0973","K0598","K0599","K0597","K0600","K0260","K0267","K0266","K0268","K0479","K0112","K0117","K0297","K0292","K0286","K0706","K0198","K0197","K1009","K0068","K0116","K0029","K0060","K0063","K0089","K0156","K0168","K1054","K0605","K1047","K0270","K0239","K1011","K1010","K0606","K0218","K0214","K0215","K0553","K0707","K0056","K0722","K0776","K0823","K0006","K0123","K0136","K0727","K0222","K0718","K1022","K0825","K0120","K0276","K0721","K0228","K0230","K0720","K0035","K0037","K0070","K0791","K0792","K0111","K0145","K0831","K0815","K0225","K0031","K0211","K0280","K0367","K0093","K0052","K0180","K0782","K0050","K0780","K0784","K0783","K0719","K0716","K1052","K0715","K0798","K0797","K0003","K0095","K0795","K0749","K0732","K0980","K0086","K0134","K0331","K0735","K0065","K1005","K0265","K0008","K0734","K0209","K0207","K0272","K0220","K0206","K0588","K1014","K0251","K0155","K0164","K0284","K0285","K0442","K0149","K0439","K1008","K1021","K1044","K1029","K0210","K0208","K0227","K1038","K1033","K1050","K1034","K1035","K1037","K1049","K1055","K0212","K0375","K0710","K0736","K0761","K0762","K0772","K0771","K0591","K0805","K0804","K1059","K1058"]},{"label":"+ drafts deliverables from past work","cids":["K0110","K0039","K0046","K0002","K0128","K0143","K0101","K0184","K0124","K0140","K0092","K0113","K0006","K0037","K0070","K0145","K0831","K0031","K0134","K0209","K0155","K0164"]},{"label":"+ built for professional-services firms","cids":["K0110","K0039","K0046","K0002","K0128","K0143","K0101","K0184","K0124","K0140","K0092","K0113","K0134","K0164"]},{"label":"+ works inside Word / Excel / PowerPoint","cids":["K0184","K0140","K0113","K0134","K0164"]},{"label":"+ single-tenant or on-prem","cids":["K0184"]}]}};
+const $ = (s, el = document) => el.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const fmtM = v => v == null ? '—' : v >= 1000 ? '$' + (v / 1000).toFixed(v >= 10000 ? 0 : 1) + 'B' : '$' + (v >= 10 ? Math.round(v) : (+v).toFixed(1)) + 'M';
+const domById = new Map(DATA.domains.map(d => [d.id, d]));
+const catById = new Map();
+DATA.domains.forEach(d => d.categories.forEach(c => catById.set(c.id, { ...c, domain: d.id, color: d.color })));
+const catName = id => catById.get(id)?.name || id || '—';
+const domColor = id => domById.get(id)?.color || 'var(--faint)';
+const coMeta = c => [c.hq_country, c.founded, c.total_raised_usd_m != null ? fmtM(c.total_raised_usd_m) : null].filter(Boolean).join(' · ');
+const EMP_PROXY = { '5001+': 5000, '1001-5000': 1500, '501-1000': 400, '201-500': 120 };
+const scale = c => c.total_raised_usd_m != null ? c.total_raised_usd_m : (EMP_PROXY[c.employees_bin] || 0);
+const sortByRaised = (a, b) => scale(b) - scale(a) || a.name.localeCompare(b.name);
+let byId = new Map();
+const VIEWS = ['overview', 'verra', 'map', 'overlap', 'directory', 'method'];
+
+function barRows(el, rows, { onClick, fmt = v => v } = {}) {
+  const max = Math.max(1, ...rows.map(r => r.total ?? r.value));
+  el.innerHTML = rows.map((r, i) => {
+    const tot = r.total ?? r.value;
+    return `<button type="button" class="bar-row${onClick ? ' clickable' : ''}" data-i="${i}" ${onClick ? '' : 'tabindex="-1"'}>
+      <span class="bar-label" title="${esc(r.label)}">${r.color ? `<i class="dot" style="background:${r.color}"></i>` : ''}${esc(r.label)}</span>
+      <span class="bar-track">${r.total != null ? `<span class="bar-fill ghost" style="width:${(r.total / max * 100).toFixed(1)}%;background:${r.color || 'var(--accent)'}"></span>` : ''}
+        <span class="bar-fill" style="width:${(r.value / max * 100).toFixed(1)}%;background:${r.color || 'var(--accent)'}"></span></span>
+      <span class="bar-val">${esc(r.valLabel ?? fmt(tot))}</span></button>`;
+  }).join('');
+  if (onClick) el.querySelectorAll('.bar-row').forEach(b => b.addEventListener('click', () => onClick(rows[+b.dataset.i])));
+}
+function colChart(el, pairs) {
+  const max = Math.max(1, ...pairs.map(p => p[1]));
+  el.innerHTML = `<div class="cols">${pairs.map(p => `<div class="col" title="${esc(p[0])}: ${p[1]}"><span class="cv">${p[1] || ''}</span><div class="bar" style="height:${(p[1] / max * 100).toFixed(1)}%"></div></div>`).join('')}</div>
+    <div class="col-labels">${pairs.map(p => `<span>${esc(p[0])}</span>`).join('')}</div>`;
+}
+function coListHTML(list, { showUA = true } = {}) {
+  return list.map(c => `<li><button type="button" data-cid="${esc(c.cid)}"><span class="nm">${esc(c.name)}${c.status === 'acquired' ? ' <span class="pill acq">acquired</span>' : ''}</span><span class="meta">${esc(coMeta(c))}</span>${showUA && c.unique_angle ? `<span class="ua">${esc(c.unique_angle)}</span>` : ''}</button></li>`).join('');
+}
+function wireCoList(el) { el.querySelectorAll('button[data-cid]').forEach(b => b.addEventListener('click', () => openDrawer(b.dataset.cid))); }
+
+/* ---------- routing ---------- */
+function show(v) {
+  if (!VIEWS.includes(v)) v = 'overview';
+  VIEWS.forEach(x => { $('#view-' + x).hidden = x !== v; $('#tab-' + x).setAttribute('aria-current', x === v ? 'page' : 'false'); });
+  window.scrollTo(0, 0);
+  if (v === 'map') ensureMap();
+  if (v === 'overlap') ensureOverlap();
+  if (v === 'directory') ensureDir();
+  if (v === 'method') ensureMethod();
+  if (v === 'verra') ensureVerra();
+}
+
+/* ---------- overview ---------- */
+function overview() {
+  const s = DATA.stats, C = DATA.companies;
+  const indep = C.filter(c => c.status !== 'acquired' && c.stage !== 'Public');
+  const kpis = [
+    [C.length, 'Companies profiled'],
+    [C.filter(c => c.scope === 'core').length, 'Core'],
+    [C.filter(c => c.scope === 'adjacent').length, 'Adjacent'],
+    [new Set(C.map(c => c.hq_country).filter(Boolean)).size, 'HQ countries'],
+    [`${DATA.domains.length} / ${catById.size}`, 'Domains / categories'],
+    [fmtM(indep.reduce((a, c) => a + (c.total_raised_usd_m || 0), 0)), 'Disclosed VC funding'],
+  ];
+  $('#kpis').innerHTML = kpis.map(k => `<div class="kpi"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join('');
+  $('#takeaways').innerHTML = (DATA.takeaways || []).map((t, i) => `<li><span class="b">${String(i + 1).padStart(2, '0')}</span><span><b>${esc(t[0])}</b> ${esc(t[1])}</span></li>`).join('');
+  const drows = DATA.domains.map(d => ({ label: d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: `${d.count}` })).sort((a, b) => b.total - a.total);
+  barRows($('#domainBars'), drows, { onClick: r => { pendingDomain = r.id; location.hash = 'map'; } });
+  barRows($('#sourceBars'), (s.by_source || []).filter(r => r[1]).map(r => ({ label: r[0], value: r[1] })));
+  barRows($('#stageLife'), (s.by_lifecycle || []).map(r => ({ label: r[0], value: r[1] })));
+  barRows($('#modelBars'), (s.by_model || []).map(r => ({ label: DATA.models.find(m => m.id === r[0])?.name || r[0], value: r[1] })));
+  barRows($('#regionBars'), s.by_region.filter(r => r[1]).map(r => ({ label: r[0], value: r[1] })));
+  barRows($('#stageBars'), s.by_stage.filter(r => r[1]).map(r => ({ label: r[0], value: r[1] })));
+  barRows($('#empBars'), s.by_employees.filter(r => r[1]).map(r => ({ label: r[0], value: r[1] })));
+  barRows($('#countryBars'), s.by_country.filter(r => r[0] !== 'Unknown').slice(0, 12).map(r => ({ label: r[0], value: r[1] })));
+  const fy = Object.fromEntries(s.by_founded); let pre = 0;
+  Object.entries(fy).forEach(([y, n]) => { if (+y < 2012) pre += n; });
+  const years = [['≤11', pre]];
+  for (let y = 2012; y <= 2026; y++) years.push([String(y).slice(2), fy[y] || 0]);
+  colChart($('#foundedCols'), years);
+  const top = C.filter(c => c.status !== 'acquired' && c.stage !== 'Public' && c.total_raised_usd_m).sort(sortByRaised).slice(0, 20);
+  $('#topFunded').innerHTML = top.map((c, i) => `<tr data-cid="${esc(c.cid)}"><td class="mono">${i + 1}</td><td><button class="linkish" type="button">${esc(c.name)}</button>${c.scope === 'adjacent' ? ' <span class="pill">adjacent</span>' : ''}</td><td>${esc(catName(c.primary))}</td><td>${esc(c.hq_country || '—')}</td><td>${esc(c.stage)}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td><td class="r mono">${fmtM(c.valuation_usd_m)}</td></tr>`).join('');
+  $('#topFunded').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
+  if (!DATA.acquirers || !DATA.acquirers.length) { $('#acqSection').hidden = true; return; }
+  $('#acqGrid').innerHTML = DATA.acquirers.map(a => `<div class="acq"><div class="who"><span>${esc(a.name)}</span><span class="mono">${a.items.length} deals</span></div>
+    <div class="chips">${a.items.map(x => `<span class="chip${x.cid ? ' btn' : ''}" ${x.cid ? `data-cid="${esc(x.cid)}"` : ''}>${esc(x.name)}${x.year ? ` <span class="mono" style="color:var(--faint)">${esc(x.year)}</span>` : ''}</span>`).join('')}</div></div>`).join('');
+  $('#acqGrid').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
+}
+
+/* ---------- Verra lens ---------- */
+let verraReady = false;
+function ensureVerra() {
+  if (verraReady) return; verraReady = true;
+  const V = DATA.verra, v = byId.get(V.cid);
+  if (v) {
+    const lr = v.last_round || {};
+    $('#verraCard').innerHTML = `<h2>${esc(v.name)}</h2><p class="one">${esc(v.focus)}</p>
+      <dl class="facts">${[['HQ', [v.hq_city, v.hq_country].filter(Boolean).join(', ')], ['Founded', v.founded || '—'], ['Stage', v.stage_raw || v.stage], ['Raised', fmtM(v.total_raised_usd_m)], ['Lead', (lr.leads || []).join(', ') || '—'], ['Team', v.employees_bin]].map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>
+      <div class="group-label">Verra's categories</div>
+      <div class="chips">${v.categories.map(id => `<span class="chip btn ${id === v.primary ? 'solid' : ''}" data-cat="${esc(id)}"><i class="dot" style="background:${catById.get(id)?.color}"></i>${esc(catName(id))}${id === v.primary ? ' · main' : ''}</span>`).join('')}</div>
+      <p style="margin-top:12px"><button class="btn" type="button" id="verraOpen">Open full profile</button></p>`;
+    $('#verraOpen').addEventListener('click', () => openDrawer(v.cid));
+    $('#verraCard').querySelectorAll('[data-cat]').forEach(el => el.addEventListener('click', () => openCat(el.dataset.cat)));
+  }
+  const steps = V.funnel || [];
+  const max = Math.max(1, ...steps.map(s => s.cids.length));
+  $('#funnel').innerHTML = steps.map((s, i) => `<button type="button" data-i="${i}"><span class="fl">${esc(s.label)}</span><span class="fv">${s.cids.length}</span><span class="ft"><i style="width:${(s.cids.length / max * 100).toFixed(1)}%"></i></span></button>`).join('') + `<div id="funnelList"></div>`;
+  $('#funnel').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
+    $('#funnel').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
+    const l = steps[+b.dataset.i].cids.map(id => byId.get(id)).filter(Boolean).sort(sortByRaised);
+    $('#funnelList').innerHTML = `<div class="chips" style="margin-top:6px">${l.map(c => `<span class="chip btn" data-cid="${esc(c.cid)}">${esc(c.name)}</span>`).join('')}</div>`;
+    $('#funnelList').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
+  }));
+  const pick = t => DATA.companies.filter(c => c.verra === t && c.cid !== V.cid).sort((a, b) => (b.verra_sim || 0) - (a.verra_sim || 0) || sortByRaised(a, b));
+  const dl = pick('direct'), pl = pick('partial');
+  $('#directList').innerHTML = dl.length ? coListHTML(dl) : '<li class="sub">None tagged.</li>'; wireCoList($('#directList'));
+  $('#partialList').innerHTML = pl.length ? coListHTML(pl.slice(0, 60)) : '<li class="sub">None tagged.</li>'; wireCoList($('#partialList'));
+  const sims = DATA.companies.filter(c => c.cid !== V.cid && c.verra_sim > 0).sort((a, b) => b.verra_sim - a.verra_sim || sortByRaised(a, b)).slice(0, 60);
+  $('#simBody').innerHTML = sims.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.verra === 'direct' ? ' <span class="pill hot">direct</span>' : ''}</td><td class="mono" style="white-space:nowrap"><span class="sim"><i style="width:${Math.round(c.verra_sim * 100)}%"></i></span>${Math.round(c.verra_sim * 100)}%</td><td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td></tr>`).join('');
+  $('#simBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
+}
+
+/* ---------- mind map ---------- */
+let mapReady = false, pendingDomain = null, mapRoot, mapUpdate, highlightCats = new Set(), selectedNode = null;
+const COL = [0, 110, 380, 700];
+function ensureMap() {
+  if (!mapReady) { buildMap(); mapReady = true; }
+  if (pendingDomain) { focusDomain(pendingDomain); pendingDomain = null; }
+}
+const measure = document.createElement('canvas').getContext('2d');
+function labelWidth(n) {
+  measure.font = n.data.kind === 'domain' ? '600 14px "IBM Plex Sans Condensed", sans-serif' : '12.5px "IBM Plex Sans", sans-serif';
+  return measure.measureText(n.data.name).width;
+}
+function buildMap() {
+  const data = { name: 'Enterprise knowledge AI', kind: 'root', count: DATA.companies.length, children: DATA.domains.map(d => ({
+    name: d.name, id: d.id, kind: 'domain', color: d.color, count: d.count,
+    children: d.categories.map(c => ({ name: c.name, id: c.id, kind: 'cat', color: d.color, count: c.count })) })) };
+  mapRoot = d3.hierarchy(data);
+  mapRoot.descendants().forEach(n => { n._children = n.children; if (n.depth >= 1) n.children = null; });
+  const svg = d3.select('#mapSvg');
+  const gLinks = svg.append('g'), gNodes = svg.append('g');
+  const tree = d3.tree().nodeSize([26, 1]).separation((a, b) => a.parent === b.parent ? 1 : 1.25);
+  mapUpdate = function () {
+    tree(mapRoot);
+    let x0 = Infinity, x1 = -Infinity;
+    mapRoot.each(n => { n.y = COL[n.depth]; x0 = Math.min(x0, n.x); x1 = Math.max(x1, n.x); });
+    const hasCos = mapRoot.descendants().some(n => n.depth === 3);
+    const W = hasCos ? COL[3] + 260 : (mapRoot.descendants().some(n => n.depth === 2) ? COL[2] + 340 : COL[1] + 340);
+    const H = Math.max(240, x1 - x0 + 50);
+    svg.attr('width', W).attr('height', H).attr('viewBox', `-16 ${x0 - 25} ${W} ${H}`);
+    gLinks.selectAll('path').data(mapRoot.links(), l => l.target.data.id || l.target.data.cid || l.target.data.name)
+      .join('path').attr('class', 'link').attr('stroke', l => l.target.data.color || 'var(--faint)')
+      .attr('d', l => `M${l.source.y},${l.source.x}C${(l.source.y + l.target.y) / 2},${l.source.x} ${(l.source.y + l.target.y) / 2},${l.target.x} ${l.target.y},${l.target.x}`);
+    const ns = gNodes.selectAll('g.node').data(mapRoot.descendants(), n => n.data.id || n.data.cid || n.data.name)
+      .join(enter => {
+        const g = enter.append('g').attr('class', n => 'node n-' + n.data.kind);
+        g.append('circle'); g.append('text').attr('class', 'lbl').attr('dy', '0.32em'); g.append('text').attr('class', 'cnt').attr('dy', '0.32em');
+        g.on('click', (ev, n) => onNodeClick(n));
+        return g;
+      });
+    ns.attr('transform', n => `translate(${n.y},${n.x})`)
+      .classed('hl', n => n.data.kind === 'cat' && highlightCats.has(n.data.id) || n.data.kind === 'domain' && [...highlightCats].some(c => catById.get(c)?.domain === n.data.id))
+      .classed('sel', n => n === selectedNode);
+    ns.select('circle').attr('r', n => n.data.kind === 'root' ? 7 : n.data.kind === 'domain' ? 6 : n.data.kind === 'cat' ? 4.5 : 3.5)
+      .attr('fill', n => (n._children && !n.children && n.data.kind !== 'co') || n.data.kind === 'cat' && !n.children ? (n.data.color || 'var(--ink)') : 'var(--surface)')
+      .attr('stroke', n => n.data.color || 'var(--ink)').attr('stroke-width', 2);
+    ns.select('text.lbl').attr('x', 10).attr('text-anchor', 'start').text(n => n.data.kind === 'root' ? '' : n.data.name);
+    ns.select('text.cnt').attr('x', n => n.data.kind === 'root' ? 10 : 10 + labelWidth(n) + 6)
+      .text(n => n.data.kind === 'root' ? `${n.data.count}` : n.data.kind === 'co' ? (n.data.more ? '' : (n.data.meta || '')) : `${n.data.count}`);
+    ns.filter(n => n.data.kind === 'root').select('text.cnt').style('font-family', 'var(--font-display)').style('font-size', '15px').style('font-weight', '700').style('fill', 'var(--ink)');
+  };
+  mapUpdate();
+  renderPanelRoot();
+  $('#expandAll').addEventListener('click', () => { mapRoot.children.forEach(d => { d.children = d._children; d.children.forEach(c => { c.children = null; }); }); mapUpdate(); });
+  $('#collapseAll').addEventListener('click', () => { mapRoot.children.forEach(d => { d.children = null; }); highlightCats = new Set(); selectedNode = null; mapUpdate(); renderPanelRoot(); });
+  $('#coNames').innerHTML = DATA.companies.map(c => `<option value="${esc(c.name)}">`).join('');
+  $('#mapFind').addEventListener('change', e => {
+    const c = DATA.companies.find(x => x.name.toLowerCase() === e.target.value.trim().toLowerCase());
+    if (c) findOnMap(c);
+  });
+}
+function catCompanies(id) { return DATA.companies.filter(c => c.categories.includes(id)); }
+function onNodeClick(n) {
+  selectedNode = n;
+  if (n.data.kind === 'domain') { n.children = n.children ? null : n._children; renderPanelDomain(n.data.id); }
+  else if (n.data.kind === 'cat') {
+    if (n.children) { n.children = null; }
+    else {
+      const prim = DATA.companies.filter(c => c.primary === n.data.id).sort(sortByRaised);
+      const shown = prim.slice(0, 24);
+      const kids = shown.map(c => ({ name: c.name, cid: c.cid, kind: 'co', color: n.data.color, meta: c.total_raised_usd_m ? fmtM(c.total_raised_usd_m) : '' }));
+      if (prim.length > shown.length) kids.push({ name: `+${prim.length - shown.length} more in panel →`, cid: 'more-' + n.data.id, kind: 'co', color: n.data.color, more: true });
+      n.children = kids.map(k => { const h = d3.hierarchy(k); h.depth = 3; h.parent = n; return h; });
+    }
+    renderPanelCat(n.data.id);
+  } else if (n.data.kind === 'co') { if (!n.data.more) openDrawer(n.data.cid); return; }
+  else { renderPanelRoot(); }
+  mapUpdate();
+}
+function focusDomain(id) {
+  const n = mapRoot.children.find(d => d.data.id === id); if (!n) return;
+  mapRoot.children.forEach(d => { if (d !== n) d.children = null; });
+  n.children = n._children; selectedNode = n; mapUpdate(); renderPanelDomain(id);
+}
+function findOnMap(c) {
+  highlightCats = new Set(c.categories);
+  mapRoot.children.forEach(d => { d.children = c.domains.includes(d.data.id) ? d._children : null; if (d.children) d.children.forEach(k => { k.children = null; }); });
+  selectedNode = null; mapUpdate();
+  const p = $('#mapPanel');
+  p.innerHTML = `<h3>${esc(c.name)}</h3><p class="def">${esc(c.focus || '')}</p>
+    <div class="group-label">Active in ${c.categories.length} categories (highlighted)</div>
+    <div class="chips">${c.categories.map(id => `<span class="chip btn" data-cat="${esc(id)}"><i class="dot" style="background:${catById.get(id)?.color}"></i>${esc(catName(id))}${id === c.primary ? ' ★' : ''}</span>`).join('')}</div>
+    <p style="margin-top:12px"><button class="btn" type="button" id="openCo">Open full profile</button></p>`;
+  $('#openCo').addEventListener('click', () => openDrawer(c.cid));
+  p.querySelectorAll('[data-cat]').forEach(el => el.addEventListener('click', () => renderPanelCat(el.dataset.cat)));
+}
+function renderPanelRoot() {
+  const rows = DATA.domains.map(d => ({ label: d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: String(d.count) })).sort((a, b) => b.total - a.total);
+  $('#mapPanel').innerHTML = `<h3>${DATA.domains.length} domains</h3><p class="def">Each domain is one step in turning company knowledge into AI: capture, structure or put to work. Companies often span several.</p><div class="bars mini-cats" id="pRoot"></div>`;
+  barRows($('#pRoot'), rows, { onClick: r => focusDomain(r.id) });
+}
+function renderPanelDomain(id) {
+  const d = domById.get(id), p = $('#mapPanel');
+  const rows = d.categories.map(c => ({ label: c.name, value: c.primary_count, total: c.count, color: d.color, id: c.id, valLabel: String(c.count) })).sort((a, b) => b.total - a.total);
+  const prim = DATA.companies.filter(c => c.primary_domain === id).sort(sortByRaised);
+  p.innerHTML = `<h3><i class="dot" style="background:${d.color}"></i> ${esc(d.name)}</h3>
+    <p class="def">${esc(d.def || '')}</p><p class="def">${d.count} active · ${d.primary_count} main focus.</p>
+    <div class="group-label">Categories</div><div class="bars mini-cats" id="pDom"></div>
+    <div class="group-label">Main players (by funding, or headcount if undisclosed)</div><ul class="co-list" id="pDomList">${coListHTML(prim.slice(0, 30), { showUA: false })}</ul>`;
+  barRows($('#pDom'), rows, { onClick: r => { const n = mapRoot.children.find(x => x.data.id === id); if (!n.children) n.children = n._children; const cn = n.children.find(x => x.data.id === r.id); onNodeClick(cn); } });
+  wireCoList($('#pDomList'));
+}
+function renderPanelCat(id) {
+  const c = catById.get(id), p = $('#mapPanel');
+  const all = catCompanies(id);
+  const prim = all.filter(x => x.primary === id).sort(sortByRaised);
+  const sec = all.filter(x => x.primary !== id).sort(sortByRaised);
+  p.innerHTML = `<h3><i class="dot" style="background:${c.color}"></i> ${esc(c.name)}</h3>
+    <p class="def"><span class="chip code">${esc(id)}</span> ${esc(c.def)}</p>
+    <p class="def">${all.length} active · ${prim.length} main focus · ${sec.length} as part of a broader product.</p>
+    <div class="group-label">Main focus (${prim.length})</div><ul class="co-list" id="pPrim">${coListHTML(prim)}</ul>
+    <div class="group-label">Also active (${sec.length})</div><ul class="co-list" id="pSec">${coListHTML(sec, { showUA: false })}</ul>`;
+  wireCoList($('#pPrim')); wireCoList($('#pSec'));
+}
+function openCat(id) {
+  location.hash = 'map';
+  setTimeout(() => {
+    const dom = catById.get(id).domain; focusDomain(dom);
+    const n = mapRoot.children.find(x => x.data.id === dom); const cn = n.children.find(x => x.data.id === id);
+    onNodeClick(cn);
+  }, 0);
+}
+
+/* ---------- overlap ---------- */
+let overlapReady = false;
+function measureText(t) { measure.font = '11.5px "IBM Plex Sans", sans-serif'; return measure.measureText(t).width; }
+function ensureOverlap() {
+  if (overlapReady) return; overlapReady = true;
+  const ids = DATA.domain_ids, M = DATA.domain_matrix;
+  const cell = 34, left = 230, top = 70;
+  const W = left + cell * ids.length + 10, H = top + cell * ids.length + 10;
+  let max = 1; ids.forEach(a => ids.forEach(b => { if (a !== b) max = Math.max(max, M[a][b]); }));
+  const svg = d3.select('#heat').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
+  ids.forEach((a, i) => {
+    svg.append('text').attr('class', 'lab').attr('x', left - 8).attr('y', top + i * cell + cell / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(domById.get(a).name);
+    svg.append('circle').attr('cx', left - 8 - 6 - measureText(domById.get(a).name)).attr('cy', top + i * cell + cell / 2).attr('r', 4).attr('fill', domById.get(a).color);
+    svg.append('text').attr('class', 'lab').attr('transform', `translate(${left + i * cell + cell / 2},${top - 8}) rotate(-50)`).text(a).style('font-family', 'var(--font-mono)').style('font-size', '10.5px');
+    ids.forEach((b, j) => {
+      const v = M[a][b];
+      svg.append('rect').attr('class', 'bg').attr('x', left + j * cell).attr('y', top + i * cell).attr('width', cell).attr('height', cell);
+      if (i === j) { svg.append('text').attr('class', 'cv').attr('x', left + j * cell + cell / 2).attr('y', top + i * cell + cell / 2).attr('dy', '0.32em').attr('text-anchor', 'middle').style('fill', 'var(--faint)').text(v); return; }
+      const op = v / max;
+      svg.append('rect').attr('class', 'cell').attr('x', left + j * cell).attr('y', top + i * cell).attr('width', cell).attr('height', cell)
+        .attr('fill-opacity', v ? Math.max(0.06, op) : 0)
+        .on('click', function () { d3.selectAll('#heat rect.cell').classed('on', false); d3.select(this).classed('on', true); heatList(a, b); })
+        .append('title').text(`${domById.get(a).name} × ${domById.get(b).name}: ${v}`);
+      if (v) svg.append('text').attr('class', 'cv').attr('x', left + j * cell + cell / 2).attr('y', top + i * cell + cell / 2).attr('dy', '0.32em').attr('text-anchor', 'middle')
+        .style('fill', op > 0.55 ? 'var(--on-accent)' : 'var(--ink)').text(v);
+    });
+  });
+  const crowded = [...DATA.catRows].sort((a, b) => b.players - a.players).slice(0, 14);
+  barRows($('#crowded'), crowded.map(c => ({ label: c.name, value: c.primary_players, total: c.players, color: domColor(c.domain), id: c.id, valLabel: String(c.players) })), { onClick: r => openCat(r.id) });
+  const niche = [...DATA.catRows].sort((a, b) => a.players - b.players).slice(0, 14);
+  barRows($('#niche'), niche.map(c => ({ label: c.name, value: c.primary_players, total: c.players, color: domColor(c.domain), id: c.id, valLabel: String(c.players) })), { onClick: r => openCat(r.id) });
+  barRows($('#pairs'), DATA.pairs.slice(0, 14).map(p => ({ label: `${catName(p.a)} + ${catName(p.b)}`, value: p.count, color: domColor(catById.get(p.a)?.domain) })));
+  const br = {}; DATA.companies.forEach(c => { const k = Math.min(c.categories.length, 10); br[k] = (br[k] || 0) + 1; });
+  colChart($('#breadthCols'), Array.from({ length: 10 }, (_, i) => [i + 1 === 10 ? '10+' : String(i + 1), br[i + 1] || 0]));
+  const broad = [...DATA.companies].sort((a, b) => b.categories.length - a.categories.length || sortByRaised(a, b)).slice(0, 12);
+  $('#broadest').innerHTML = broad.map(c => `<li><button type="button" data-cid="${esc(c.cid)}"><span class="nm">${esc(c.name)}</span><span class="meta">${c.categories.length} categories · ${c.domains.length} domains</span></button></li>`).join('');
+  wireCoList($('#broadest'));
+  const sel = $('#uaCat');
+  sel.innerHTML = DATA.domains.map(d => `<optgroup label="${esc(d.name)}">${d.categories.map(c => `<option value="${esc(c.id)}">${esc(c.name)} (${c.primary_count})</option>`).join('')}</optgroup>`).join('');
+  const firstBig = [...DATA.catRows].sort((a, b) => b.primary_players - a.primary_players)[0];
+  if (firstBig) sel.value = firstBig.id;
+  const renderUA = () => { const l = DATA.companies.filter(c => c.primary === sel.value).sort(sortByRaised); $('#uaList').innerHTML = l.length ? coListHTML(l) : '<li class="def">No company has this as its main focus.</li>'; wireCoList($('#uaList')); };
+  sel.addEventListener('change', renderUA); renderUA();
+}
+function heatList(a, b) {
+  const l = DATA.companies.filter(c => c.domains.includes(a) && c.domains.includes(b)).sort(sortByRaised);
+  $('#heatList').innerHTML = `<div class="group-label">${esc(domById.get(a).name)} × ${esc(domById.get(b).name)} · ${l.length} companies</div>
+    <div class="chips">${l.map(c => `<span class="chip btn" data-cid="${esc(c.cid)}">${esc(c.name)}</span>`).join('')}</div>`;
+  $('#heatList').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
+}
+
+/* ---------- directory ---------- */
+let dirReady = false;
+function ensureDir() {
+  if (dirReady) return; dirReady = true;
+  const opt = (vals, all) => `<option value="">${all}</option>` + vals.map(v => `<option value="${esc(v[0])}">${esc(v[1])}</option>`).join('');
+  $('#fdom').innerHTML = opt(DATA.domains.map(d => [d.id, d.name]), 'All domains');
+  $('#freg').innerHTML = opt(DATA.stats.by_region.map(r => [r[0], r[0]]), 'All regions');
+  $('#fstg').innerHTML = opt(DATA.stats.by_stage.filter(r => r[1]).map(r => [r[0], r[0]]), 'All stages');
+  $('#fmod').innerHTML = opt(DATA.models.map(m => [m.id, m.name]), 'All models');
+  $('#fcus').innerHTML = opt(DATA.customers.map(c => [c, c]), 'All buyers');
+  $('#fsur').innerHTML = opt(DATA.surfaces.map(c => [c, c]), 'Anywhere');
+  $('#fsrc').innerHTML = opt(DATA.sources.map(c => [c, c]), 'Any source');
+  ['fq', 'fdom', 'freg', 'fstg', 'fmod', 'fcus', 'fsrc', 'fsur', 'fsort'].forEach(id => $('#' + id).addEventListener('input', renderDir));
+  renderDir();
+}
+function renderDir() {
+  const q = $('#fq').value.trim().toLowerCase(), dom = $('#fdom').value, reg = $('#freg').value, stg = $('#fstg').value, mod = $('#fmod').value, cus = $('#fcus').value, src = $('#fsrc').value, sur = $('#fsur').value, sort = $('#fsort').value;
+  const l = DATA.companies.filter(c => (!dom || c.domains.includes(dom)) && (!reg || c.region === reg) && (!stg || c.stage === stg) && (!mod || c.model === mod) && (!cus || (c.customers || []).includes(cus)) && (!sur || (c.surfaces || []).includes(sur)) && (!src || (c.captures || []).includes(src)) && (!q || c._s.includes(q)));
+  const sorters = { name: (a, b) => a.name.localeCompare(b.name), raised: sortByRaised, founded: (a, b) => (b.founded || 0) - (a.founded || 0), breadth: (a, b) => b.categories.length - a.categories.length, verra: (a, b) => (b.verra_sim || 0) - (a.verra_sim || 0) || sortByRaised(a, b) };
+  l.sort(sorters[sort]);
+  $('#dirCount').textContent = `${l.length} of ${DATA.companies.length} companies`;
+  $('#dirBody').innerHTML = l.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill acq">acq.</span>' : ''}${c.scope === 'adjacent' ? ' <span class="pill">adjacent</span>' : ''}${c.verra === 'direct' ? ' <span class="pill hot">Verra rival</span>' : ''}</td>
+    <td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${esc(c.founded || '—')}</td><td>${esc(c.stage)}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td><td class="mono" style="white-space:nowrap">${esc(c.employees_bin)}</td></tr>`).join('');
+  $('#dirBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
+}
+
+/* ---------- drawer ---------- */
+function openDrawer(cid) {
+  const c = byId.get(cid); if (!c) return;
+  const lr = c.last_round || {};
+  const facts = [
+    ['HQ', [c.hq_city, c.hq_country].filter(Boolean).join(', ') || '—'], ['Founded', c.founded || '—'],
+    ['Employees', c.employees_approx ? `~${c.employees_approx} (${c.employees_bin})` : c.employees_bin],
+    ['Stage', c.stage_raw || c.stage], ['Total raised', c.total_raised_usd_m != null ? fmtM(c.total_raised_usd_m) : (c.total_raised_text || '—')],
+    ['Valuation', fmtM(c.valuation_usd_m)],
+    ['Last round', [lr.type, lr.amount_usd_m != null ? fmtM(lr.amount_usd_m) : null, lr.date].filter(Boolean).join(' · ') || '—'],
+    ['Model', DATA.models.find(m => m.id === c.model)?.name || '—'],
+  ];
+  const list = (title, arr) => arr && arr.length ? `<div class="dsec"><h4>${title}</h4><div class="chips">${arr.map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div></div>` : '';
+  const bullets = (title, arr) => arr && arr.length ? `<div class="dsec"><h4>${title}</h4><ul class="dl">${arr.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '';
+  const site = c.website ? (c.website.startsWith('http') ? c.website : 'https://' + c.website) : null;
+  const d = $('#drawer');
+  d.innerHTML = `<button class="btn close" type="button" id="dClose">Close</button>
+    <h2 id="dName">${esc(c.name)}</h2>
+    <div class="tag-line">${site ? `<a class="chip" href="${esc(site)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>` : ''}
+      ${c.status === 'acquired' ? `<span class="pill acq">acquired${c.parent ? ' by ' + esc(c.parent) : ''}</span>` : c.parent ? `<span class="pill">part of ${esc(c.parent)}</span>` : ''}
+      <span class="pill">${esc(c.scope)}</span>${c.verra && c.verra !== 'none' ? `<span class="pill hot">${c.verra === 'direct' ? 'direct Verra competitor' : 'partial Verra overlap'}</span>` : ''}${c.confidence ? `<span class="pill ${c.confidence === 'low' ? 'low' : ''}">confidence: ${esc(c.confidence)}</span>` : ''}</div>
+    <p style="margin:0 0 6px;font-size:15px">${esc(c.focus || '')}</p>
+    ${c.problem ? `<p style="margin:0 0 10px;color:var(--muted)"><b style="color:var(--ink)">Problem:</b> ${esc(c.problem)}</p>` : ''}
+    ${c.unique_angle ? `<p style="margin:0 0 12px;color:var(--muted)"><b style="color:var(--ink)">Unique angle:</b> ${esc(c.unique_angle)}</p>` : ''}
+    ${c.verra_reason ? `<p style="margin:0 0 12px;color:var(--muted)"><b style="color:var(--ink)">Vs Verra:</b> ${esc(c.verra_reason)}</p>` : ''}
+    <dl class="facts">${facts.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>
+    <div class="dsec"><h4>Ontology</h4><div class="chips">${c.categories.map(id => `<span class="chip btn ${id === c.primary ? 'solid' : ''}" data-cat="${esc(id)}"><i class="dot" style="background:${catById.get(id)?.color}"></i>${esc(catName(id))}${id === c.primary ? ' · main' : ''}</span>`).join('')}</div></div>
+    <div class="dsec"><h4>Products (${(c.products || []).length})</h4>${(c.products || []).map(p => `<div class="prod"><div class="pn">${esc(p.name)}</div><div class="pd">${esc(p.description || '')}</div><div class="chips">${(p.capabilities || []).map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div></div>`).join('')}</div>
+    ${list(`All capabilities (${(c.capabilities || []).length})`, c.capabilities)}
+    ${list('Captures from', c.captures)}${list('Buyers', c.customers)}${list('Works inside', c.surfaces)}${list('Deployment', c.deployment)}
+    ${c.ai_approach ? `<div class="dsec"><h4>AI approach</h4><p style="margin:0">${esc(c.ai_approach)}</p></div>` : ''}
+    ${list('Integrations', c.integrations)}${list('Named customers', c.customers_named)}${list('Investors', c.investors)}
+    ${bullets('Differentiators', c.differentiators)}${bullets('Recent news', c.news)}
+    ${c.founders && c.founders.length ? `<div class="dsec"><h4>Founders</h4><p style="margin:0">${esc(c.founders.join(', '))}</p></div>` : ''}
+    ${c.notes ? `<div class="dsec"><h4>Notes</h4><p style="margin:0;color:var(--muted)">${esc(c.notes)}</p></div>` : ''}
+    ${c.sources && c.sources.length ? `<div class="dsec src"><h4>Sources</h4><ul class="dl">${c.sources.filter(s => /^https?:\/\//.test(s)).map(s => `<li><a href="${esc(s)}" target="_blank" rel="noopener">${esc(s)}</a></li>`).join('')}</ul></div>` : ''}`;
+  d.hidden = false; $('#backdrop').hidden = false; d.scrollTop = 0;
+  $('#dClose').addEventListener('click', closeDrawer); $('#dClose').focus();
+  d.querySelectorAll('[data-cat]').forEach(el => el.addEventListener('click', () => { closeDrawer(); openCat(el.dataset.cat); }));
+}
+function closeDrawer() { $('#drawer').hidden = true; $('#backdrop').hidden = true; }
+$('#backdrop').addEventListener('click', closeDrawer);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeDrawer(); });
+
+/* ---------- method ---------- */
+let methodReady = false;
+function ensureMethod() {
+  if (methodReady) return; methodReady = true;
+  $('#steps').innerHTML = DATA.method.steps.map(s => `<li><div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div></li>`).join('');
+  $('#ontoFacets').innerHTML = DATA.method.facets.map(s => `<li>${esc(s)}</li>`).join('');
+  $('#caveats').innerHTML = DATA.method.caveats.map(s => `<li>${esc(s)}</li>`).join('');
+  $('#files').innerHTML = DATA.method.files.map(s => `<li><code>${esc(s[0])}</code> ${esc(s[1])}</li>`).join('');
+}
+
+/* ---------- boot: fetch profiles with byte progress ---------- */
+async function boot() {
+  const ld = $('#loading');
+  try {
+    const res = await fetch('companies.json');
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    const reader = res.body.getReader(); const chunks = []; let got = 0;
+    for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); got += value.length; ld.textContent = `Loading company profiles… ${(got / 1048576).toFixed(1)} MB`; }
+    const buf = new Uint8Array(got); let o = 0; chunks.forEach(c => { buf.set(c, o); o += c.length; });
+    DATA.companies = JSON.parse(new TextDecoder().decode(buf));
+  } catch (e) { ld.textContent = 'Could not load company profiles (' + e.message + ').'; return; }
+  byId = new Map(DATA.companies.map(c => [c.cid, c]));
+  DATA.companies.forEach(c => { c._s = [c.name, c.focus, c.unique_angle, ...(c.capabilities || []), ...(c.products || []).map(p => p.name + ' ' + (p.description || ''))].join(' ').toLowerCase(); });
+  $('#asof').textContent = `Snapshot ${DATA.asOf} · ${DATA.companies.length} companies · ${DATA.domains.length} domains · ${catById.size} categories`;
+  ld.hidden = true;
+  overview();
+  window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+  show(location.hash.slice(1));
+}
+boot();
+}
+</script>
+</body>
+</html>
