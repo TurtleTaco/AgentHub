@@ -41,3 +41,7 @@ python3 scripts/build_dataset.py        # → data/, ontology/mindmap.json, site
   funding and newcomers. Check `confidence` and `notes` before quoting numbers.
 - "Unknown" stage / headcount means not confidently known, not zero.
 - Incumbents are profiled only for their knowledge-AI products.
+
+## Published atlas
+https://claude.ai/artifact/DJTGShMX2sLP5rpjkMnjV9 (slug 639d7ec3-4724-478e-a53b-bb855ce24b70; republish
+`site/index.html` + `site/companies.json` after rebuilding)
