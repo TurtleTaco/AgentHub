@@ -27,7 +27,10 @@ def norm_domain(w):
                "appsource.microsoft.com", "chromewebstore.google.com", "substack.com", "wixsite.com")
     if any(w == g or w.endswith("." + g) for g in generic):
         return None
-    return w
+    # fold incumbents' product domains into the parent company
+    alias = {"cloud.google.com": "google.com", "workspace.google.com": "google.com", "slack.com": "salesforce.com",
+             "aws.amazon.com": "amazon.com", "azure.microsoft.com": "microsoft.com"}
+    return alias.get(w, w)
 
 
 def norm_name(n):
