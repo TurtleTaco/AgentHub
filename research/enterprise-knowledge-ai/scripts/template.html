@@ -772,7 +772,7 @@ let methodReady = false;
 function ensureMethod() {
   if (methodReady) return; methodReady = true;
   $('#steps').innerHTML = DATA.method.steps.map(s => `<li><div><b>${esc(s[0])}</b><span>${esc(s[1])}</span></div></li>`).join('');
-  $('#ontoFacets').innerHTML = DATA.method.facets.map(s => `<li>${esc(s)}</li>`).join('');
+  $('#ontoFacets').innerHTML = DATA.method.facets.map(s => Array.isArray(s) ? `<li><b>${esc(s[0])}</b>: ${esc(s[1])}</li>` : `<li>${esc(s)}</li>`).join('');
   $('#caveats').innerHTML = DATA.method.caveats.map(s => `<li>${esc(s)}</li>`).join('');
   $('#files').innerHTML = DATA.method.files.map(s => `<li><code>${esc(s[0])}</code> ${esc(s[1])}</li>`).join('');
 }

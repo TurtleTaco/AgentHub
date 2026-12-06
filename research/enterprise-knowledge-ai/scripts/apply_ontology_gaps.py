@@ -19,7 +19,7 @@ RULES = [  # (regex on gap text, category, make primary)
     (r"oversharing|need-to-know|access governance|ai (data )?security|ai firewall|permission-aware|guardrail", "MEM.govern", True),
     (r"insights? (/|and|&)? ?market[- ]research|insights teams", "CONV.voc", True),
     (r"research repositor|user research|ux research|feedback|roadmap|voice of (the )?customer", "CONV.voc", True),
-    (r"\bsre\b|incident|on-?call|observability", "VERT.code", True),
+    (r"\bsre\b|incident|on-?call", "VERT.code", True),
     (r"real estate|property|propert(y|ies)", "VERT.finance", True),
     (r"federated quer|data-access layer|live data access", "MEM.connect", True),
     (r"sovereign|national (model|llm|lab)", "SEARCH.private", True),
