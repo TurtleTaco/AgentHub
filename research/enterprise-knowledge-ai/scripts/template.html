@@ -105,7 +105,7 @@ td.r, th.r { text-align: right; font-variant-numeric: tabular-nums; white-space:
 .chip.btn:hover { border-color: var(--accent); }
 .chips { display: flex; flex-wrap: wrap; gap: 5px; }
 .pill { font-size: 11px; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); border: 1px solid var(--line); color: var(--muted); white-space: nowrap; }
-.pill.acq { color: var(--mark); border-color: currentColor; background: transparent; }
+.pill.bought { color: var(--mark); border-color: currentColor; background: transparent; }
 .pill.hot { color: var(--accent); border-color: currentColor; background: transparent; }
 .pill.low { color: var(--faint); }
 .map-layout { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 20px; align-items: start; }
@@ -428,7 +428,7 @@ function colChart(el, pairs) {
     <div class="col-labels">${pairs.map(p => `<span>${esc(p[0])}</span>`).join('')}</div>`;
 }
 function coListHTML(list, { showUA = true } = {}) {
-  return list.map(c => `<li><button type="button" data-cid="${esc(c.cid)}"><span class="nm">${esc(c.name)}${c.status === 'acquired' ? ' <span class="pill acq">acquired</span>' : ''}</span><span class="meta">${esc(coMeta(c))}</span>${showUA && c.unique_angle ? `<span class="ua">${esc(c.unique_angle)}</span>` : ''}</button></li>`).join('');
+  return list.map(c => `<li><button type="button" data-cid="${esc(c.cid)}"><span class="nm">${esc(c.name)}${c.status === 'acquired' ? ' <span class="pill bought">acquired</span>' : ''}</span><span class="meta">${esc(coMeta(c))}</span>${showUA && c.unique_angle ? `<span class="ua">${esc(c.unique_angle)}</span>` : ''}</button></li>`).join('');
 }
 function wireCoList(el) { el.querySelectorAll('button[data-cid]').forEach(b => b.addEventListener('click', () => openDrawer(b.dataset.cid))); }
 
@@ -718,7 +718,7 @@ function renderDir() {
   const sorters = { name: (a, b) => a.name.localeCompare(b.name), raised: sortByRaised, founded: (a, b) => (b.founded || 0) - (a.founded || 0), breadth: (a, b) => b.categories.length - a.categories.length, verra: (a, b) => (b.verra_sim || 0) - (a.verra_sim || 0) || sortByRaised(a, b) };
   l.sort(sorters[sort]);
   $('#dirCount').textContent = `${l.length} of ${DATA.companies.length} companies`;
-  $('#dirBody').innerHTML = l.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill acq">acq.</span>' : ''}${c.scope === 'adjacent' ? ' <span class="pill">adjacent</span>' : ''}${c.verra === 'direct' ? ' <span class="pill hot">Verra rival</span>' : ''}</td>
+  $('#dirBody').innerHTML = l.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill bought">acq.</span>' : ''}${c.scope === 'adjacent' ? ' <span class="pill">adjacent</span>' : ''}${c.verra === 'direct' ? ' <span class="pill hot">Verra rival</span>' : ''}</td>
     <td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${esc(c.founded || '—')}</td><td>${esc(c.stage)}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td><td class="mono" style="white-space:nowrap">${esc(c.employees_bin)}</td></tr>`).join('');
   $('#dirBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
 }
@@ -742,7 +742,7 @@ function openDrawer(cid) {
   d.innerHTML = `<button class="btn close" type="button" id="dClose">Close</button>
     <h2 id="dName">${esc(c.name)}</h2>
     <div class="tag-line">${site ? `<a class="chip" href="${esc(site)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>` : ''}
-      ${c.status === 'acquired' ? `<span class="pill acq">acquired${c.parent ? ' by ' + esc(c.parent) : ''}</span>` : c.parent ? `<span class="pill">part of ${esc(c.parent)}</span>` : ''}
+      ${c.status === 'acquired' ? `<span class="pill bought">acquired${c.parent ? ' by ' + esc(c.parent) : ''}</span>` : c.parent ? `<span class="pill">part of ${esc(c.parent)}</span>` : ''}
       <span class="pill">${esc(c.scope)}</span>${c.verra && c.verra !== 'none' ? `<span class="pill hot">${c.verra === 'direct' ? 'direct Verra competitor' : 'partial Verra overlap'}</span>` : ''}${c.confidence ? `<span class="pill ${c.confidence === 'low' ? 'low' : ''}">confidence: ${esc(c.confidence)}</span>` : ''}</div>
     <p style="margin:0 0 6px;font-size:15px">${esc(c.focus || '')}</p>
     ${c.problem ? `<p style="margin:0 0 10px;color:var(--muted)"><b style="color:var(--ink)">Problem:</b> ${esc(c.problem)}</p>` : ''}
