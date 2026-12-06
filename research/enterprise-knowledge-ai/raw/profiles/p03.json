@@ -1959,5 +1959,1000 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge only. Founders, founding year, HQ city and funding unverified; integrations approximate."
+ },
+ {
+  "cid": "K0236",
+  "name": "Ravenna",
+  "website": "ravenna.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Seattle",
+  "hq_country": "United States",
+  "founded": 2024,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed early stage (unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI-native internal help desk in Slack: AI agents answer employee IT/HR/ops questions from company knowledge, triage requests and automate workflows.",
+  "problem": "Internal requests in Slack get lost; teams re-answer documented questions manually.",
+  "products": [
+   {
+    "name": "Ravenna help desk",
+    "description": "Slack-native ticketing turning messages into tracked requests across IT, HR, finance and ops queues.",
+    "capabilities": [
+     "create tickets from chat",
+     "route requests",
+     "track sla"
+    ]
+   },
+   {
+    "name": "Ravenna AI agent",
+    "description": "Agent answering employee questions from connected knowledge sources and resolving common requests.",
+    "capabilities": [
+     "answer employee questions",
+     "automate resolutions"
+    ]
+   },
+   {
+    "name": "Knowledge & workflows",
+    "description": "Connect docs/wikis as knowledge; build automated workflows (e.g., access requests).",
+    "capabilities": [
+     "sync knowledge sources",
+     "automate access requests",
+     "build workflows"
+    ]
+   }
+  ],
+  "capabilities": [
+   "create tickets from chat",
+   "route requests",
+   "track sla",
+   "answer employee questions",
+   "automate resolutions",
+   "sync knowledge sources",
+   "automate access requests",
+   "build workflows"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "HR & L&D",
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Slack / Teams",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM agents with retrieval over connected knowledge, embedded in Slack workflows.",
+  "integrations": [
+   "Slack",
+   "Confluence",
+   "Notion",
+   "Google Drive",
+   "Okta"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Slack-native from day one",
+   "Covers all internal teams, not only IT"
+  ],
+  "news": [],
+  "primary": "SEARCH.selfserve",
+  "categories": [
+   "SEARCH.selfserve",
+   "APPLY.workers"
+  ],
+  "model": "point",
+  "unique_angle": "Slack-native AI help desk for all internal service teams.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Seattle and ~2024 founding per batch note (unverified). Founders and funding unknown (a seed/Series A of ~$15M may have been reported - unverified). Integrations assumed."
+ },
+ {
+  "cid": "K0237",
+  "name": "Siit",
+  "website": "siit.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Internal service desk inside Slack/Teams where AI answers IT, HR and ops questions from a knowledge base and automates requests using HRIS/MDM/identity data.",
+  "problem": "IT and HR teams drown in repetitive internal requests across chat channels.",
+  "products": [
+   {
+    "name": "Siit service desk",
+    "description": "Ticketing for IT, HR and ops in Slack/Teams with SLAs, queues and dashboards.",
+    "capabilities": [
+     "create tickets from chat",
+     "route requests",
+     "track sla",
+     "service analytics"
+    ]
+   },
+   {
+    "name": "Siit AI",
+    "description": "AI answers from knowledge base, ticket categorisation and suggested replies.",
+    "capabilities": [
+     "answer employee questions",
+     "classify tickets",
+     "suggest replies"
+    ]
+   },
+   {
+    "name": "Knowledge base",
+    "description": "Internal articles plus synced docs used for AI answers.",
+    "capabilities": [
+     "author kb articles",
+     "sync knowledge sources"
+    ]
+   },
+   {
+    "name": "Workflows & asset management",
+    "description": "Automations using HRIS, identity and device data; asset inventory.",
+    "capabilities": [
+     "automate access requests",
+     "automate onboarding",
+     "track it assets"
+    ]
+   }
+  ],
+  "capabilities": [
+   "create tickets from chat",
+   "route requests",
+   "track sla",
+   "service analytics",
+   "answer employee questions",
+   "classify tickets",
+   "suggest replies",
+   "author kb articles",
+   "sync knowledge sources",
+   "automate access requests",
+   "automate onboarding",
+   "track it assets"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications",
+   "Structured data"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "HR & L&D",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Slack / Teams",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM answers grounded in KB and HRIS/identity context; triage automation.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Okta",
+   "Google Workspace",
+   "Notion",
+   "Confluence"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Unified IT/HR/ops desk in chat",
+   "Uses HRIS and identity context for answers"
+  ],
+  "news": [],
+  "primary": "SEARCH.selfserve",
+  "categories": [
+   "SEARCH.selfserve",
+   "APPLY.workers"
+  ],
+  "model": "point",
+  "unique_angle": "European chat-native internal service desk spanning IT and HR.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Paris per batch note. Founding year (~2021), founders and funding unverified; integrations assumed."
+ },
+ {
+  "cid": "K0012",
+  "name": "Artium",
+  "website": "artium.ai",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "AlixPartners",
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by AlixPartners (2026)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": null,
+   "date": null,
+   "leads": [
+    "AlixPartners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Agentic AI consultancy that embeds with enterprises to build custom AI agents and software on their data and processes; now part of AlixPartners.",
+  "problem": "Enterprises lack talent to turn internal data and processes into production AI agents.",
+  "products": [
+   {
+    "name": "Agentic AI engineering services",
+    "description": "Forward-deployed teams designing and building custom AI agents and applications on client data.",
+    "capabilities": [
+     "build custom ai agents",
+     "integrate enterprise data",
+     "deploy ai applications"
+    ]
+   },
+   {
+    "name": "AI strategy & product services",
+    "description": "Product strategy, design and engineering for AI-native software.",
+    "capabilities": [
+     "define ai strategy",
+     "design ai products"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build custom ai agents",
+   "integrate enterprise data",
+   "deploy ai applications",
+   "define ai strategy",
+   "design ai products"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "People-delivered service"
+  ],
+  "deployment": [],
+  "ai_approach": "Custom agent builds on client data using commercial LLMs; delivered as services.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Agentic-AI-native consultancy",
+   "Now backed by AlixPartners' advisory reach"
+  ],
+  "news": [
+   "2026: Acquired by AlixPartners (month unverified)"
+  ],
+  "primary": "APPLY.services",
+  "categories": [
+   "APPLY.services",
+   "APPLY.builders"
+  ],
+  "model": "services",
+  "unique_angle": "Boutique agent-building consultancy folded into a turnaround/advisory firm.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.consulting.us/news/13821/alixpartners-buys-agentic-ai-consultancy-artium"
+  ],
+  "notes": "Acquisition by AlixPartners per batch evidence URL (2026; month not known). Founders, founding year, HQ city and headcount from model knowledge are uncertain and left null."
+ },
+ {
+  "cid": "K0071",
+  "name": "Faculty",
+  "website": "faculty.ai",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Accenture",
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": 2014,
+  "founders": [
+   "Marc Warner",
+   "Angie Ma",
+   "Andrew Brookes"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquisition by Accenture announced early 2026",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Pre-acquisition funding incl. ~$40M+ growth round led by Apax Digital (2021) - unverified; total not confirmed",
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": null,
+   "date": "2026",
+   "leads": [
+    "Accenture"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Apax Digital"
+  ],
+  "focus": "Applied AI firm building decision-intelligence systems that model client operations from enterprise and government data (Frontier platform) plus forward-deployed AI services and AI safety work.",
+  "problem": "Large organisations struggle to turn operational data into reliable AI-driven decisions.",
+  "products": [
+   {
+    "name": "Faculty Frontier",
+    "description": "Decision-intelligence platform modelling operations (cause-effect) to forecast, simulate scenarios and recommend actions.",
+    "capabilities": [
+     "model operations",
+     "forecast demand",
+     "simulate scenarios",
+     "recommend actions"
+    ]
+   },
+   {
+    "name": "Applied AI services",
+    "description": "Forward-deployed teams building bespoke AI and GenAI systems on client data for enterprises and government.",
+    "capabilities": [
+     "build custom ai systems",
+     "integrate enterprise data",
+     "deploy ml models"
+    ]
+   },
+   {
+    "name": "AI safety & evaluation",
+    "description": "Red-teaming and evaluation of frontier models for labs and government.",
+    "capabilities": [
+     "red-team ai models",
+     "evaluate ai safety"
+    ]
+   }
+  ],
+  "capabilities": [
+   "model operations",
+   "forecast demand",
+   "simulate scenarios",
+   "recommend actions",
+   "build custom ai systems",
+   "integrate enterprise data",
+   "deploy ml models",
+   "red-team ai models",
+   "evaluate ai safety"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Operations & process excellence",
+   "Public sector",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "People-delivered service"
+  ],
+  "deployment": [],
+  "ai_approach": "Causal/decision-intelligence modelling plus ML and LLM systems built on client data by embedded teams.",
+  "integrations": [],
+  "customers_named": [
+   "NHS England"
+  ],
+  "differentiators": [
+   "Decision-intelligence platform plus elite services team",
+   "Deep UK public-sector track record",
+   "Frontier AI safety credentials"
+  ],
+  "news": [
+   "2026: Accenture agreed to acquire Faculty (announced early 2026)"
+  ],
+  "primary": "DATA.decision",
+  "categories": [
+   "DATA.decision",
+   "APPLY.services",
+   "VERT.public"
+  ],
+  "model": "services",
+  "unique_angle": "Decision-intelligence software paired with forward-deployed AI engineering.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.computerworld.com/article/4113397/accenture-to-acquire-uk-ai-startup-faculty-2.html"
+  ],
+  "notes": "Accenture acquisition per batch evidence (early 2026; deal value not known here). Founders/2014/London well known (formerly ASI Data Science). Headcount ~400 estimate; 2021 Apax-led round amount unverified. NHS work (COVID-19 data) from model knowledge."
+ },
+ {
+  "cid": "K0097",
+  "name": "Invisible Technologies",
+  "website": "invisible.co",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2015,
+  "founders": [
+   "Francis Pedraza"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Growth/PE",
+  "stage_raw": "$100M growth round Sep 2025 at $2B+ valuation",
+  "total_raised_usd_m": null,
+  "total_raised_text": "$100M (Sep 2025) plus small earlier rounds; cumulative not confirmed",
+  "last_round": {
+   "type": "Growth",
+   "amount_usd_m": 100,
+   "date": "2025-09",
+   "leads": [
+    "Vanara Capital"
+   ]
+  },
+  "valuation_usd_m": 2000,
+  "investors": [
+   "Vanara Capital"
+  ],
+  "focus": "Expert-operator plus AI firm: trains and evaluates frontier models (RLHF data) and builds enterprise AI agents and workflows from client processes and data.",
+  "problem": "Labs need expert training data; enterprises can't operationalise AI on messy internal processes.",
+  "products": [
+   {
+    "name": "AI training & evaluation",
+    "description": "Expert human feedback, data creation and evaluation for frontier model developers.",
+    "capabilities": [
+     "generate training data",
+     "rlhf feedback",
+     "evaluate model outputs"
+    ]
+   },
+   {
+    "name": "Enterprise AI platform & services",
+    "description": "Data, agent and process-orchestration platform with forward-deployed teams building custom agents on client data (platform naming unverified).",
+    "capabilities": [
+     "clean enterprise data",
+     "build custom ai agents",
+     "orchestrate human-in-the-loop workflows",
+     "deploy ai applications"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate training data",
+   "rlhf feedback",
+   "evaluate model outputs",
+   "clean enterprise data",
+   "build custom ai agents",
+   "orchestrate human-in-the-loop workflows",
+   "deploy ai applications",
+   "fine-tune models"
+  ],
+  "captures": [
+   "Workflows & screen activity",
+   "Structured data",
+   "Documents & content",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Operations & process excellence",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "People-delivered service",
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Human experts plus models: RLHF/evaluation for labs; custom agents and fine-tuning on client process data.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Large expert workforce for AI training",
+   "Combines model training with enterprise deployment"
+  ],
+  "news": [
+   "2025-09: Raised $100M at $2B+ valuation led by Vanara Capital",
+   "2025-01: Matt Fitzpatrick (ex-McKinsey QuantumBlack) became CEO (unverified month)"
+  ],
+  "primary": "APPLY.services",
+  "categories": [
+   "APPLY.services",
+   "MEM.models",
+   "APPLY.workers"
+  ],
+  "model": "services",
+  "unique_angle": "AI-training workforce repurposed to build enterprise agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://siliconangle.com/2025/09/16/ai-data-provider-invisible-raises-100m-2b-valuation/"
+  ],
+  "notes": "Funding and valuation from batch evidence (SiliconANGLE). ~$134M 2024 revenue (Sacra est.) per batch note. Scope set adjacent: main revenue is frontier-model training data (not company knowledge). CEO change and HQ from model knowledge (unverified). Headcount: small core staff plus large contractor network."
+ },
+ {
+  "cid": "K1020",
+  "name": "Globant",
+  "website": "globant.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Luxembourg",
+  "hq_country": "Luxembourg",
+  "founded": 2003,
+  "founders": [
+   "Martín Migoya",
+   "Guibert Englebienne",
+   "Martín Umaran",
+   "Néstor Nocetti"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NYSE: GLOB",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Public company",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "IT services firm whose Globant Enterprise AI platform (from GeneXus) builds knowledge-grounded assistants and agents on client data, sold with AI Pods subscriptions and Augoor code intelligence.",
+  "problem": "Enterprises need partners and a platform to turn internal knowledge and code into AI agents.",
+  "products": [
+   {
+    "name": "Globant Enterprise AI",
+    "description": "Model-agnostic platform to build RAG assistants, agents and flows over enterprise data with governance and cost control.",
+    "capabilities": [
+     "build rag assistants",
+     "build ai agents",
+     "orchestrate agent flows",
+     "switch llm providers",
+     "govern ai usage"
+    ]
+   },
+   {
+    "name": "AI Pods",
+    "description": "Subscription-based delivery of agentic AI capacity supervised by Globant experts.",
+    "capabilities": [
+     "deliver ai-augmented services",
+     "supervise ai agents"
+    ]
+   },
+   {
+    "name": "Augoor",
+    "description": "Code intelligence tool mapping large codebases into knowledge graphs and generating documentation.",
+    "capabilities": [
+     "map codebase knowledge",
+     "generate code documentation",
+     "answer questions about code"
+    ]
+   },
+   {
+    "name": "AI consulting & engineering services",
+    "description": "Forward-deployed teams implementing AI on client systems.",
+    "capabilities": [
+     "build custom ai systems",
+     "integrate enterprise data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build rag assistants",
+   "build ai agents",
+   "orchestrate agent flows",
+   "switch llm providers",
+   "govern ai usage",
+   "deliver ai-augmented services",
+   "supervise ai agents",
+   "map codebase knowledge",
+   "generate code documentation",
+   "answer questions about code",
+   "build custom ai systems",
+   "integrate enterprise data"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Engineering & R&D",
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "People-delivered service",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Model-agnostic agent/RAG platform derived from GeneXus, plus code knowledge graphs, delivered with services.",
+  "integrations": [
+   "OpenAI",
+   "Anthropic",
+   "Google Gemini",
+   "AWS Bedrock",
+   "Azure OpenAI",
+   "Salesforce",
+   "SAP"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Platform plus ~30,000-person delivery capacity",
+   "Subscription AI Pods pricing model",
+   "Code knowledge via Augoor"
+  ],
+  "news": [
+   "2025: Launched AI Pods subscription model for agentic services (month unverified)"
+  ],
+  "primary": "APPLY.services",
+  "categories": [
+   "APPLY.services",
+   "APPLY.builders",
+   "VERT.code"
+  ],
+  "model": "services",
+  "unique_angle": "Large IT services firm packaging its own agent platform and subscriptions.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Incumbent: profile limited to Enterprise AI, AI Pods, Augoor. Employees ~30,000 (company-wide). Founders and NYSE listing well known; HQ legally Luxembourg, operational roots Buenos Aires. Integration list and AI Pods launch timing from model knowledge (unverified)."
+ },
+ {
+  "cid": "K0779",
+  "name": "VAST Data (InsightEngine)",
+  "website": "vastdata.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2016,
+  "founders": [
+   "Renen Hallak",
+   "Shachar Fienblit",
+   "Jeff Denworth"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series E (Dec 2023); later rounds reported but unverified",
+  "total_raised_usd_m": 381,
+  "total_raised_text": "~$381M through Series E $118M (Dec 2023) per model knowledge; 2025 reports of a much larger round unverified",
+  "last_round": {
+   "type": "Series E",
+   "amount_usd_m": 118,
+   "date": "2023-12",
+   "leads": [
+    "Fidelity Management & Research"
+   ]
+  },
+  "valuation_usd_m": 9100,
+  "investors": [
+   "Fidelity Management & Research",
+   "NEA",
+   "BOND",
+   "Drive Capital",
+   "Goldman Sachs",
+   "Dell Technologies Capital"
+  ],
+  "focus": "AI data platform (AI OS) whose InsightEngine continuously embeds and indexes enterprise files and data at ingest for real-time, permission-aware RAG and agents.",
+  "problem": "Enterprise RAG needs fresh, secure, scalable indexing of huge unstructured data estates.",
+  "products": [
+   {
+    "name": "VAST DataStore",
+    "description": "All-flash scale-out file/object storage for AI workloads.",
+    "capabilities": [
+     "store unstructured data",
+     "serve ai training data"
+    ]
+   },
+   {
+    "name": "VAST DataBase",
+    "description": "Transactional/analytical database incl. vector storage and search at exabyte scale.",
+    "capabilities": [
+     "store vector embeddings",
+     "vector search",
+     "query structured data"
+    ]
+   },
+   {
+    "name": "VAST DataEngine",
+    "description": "Event-driven serverless compute triggered on data changes.",
+    "capabilities": [
+     "trigger data pipelines",
+     "run serverless functions"
+    ]
+   },
+   {
+    "name": "VAST InsightEngine",
+    "description": "With NVIDIA NIM, embeds and indexes data as it lands for real-time retrieval and RAG with access controls.",
+    "capabilities": [
+     "embed data at ingest",
+     "index knowledge for rag",
+     "enforce access permissions",
+     "real-time retrieval"
+    ]
+   },
+   {
+    "name": "VAST AgentEngine",
+    "description": "Runtime for deploying and orchestrating AI agents on the platform.",
+    "capabilities": [
+     "deploy ai agents",
+     "orchestrate agents"
+    ]
+   },
+   {
+    "name": "VAST DataSpace",
+    "description": "Global namespace spanning edge, core and cloud.",
+    "capabilities": [
+     "federate data globally"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store unstructured data",
+   "serve ai training data",
+   "store vector embeddings",
+   "vector search",
+   "query structured data",
+   "trigger data pipelines",
+   "run serverless functions",
+   "embed data at ingest",
+   "index knowledge for rag",
+   "enforce access permissions",
+   "real-time retrieval",
+   "deploy ai agents",
+   "orchestrate agents",
+   "federate data globally"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Storage-native continuous embedding and vector indexing with NVIDIA NIM models for real-time RAG.",
+  "integrations": [
+   "NVIDIA NIM",
+   "NVIDIA AI Enterprise",
+   "Kafka",
+   "Spark"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "RAG indexing built into storage layer",
+   "Exabyte-scale vector search",
+   "Close NVIDIA partnership"
+  ],
+  "news": [
+   "2024-10: Announced InsightEngine with NVIDIA (unverified month)",
+   "2025-05: Launched VAST AI OS including AgentEngine (unverified month)"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "MEM.vector",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Storage vendor embedding RAG indexing directly at the data layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders/2016/Series E $118M at $9.1B (Fidelity) fairly well known; cumulative $381M approximate. Co-founder Alon Horev omitted (uncertain). 2025 press reported talks of a raise at far higher valuation (unverified). Headcount ~1,000 (unverified). Product dates unverified."
+ },
+ {
+  "cid": "K0384",
+  "name": "Ada",
+  "website": "ada.cx",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Toronto",
+  "hq_country": "Canada",
+  "founded": 2016,
+  "founders": [
+   "Mike Murchison",
+   "David Hariri"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C (May 2021)",
+  "total_raised_usd_m": 190,
+  "total_raised_text": "~$190M cumulative incl. $130M Series C (2021) - model knowledge",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 130,
+   "date": "2021-05",
+   "leads": [
+    "Spark Capital",
+    "Tiger Global"
+   ]
+  },
+  "valuation_usd_m": 1200,
+  "investors": [
+   "Spark Capital",
+   "Tiger Global",
+   "Accel",
+   "Bessemer Venture Partners",
+   "FirstMark Capital"
+  ],
+  "focus": "AI customer-service agent that reasons over company knowledge, policies and connected systems to resolve inquiries across chat, email and voice; knowledge is coached and tested.",
+  "problem": "Support volume grows faster than headcount; scripted bots fail to resolve issues.",
+  "products": [
+   {
+    "name": "Ada AI Agent (Reasoning Engine)",
+    "description": "LLM agent resolving customer inquiries using knowledge, guidance and actions across channels.",
+    "capabilities": [
+     "resolve customer inquiries",
+     "reason over policies",
+     "follow company guidance"
+    ]
+   },
+   {
+    "name": "Knowledge / Knowledge Hub",
+    "description": "Ingests help-centre and internal content; flags gaps and coaches the agent.",
+    "capabilities": [
+     "ingest help center content",
+     "detect knowledge gaps",
+     "coach ai agent"
+    ]
+   },
+   {
+    "name": "Actions",
+    "description": "API integrations letting the agent act in backend systems (orders, accounts, refunds).",
+    "capabilities": [
+     "execute backend actions",
+     "personalise responses"
+    ]
+   },
+   {
+    "name": "Ada Voice & Email",
+    "description": "Agent extended to phone and email channels.",
+    "capabilities": [
+     "answer voice calls",
+     "answer support emails"
+    ]
+   },
+   {
+    "name": "Testing, coaching & reporting",
+    "description": "Simulations, automated resolution measurement and performance insights.",
+    "capabilities": [
+     "simulate conversations",
+     "measure automated resolution",
+     "analyse support topics"
+    ]
+   }
+  ],
+  "capabilities": [
+   "resolve customer inquiries",
+   "reason over policies",
+   "follow company guidance",
+   "ingest help center content",
+   "detect knowledge gaps",
+   "coach ai agent",
+   "execute backend actions",
+   "personalise responses",
+   "answer voice calls",
+   "answer support emails",
+   "simulate conversations",
+   "measure automated resolution",
+   "analyse support topics"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Multi-model LLM reasoning engine grounded in customer knowledge base, guidance and API actions.",
+  "integrations": [
+   "Zendesk",
+   "Salesforce",
+   "Shopify",
+   "Genesys",
+   "Twilio"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Mature enterprise CX automation vendor",
+   "Coaching-based knowledge management for the agent",
+   "Automated-resolution metric pricing"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.quality",
+   "CONV.voc"
+  ],
+  "model": "point",
+  "unique_angle": "Veteran CX automation player rebuilt around an LLM reasoning engine.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders, Toronto, 2021 Series C ($130M at ~$1.2B) well known; cumulative total and headcount approximate. Product module names approximate; integrations list unverified."
  }
 ]

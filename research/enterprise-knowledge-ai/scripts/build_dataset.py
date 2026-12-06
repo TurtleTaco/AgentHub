@@ -50,6 +50,17 @@ def main():
     domains = sorted(ONTO["domains"], key=lambda d: STAGE_ORDER.get(d.get("stage"), 9))
     cat2dom = {c["id"]: d["id"] for d in domains for c in d["categories"]}
     profiles = load_profiles()
+    ov_path = J("data", "overrides.json")
+    overrides = json.load(open(ov_path)) if os.path.exists(ov_path) else {}
+    for p in profiles:
+        o = overrides.get(p.get("cid"))
+        if not o:
+            continue
+        add = o.get("add_categories", [])
+        p["categories"] = list(dict.fromkeys((p.get("categories") or []) + add))
+        for k, v in o.items():
+            if k != "add_categories":
+                p[k] = v
     kept, excluded, seen = [], [], set()
     for p in profiles:
         key = (p.get("name") or "").strip().lower()

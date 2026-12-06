@@ -2885,5 +2885,857 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Model knowledge. Founder Pukar Hamal (CEO) confident; co-founders unknown. Funding (Series A ~$21M?) unverified, left null. Headcount likely 201-500 given analyst team but unverified."
+ },
+ {
+  "cid": "K0356",
+  "name": "Skypher",
+  "website": "skypher.co",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI tool that auto-completes security questionnaires and vendor assessments from a company's past answers and security documentation, including inside third-party portals.",
+  "problem": "Repetitive security questionnaires across formats and portals slow sales cycles.",
+  "products": [
+   {
+    "name": "Skypher Questionnaire Automation",
+    "description": "AI fills questionnaires in spreadsheets, documents and online portals from the knowledge base and prior responses.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "maintain answer library",
+     "fill questionnaires in third-party portals",
+     "import questionnaire files"
+    ]
+   },
+   {
+    "name": "Skypher Trust Center",
+    "description": "Trust portal sharing security posture and documents (unverified).",
+    "capabilities": [
+     "publish trust center"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft security questionnaire answers",
+   "maintain answer library",
+   "fill questionnaires in third-party portals",
+   "import questionnaire files",
+   "publish trust center"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM retrieval and drafting over past answers and policy documents; browser extension for portal-based questionnaires (unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Handles questionnaires inside external portals (unverified)"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Portal-agnostic questionnaire autofill.",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from a library of the company's own past answers (narrow document type).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founders, HQ, founding year, funding, headcount unknown. Trust center and browser extension unverified."
+ },
+ {
+  "cid": "K0355",
+  "name": "TrustCloud",
+  "website": "trustcloud.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Tejas Ranade"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Trust assurance platform that uses AI to answer security questionnaires and run a trust center from the company's controls, policies and evidence.",
+  "problem": "Proving security posture to customers and auditors is manual and slow.",
+  "products": [
+   {
+    "name": "TrustShare",
+    "description": "Trust center plus AI questionnaire answering grounded in the company's controls, policies and prior answers.",
+    "capabilities": [
+     "publish trust center",
+     "draft security questionnaire answers",
+     "answer from security documentation",
+     "maintain answer library"
+    ]
+   },
+   {
+    "name": "TrustOps / compliance automation",
+    "description": "Control monitoring and audit readiness across frameworks (product naming unverified).",
+    "capabilities": [
+     "monitor compliance controls",
+     "collect audit evidence"
+    ]
+   },
+   {
+    "name": "TrustRegister (risk)",
+    "description": "Risk register and quantification (naming unverified).",
+    "capabilities": [
+     "manage risk register"
+    ]
+   }
+  ],
+  "capabilities": [
+   "publish trust center",
+   "draft security questionnaire answers",
+   "answer from security documentation",
+   "maintain answer library",
+   "monitor compliance controls",
+   "collect audit evidence",
+   "manage risk register"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM retrieval over controls, policies and evidence to auto-answer questionnaires with human approval.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Trust-sharing-first positioning (TrustShare) rather than audit-first"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Trust center and AI questionnaire answers as the lead product.",
+  "verra": "partial",
+  "verra_reason": "Drafts questionnaire responses from the company's own documentation and past answers (narrow).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Formerly Kintent. Founder/CEO Tejas Ranade moderately confident. HQ city, founding year, funding, headcount unverified. Product module names unverified."
+ },
+ {
+  "cid": "K0349",
+  "name": "Vanta (Questionnaire Automation / Trust Center)",
+  "website": "vanta.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2018,
+  "founders": [
+   "Christina Cacioppo",
+   "Erik Goldman"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series D (2025)",
+  "total_raised_usd_m": 504,
+  "total_raised_text": "~$504M total after $150M Series D (model knowledge, verify)",
+  "last_round": {
+   "type": "Series D",
+   "amount_usd_m": 150,
+   "date": "2025-07",
+   "leads": [
+    "Wellington Management"
+   ]
+  },
+  "valuation_usd_m": 4150,
+  "investors": [
+   "Wellington Management",
+   "Sequoia Capital",
+   "Craft Ventures",
+   "Goldman Sachs Alternatives",
+   "J.P. Morgan",
+   "Y Combinator",
+   "CrowdStrike Falcon Fund",
+   "Atlassian Ventures"
+  ],
+  "focus": "Trust management platform whose AI Questionnaire Automation and Trust Center answer buyers' security reviews from the company's policies, controls evidence and past answers.",
+  "problem": "Security reviews and compliance evidence requests slow deals and drain teams.",
+  "products": [
+   {
+    "name": "Vanta compliance automation",
+    "description": "Continuous monitoring and evidence collection for SOC 2, ISO 27001, HIPAA, GDPR and 30+ frameworks.",
+    "capabilities": [
+     "monitor compliance controls",
+     "collect audit evidence",
+     "manage policies"
+    ]
+   },
+   {
+    "name": "Questionnaire Automation",
+    "description": "AI answers security questionnaires from Vanta data, policies, knowledge base and previous responses, with a browser extension for portals.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "maintain answer library",
+     "answer from security documentation",
+     "fill questionnaires in third-party portals"
+    ]
+   },
+   {
+    "name": "Vanta Trust Center",
+    "description": "Public trust center with live control status, documents and AI Q&A for prospects.",
+    "capabilities": [
+     "publish trust center",
+     "share security documents securely",
+     "answer buyer questions via ai"
+    ]
+   },
+   {
+    "name": "Vanta AI Agent",
+    "description": "Agent that automates compliance workflows, policy checks and evidence review (2025).",
+    "capabilities": [
+     "automate compliance tasks",
+     "check documents against policies"
+    ]
+   },
+   {
+    "name": "Vendor Risk Management",
+    "description": "AI-assisted review of vendor security documents and questionnaires.",
+    "capabilities": [
+     "assess vendor security documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "monitor compliance controls",
+   "collect audit evidence",
+   "manage policies",
+   "draft security questionnaire answers",
+   "maintain answer library",
+   "answer from security documentation",
+   "fill questionnaires in third-party portals",
+   "publish trust center",
+   "share security documents securely",
+   "answer buyer questions via ai",
+   "automate compliance tasks",
+   "check documents against policies",
+   "assess vendor security documents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM retrieval grounded in live control evidence, policies and approved answers; agents automate compliance workflows.",
+  "integrations": [
+   "AWS",
+   "Google Cloud",
+   "Azure",
+   "Okta",
+   "GitHub",
+   "Jira",
+   "Slack",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Answers grounded in live control data, not just a static library",
+   "Category leader by customer count"
+  ],
+  "news": [
+   "2024-07: raised $150M Series C at $2.45B valuation led by Sequoia",
+   "2025-07: raised $150M Series D at $4.15B valuation led by Wellington Management"
+  ],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "suite",
+  "unique_angle": "Questionnaire answers grounded in continuously monitored compliance data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Only the questionnaire/trust products are knowledge-AI; core is compliance automation (adjacent/suite). Funding and valuation fairly confident; total ~$504M approximate. Headcount (~800-1,000+) approximate. Investor list partly from memory."
+ },
+ {
+  "cid": "K0352",
+  "name": "Whistic",
+  "website": "whistic.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Pleasant Grove",
+  "hq_country": "United States",
+  "founded": 2015,
+  "founders": [
+   "Nick Sorensen"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B ~$35M led by JMI Equity reported (verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "JMI Equity"
+  ],
+  "focus": "Vendor security network with trust center profiles and an AI Assessment Copilot that answers questionnaires and reviews vendors from security documentation.",
+  "problem": "Both selling and buying companies waste time exchanging and reviewing security questionnaires.",
+  "products": [
+   {
+    "name": "Whistic Trust Center / Profile",
+    "description": "Shareable security profile and trust center with documents, certifications and standard questionnaire answers.",
+    "capabilities": [
+     "publish trust center",
+     "share security documents securely"
+    ]
+   },
+   {
+    "name": "Assessment Copilot",
+    "description": "AI answers inbound questionnaires from the company's security documentation and knowledge base.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "answer from security documentation",
+     "maintain answer library"
+    ]
+   },
+   {
+    "name": "Vendor assessment (TPRM) with AI",
+    "description": "AI reviews vendor SOC reports and documents to complete assessments for buyers.",
+    "capabilities": [
+     "assess vendor security documents",
+     "summarize audit reports"
+    ]
+   }
+  ],
+  "capabilities": [
+   "publish trust center",
+   "share security documents securely",
+   "draft security questionnaire answers",
+   "answer from security documentation",
+   "maintain answer library",
+   "assess vendor security documents",
+   "summarize audit reports"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLMs extract and match answers from security documents (SOC 2, policies) to questionnaire items for both sell- and buy-side.",
+  "integrations": [
+   "Salesforce",
+   "Slack",
+   "ServiceNow"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Two-sided: trust center for sellers plus AI vendor assessment for buyers"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Two-sided security review network with AI on both sides.",
+  "verra": "partial",
+  "verra_reason": "Drafts questionnaire responses from the company's own security documentation (narrow).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Utah HQ fairly confident (city Pleasant Grove/Lehi uncertain). Founder Nick Sorensen (CEO) moderately confident; other co-founders unknown. Funding amount/date unverified, left null. Headcount unknown."
+ },
+ {
+  "cid": "K0144",
+  "name": "RiskAssessmentAI",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Automates answers to security questionnaires and risk assessments from a company's security and compliance documentation.",
+  "problem": "Manual security questionnaire answering is slow and repetitive.",
+  "products": [
+   {
+    "name": "RiskAssessmentAI",
+    "description": "AI tool that drafts security questionnaire responses from uploaded policies and compliance documents.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "answer from security documentation",
+     "import questionnaire files"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft security questionnaire answers",
+   "answer from security documentation",
+   "import questionnaire files"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM retrieval over uploaded security documents to draft answers (inferred).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Small, low-cost questionnaire automation tool (inferred).",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from the company's own documentation (narrow document type).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.g2.com/products/riskassessmentai/discuss"
+  ],
+  "notes": "Very small vendor; almost nothing known beyond G2 listing and batch one-liner. Website, founders, HQ, funding unknown. Profile largely inferred."
+ },
+ {
+  "cid": "K0182",
+  "name": "Vendict",
+  "website": "vendict.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Israel",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "$9.5M seed led by NFX (VentureBeat)",
+  "total_raised_usd_m": 9.5,
+  "total_raised_text": "$9.5M emergence funding led by NFX per VentureBeat",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 9.5,
+   "date": null,
+   "leads": [
+    "NFX"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "NFX"
+  ],
+  "focus": "Generative AI that answers security questionnaires and compliance requests from company policies and documentation, plus compliance and vendor-risk automation.",
+  "problem": "Security and compliance requests from customers consume security teams and delay deals.",
+  "products": [
+   {
+    "name": "Vendict questionnaire automation",
+    "description": "GenAI drafts security questionnaire and compliance responses from policies, past answers and documentation.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "answer from security documentation",
+     "maintain answer library"
+    ]
+   },
+   {
+    "name": "Vendict compliance & trust",
+    "description": "Compliance gap analysis, policy management and trust sharing (naming unverified).",
+    "capabilities": [
+     "analyze compliance gaps",
+     "manage policies",
+     "publish trust center"
+    ]
+   },
+   {
+    "name": "Vendor assessments",
+    "description": "AI-assisted third-party security assessments (unverified).",
+    "capabilities": [
+     "assess vendor security documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft security questionnaire answers",
+   "answer from security documentation",
+   "maintain answer library",
+   "analyze compliance gaps",
+   "manage policies",
+   "publish trust center",
+   "assess vendor security documents"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Proprietary GenAI tuned for security/compliance language drafting answers from company documents.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Security-language-specialized GenAI (claimed)"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "GenAI built specifically for security compliance language.",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from the company's own policies and past answers (narrow document type).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://venturebeat.com/security/vendict-emerges-with-9-5m-in-funding-to-automate-security-compliance-with-generative-ai/"
+  ],
+  "notes": "Funding from VentureBeat URL title ($9.5M, NFX lead per batch note); round date not confirmed (likely 2023). Founders, HQ city, headcount unknown. Product modules beyond questionnaires unverified."
+ },
+ {
+  "cid": "K0588",
+  "name": "Progress Software (MarkLogic, Semaphore)",
+  "website": "progress.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Burlington",
+  "hq_country": "United States",
+  "founded": 1981,
+  "founders": [
+   "Joseph Alsop",
+   "Clyde Kessel",
+   "Chip Ziering"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NASDAQ: PRGS",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Turns enterprise content and data into AI-ready knowledge via MarkLogic multi-model database, Semaphore semantic tagging/knowledge models and Nuclia-based Agentic RAG.",
+  "problem": "Enterprise content is siloed and unstructured, giving AI poor, untrustworthy context.",
+  "products": [
+   {
+    "name": "MarkLogic Server",
+    "description": "Multi-model NoSQL database storing documents, RDF triples and metadata with search and semantic queries.",
+    "capabilities": [
+     "store documents and triples",
+     "run semantic queries",
+     "index enterprise content",
+     "store vector embeddings"
+    ]
+   },
+   {
+    "name": "Progress Semaphore",
+    "description": "Semantic AI platform (ex-Smartlogic) for taxonomies/ontologies, auto-classification and entity extraction to build knowledge graphs.",
+    "capabilities": [
+     "manage taxonomies and ontologies",
+     "auto-classify content",
+     "extract entities",
+     "build knowledge graphs",
+     "enrich metadata"
+    ]
+   },
+   {
+    "name": "Progress Agentic RAG (Nuclia)",
+    "description": "SaaS RAG-as-a-service indexing documents, audio and video for grounded answers and agents.",
+    "capabilities": [
+     "ingest and chunk documents",
+     "serve rag answers",
+     "index audio and video",
+     "build agents over indexed data"
+    ]
+   },
+   {
+    "name": "Progress Data Platform",
+    "description": "Bundles MarkLogic and Semaphore for data unification and graph-RAG use cases.",
+    "capabilities": [
+     "unify enterprise data",
+     "ground llms with knowledge graphs"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store documents and triples",
+   "run semantic queries",
+   "index enterprise content",
+   "store vector embeddings",
+   "manage taxonomies and ontologies",
+   "auto-classify content",
+   "extract entities",
+   "build knowledge graphs",
+   "enrich metadata",
+   "ingest and chunk documents",
+   "serve rag answers",
+   "index audio and video",
+   "build agents over indexed data",
+   "unify enterprise data",
+   "ground llms with knowledge graphs"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "Data & analytics teams",
+   "AI/ML developers",
+   "Public sector",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Semantic graph RAG: taxonomy/ontology-driven classification and knowledge graphs combined with vector RAG (Nuclia).",
+  "integrations": [
+   "SharePoint",
+   "Microsoft 365",
+   "OpenAI",
+   "Amazon Bedrock"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Mature ontology/taxonomy tooling plus multi-model DB",
+   "Owns a SaaS RAG engine via Nuclia"
+  ],
+  "news": [
+   "2025-06: acquired Nuclia (agentic RAG-as-a-service); later launched Progress Agentic RAG"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "DATA.ontology",
+   "MEM.rag",
+   "KB.quality",
+   "DATA.catalog"
+  ],
+  "model": "suite",
+  "unique_angle": "Taxonomy-driven semantic graph combined with packaged RAG in one incumbent.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Profiles only knowledge-AI products; employees = company-wide (~3,000+). MarkLogic acquired Feb 2023 (~$355M). Nuclia acquisition (mid-2025) moderately confident. MarkLogic had earlier acquired Smartlogic (Semaphore). Founders of Progress from memory. Overlaps with K0986 (MarkLogic)."
+ },
+ {
+  "cid": "K0986",
+  "name": "MarkLogic",
+  "website": "marklogic.com",
+  "scope": "out",
+  "status": "acquired",
+  "parent": "Progress Software",
+  "hq_city": "San Carlos",
+  "hq_country": "United States",
+  "founded": 2001,
+  "founders": [
+   "Christopher Lindblad",
+   "Paul Pedersen"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Progress Software (2023)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Multi-model semantic database storing documents, triples and metadata as an enterprise knowledge and data-integration layer, now a Progress product.",
+  "problem": "Integrating heterogeneous enterprise data and metadata into a queryable knowledge layer.",
+  "products": [
+   {
+    "name": "MarkLogic Server",
+    "description": "Multi-model NoSQL database with document, semantic (RDF) and search capabilities.",
+    "capabilities": [
+     "store documents and triples",
+     "run semantic queries",
+     "index enterprise content",
+     "store vector embeddings"
+    ]
+   },
+   {
+    "name": "Semaphore (ex-Smartlogic)",
+    "description": "Semantic tagging and knowledge modeling, acquired by MarkLogic before Progress deal.",
+    "capabilities": [
+     "manage taxonomies and ontologies",
+     "auto-classify content"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store documents and triples",
+   "run semantic queries",
+   "index enterprise content",
+   "store vector embeddings",
+   "manage taxonomies and ontologies",
+   "auto-classify content"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "Data & analytics teams",
+   "Public sector"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Semantic graph and search over multi-model data used to ground AI; see Progress profile.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "DATA.ontology"
+  ],
+  "model": "suite",
+  "unique_angle": "Legacy multi-model semantic DB now inside Progress.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Duplicate: MarkLogic is now a product line of Progress Software and is profiled under K0588; marked scope 'out' to avoid double counting (merge into K0588). Acquired by Progress Feb 2023 (~$355M). Founders and founding year from model knowledge."
  }
 ]

@@ -1325,5 +1325,1010 @@
    "https://clickup.com/blog/glean-alternatives/"
   ],
   "notes": "Funding figures from memory (Series C 2021 $275M at $10B). Employee bin uncertain; may exceed 1,000 by 2026. Reported ~$500M annualized revenue in 2025 (unverified)."
+ },
+ {
+  "cid": "K0297",
+  "name": "Freshworks (Freddy AI)",
+  "website": "freshworks.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Mateo",
+  "hq_country": "United States",
+  "founded": 2010,
+  "founders": [
+   "Girish Mathrubootham",
+   "Shan Krishnasamy"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (NASDAQ: FRSH, IPO 2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Public company; not meaningful",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Uses service knowledge bases and ticket history to ground Freddy AI agents, agent copilot and insights for customer and employee service.",
+  "problem": "Support and IT teams face high ticket volume answerable from existing knowledge.",
+  "products": [
+   {
+    "name": "Freddy AI Agent",
+    "description": "Customer- and employee-facing AI agent that resolves queries from knowledge-base articles and connected content.",
+    "capabilities": [
+     "answer customers from knowledge base",
+     "resolve employee it requests",
+     "hand off to human agents",
+     "ingest help articles and urls"
+    ]
+   },
+   {
+    "name": "Freddy AI Copilot",
+    "description": "Agent-assist copilot suggesting replies, summaries and knowledge articles.",
+    "capabilities": [
+     "suggest agent replies",
+     "summarize tickets",
+     "generate knowledge articles from tickets",
+     "recommend solutions"
+    ]
+   },
+   {
+    "name": "Freddy AI Insights",
+    "description": "Analytics surfacing trends and anomalies from service data.",
+    "capabilities": [
+     "detect ticket trends",
+     "surface service insights"
+    ]
+   },
+   {
+    "name": "Freshdesk",
+    "description": "Customer service helpdesk with knowledge base (solution articles).",
+    "capabilities": [
+     "manage support tickets",
+     "host knowledge base"
+    ]
+   },
+   {
+    "name": "Freshservice",
+    "description": "ITSM and enterprise service management with employee self-service.",
+    "capabilities": [
+     "manage it service requests",
+     "provide employee self-service portal"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customers from knowledge base",
+   "resolve employee it requests",
+   "hand off to human agents",
+   "ingest help articles and urls",
+   "suggest agent replies",
+   "summarize tickets",
+   "generate knowledge articles from tickets",
+   "recommend solutions",
+   "detect ticket trends",
+   "surface service insights",
+   "manage support tickets",
+   "host knowledge base",
+   "manage it service requests",
+   "provide employee self-service portal"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "IT & knowledge management",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM-based agents and copilot (third-party LLMs) with retrieval over help-centre articles, tickets and connected sources.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Salesforce",
+   "Shopify",
+   "WhatsApp"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Mid-market price point",
+   "Same AI across customer service and ITSM"
+  ],
+  "news": [
+   "2024-05: Dennis Woodside named CEO",
+   "2024-06: Completed acquisition of Device42",
+   "2024-11: Cut about 13% of workforce"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support",
+   "SEARCH.selfserve",
+   "CONV.voc"
+  ],
+  "model": "suite",
+  "unique_angle": "Mid-market service suite with AI agent across CX and ITSM.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Employee count ~4.5k after 2024 layoff (not verified). Integrations indicative."
+ },
+ {
+  "cid": "K0299",
+  "name": "Help Scout",
+  "website": "helpscout.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Boston",
+  "hq_country": "United States",
+  "founded": 2011,
+  "founders": [
+   "Nick Francis",
+   "Jared McDaniel",
+   "Denny Swindle"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed early, largely self-funded since (unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Help-centre Docs and past conversations ground AI Answers for customers and AI drafts and summaries for support agents.",
+  "problem": "Small support teams need to answer repetitive customer questions faster without losing a human touch.",
+  "products": [
+   {
+    "name": "AI Answers",
+    "description": "Customer-facing AI answering questions in the Beacon widget from Docs articles and other approved sources.",
+    "capabilities": [
+     "answer customers from knowledge base",
+     "cite help articles",
+     "hand off to human agents"
+    ]
+   },
+   {
+    "name": "AI Drafts & AI Assist",
+    "description": "Agent tools drafting replies, adjusting tone and translating.",
+    "capabilities": [
+     "draft support replies",
+     "adjust tone",
+     "translate replies"
+    ]
+   },
+   {
+    "name": "AI Summarize",
+    "description": "Summarises long customer conversations for agents.",
+    "capabilities": [
+     "summarize conversations"
+    ]
+   },
+   {
+    "name": "Docs",
+    "description": "Knowledge base / help centre product.",
+    "capabilities": [
+     "host knowledge base",
+     "publish help articles"
+    ]
+   },
+   {
+    "name": "Beacon",
+    "description": "Embeddable help widget combining self-service and chat.",
+    "capabilities": [
+     "embed self-service widget",
+     "provide live chat"
+    ]
+   },
+   {
+    "name": "Shared Inbox",
+    "description": "Collaborative support inbox.",
+    "capabilities": [
+     "manage support conversations",
+     "collaborate on replies"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customers from knowledge base",
+   "cite help articles",
+   "hand off to human agents",
+   "draft support replies",
+   "adjust tone",
+   "translate replies",
+   "summarize conversations",
+   "host knowledge base",
+   "publish help articles",
+   "embed self-service widget",
+   "provide live chat",
+   "manage support conversations",
+   "collaborate on replies"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs with retrieval over Docs knowledge base and approved sources.",
+  "integrations": [
+   "Shopify",
+   "Salesforce",
+   "HubSpot",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Simple SMB-focused support suite",
+   "Knowledge base and AI in one low-cost product"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support",
+   "KB.docs"
+  ],
+  "model": "suite",
+  "unique_angle": "SMB support suite where Docs content directly powers AI answers.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding history and headcount not verified (~150 employees, remote-first). AI Answers launched ~2024 (month unverified). Integrations indicative."
+ },
+ {
+  "cid": "K0292",
+  "name": "Zendesk (Knowledge / AI agents)",
+  "website": "zendesk.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2007,
+  "founders": [
+   "Mikkel Svane",
+   "Morten Primdahl",
+   "Alexander Aghassipour"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Growth/PE",
+  "stage_raw": "Taken private 2022 by Hellman & Friedman and Permira (~$10.2B)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "PE-owned; not meaningful",
+  "last_round": {
+   "type": "Take-private",
+   "amount_usd_m": 10200,
+   "date": "2022-11",
+   "leads": [
+    "Hellman & Friedman",
+    "Permira"
+   ]
+  },
+  "valuation_usd_m": 10200,
+  "investors": [
+   "Hellman & Friedman",
+   "Permira"
+  ],
+  "focus": "Help-centre knowledge and ticket history feed generative AI agents, agent copilot and knowledge tooling for customer and employee service.",
+  "problem": "Service teams must resolve rising volumes consistently using knowledge buried in articles and past tickets.",
+  "products": [
+   {
+    "name": "Zendesk AI agents",
+    "description": "Autonomous customer-facing agents (incl. Ultimate technology) resolving requests from knowledge and procedures.",
+    "capabilities": [
+     "answer customers from knowledge base",
+     "resolve requests autonomously",
+     "execute procedures via integrations",
+     "hand off to human agents"
+    ]
+   },
+   {
+    "name": "Agent Copilot",
+    "description": "Agent assist suggesting replies, next steps and actions from knowledge and ticket context.",
+    "capabilities": [
+     "suggest agent replies",
+     "recommend next steps",
+     "summarize tickets"
+    ]
+   },
+   {
+    "name": "Zendesk Knowledge",
+    "description": "Help centre with generative search, AI article creation and content-gap detection.",
+    "capabilities": [
+     "host knowledge base",
+     "generate articles from tickets",
+     "detect content gaps",
+     "generative search over help centre"
+    ]
+   },
+   {
+    "name": "Zendesk QA",
+    "description": "AI quality assurance (from Klaus acquisition) scoring all conversations.",
+    "capabilities": [
+     "score support conversations",
+     "detect service issues"
+    ]
+   },
+   {
+    "name": "Zendesk for employee service",
+    "description": "Internal help desk for IT and HR with AI self-service.",
+    "capabilities": [
+     "provide employee self-service",
+     "manage internal tickets"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customers from knowledge base",
+   "resolve requests autonomously",
+   "execute procedures via integrations",
+   "hand off to human agents",
+   "suggest agent replies",
+   "recommend next steps",
+   "summarize tickets",
+   "host knowledge base",
+   "generate articles from tickets",
+   "detect content gaps",
+   "generative search over help centre",
+   "score support conversations",
+   "detect service issues",
+   "provide employee self-service",
+   "manage internal tickets"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "IT & knowledge management",
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs (e.g. OpenAI) plus proprietary intent models trained on service interactions; retrieval over knowledge and tickets.",
+  "integrations": [
+   "Salesforce",
+   "Shopify",
+   "Slack",
+   "Microsoft Teams",
+   "Jira"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Very large service-interaction dataset",
+   "Outcome-based pricing for AI agents",
+   "Knowledge, QA and agents in one platform"
+  ],
+  "news": [
+   "2024-02: Acquired Klaus (QA)",
+   "2024-03: Acquired Ultimate (AI agents)",
+   "2024-08: Introduced outcome-based pricing for AI agents"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support",
+   "CONV.voc",
+   "SEARCH.selfserve"
+  ],
+  "model": "suite",
+  "unique_angle": "Service incumbent with trained intent models and outcome-priced AI agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Headcount ~6k (unverified). 2025 acquisitions (e.g. Local Measure, HyperArc) recalled but unverified and not listed."
+ },
+ {
+  "cid": "K0286",
+  "name": "Yuque (Ant Group)",
+  "website": "yuque.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": "Ant Group",
+  "hq_city": "Hangzhou",
+  "hq_country": "China",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Product of Ant Group",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Internal Ant Group product; not applicable",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Team knowledge base and docs platform capturing structured company documentation; AI assistant writes, summarises and answers over team knowledge.",
+  "problem": "Chinese teams need an organised knowledge base and quick AI answers over internal documentation.",
+  "products": [
+   {
+    "name": "Yuque knowledge base",
+    "description": "Cloud knowledge-base and documentation platform for teams and individuals.",
+    "capabilities": [
+     "organize team knowledge base",
+     "collaborate on documents",
+     "publish documentation"
+    ]
+   },
+   {
+    "name": "Yuque AI assistant",
+    "description": "Generative AI for writing, summarisation and Q&A over knowledge-base content.",
+    "capabilities": [
+     "draft documents with ai",
+     "summarize documents",
+     "answer questions over knowledge base"
+    ]
+   }
+  ],
+  "capabilities": [
+   "organize team knowledge base",
+   "collaborate on documents",
+   "publish documentation",
+   "draft documents with ai",
+   "summarize documents",
+   "answer questions over knowledge base"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Engineering & R&D",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM features (likely Ant Group models) applied to knowledge-base content; details unverified.",
+  "integrations": [
+   "DingTalk"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Popular structured knowledge base in China",
+   "Backed by Ant Group"
+  ],
+  "news": [],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "KB.docs"
+  ],
+  "model": "suite",
+  "unique_angle": "Chinese structured-docs knowledge base with built-in AI writing and Q&A.",
+  "verra": "partial",
+  "verra_reason": "Team knowledge base with AI Q&A; generic, not professional-services memory.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founding year (internal ~2016, public ~2018), model details and DingTalk integration unverified. Employee count would be Ant Group's."
+ },
+ {
+  "cid": "K0706",
+  "name": "CocoIndex",
+  "website": "cocoindex.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Open-source framework that incrementally transforms documents, code and data into fresh vector indexes and knowledge graphs for RAG and agents.",
+  "problem": "Keeping AI indexes in sync with constantly changing source data is costly and error-prone.",
+  "products": [
+   {
+    "name": "CocoIndex framework",
+    "description": "Open-source (Rust core, Python API) data transformation framework with incremental processing for AI indexing.",
+    "capabilities": [
+     "index documents incrementally",
+     "chunk and embed content",
+     "build knowledge graphs from documents",
+     "index codebases",
+     "export to vector and graph databases",
+     "track data lineage"
+    ]
+   },
+   {
+    "name": "CocoInsight",
+    "description": "Tool to inspect and debug indexing pipelines and their outputs.",
+    "capabilities": [
+     "visualize indexing pipelines",
+     "inspect transformed data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "index documents incrementally",
+   "chunk and embed content",
+   "build knowledge graphs from documents",
+   "index codebases",
+   "export to vector and graph databases",
+   "track data lineage",
+   "visualize indexing pipelines",
+   "inspect transformed data"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Dataflow framework with incremental recomputation; pluggable embedding and LLM extraction steps; targets Postgres/pgvector, Qdrant, Neo4j and similar.",
+  "integrations": [
+   "PostgreSQL",
+   "pgvector",
+   "Qdrant",
+   "Neo4j"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Incremental processing keeps indexes fresh cheaply",
+   "Open source with Rust performance"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "DATA.graph",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Incremental, lineage-tracked indexing rather than batch re-ingestion.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ, founding year, founders and funding unknown (possibly US/Bay Area-based, founded ~2024; unverified). Supported targets indicative."
+ },
+ {
+  "cid": "K0535",
+  "name": "Siemens",
+  "website": "siemens.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Munich",
+  "hq_country": "Germany",
+  "founded": 1847,
+  "founders": [
+   "Werner von Siemens",
+   "Johann Georg Halske"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (FWB: SIE)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Public company; not meaningful",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Industrial Copilots grounded in automation code, PLM, plant documentation and operations data help engineers, operators and maintenance staff.",
+  "problem": "Manufacturers face skills shortages and slow engineering; plant know-how sits in documents, code and experts.",
+  "products": [
+   {
+    "name": "Siemens Industrial Copilot",
+    "description": "Generative AI assistant (built with Microsoft) for automation engineering, operations and maintenance.",
+    "capabilities": [
+     "generate automation code",
+     "answer questions from plant documentation",
+     "guide maintenance troubleshooting",
+     "explain machine errors"
+    ]
+   },
+   {
+    "name": "Senseye Predictive Maintenance",
+    "description": "Predictive maintenance with generative AI assistance for maintenance teams.",
+    "capabilities": [
+     "predict equipment failures",
+     "recommend maintenance actions"
+    ]
+   },
+   {
+    "name": "Teamcenter AI / Copilot",
+    "description": "AI features in Teamcenter PLM over product engineering data.",
+    "capabilities": [
+     "search engineering data",
+     "summarize product changes"
+    ]
+   },
+   {
+    "name": "Altair (acquired)",
+    "description": "Simulation, data analytics (RapidMiner) and graph/knowledge-graph tech (incl. Cambridge Semantics) acquired 2025.",
+    "capabilities": [
+     "build enterprise knowledge graphs",
+     "run engineering simulation",
+     "prepare data for ai"
+    ]
+   },
+   {
+    "name": "Dotmatics (acquired)",
+    "description": "Scientific R&D data and informatics platform acquired 2025.",
+    "capabilities": [
+     "manage scientific r&d data",
+     "run lab informatics"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate automation code",
+   "answer questions from plant documentation",
+   "guide maintenance troubleshooting",
+   "explain machine errors",
+   "predict equipment failures",
+   "recommend maintenance actions",
+   "search engineering data",
+   "summarize product changes",
+   "build enterprise knowledge graphs",
+   "run engineering simulation",
+   "prepare data for ai",
+   "manage scientific r&d data",
+   "run lab informatics"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems",
+   "Structured data"
+  ],
+  "customers": [
+   "Manufacturing & field operations",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Desktop / screen capture",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Azure OpenAI-based copilots combined with Siemens industrial domain models and engineering data; working toward industrial foundation models.",
+  "integrations": [
+   "Microsoft Azure OpenAI",
+   "TIA Portal",
+   "Teamcenter"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Deep installed base in automation and PLM",
+   "Owns engineering data sources copilots ground on",
+   "Microsoft partnership"
+  ],
+  "news": [
+   "2025-03: Completed Altair acquisition",
+   "2025-07: Completed Dotmatics acquisition"
+  ],
+  "primary": "VERT.industrial",
+  "categories": [
+   "VERT.industrial",
+   "PEOPLE.frontline",
+   "DATA.graph",
+   "VERT.rnd"
+  ],
+  "model": "suite",
+  "unique_angle": "Industrial incumbent grounding copilots in its own automation and PLM data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Employee count ~300k+ (not set). Acquisition close dates from memory (Altair ~2025-03, Dotmatics ~2025-07); verify. Deployment options unverified."
+ },
+ {
+  "cid": "K0593",
+  "name": "Element Analytics",
+  "website": "elementanalytics.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Element Unify contextualises industrial OT/IT data into asset hierarchies and knowledge graphs that feed analytics and AI.",
+  "problem": "Industrial data is siloed and lacks context, blocking analytics and AI across plants.",
+  "products": [
+   {
+    "name": "Element Unify",
+    "description": "Industrial data management software building asset models and knowledge graphs from OT and IT sources.",
+    "capabilities": [
+     "build asset hierarchies",
+     "build industrial knowledge graphs",
+     "contextualize sensor data",
+     "map tags to assets",
+     "sync models to historians and cloud"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build asset hierarchies",
+   "build industrial knowledge graphs",
+   "contextualize sensor data",
+   "map tags to assets",
+   "sync models to historians and cloud"
+  ],
+  "captures": [
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Manufacturing & field operations",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Graph-based data modelling and contextualisation of industrial time-series metadata; AI-assisted mapping (details unverified).",
+  "integrations": [
+   "AVEVA PI System",
+   "AWS IoT SiteWise"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Focus on asset-model contextualisation for existing historians"
+  ],
+  "news": [],
+  "primary": "VERT.industrial",
+  "categories": [
+   "VERT.industrial",
+   "DATA.graph"
+  ],
+  "model": "vertical",
+  "unique_angle": "Asset-hierarchy and graph contextualisation layer over existing industrial historians.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ (possibly San Francisco), founding (~2015), founders, funding and current status unverified. Integrations indicative."
+ },
+ {
+  "cid": "K0592",
+  "name": "Cognite",
+  "website": "cognite.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Oslo",
+  "hq_country": "Norway",
+  "founded": 2016,
+  "founders": [
+   "John Markus Lervik"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Majority-owned by Aker ASA; Saudi Aramco stake (2019); Accel-led round (2020)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown; Accel-led ~$150M round in 2020 recalled, not verified",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Aker ASA",
+   "Saudi Aramco",
+   "Accel"
+  ],
+  "focus": "Contextualises industrial OT/IT and engineering data into an industrial knowledge graph; Atlas AI agents and field apps reason over it.",
+  "problem": "Industrial operators cannot use siloed sensor, maintenance and engineering data for decisions or AI.",
+  "products": [
+   {
+    "name": "Cognite Data Fusion",
+    "description": "Industrial DataOps platform that ingests and contextualises OT, IT and engineering data into a knowledge graph.",
+    "capabilities": [
+     "ingest industrial data",
+     "contextualize assets and documents",
+     "build industrial knowledge graphs",
+     "model industrial data",
+     "parse engineering diagrams"
+    ]
+   },
+   {
+    "name": "Cognite Atlas AI",
+    "description": "Low-code workbench for industrial AI agents grounded in the Data Fusion knowledge graph.",
+    "capabilities": [
+     "build industrial ai agents",
+     "answer questions over industrial data",
+     "automate root-cause analysis"
+    ]
+   },
+   {
+    "name": "Industrial Canvas",
+    "description": "Collaborative workspace for exploring and annotating industrial data and documents.",
+    "capabilities": [
+     "explore asset data visually",
+     "annotate engineering documents"
+    ]
+   },
+   {
+    "name": "Cognite InField",
+    "description": "Mobile app for field workers with checklists, asset data and observations.",
+    "capabilities": [
+     "guide field rounds",
+     "capture field observations",
+     "access asset data in field"
+    ]
+   },
+   {
+    "name": "Cognite Charts",
+    "description": "Time-series analysis and troubleshooting tool for engineers.",
+    "capabilities": [
+     "analyze time series",
+     "troubleshoot equipment"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest industrial data",
+   "contextualize assets and documents",
+   "build industrial knowledge graphs",
+   "model industrial data",
+   "parse engineering diagrams",
+   "build industrial ai agents",
+   "answer questions over industrial data",
+   "automate root-cause analysis",
+   "explore asset data visually",
+   "annotate engineering documents",
+   "guide field rounds",
+   "capture field observations",
+   "access asset data in field",
+   "analyze time series",
+   "troubleshoot equipment"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content",
+   "Code & technical systems",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "Manufacturing & field operations",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Industrial knowledge graph from automated contextualisation (ML matching, diagram parsing) plus LLM agents grounded in the graph.",
+  "integrations": [
+   "SAP",
+   "AVEVA PI System",
+   "Microsoft Azure",
+   "AWS",
+   "Google Cloud"
+  ],
+  "customers_named": [
+   "Aker BP"
+  ],
+  "differentiators": [
+   "Mature industrial knowledge graph in energy and manufacturing",
+   "Agents grounded in contextualised asset data",
+   "Backed by Aker industrial ecosystem"
+  ],
+  "news": [],
+  "primary": "VERT.industrial",
+  "categories": [
+   "VERT.industrial",
+   "DATA.graph",
+   "DATA.ontology",
+   "APPLY.builders",
+   "PEOPLE.frontline"
+  ],
+  "model": "vertical",
+  "unique_angle": "Industrial knowledge graph as foundation for agents in heavy industry.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Lysaker/Oslo HQ. Co-founders beyond John Markus Lervik not verified; CEO since ~2022 Girish Rishi. Funding totals and Atlas AI launch date (~2024) unverified. Aker BP named as customer/shareholder affiliate."
  }
 ]

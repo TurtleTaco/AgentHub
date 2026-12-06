@@ -3538,5 +3538,877 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge. Founding year 2024, funding and Chandra release unverified; HQ city unknown."
+ },
+ {
+  "cid": "K0702",
+  "name": "Landing AI",
+  "website": "landing.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Palo Alto",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Andrew Ng"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2022)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A reported ~$57M (2022); total not verified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 57,
+   "date": "2022-11",
+   "leads": [
+    "McRock Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "McRock Capital",
+   "AI Fund"
+  ],
+  "focus": "Agentic Document Extraction turns visually complex enterprise documents (tables, forms, charts) into structured, visually grounded data for AI applications.",
+  "problem": "Complex document layouts break traditional OCR and text-only LLM extraction.",
+  "products": [
+   {
+    "name": "Agentic Document Extraction (ADE)",
+    "description": "API that parses documents into hierarchical structured output with visual grounding of every extracted element.",
+    "capabilities": [
+     "parse document layouts",
+     "extract tables",
+     "extract structured fields",
+     "ground extractions visually",
+     "convert documents to markdown"
+    ]
+   },
+   {
+    "name": "VisionAgent",
+    "description": "Agent that generates computer-vision code and apps from prompts (context).",
+    "capabilities": [
+     "generate vision applications"
+    ]
+   },
+   {
+    "name": "LandingLens",
+    "description": "Visual-inspection computer vision platform for manufacturing (context, not knowledge AI).",
+    "capabilities": [
+     "train visual inspection models"
+    ]
+   }
+  ],
+  "capabilities": [
+   "parse document layouts",
+   "extract tables",
+   "extract structured fields",
+   "ground extractions visually",
+   "convert documents to markdown",
+   "generate vision applications",
+   "train visual inspection models"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Investment & financial firms",
+   "Manufacturing & field operations"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Agentic, vision-first pipeline decomposing documents into elements with coordinates, using in-house vision models plus LLMs.",
+  "integrations": [
+   "Snowflake",
+   "AWS Marketplace"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Andrew Ng-founded",
+   "Visual grounding of every extracted element"
+  ],
+  "news": [
+   "2025: Launched Agentic Document Extraction (month unverified)"
+  ],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Vision-first agentic extraction with element-level visual grounding.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Series A amount/lead fairly well known; integrations and private deployment unverified. Primary business historically visual inspection."
+ },
+ {
+  "cid": "K0787",
+  "name": "Mathpix",
+  "website": "mathpix.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2014,
+  "founders": [
+   "Nico Jimenez"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown; believed modest outside funding (unverified)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Document conversion API turning PDFs and images with equations, tables and chemistry into markdown, LaTeX and DOCX for LLM ingestion and publishing.",
+  "problem": "STEM documents with math and tables convert poorly with standard OCR, hurting LLM training and RAG.",
+  "products": [
+   {
+    "name": "Mathpix Convert API",
+    "description": "Converts PDFs and images into Mathpix Markdown, LaTeX, DOCX and HTML at scale.",
+    "capabilities": [
+     "convert documents to markdown",
+     "recognize equations",
+     "extract tables",
+     "ocr scanned documents"
+    ]
+   },
+   {
+    "name": "Snip",
+    "description": "Desktop/mobile/web app for capturing and converting equations and documents.",
+    "capabilities": [
+     "capture screen content to latex"
+    ]
+   },
+   {
+    "name": "Mathpix Markdown",
+    "description": "Open markdown dialect and renderer for scientific content.",
+    "capabilities": [
+     "render scientific markdown"
+    ]
+   }
+  ],
+  "capabilities": [
+   "convert documents to markdown",
+   "recognize equations",
+   "extract tables",
+   "ocr scanned documents",
+   "capture screen content to latex",
+   "render scientific markdown"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Desktop / screen capture",
+   "Mobile / wearable",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Proprietary OCR models specialised for STEM notation, tables and handwriting.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Best-known for math/STEM OCR",
+   "Used for LLM training-data conversion"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "STEM-specialised OCR for equations, chemistry and tables.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founding year and funding unverified. Serves education/publishing as well as AI builders."
+ },
+ {
+  "cid": "K0711",
+  "name": "OmniAI",
+  "website": "getomni.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Tyler Maran"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator W24",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Y Combinator plus seed (amount unverified)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Document OCR and extraction API converting documents into LLM-ready markdown and structured JSON, with an open-source vision-model OCR library.",
+  "problem": "Teams need reliable document-to-structured-data conversion for AI workflows.",
+  "products": [
+   {
+    "name": "Omni API",
+    "description": "Hosted OCR, parsing and schema-based extraction API for documents.",
+    "capabilities": [
+     "extract structured fields",
+     "convert documents to markdown",
+     "ocr scanned documents"
+    ]
+   },
+   {
+    "name": "Zerox",
+    "description": "Open-source library using vision LLMs to OCR documents into markdown.",
+    "capabilities": [
+     "ocr documents with vision llms"
+    ]
+   },
+   {
+    "name": "OCR Benchmark",
+    "description": "Open benchmark comparing OCR/extraction accuracy of models and vendors.",
+    "capabilities": [
+     "benchmark ocr accuracy"
+    ]
+   }
+  ],
+  "capabilities": [
+   "extract structured fields",
+   "convert documents to markdown",
+   "ocr scanned documents",
+   "ocr documents with vision llms",
+   "benchmark ocr accuracy"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Vision-LLM-based OCR and extraction pipelines, model-agnostic.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source Zerox and public OCR benchmark"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Vision-LLM OCR with an open benchmark for transparency.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; co-founders and funding unverified."
+ },
+ {
+  "cid": "K0695",
+  "name": "Reducto",
+  "website": "reducto.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Adit Abraham",
+   "Raunak Chowdhuri"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2025, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Seed + Series A (Benchmark, 2025) + Series B (a16z, 2025); total reported ~$100M+ (unverified)",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 75,
+   "date": "2025-10",
+   "leads": [
+    "Andreessen Horowitz"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Andreessen Horowitz",
+   "Benchmark",
+   "First Round Capital",
+   "Y Combinator"
+  ],
+  "focus": "Vision-model document parsing API that converts complex enterprise PDFs, spreadsheets, tables and forms into structured, LLM-ready data.",
+  "problem": "Inaccurate parsing of complex documents causes RAG and extraction errors in production AI.",
+  "products": [
+   {
+    "name": "Reducto Parse",
+    "description": "Layout-aware parsing into chunks, tables and figures optimised for RAG.",
+    "capabilities": [
+     "parse document layouts",
+     "extract tables",
+     "chunk documents semantically",
+     "ocr scanned documents"
+    ]
+   },
+   {
+    "name": "Reducto Extract",
+    "description": "Schema-based structured extraction with citations.",
+    "capabilities": [
+     "extract structured fields",
+     "cite sources for answers"
+    ]
+   },
+   {
+    "name": "Reducto Split",
+    "description": "Splits long multi-document files into logical sections.",
+    "capabilities": [
+     "split multi-document files"
+    ]
+   },
+   {
+    "name": "Reducto Edit",
+    "description": "Fills forms and edits documents programmatically (2025, unverified).",
+    "capabilities": [
+     "fill document forms"
+    ]
+   }
+  ],
+  "capabilities": [
+   "parse document layouts",
+   "extract tables",
+   "chunk documents semantically",
+   "ocr scanned documents",
+   "extract structured fields",
+   "cite sources for answers",
+   "split multi-document files",
+   "fill document forms"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Multi-pass pipeline combining computer-vision layout models with VLMs for correction and agentic OCR.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "High accuracy on complex tables and forms",
+   "Enterprise deployment options incl. on-prem"
+  ],
+  "news": [
+   "2025: Series A led by Benchmark (unverified)",
+   "2025-10: Series B ~$75M led by a16z (unverified)"
+  ],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Accuracy-focused hybrid CV+VLM parsing for enterprise documents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; YC W24. Round amounts, dates and total unverified."
+ },
+ {
+  "cid": "K0712",
+  "name": "TextIn (INTSIG)",
+  "website": "textin.com",
+  "scope": "core",
+  "status": "active",
+  "parent": "INTSIG Information",
+  "hq_city": "Shanghai",
+  "hq_country": "China",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Product line of INTSIG (CamScanner maker); INTSIG IPO status unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Not applicable (product of INTSIG)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Document parsing service from the CamScanner maker converting PDFs and scans into markdown and structured data for RAG knowledge bases.",
+  "problem": "Chinese enterprises need accurate parsing of scanned and complex documents into LLM knowledge bases.",
+  "products": [
+   {
+    "name": "TextIn xParse / Document Parser",
+    "description": "Converts PDFs, scans and images into markdown/JSON with tables and layout for LLMs.",
+    "capabilities": [
+     "parse document layouts",
+     "convert documents to markdown",
+     "extract tables",
+     "ocr scanned documents"
+    ]
+   },
+   {
+    "name": "TextIn OCR APIs",
+    "description": "General and specialised OCR APIs (IDs, invoices, receipts).",
+    "capabilities": [
+     "extract structured fields",
+     "parse invoices and receipts"
+    ]
+   },
+   {
+    "name": "TextIn embedding models (acge)",
+    "description": "Chinese text embedding models for retrieval (unverified).",
+    "capabilities": [
+     "embed documents for retrieval"
+    ]
+   },
+   {
+    "name": "TextIn DocFlow",
+    "description": "Document classification and extraction workflow product (unverified).",
+    "capabilities": [
+     "classify documents",
+     "automate document workflows"
+    ]
+   }
+  ],
+  "capabilities": [
+   "parse document layouts",
+   "convert documents to markdown",
+   "extract tables",
+   "ocr scanned documents",
+   "extract structured fields",
+   "parse invoices and receipts",
+   "embed documents for retrieval",
+   "classify documents",
+   "automate document workflows"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Investment & financial firms",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Proprietary OCR and layout models from CamScanner heritage, plus embeddings for RAG.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Scale of CamScanner OCR heritage",
+   "Chinese-language document focus"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Chinese document parsing backed by CamScanner OCR scale.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Product of INTSIG Information Co.; INTSIG IPO status, headcount and product names unverified. Status left active with parent set (subsidiary product line, not acquired)."
+ },
+ {
+  "cid": "K0697",
+  "name": "Extend",
+  "website": "extend.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Kushal Byatnal",
+   "Eli Badgio"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (reported 2025, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A reported ~$17M (2025, unverified)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 17,
+   "date": "2025",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Document processing platform using LLMs to parse, classify, split and extract data from complex business documents with evaluation tooling.",
+  "problem": "Production document pipelines need high accuracy and continuous tuning that generic OCR/LLMs lack.",
+  "products": [
+   {
+    "name": "Extend Parse / Extract / Classify / Split",
+    "description": "APIs and UI for converting, classifying, splitting and extracting from complex documents.",
+    "capabilities": [
+     "parse document layouts",
+     "extract structured fields",
+     "classify documents",
+     "split multi-document files"
+    ]
+   },
+   {
+    "name": "Extend Workflows & Review",
+    "description": "Configurable document workflows with human review queues.",
+    "capabilities": [
+     "build document workflows",
+     "review extractions with humans"
+    ]
+   },
+   {
+    "name": "Evaluation sets & Composer",
+    "description": "Evaluation datasets and an AI agent that optimises extraction configurations automatically (names unverified).",
+    "capabilities": [
+     "evaluate extraction accuracy",
+     "optimize extraction prompts automatically"
+    ]
+   }
+  ],
+  "capabilities": [
+   "parse document layouts",
+   "extract structured fields",
+   "classify documents",
+   "split multi-document files",
+   "build document workflows",
+   "review extractions with humans",
+   "evaluate extraction accuracy",
+   "optimize extraction prompts automatically"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Operations & process excellence",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM/VLM-based processing with evaluation-driven configuration and automated prompt optimisation.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Built-in evaluation and auto-optimisation for extraction accuracy"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Evaluation-driven document processing with automated tuning.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founders, round size/lead and product names unverified; HQ city (San Francisco or New York) unknown."
+ },
+ {
+  "cid": "K0723",
+  "name": "Articul8 AI",
+  "website": "articul8.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Santa Clara",
+  "hq_country": "United States",
+  "founded": 2024,
+  "founders": [
+   "Arun Subramaniyan"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Spun out of Intel (2024) with external investors; later rounds unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Initial spin-out funding undisclosed; later rounds unverified",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "DigitalBridge Ventures",
+   "Intel"
+  ],
+  "focus": "Enterprise GenAI platform that builds domain-specific models, knowledge graphs and agents from proprietary industrial, semiconductor, energy and financial data.",
+  "problem": "General-purpose LLMs lack the domain accuracy and data control regulated industrial enterprises require.",
+  "products": [
+   {
+    "name": "Articul8 GenAI platform",
+    "description": "Full-stack platform deployed in customer environments that ingests enterprise data and orchestrates models and agents.",
+    "capabilities": [
+     "ingest enterprise documents",
+     "orchestrate multiple models",
+     "build enterprise knowledge graphs",
+     "deploy private llms"
+    ]
+   },
+   {
+    "name": "Domain-specific models (A8 series)",
+    "description": "Models specialised for semiconductors, energy, manufacturing, aerospace and finance (names unverified).",
+    "capabilities": [
+     "fine-tune custom models",
+     "answer domain-specific questions"
+    ]
+   },
+   {
+    "name": "ModelMesh / agentic orchestration",
+    "description": "Runtime selecting and chaining models and agents per task (name unverified).",
+    "capabilities": [
+     "route tasks across models",
+     "deploy enterprise ai agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest enterprise documents",
+   "orchestrate multiple models",
+   "build enterprise knowledge graphs",
+   "deploy private llms",
+   "fine-tune custom models",
+   "answer domain-specific questions",
+   "route tasks across models",
+   "deploy enterprise ai agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Manufacturing & field operations",
+   "Engineering & R&D",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Domain-specific fine-tuned models plus knowledge-graph construction and model orchestration, deployed in customer VPC/on-prem.",
+  "integrations": [
+   "AWS",
+   "Google Cloud",
+   "Microsoft Azure"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Intel spin-out with domain models for industrial verticals",
+   "Runs inside customer security perimeter"
+  ],
+  "news": [
+   "2024-01: Spun out of Intel as independent company (month unverified)"
+  ],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "DATA.graph",
+   "VERT.industrial",
+   "APPLY.builders"
+  ],
+  "model": "platform",
+  "unique_angle": "Domain-specific models and knowledge graphs for industrial enterprises, deployed privately.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; spin-out timing, investors (DigitalBridge-led), HQ and later funding unverified."
+ },
+ {
+  "cid": "K1001",
+  "name": "d.velop",
+  "website": "d-velop.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Gescher",
+  "hq_country": "Germany",
+  "founded": 1992,
+  "founders": [
+   "Christoph Pliete"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Established private software company",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Not applicable / unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Document management/ECM vendor adding an AI assistant that answers questions and summarises content across business documents stored in its platform.",
+  "problem": "Employees cannot quickly find and understand information in large business document archives.",
+  "products": [
+   {
+    "name": "d.velop documents",
+    "description": "Cloud and on-prem document management/ECM with archiving, workflows and records.",
+    "capabilities": [
+     "manage business documents",
+     "archive records compliantly",
+     "automate document workflows",
+     "search documents"
+    ]
+   },
+   {
+    "name": "d.velop pilot (AI assistant)",
+    "description": "Generative AI assistant answering questions and summarising documents within the d.velop platform (name unverified).",
+    "capabilities": [
+     "answer questions over documents",
+     "summarize documents"
+    ]
+   },
+   {
+    "name": "d.velop inbound / invoice processing",
+    "description": "Capture and AI extraction of incoming documents and invoices (details unverified).",
+    "capabilities": [
+     "extract structured fields",
+     "automate invoice processing"
+    ]
+   }
+  ],
+  "capabilities": [
+   "manage business documents",
+   "archive records compliantly",
+   "automate document workflows",
+   "search documents",
+   "answer questions over documents",
+   "summarize documents",
+   "extract structured fields",
+   "automate invoice processing"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Public sector",
+   "SMBs",
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Web app",
+   "Microsoft Office add-in"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "LLM-based assistant and retrieval over documents stored in the ECM, hosted in German/EU cloud (assumed).",
+  "integrations": [
+   "Microsoft 365",
+   "SAP",
+   "DATEV"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Large German Mittelstand and public-sector ECM base",
+   "German data-sovereignty positioning"
+  ],
+  "news": [],
+  "primary": "SEARCH.search",
+  "categories": [
+   "SEARCH.search",
+   "MEM.ingest",
+   "SEARCH.private"
+  ],
+  "model": "suite",
+  "unique_angle": "German ECM incumbent adding AI answers over its document archive.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founding 1992 in Gescher and CEO Christoph Pliete believed; headcount (~1,000) and ownership unverified; AI product name unverified. Only the AI assistant is in scope."
  }
 ]

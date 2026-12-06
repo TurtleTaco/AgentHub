@@ -2701,5 +2701,810 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Model knowledge. Mapped to MEM.rag as nearest category (no evaluation category). Percival naming (2025) unverified; HQ city assumed SF."
+ },
+ {
+  "cid": "K0050",
+  "name": "CustomGPT.ai",
+  "website": "customgpt.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Alden Do Rosario"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "No-code platform that ingests a business's websites and documents and turns them into cited, hallucination-resistant AI assistants for internal knowledge and customer support.",
+  "problem": "Businesses want accurate chatbots on their own content without engineering effort.",
+  "products": [
+   {
+    "name": "CustomGPT.ai platform",
+    "description": "No-code builder for RAG chatbots/agents grounded in uploaded documents, sitemaps and connected sources.",
+    "capabilities": [
+     "ingest websites and documents",
+     "build no-code rag chatbots",
+     "cite sources in answers",
+     "restrict answers to company content",
+     "answer in multiple languages",
+     "embed chat widget"
+    ]
+   },
+   {
+    "name": "CustomGPT.ai API",
+    "description": "Developer API to create and query RAG agents programmatically.",
+    "capabilities": [
+     "build rag apps via api"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest websites and documents",
+   "build no-code rag chatbots",
+   "cite sources in answers",
+   "restrict answers to company content",
+   "answer in multiple languages",
+   "embed chat widget",
+   "build rag apps via api"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "SMBs",
+   "Customer support & service",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Managed RAG over customer content using third-party LLMs with anti-hallucination guardrails and citations.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Positions itself as a lower-cost Glean alternative",
+   "No-code setup from sitemap or files"
+  ],
+  "news": [],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "OUT.support",
+   "SEARCH.brain"
+  ],
+  "model": "platform",
+  "unique_angle": "No-code RAG agent builder pitched on accuracy and citations for SMBs.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://customgpt.ai/glean-alternatives/"
+  ],
+  "notes": "Model knowledge plus batch URL (Glean-alternative positioning). Founding year, HQ city, funding and headcount unverified."
+ },
+ {
+  "cid": "K0760",
+  "name": "Carbon",
+  "website": "carbon.ai",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Perplexity",
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "reported acquired by Perplexity (2024-12)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Data connector and ingestion API that synced files and SaaS content (Drive, Notion, Slack etc.) into LLM-ready chunks and embeddings for RAG.",
+  "problem": "Developers spend months building and maintaining data connectors for RAG apps.",
+  "products": [
+   {
+    "name": "Carbon API",
+    "description": "Managed ingestion: sync, parse/OCR, chunk, embed and hybrid search over connected data.",
+    "capabilities": [
+     "sync files continuously",
+     "parse and ocr documents",
+     "chunk and embed content",
+     "provide hybrid search api"
+    ]
+   },
+   {
+    "name": "Carbon Connect",
+    "description": "Embeddable UI component letting end users connect their SaaS data sources.",
+    "capabilities": [
+     "connect saas data sources"
+    ]
+   }
+  ],
+  "capabilities": [
+   "sync files continuously",
+   "parse and ocr documents",
+   "chunk and embed content",
+   "provide hybrid search api",
+   "connect saas data sources"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Connector-based ETL producing chunks and embeddings for downstream RAG.",
+  "integrations": [
+   "Google Drive",
+   "Notion",
+   "Slack",
+   "Microsoft OneDrive",
+   "Dropbox"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Prebuilt managed connectors plus embeddable auth UI"
+  ],
+  "news": [
+   "2024-12: reportedly acquired by Perplexity to power enterprise data connections (unverified)"
+  ],
+  "primary": "MEM.connect",
+  "categories": [
+   "MEM.connect",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Connector-and-ingestion API, now absorbed into Perplexity.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Perplexity acquisition (late 2024) and wind-down of standalone service unverified; founders, founding year, funding unknown; HQ and size guessed small."
+ },
+ {
+  "cid": "K0780",
+  "name": "Ragas",
+  "website": "ragas.io",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Shahul ES",
+   "Jithin James"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator W24 (company: Exploding Gradients)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Open-source evaluation framework measuring faithfulness, retrieval quality and answer relevance of RAG and knowledge agents built on company data.",
+  "problem": "Teams cannot measure whether their RAG systems retrieve and answer correctly.",
+  "products": [
+   {
+    "name": "Ragas (open-source library)",
+    "description": "Metrics and tooling for evaluating RAG pipelines and agents.",
+    "capabilities": [
+     "measure answer faithfulness",
+     "measure context precision and recall",
+     "generate synthetic test sets",
+     "evaluate agent workflows",
+     "align llm judges"
+    ]
+   }
+  ],
+  "capabilities": [
+   "measure answer faithfulness",
+   "measure context precision and recall",
+   "generate synthetic test sets",
+   "evaluate agent workflows",
+   "align llm judges"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM-as-judge and embedding-based metrics plus synthetic test generation from knowledge corpora.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "De facto open-source standard for RAG evaluation metrics"
+  ],
+  "news": [],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source RAG metrics library widely embedded in other tools.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "AI evaluation, hallucination detection and observability for RAG/agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Mapped to MEM.rag as nearest category. HQ city, funding beyond YC and commercial product unverified."
+ },
+ {
+  "cid": "K0784",
+  "name": "TruEra (TruLens)",
+  "website": "truera.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "Snowflake",
+  "hq_city": "Redwood City",
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Anupam Datta",
+   "Will Uppington",
+   "Shayak Sen"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "acquired by Snowflake (2024-05)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$45M reported before acquisition (model knowledge, unverified)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "TruLens open-source RAG-triad evaluation (context relevance, groundedness, answer relevance) and tracing for knowledge apps; ML observability before Snowflake acquisition.",
+  "problem": "Builders need to know if RAG answers are grounded in retrieved company content.",
+  "products": [
+   {
+    "name": "TruLens (open source)",
+    "description": "Evaluation and tracing library for LLM/RAG apps using feedback functions.",
+    "capabilities": [
+     "evaluate rag groundedness",
+     "measure context relevance",
+     "measure answer relevance",
+     "trace llm app calls"
+    ]
+   },
+   {
+    "name": "TruEra ML observability (legacy)",
+    "description": "Model quality monitoring and explainability for ML models.",
+    "capabilities": [
+     "monitor ml model quality",
+     "explain model predictions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "evaluate rag groundedness",
+   "measure context relevance",
+   "measure answer relevance",
+   "trace llm app calls",
+   "monitor ml model quality",
+   "explain model predictions"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Feedback-function evaluations (LLM-as-judge) on RAG traces; now part of Snowflake AI observability.",
+  "integrations": [
+   "Snowflake"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Originated the RAG triad evaluation framing"
+  ],
+  "news": [
+   "2024-05: acquired by Snowflake; TruLens remains open source"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "RAG-triad evaluation folded into Snowflake's AI stack.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "AI evaluation, hallucination detection and observability for RAG/agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding total unverified; post-acquisition headcount not applicable."
+ },
+ {
+  "cid": "K0783",
+  "name": "Galileo",
+  "website": "galileo.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Vikram Chatterji",
+   "Atindriyo Sanyal",
+   "Yash Sheth"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2024)",
+  "total_raised_usd_m": 68,
+  "total_raised_text": "~$68M: seed + Series A $18M + Series B $45M (model knowledge)",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 45,
+   "date": "2024-10",
+   "leads": [
+    "Scale Venture Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Scale Venture Partners",
+   "Battery Ventures"
+  ],
+  "focus": "AI evaluation and observability platform with RAG metrics (context adherence, chunk attribution) and guardrails for knowledge assistants and agents.",
+  "problem": "Enterprises cannot ship reliable GenAI apps without measuring and guarding output quality.",
+  "products": [
+   {
+    "name": "Galileo Evaluate",
+    "description": "Offline evaluation and experimentation for LLM, RAG and agent apps.",
+    "capabilities": [
+     "evaluate rag context adherence",
+     "attribute answers to chunks",
+     "compare prompts and models"
+    ]
+   },
+   {
+    "name": "Galileo Observe",
+    "description": "Production monitoring and tracing of GenAI apps.",
+    "capabilities": [
+     "monitor production llm apps",
+     "trace agent workflows"
+    ]
+   },
+   {
+    "name": "Galileo Protect",
+    "description": "Real-time guardrails blocking hallucinations and unsafe outputs.",
+    "capabilities": [
+     "block hallucinated outputs"
+    ]
+   },
+   {
+    "name": "Luna evaluation models",
+    "description": "Small evaluation foundation models for low-cost real-time metrics.",
+    "capabilities": [
+     "score outputs with small evaluator models"
+    ]
+   },
+   {
+    "name": "Agentic evaluations",
+    "description": "Metrics and tooling for multi-step agent evaluation.",
+    "capabilities": [
+     "evaluate agent tool use"
+    ]
+   }
+  ],
+  "capabilities": [
+   "evaluate rag context adherence",
+   "attribute answers to chunks",
+   "compare prompts and models",
+   "monitor production llm apps",
+   "trace agent workflows",
+   "block hallucinated outputs",
+   "score outputs with small evaluator models",
+   "evaluate agent tool use"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Research-backed metrics (ChainPoll) and fine-tuned small evaluator models for evaluation, monitoring and guardrails.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "RAG-specific metrics like chunk attribution",
+   "Low-latency Luna evaluator models"
+  ],
+  "news": [
+   "2024-10: raised $45M Series B led by Scale Venture Partners"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Enterprise eval/observability with own small evaluator models.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "AI evaluation, hallucination detection and observability for RAG/agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Mapped to MEM.rag as nearest category. Funding totals and deployment options recalled, unverified."
+ },
+ {
+  "cid": "K0719",
+  "name": "Iris.ai",
+  "website": "iris.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Oslo",
+  "hq_country": "Norway",
+  "founded": 2015,
+  "founders": [
+   "Anita Schjøll Abildgaard",
+   "Jacobo Elosua",
+   "Victor Botev",
+   "Maria Ritola"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed; rounds not confirmed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Extracts and structures knowledge from scientific, technical and internal R&D documents into a searchable workspace and RAG-as-a-service for research-heavy enterprises.",
+  "problem": "R&D teams cannot efficiently find and extract knowledge from large technical document collections.",
+  "products": [
+   {
+    "name": "Iris.ai Researcher Workspace (RSpace)",
+    "description": "Workspace for searching, filtering, summarizing and extracting data from research and internal documents.",
+    "capabilities": [
+     "search technical documents semantically",
+     "filter documents by context",
+     "summarize documents",
+     "extract data from technical documents"
+    ]
+   },
+   {
+    "name": "Iris.ai RAG-as-a-service / platform API",
+    "description": "Domain-tuned RAG and extraction APIs for enterprise technical content.",
+    "capabilities": [
+     "answer questions over technical documents",
+     "build domain knowledge graphs"
+    ]
+   }
+  ],
+  "capabilities": [
+   "search technical documents semantically",
+   "filter documents by context",
+   "summarize documents",
+   "extract data from technical documents",
+   "answer questions over technical documents",
+   "build domain knowledge graphs"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Domain-adapted NLP, knowledge-graph extraction and RAG specialized for scientific and technical language.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Long specialization in scientific text understanding"
+  ],
+  "news": [],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd",
+   "MEM.rag",
+   "MEM.ingest"
+  ],
+  "model": "vertical",
+  "unique_angle": "Science-specialized extraction and RAG for R&D document collections.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding (a ~EUR7.6M 2023 round recalled) and headcount unverified; historically focused on external scientific literature, now also internal documents."
+ },
+ {
+  "cid": "K0716",
+  "name": "deepset",
+  "website": "deepset.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Berlin",
+  "hq_country": "Germany",
+  "founded": 2018,
+  "founders": [
+   "Milos Rusic",
+   "Malte Pietsch",
+   "Timo Möller"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2023)",
+  "total_raised_usd_m": 44,
+  "total_raised_text": "at least $44M: Series A $14M (GV, 2022) + Series B $30M (Balderton, 2023); earlier seed not counted",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 30,
+   "date": "2023-08",
+   "leads": [
+    "Balderton Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Balderton Capital",
+   "GV"
+  ],
+  "focus": "Haystack open-source framework and deepset AI Platform for building, evaluating and running RAG and agent applications over enterprise data, including on-prem.",
+  "problem": "Enterprises need production-grade, controllable RAG and agents over their own data.",
+  "products": [
+   {
+    "name": "Haystack (open source)",
+    "description": "Python framework for composable RAG pipelines and agents.",
+    "capabilities": [
+     "build rag pipelines",
+     "orchestrate ai agents",
+     "integrate vector databases",
+     "evaluate pipelines"
+    ]
+   },
+   {
+    "name": "deepset AI Platform",
+    "description": "Enterprise platform (formerly deepset Cloud) to build, deploy, evaluate and monitor LLM apps.",
+    "capabilities": [
+     "design pipelines visually",
+     "manage document indexing",
+     "deploy llm apps to production",
+     "monitor pipeline quality"
+    ]
+   },
+   {
+    "name": "Haystack Enterprise",
+    "description": "Commercial support, templates and deployment guides for Haystack users.",
+    "capabilities": [
+     "provide enterprise support for haystack"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build rag pipelines",
+   "orchestrate ai agents",
+   "integrate vector databases",
+   "evaluate pipelines",
+   "design pipelines visually",
+   "manage document indexing",
+   "deploy llm apps to production",
+   "monitor pipeline quality",
+   "provide enterprise support for haystack"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Model-agnostic, composable RAG/agent pipelines with retrieval, ranking and evaluation components.",
+  "integrations": [
+   "OpenAI",
+   "NVIDIA",
+   "Elasticsearch",
+   "OpenSearch",
+   "Pinecone",
+   "Weaviate"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Large open-source Haystack community",
+   "Sovereign/on-prem deployments for European enterprises"
+  ],
+  "news": [
+   "2024-03: released Haystack 2.0",
+   "2024: launched deepset Studio visual pipeline builder (unverified month)"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "APPLY.builders"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source-first RAG framework with sovereign enterprise platform.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge. Seed amount unknown; integration list representative not exhaustive."
+ },
+ {
+  "cid": "K1052",
+  "name": "Kern AI",
+  "website": "kern.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Bonn",
+  "hq_country": "Germany",
+  "founded": 2020,
+  "founders": [
+   "Johannes Hötter",
+   "Henrik Wenck"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "seed-stage (amount unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Data-centric platform for preparing enterprise document data and building RAG and LLM workflows, from the open-source refinery labeling tool to LLM app building.",
+  "problem": "Enterprises struggle to turn messy document data into reliable LLM workflows.",
+  "products": [
+   {
+    "name": "refinery (open source)",
+    "description": "Data-centric NLP labeling and data quality tool.",
+    "capabilities": [
+     "label text data",
+     "assess data quality"
+    ]
+   },
+   {
+    "name": "cognition",
+    "description": "Platform for building RAG chatbots and LLM workflows over enterprise documents.",
+    "capabilities": [
+     "build rag workflows over documents",
+     "deploy llm assistants"
+    ]
+   },
+   {
+    "name": "bricks",
+    "description": "Library of reusable NLP modules.",
+    "capabilities": [
+     "reuse nlp modules"
+    ]
+   }
+  ],
+  "capabilities": [
+   "label text data",
+   "assess data quality",
+   "build rag workflows over documents",
+   "deploy llm assistants",
+   "reuse nlp modules"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Data-centric preparation and labeling feeding RAG pipelines and LLM workflows.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "MEM.ingest",
+   "APPLY.builders"
+  ],
+  "model": "infra",
+  "unique_angle": "Data-centric labeling heritage applied to RAG workflow building.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Current product focus, funding, headcount and customer segments (insurance/finance) unverified."
  }
 ]
