@@ -3610,8 +3610,7 @@
    "Familiar Stack Overflow Q&A format for developers"
   ],
   "news": [
-   "2024-05: Partnership with OpenAI via OverflowAPI",
-   "2025: Enterprise product rebranded Stack Internal (verify)"
+   "2024-05: Partnership with OpenAI via OverflowAPI"
   ],
   "primary": "PEOPLE.community",
   "categories": [
@@ -3628,7 +3627,7 @@
   "ontology_gap": null,
   "confidence": "medium",
   "sources": [],
-  "notes": "Model knowledge. Stack Internal rebrand (2025) per batch notes, unverified; '2025' news item lacks month. Headcount after 2023 layoffs ~400-500 (unverified). MCP server availability unverified."
+  "notes": "Model knowledge. Stack Internal rebrand (2025) per batch notes, unverified; rebrand date not dated to month so left out of news. Headcount after 2023 layoffs ~400-500 (unverified). MCP server availability unverified."
  },
  {
   "cid": "K0904",
@@ -4040,5 +4039,901 @@
   "confidence": "low",
   "sources": [],
   "notes": "Adjacent: primarily external market data (out-of-scope pattern), internal-doc grounding secondary per batch. Funding from memory: ~$18.5M Series A (Khosla, 2024), ~$50M Series B (Thrive, 2025), possible ~$75M Series C (Sequoia, late 2025); all unverified, numeric fields left null. Office add-in surface unverified."
+ },
+ {
+  "cid": "K0880",
+  "name": "Bipsync",
+  "website": "bipsync.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Research management system capturing investment teams' notes, meetings, models and theses into searchable institutional memory with AI summarisation and Q&A.",
+  "problem": "Investment firms lose research and decision rationale across emails, notes and files.",
+  "products": [
+   {
+    "name": "Bipsync Research Management",
+    "description": "RMS for hedge funds, asset managers and allocators to capture and organise investment research.",
+    "capabilities": [
+     "capture research notes",
+     "capture meeting notes",
+     "link research to companies and theses",
+     "search institutional research",
+     "track investment decisions"
+    ]
+   },
+   {
+    "name": "Bipsync Operational Due Diligence",
+    "description": "Workflow and repository for allocators' manager due-diligence.",
+    "capabilities": [
+     "manage due diligence questionnaires",
+     "track manager reviews"
+    ]
+   },
+   {
+    "name": "Bipsync AI features",
+    "description": "Generative AI to summarise, tag and answer questions over research content.",
+    "capabilities": [
+     "summarize research notes",
+     "auto-tag research",
+     "answer questions over research archive"
+    ]
+   }
+  ],
+  "capabilities": [
+   "capture research notes",
+   "capture meeting notes",
+   "link research to companies and theses",
+   "search institutional research",
+   "track investment decisions",
+   "manage due diligence questionnaires",
+   "track manager reviews",
+   "summarize research notes",
+   "auto-tag research",
+   "answer questions over research archive"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "Microsoft Office add-in",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM summarisation, tagging and RAG over the firm's captured research repository.",
+  "integrations": [
+   "Microsoft Outlook",
+   "Microsoft Excel"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Purpose-built buy-side research memory",
+   "Covers both research and operational due diligence"
+  ],
+  "news": [],
+  "primary": "VERT.finance",
+  "categories": [
+   "VERT.finance",
+   "OUT.security"
+  ],
+  "model": "vertical",
+  "unique_angle": "Buy-side research management as the firm's investment memory.",
+  "verra": "partial",
+  "verra_reason": "Finance-vertical institutional memory over a firm's own research notes and theses.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founding year (~2012), founders, ownership/funding, AI feature names and Office add-in surface unverified. OUT.security reflects ODD/DDQ workflow (weak fit)."
+ },
+ {
+  "cid": "K0881",
+  "name": "Verity",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Research management platform (VerityRMS) capturing investment teams' internal notes and research, alongside external insider and ownership data, with AI features.",
+  "problem": "Investment teams need to organise proprietary research and combine it with market data.",
+  "products": [
+   {
+    "name": "VerityRMS",
+    "description": "Research management system for capturing and searching investment research and notes.",
+    "capabilities": [
+     "capture research notes",
+     "search institutional research",
+     "organize research by company"
+    ]
+   },
+   {
+    "name": "VerityData",
+    "description": "External insider-trading and ownership data (formerly InsiderScore).",
+    "capabilities": [
+     "analyze insider transactions",
+     "track ownership data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "capture research notes",
+   "search institutional research",
+   "organize research by company",
+   "analyze insider transactions",
+   "track ownership data"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Unverified; AI features over research content reported in batch.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Combines proprietary research memory with insider/ownership data"
+  ],
+  "news": [],
+  "primary": "VERT.finance",
+  "categories": [
+   "VERT.finance"
+  ],
+  "model": "vertical",
+  "unique_angle": "RMS bundled with external insider and ownership data sets.",
+  "verra": "partial",
+  "verra_reason": "Finance-vertical memory over firm's internal research notes.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Domain unverified (possibly verityplatform.com). Formerly InsiderScore/Verity RMS per batch; HQ city, founding, ownership and AI features unverified. External-data component is out-of-scope pattern; RMS component keeps it in scope."
+ },
+ {
+  "cid": "K0289",
+  "name": "Hudu",
+  "website": "hudu.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "IT documentation platform where MSPs and IT teams capture systems, assets, passwords and processes; AI helps write, summarise and find documentation.",
+  "problem": "IT and MSP technical knowledge is scattered and undocumented, slowing support and onboarding.",
+  "products": [
+   {
+    "name": "Hudu IT documentation",
+    "description": "Documentation platform for assets, passwords, knowledge-base articles and processes, available cloud or self-hosted.",
+    "capabilities": [
+     "document it assets",
+     "manage credentials securely",
+     "write knowledge base articles",
+     "build process checklists",
+     "sync assets from psa and rmm tools"
+    ]
+   },
+   {
+    "name": "Hudu AI",
+    "description": "AI assistance for drafting, rewriting and summarising IT documentation.",
+    "capabilities": [
+     "draft documentation with ai",
+     "summarize articles",
+     "search documentation"
+    ]
+   }
+  ],
+  "capabilities": [
+   "document it assets",
+   "manage credentials securely",
+   "write knowledge base articles",
+   "build process checklists",
+   "sync assets from psa and rmm tools",
+   "draft documentation with ai",
+   "summarize articles",
+   "search documentation"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Third-party LLM assistance within documentation editor (details unverified).",
+  "integrations": [
+   "ConnectWise",
+   "NinjaOne",
+   "Datto",
+   "Microsoft 365"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Self-hosted option for MSPs",
+   "Lower-cost alternative to IT Glue"
+  ],
+  "news": [],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "FLOW.sop"
+  ],
+  "model": "point",
+  "unique_angle": "MSP-focused IT documentation with self-hosting, competing with IT Glue.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ city, founding (~2020), founders, funding and AI feature scope unverified. Integrations indicative."
+ },
+ {
+  "cid": "K0290",
+  "name": "IT Glue (Kaseya)",
+  "website": "itglue.com",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Kaseya",
+  "hq_city": "Vancouver",
+  "hq_country": "Canada",
+  "founded": 2013,
+  "founders": [
+   "Chris Day"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Kaseya (2018)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Acquired; not applicable",
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": null,
+   "date": "2018",
+   "leads": [
+    "Kaseya"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Kaseya"
+  ],
+  "focus": "MSP IT documentation knowledge base capturing client environments, passwords and procedures; Kaseya AI generates SOPs and answers over captured IT knowledge.",
+  "problem": "MSP technicians waste time hunting for client configuration details and undocumented procedures.",
+  "products": [
+   {
+    "name": "IT Glue",
+    "description": "Structured IT documentation platform for MSPs and internal IT teams.",
+    "capabilities": [
+     "document it assets",
+     "manage credentials securely",
+     "write knowledge base articles",
+     "relate configurations and documents",
+     "sync data from rmm and psa tools"
+    ]
+   },
+   {
+    "name": "IT Glue AI SOP Generator",
+    "description": "Generative AI that drafts standard operating procedures from prompts or existing material.",
+    "capabilities": [
+     "generate sops with ai",
+     "standardize procedures"
+    ]
+   },
+   {
+    "name": "Kaseya Cooper Copilot (in IT Glue)",
+    "description": "Kaseya's AI assistant features surfacing and summarising documentation.",
+    "capabilities": [
+     "search documentation with ai",
+     "summarize documentation"
+    ]
+   },
+   {
+    "name": "MyGlue",
+    "description": "Client-facing documentation portal for MSP customers.",
+    "capabilities": [
+     "share documentation with end clients",
+     "manage client passwords"
+    ]
+   }
+  ],
+  "capabilities": [
+   "document it assets",
+   "manage credentials securely",
+   "write knowledge base articles",
+   "relate configurations and documents",
+   "sync data from rmm and psa tools",
+   "generate sops with ai",
+   "standardize procedures",
+   "search documentation with ai",
+   "summarize documentation",
+   "share documentation with end clients",
+   "manage client passwords"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Generative AI from Kaseya's platform applied to IT documentation and SOP drafting.",
+  "integrations": [
+   "Kaseya VSA",
+   "Datto RMM",
+   "Autotask",
+   "ConnectWise",
+   "Microsoft 365"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Market-leading MSP documentation installed base",
+   "Tight integration with Kaseya IT Complete suite"
+  ],
+  "news": [],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "FLOW.sop"
+  ],
+  "model": "suite",
+  "unique_angle": "MSP documentation standard embedded in Kaseya's IT management suite.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Employee bin reflects parent Kaseya (~5k, unverified); Kaseya HQ Miami. Founder Chris Day from memory. AI feature names (SOP Generator, Cooper Copilot) unverified."
+ },
+ {
+  "cid": "K1028",
+  "name": "Infosys",
+  "website": "infosys.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Bengaluru",
+  "hq_country": "India",
+  "founded": 1981,
+  "founders": [
+   "N. R. Narayana Murthy",
+   "Nandan Nilekani",
+   "S. Gopalakrishnan",
+   "S. D. Shibulal",
+   "K. Dinesh",
+   "N. S. Raghavan",
+   "Ashok Arora"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (NSE: INFY; NYSE: INFY)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Public company; not meaningful",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "IT services firm using Topaz AI services and platforms to build knowledge assistants and agents grounded in client enterprise data and processes.",
+  "problem": "Large enterprises need partners to turn their data and processes into production AI.",
+  "products": [
+   {
+    "name": "Infosys Topaz",
+    "description": "AI-first services, solutions and platforms for enterprise generative and agentic AI.",
+    "capabilities": [
+     "build enterprise knowledge assistants",
+     "deploy ai agents for clients",
+     "integrate enterprise data with llms",
+     "govern responsible ai"
+    ]
+   },
+   {
+    "name": "EdgeVerve (subsidiary) platforms",
+    "description": "Products such as XtractEdge document AI and automation platforms.",
+    "capabilities": [
+     "extract data from documents",
+     "automate business processes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build enterprise knowledge assistants",
+   "deploy ai agents for clients",
+   "integrate enterprise data with llms",
+   "govern responsible ai",
+   "extract data from documents",
+   "automate business processes"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Operations & process excellence",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "People-delivered service",
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Services-led integration of commercial and open LLMs with client data and processes, plus proprietary accelerators.",
+  "integrations": [
+   "Microsoft Azure",
+   "AWS",
+   "Google Cloud",
+   "NVIDIA"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Massive delivery capacity and client base",
+   "Proprietary platforms via EdgeVerve"
+  ],
+  "news": [],
+  "primary": "APPLY.services",
+  "categories": [
+   "APPLY.services",
+   "APPLY.builders",
+   "MEM.ingest"
+  ],
+  "model": "services",
+  "unique_angle": "Global IT services scale delivering knowledge AI programmes.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Headcount ~320k (not set). Topaz launched 2023. Specific Topaz sub-products and partner list indicative."
+ },
+ {
+  "cid": "K0036",
+  "name": "Capacity",
+  "website": "capacity.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "St. Louis",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "David Karandish",
+   "Chris Sims"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture/growth-backed; profitable per 2026 reports",
+  "total_raised_usd_m": 155,
+  "total_raised_text": ">$155M raised per 2026 reports cited in batch notes (lower bound)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Support-automation platform built on a company knowledge base answering employees and customers; acquired Starmind to locate internal experts and tacit knowledge.",
+  "problem": "Repetitive employee and customer questions overwhelm support teams while expertise stays hidden.",
+  "products": [
+   {
+    "name": "Capacity platform",
+    "description": "AI support automation: knowledge base, chatbots, voice/IVR, helpdesk and workflows for customer and employee service.",
+    "capabilities": [
+     "answer questions from knowledge base",
+     "automate customer support",
+     "automate employee help desk",
+     "run voice ai agents",
+     "automate workflows",
+     "detect knowledge gaps"
+    ]
+   },
+   {
+    "name": "Starmind (acquired 2026)",
+    "description": "Expertise-location platform mapping who knows what and routing questions to internal experts.",
+    "capabilities": [
+     "find internal experts",
+     "route questions to experts",
+     "capture expert answers",
+     "map organizational expertise"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions from knowledge base",
+   "automate customer support",
+   "automate employee help desk",
+   "run voice ai agents",
+   "automate workflows",
+   "detect knowledge gaps",
+   "find internal experts",
+   "route questions to experts",
+   "capture expert answers",
+   "map organizational expertise"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions",
+   "People / tacit expertise",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Customer support & service",
+   "IT & knowledge management",
+   "HR & L&D",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM and conversational AI over a curated knowledge base, plus voice AI from acquisitions and expertise graph from Starmind.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Salesforce",
+   "Zendesk"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Acquisitive roll-up spanning chat, voice and expertise",
+   "Profitable at scale per 2026 reports",
+   "Covers both employee and customer support"
+  ],
+  "news": [
+   "2026-03: Acquired Starmind (expertise location)"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "SEARCH.selfserve",
+   "KB.support",
+   "PEOPLE.experts"
+  ],
+  "model": "platform",
+  "unique_angle": "Support-automation roll-up adding expertise location via Starmind.",
+  "verra": "partial",
+  "verra_reason": "Knowledge-base answers plus expertise location; not PS deliverable drafting.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.top100startups.swiss/Starmind-acquired-by-US-AI-platform-Capacity"
+  ],
+  "notes": "Batch notes (2026 reports): ~$60M ARR, profitable, >$155M raised; Starmind acquired March 2026. Earlier acquisitions (e.g. LumenVox, SmartAction, Textel) recalled but unverified. Investors and headcount unverified."
+ },
+ {
+  "cid": "K0041",
+  "name": "ClearPeople (Atlas)",
+  "website": "clearpeople.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [
+   "Gabriel Karawani"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Atlas knowledge platform on Microsoft 365 organises firm content and expertise into governed knowledge hubs that an AI assistant answers from.",
+  "problem": "Knowledge-intensive firms cannot find trusted content and expertise across sprawling SharePoint and Teams.",
+  "products": [
+   {
+    "name": "Atlas",
+    "description": "AI-powered knowledge management and intranet platform built on Microsoft 365 (SharePoint, Teams).",
+    "capabilities": [
+     "organize knowledge hubs",
+     "govern content lifecycle",
+     "tag and classify content",
+     "publish intranet content",
+     "search firm knowledge"
+    ]
+   },
+   {
+    "name": "Atlas AI assistant (Atlas Fusion)",
+    "description": "Generative assistant answering from curated, permission-trimmed Atlas knowledge.",
+    "capabilities": [
+     "answer questions with citations",
+     "summarize documents",
+     "draft content from firm knowledge"
+    ]
+   },
+   {
+    "name": "Atlas expertise / people directory",
+    "description": "Maps employee expertise and experience for finding experts.",
+    "capabilities": [
+     "find internal experts",
+     "map employee expertise"
+    ]
+   }
+  ],
+  "capabilities": [
+   "organize knowledge hubs",
+   "govern content lifecycle",
+   "tag and classify content",
+   "publish intranet content",
+   "search firm knowledge",
+   "answer questions with citations",
+   "summarize documents",
+   "draft content from firm knowledge",
+   "find internal experts",
+   "map employee expertise"
+  ],
+  "captures": [
+   "Documents & content",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "Consulting & professional services",
+   "IT & knowledge management",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Azure OpenAI-based assistant over curated, governed knowledge in the client's own Microsoft 365 tenant.",
+  "integrations": [
+   "SharePoint",
+   "Microsoft Teams",
+   "Microsoft 365",
+   "Azure OpenAI"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Runs inside client's Microsoft 365 tenant",
+   "Curated knowledge plus expertise for AI answers",
+   "Strong legal and professional-services focus"
+  ],
+  "news": [],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "VERT.ps",
+   "KB.intranet",
+   "PEOPLE.experts",
+   "KB.quality"
+  ],
+  "model": "platform",
+  "unique_angle": "Governed M365-native knowledge hubs aimed at professional-services firms.",
+  "verra": "partial",
+  "verra_reason": "Firm knowledge and expertise for PS firms with AI answers; limited deliverable drafting.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.cbinsights.com/compare/clearpeople-vs-starmind"
+  ],
+  "notes": "Model knowledge; batch evidence is a CB Insights comparison page. Founding year, other founders, funding, headcount and 'Atlas Fusion' naming unverified. Deployment inferred from M365 tenant model."
+ },
+ {
+  "cid": "K0507",
+  "name": "Enterprise Knowledge",
+  "website": "enterprise-knowledge.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Arlington",
+  "hq_country": "United States",
+  "founded": 2013,
+  "founders": [
+   "Zach Wahl",
+   "Joe Hilger"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Bootstrapped",
+  "stage_raw": "Privately held services firm (no known venture funding)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "No known outside funding",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "KM and semantic consultancy designing taxonomies, ontologies, knowledge graphs, semantic layers and knowledge-capture programmes that ground enterprise AI.",
+  "problem": "Enterprise AI fails without structured, well-governed knowledge and captured expertise.",
+  "products": [
+   {
+    "name": "Knowledge graph & semantic layer services",
+    "description": "Design and build of taxonomies, ontologies, knowledge graphs and semantic layers.",
+    "capabilities": [
+     "design taxonomies",
+     "design ontologies",
+     "build knowledge graphs",
+     "implement semantic layers"
+    ]
+   },
+   {
+    "name": "Enterprise AI / RAG services",
+    "description": "Build of knowledge assistants and graph-enhanced retrieval grounded in client content.",
+    "capabilities": [
+     "build knowledge assistants",
+     "implement graph rag",
+     "prepare content for ai"
+    ]
+   },
+   {
+    "name": "KM strategy & knowledge transfer",
+    "description": "KM strategy, content governance and knowledge capture/transfer programmes.",
+    "capabilities": [
+     "capture expert knowledge",
+     "run knowledge transfer programs",
+     "define content governance",
+     "assess km maturity"
+    ]
+   },
+   {
+    "name": "Enterprise search services",
+    "description": "Search strategy and implementation.",
+    "capabilities": [
+     "design enterprise search",
+     "tune search relevance"
+    ]
+   }
+  ],
+  "capabilities": [
+   "design taxonomies",
+   "design ontologies",
+   "build knowledge graphs",
+   "implement semantic layers",
+   "build knowledge assistants",
+   "implement graph rag",
+   "prepare content for ai",
+   "capture expert knowledge",
+   "run knowledge transfer programs",
+   "define content governance",
+   "assess km maturity",
+   "design enterprise search",
+   "tune search relevance"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "IT & knowledge management",
+   "Data & analytics teams",
+   "Public sector",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "People-delivered service"
+  ],
+  "deployment": [],
+  "ai_approach": "Vendor-neutral services combining semantic modelling (taxonomies, ontologies, graphs) with LLM/RAG implementations.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Deep KM and semantic-modelling heritage",
+   "Vendor-neutral across graph and search platforms"
+  ],
+  "news": [],
+  "primary": "APPLY.services",
+  "categories": [
+   "APPLY.services",
+   "DATA.ontology",
+   "DATA.graph",
+   "DATA.semantic",
+   "PEOPLE.elicit",
+   "KB.quality"
+  ],
+  "model": "services",
+  "unique_angle": "KM-and-ontology consultancy rather than a tech-first AI integrator.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders and founding year from memory; headcount (~100) and funding status unverified."
  }
 ]

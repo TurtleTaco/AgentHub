@@ -15,7 +15,7 @@ RULES = [  # (regex on gap text, category, make primary)
     (r"computer[- ]vision|camera|video analytics of (work|assembly)", "FLOW.task", False),
     (r"\bbank", "VERT.finance", True),
     (r"expert[- ]system|codified expert|rule[- ]based|neuro-symbolic|rules? (and|&) policy|reasoning engine", "PEOPLE.rules", True),
-    (r"relationship intel|network graph|who[- ]knows[- ]whom|relationship graph", "CONV.relations", True),
+    (r"crm|system of record built from|relationship intel|network graph|who[- ]knows[- ]whom|relationship graph", "CONV.relations", True),
     (r"oversharing|need-to-know|access governance|ai (data )?security|ai firewall|permission-aware|guardrail", "MEM.govern", True),
     (r"insights? (/|and|&)? ?market[- ]research|insights teams", "CONV.voc", True),
     (r"research repositor|user research|ux research|feedback|roadmap|voice of (the )?customer", "CONV.voc", True),

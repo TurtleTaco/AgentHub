@@ -3563,5 +3563,939 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Model knowledge. CoreWeave acquisition (~2025-10) recalled but must be verified; funding history and headcount unknown."
+ },
+ {
+  "cid": "K0820",
+  "name": "PhysicsX",
+  "website": "physicsx.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": 2019,
+  "founders": [
+   "Robin Tuluie",
+   "Jacomo Corbo"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $135M (2025-06), ~$1B valuation reported",
+  "total_raised_usd_m": 167,
+  "total_raised_text": "Series A $32M (2023) + Series B $135M (2025-06); earlier funding unknown",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 135,
+   "date": "2025-06",
+   "leads": [
+    "Atomico"
+   ]
+  },
+  "valuation_usd_m": 1000,
+  "investors": [
+   "Atomico",
+   "General Catalyst"
+  ],
+  "focus": "Builds deep-learning physics models from an engineering organization's simulation and test data, plus pre-trained geometry models, to accelerate design and manufacturing.",
+  "problem": "Simulation-driven engineering is too slow for rapid design iteration.",
+  "products": [
+   {
+    "name": "PhysicsX platform",
+    "description": "Enterprise platform to build, train and deploy deep-learning physics models on a company's simulation and test data.",
+    "capabilities": [
+     "train physics models on company data",
+     "predict design performance",
+     "optimize designs"
+    ]
+   },
+   {
+    "name": "Large geometry / physics models (e.g. LGM-Aero)",
+    "description": "Pre-trained foundation models for engineering geometry and physics, fine-tunable on customer data.",
+    "capabilities": [
+     "provide pretrained physics foundation models",
+     "fine-tune models on company data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "train physics models on company data",
+   "predict design performance",
+   "optimize designs",
+   "provide pretrained physics foundation models",
+   "fine-tune models on company data",
+   "embed engineers with customers"
+  ],
+  "captures": [
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Manufacturing & field operations"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "People-delivered service"
+  ],
+  "deployment": [],
+  "ai_approach": "Deep learning surrogates and foundation models over 3D geometry and physics fields, fine-tuned on each customer's simulation/test data.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Formula 1 simulation pedigree",
+   "Pre-trained physics foundation models plus enterprise platform"
+  ],
+  "news": [
+   "2025-06: Raised $135M Series B led by Atomico at ~$1B valuation"
+  ],
+  "primary": "VERT.industrial",
+  "categories": [
+   "VERT.industrial",
+   "MEM.models"
+  ],
+  "model": "vertical",
+  "unique_angle": "Physics foundation models plus forward-deployed engineering teams",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Engineering/physics AI models trained on company simulation and test data",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Series A lead (General Catalyst) and amounts from memory; headcount uncertain (could exceed 200). Product names approximate."
+ },
+ {
+  "cid": "K0107",
+  "name": "Maisa",
+  "website": "maisa.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Valencia",
+  "hq_country": "Spain",
+  "founded": 2024,
+  "founders": [
+   "David Villalon",
+   "Manuel Romero"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "$25M seed (2025-08)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "$25M seed (2025-08) plus earlier pre-seed (~$5M, unverified)",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 25,
+   "date": "2025-08",
+   "leads": [
+    "Creandum"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Creandum",
+   "NFX"
+  ],
+  "focus": "Turns natural-language descriptions of company processes and documents into auditable AI digital workers that execute those processes reliably.",
+  "problem": "Enterprises cannot trust opaque AI agents with critical processes.",
+  "products": [
+   {
+    "name": "Maisa Studio",
+    "description": "Platform to build, deploy and supervise auditable AI digital workers from natural-language process descriptions.",
+    "capabilities": [
+     "build digital workers",
+     "describe processes in natural language",
+     "supervise ai workers"
+    ]
+   },
+   {
+    "name": "Knowledge Processing Unit (KPU)",
+    "description": "Reasoning engine separating reasoning from data processing to reduce hallucinations.",
+    "capabilities": [
+     "execute deterministic reasoning steps"
+    ]
+   },
+   {
+    "name": "Chain-of-Work",
+    "description": "Auditable, step-by-step trace of everything a digital worker does.",
+    "capabilities": [
+     "audit agent execution traces"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build digital workers",
+   "describe processes in natural language",
+   "supervise ai workers",
+   "execute deterministic reasoning steps",
+   "audit agent execution traces",
+   "learn company processes",
+   "ground workers in company documents"
+  ],
+  "captures": [
+   "Workflows & screen activity",
+   "Documents & content"
+  ],
+  "customers": [
+   "Operations & process excellence",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM reasoning orchestrated by a KPU that executes code/tools step-by-step, with full execution traces for auditability.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Auditable Chain-of-Work traces",
+   "KPU architecture to curb hallucinations"
+  ],
+  "news": [
+   "2025-08: Raised $25M seed led by Creandum"
+  ],
+  "primary": "APPLY.workers",
+  "categories": [
+   "APPLY.workers",
+   "APPLY.builders"
+  ],
+  "model": "platform",
+  "unique_angle": "Auditable digital workers built from natural-language process descriptions",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://siliconangle.com/2025/08/28/maisa-ai-reels-25m-ai-agent-development-platform/"
+  ],
+  "notes": "$25M raise 2025-08 per batch evidence URL; lead and founders from model knowledge. HQ Spain/US (also San Francisco). Customer segment (finance/banking) unverified; knowledge-grounding depth to verify."
+ },
+ {
+  "cid": "K0162",
+  "name": "Sycamore",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Sri Viswanath"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "$65M seed (2026-03)",
+  "total_raised_usd_m": 65,
+  "total_raised_text": "$65M seed per TechCrunch (2026-03)",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 65,
+   "date": "2026-03",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Enterprise autonomy platform deploying AI agents across company workflows; knowledge/SOP grounding not yet confirmed.",
+  "problem": "Enterprises struggle to deploy and govern autonomous agents across workflows.",
+  "products": [
+   {
+    "name": "Sycamore enterprise autonomy platform",
+    "description": "Platform to deploy, coordinate and govern AI agents across enterprise workflows.",
+    "capabilities": [
+     "deploy ai agents across workflows",
+     "govern ai agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "deploy ai agents across workflows",
+   "govern ai agents"
+  ],
+  "captures": [],
+  "customers": [
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "Unknown; agent platform details not public in batch evidence.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Founded by ex-Atlassian CTO / ex-Coatue partner",
+   "Unusually large seed round"
+  ],
+  "news": [
+   "2026-03: Raised $65M seed"
+  ],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "APPLY.workers"
+  ],
+  "model": "platform",
+  "unique_angle": "Heavily funded new entrant pitching enterprise-wide agent autonomy",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://techcrunch.com/2026/03/30/former-coatue-partner-raises-huge-65m-seed-for-enterprise-ai-agent-startup/"
+  ],
+  "notes": "Funding and founder from batch notes/TechCrunch URL title; Sri Viswanath ex-Atlassian CTO from model knowledge. Investors, website, HQ city, founding date and knowledge grounding unverified; scope core is provisional."
+ },
+ {
+  "cid": "K0970",
+  "name": "Relevance AI",
+  "website": "relevanceai.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Sydney",
+  "hq_country": "Australia",
+  "founded": 2020,
+  "founders": [
+   "Daniel Vassilev",
+   "Jacky Koh",
+   "Daniel Palmer"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $24M (2025-05)",
+  "total_raised_usd_m": 37,
+  "total_raised_text": "Reported ~$37M total incl. Series B $24M (2025-05) and Series A $10M (2023); verify",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 24,
+   "date": "2025-05",
+   "leads": [
+    "Bessemer Venture Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Bessemer Venture Partners",
+   "Insight Partners",
+   "King River Capital"
+  ],
+  "focus": "No-code platform to build AI agent workforces trained on company processes, knowledge and tools that run sales, operations and research work.",
+  "problem": "Teams want AI agents that do real work without engineering effort.",
+  "products": [
+   {
+    "name": "Relevance AI Workforce",
+    "description": "No-code platform to build AI agents and multi-agent workforces that run business processes.",
+    "capabilities": [
+     "build ai agents without code",
+     "orchestrate multi-agent workforces",
+     "schedule agent tasks"
+    ]
+   },
+   {
+    "name": "Tools builder",
+    "description": "Build custom tools (LLM chains, API calls) agents can use.",
+    "capabilities": [
+     "build custom agent tools"
+    ]
+   },
+   {
+    "name": "Agent templates (e.g. AI BDR)",
+    "description": "Pre-built agents such as sales development and research agents.",
+    "capabilities": [
+     "deploy prebuilt sales agents"
+    ]
+   },
+   {
+    "name": "Knowledge",
+    "description": "Upload company documents and data to ground agents.",
+    "capabilities": [
+     "ground agents in company knowledge"
+    ]
+   },
+   {
+    "name": "Invent",
+    "description": "Generates agents from a natural-language description.",
+    "capabilities": [
+     "generate agents from prompts"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build ai agents without code",
+   "orchestrate multi-agent workforces",
+   "schedule agent tasks",
+   "build custom agent tools",
+   "deploy prebuilt sales agents",
+   "ground agents in company knowledge",
+   "generate agents from prompts"
+  ],
+  "captures": [
+   "Documents & content",
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Operations & process excellence",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Bring your own model"
+  ],
+  "ai_approach": "Multi-model agent orchestration with tool use and RAG over uploaded company knowledge; users choose LLM providers.",
+  "integrations": [
+   "Salesforce",
+   "HubSpot",
+   "Slack",
+   "Gmail"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "No-code multi-agent workforce builder",
+   "Strong sales-agent templates"
+  ],
+  "news": [
+   "2025-05: Raised $24M Series B led by Bessemer"
+  ],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "APPLY.workers"
+  ],
+  "model": "platform",
+  "unique_angle": "No-code AI workforce builder aimed at business teams",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Totals, investors, product names (Invent) and integrations from memory. Also has San Francisco office."
+ },
+ {
+  "cid": "K0190",
+  "name": "Writer",
+  "website": "writer.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "May Habib",
+   "Waseem AlShikh"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C $200M (2024-11) at $1.9B",
+  "total_raised_usd_m": 326,
+  "total_raised_text": "Reported ~$326M total: Series C $200M (2024-11), Series B $100M (2023-09), earlier rounds",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 200,
+   "date": "2024-11",
+   "leads": [
+    "Premji Invest",
+    "Radical Ventures",
+    "ICONIQ Growth"
+   ]
+  },
+  "valuation_usd_m": 1900,
+  "investors": [
+   "Premji Invest",
+   "Radical Ventures",
+   "ICONIQ Growth",
+   "Insight Partners",
+   "Balderton Capital",
+   "Salesforce Ventures",
+   "Adobe Ventures",
+   "Accenture"
+  ],
+  "focus": "Full-stack enterprise GenAI: Palmyra models plus a graph-based Knowledge Graph over company data, grounding agents and on-brand content.",
+  "problem": "Enterprises need accurate, governed AI agents grounded in their own data and voice.",
+  "products": [
+   {
+    "name": "Writer AI HQ",
+    "description": "Platform to build, activate and supervise AI agents, with agent library and observability.",
+    "capabilities": [
+     "build ai agents",
+     "supervise ai agents",
+     "deploy prebuilt agents"
+    ]
+   },
+   {
+    "name": "Palmyra LLMs",
+    "description": "Proprietary model family (Palmyra X5, Fin, Med, Creative, Vision).",
+    "capabilities": [
+     "train proprietary llms",
+     "provide domain-specific llms"
+    ]
+   },
+   {
+    "name": "Knowledge Graph",
+    "description": "Graph-based RAG over company data with connectors to enterprise sources.",
+    "capabilities": [
+     "build knowledge graph from company data",
+     "retrieve with graph rag"
+    ]
+   },
+   {
+    "name": "Ask Writer / Writer Agent",
+    "description": "Chat and general agent over company knowledge for research, analysis and drafting.",
+    "capabilities": [
+     "answer questions over company data",
+     "draft content from company knowledge"
+    ]
+   },
+   {
+    "name": "AI guardrails and style guide",
+    "description": "Enforces brand voice, terminology and compliance rules in generated content.",
+    "capabilities": [
+     "enforce brand style",
+     "check content compliance"
+    ]
+   },
+   {
+    "name": "AI Studio / Writer Framework",
+    "description": "No-code and SDK tools to build AI apps on Writer's stack.",
+    "capabilities": [
+     "build ai apps with sdk"
+    ]
+   },
+   {
+    "name": "Enterprise Brain and Writer Meet (reported 2026, unverified)",
+    "description": "Reported 2026 launches extending company memory and capturing meeting knowledge.",
+    "capabilities": [
+     "capture meeting knowledge"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build ai agents",
+   "supervise ai agents",
+   "deploy prebuilt agents",
+   "train proprietary llms",
+   "provide domain-specific llms",
+   "build knowledge graph from company data",
+   "retrieve with graph rag",
+   "answer questions over company data",
+   "draft content from company knowledge",
+   "enforce brand style",
+   "check content compliance",
+   "build ai apps with sdk",
+   "capture meeting knowledge"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Marketing & brand teams",
+   "Investment & financial firms",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Microsoft Office add-in",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Own Palmyra LLMs plus graph-based RAG (Knowledge Graph), guardrails and agent orchestration in one stack.",
+  "integrations": [
+   "Google Drive",
+   "SharePoint",
+   "Confluence",
+   "Notion",
+   "Salesforce",
+   "Microsoft Word",
+   "Google Docs"
+  ],
+  "customers_named": [
+   "Vanguard",
+   "Intuit",
+   "L'Oreal",
+   "Salesforce",
+   "Uber",
+   "Accenture"
+  ],
+  "differentiators": [
+   "Owns its models, graph RAG and agent platform",
+   "Brand/compliance guardrails for regulated enterprises"
+  ],
+  "news": [
+   "2024-11: Raised $200M Series C at $1.9B valuation",
+   "2025-04: Launched Palmyra X5 and AI HQ",
+   "2026: Reported launch of Enterprise Brain and Writer Meet (unverified)"
+  ],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "OUT.brand",
+   "MEM.rag",
+   "MEM.models",
+   "SEARCH.brain"
+  ],
+  "model": "platform",
+  "unique_angle": "Full-stack: proprietary LLMs, graph RAG and agent builder together",
+  "verra": "partial",
+  "verra_reason": "Drafts content and answers grounded in a company knowledge graph",
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [
+   "https://techcrunch.com/2024/11/12/generative-ai-startup-writer-raises-200m-at-a-1-9b-valuation"
+  ],
+  "notes": "Series C from batch evidence URL; other facts from model knowledge. 2026 Enterprise Brain / Writer Meet from batch notes only (verify). Headcount and integration list approximate."
+ },
+ {
+  "cid": "K1024",
+  "name": "Druid AI",
+  "website": "druidai.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Bucharest",
+  "hq_country": "Romania",
+  "founded": 2018,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed (Series B ~$30M c.2022; later round possibly 2025) - verify",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Conversational and agentic AI agents for enterprise processes, grounded in company knowledge bases and connected to business systems.",
+  "problem": "Enterprises need conversational agents that complete processes using internal knowledge.",
+  "products": [
+   {
+    "name": "DRUID Conductor",
+    "description": "Agentic orchestration layer coordinating AI agents, apps, RPA and automations.",
+    "capabilities": [
+     "orchestrate ai agents",
+     "integrate enterprise systems"
+    ]
+   },
+   {
+    "name": "DRUID AI agents",
+    "description": "Pre-built agents for HR, IT, banking, healthcare and customer service processes.",
+    "capabilities": [
+     "deploy prebuilt agents",
+     "answer employee questions",
+     "handle customer service conversations"
+    ]
+   },
+   {
+    "name": "DRUID Knowledge Base (RAG)",
+    "description": "Ingests documents and websites to produce grounded generative answers.",
+    "capabilities": [
+     "ingest company documents",
+     "generate grounded answers"
+    ]
+   },
+   {
+    "name": "DRUID Studio",
+    "description": "Low-code builder for conversational agents and flows.",
+    "capabilities": [
+     "build conversational agents low-code"
+    ]
+   }
+  ],
+  "capabilities": [
+   "orchestrate ai agents",
+   "integrate enterprise systems",
+   "deploy prebuilt agents",
+   "answer employee questions",
+   "handle customer service conversations",
+   "ingest company documents",
+   "generate grounded answers",
+   "build conversational agents low-code"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Customer support & service",
+   "HR & L&D",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Hybrid NLU and LLM agents with RAG over knowledge bases and integrations to enterprise apps/RPA.",
+  "integrations": [
+   "UiPath",
+   "Microsoft Dynamics",
+   "SAP",
+   "Salesforce",
+   "ServiceNow"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Strong RPA/UiPath partnership for end-to-end process completion"
+  ],
+  "news": [],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "OUT.support",
+   "SEARCH.selfserve"
+  ],
+  "model": "platform",
+  "unique_angle": "Conversational agents tied to RPA for process completion",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founders (possibly Liviu Dragan, Andreea Plesea), HQ (Romania vs US), funding and integrations unverified."
+ },
+ {
+  "cid": "K1053",
+  "name": "Enterprise Bot",
+  "website": "enterprisebot.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Switzerland",
+  "founded": 2017,
+  "founders": [
+   "Pranay Jain"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Conversational AI and agents for insurers, banks and utilities, grounded in company documents and connected to core systems.",
+  "problem": "Regulated service businesses need accurate automated customer conversations.",
+  "products": [
+   {
+    "name": "Enterprise Bot conversational AI platform",
+    "description": "Hybrid NLU/LLM chat and voice agents for insurance, banking and utilities.",
+    "capabilities": [
+     "build conversational agents",
+     "handle customer service conversations",
+     "handle voice interactions"
+    ]
+   },
+   {
+    "name": "DocBrain",
+    "description": "Retrieval engine answering from enterprise documents with citations.",
+    "capabilities": [
+     "ingest company documents",
+     "generate grounded answers"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build conversational agents",
+   "handle customer service conversations",
+   "handle voice interactions",
+   "ingest company documents",
+   "generate grounded answers"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Hybrid NLU plus LLM with RAG over enterprise documents (DocBrain) and back-end integrations.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Insurance and banking specialization"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "MEM.rag"
+  ],
+  "model": "vertical",
+  "unique_angle": "Insurance/banking-focused conversational AI with document RAG",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founder, founding year, HQ city and DocBrain name from memory; funding unknown. Adjacent: customer-facing agents."
+ },
+ {
+  "cid": "K0609",
+  "name": "C3 AI",
+  "website": "c3.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Redwood City",
+  "hq_country": "United States",
+  "founded": 2009,
+  "founders": [
+   "Thomas M. Siebel"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NYSE: AI (IPO 2020-12)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Model-driven platform unifying enterprise data into an object model (type system) to build AI applications, agents and generative search over company data.",
+  "problem": "Enterprise data is fragmented, blocking AI applications at scale.",
+  "products": [
+   {
+    "name": "C3 Agentic AI Platform",
+    "description": "Model-driven architecture/type system unifying enterprise data to build AI applications and agents.",
+    "capabilities": [
+     "unify enterprise data into object model",
+     "build ai applications",
+     "build ai agents"
+    ]
+   },
+   {
+    "name": "C3 Generative AI",
+    "description": "Enterprise search and generative answers over documents and structured data with traceable sources.",
+    "capabilities": [
+     "answer questions over enterprise data",
+     "cite sources"
+    ]
+   },
+   {
+    "name": "C3 AI Applications",
+    "description": "Prebuilt apps for reliability, supply chain, energy, CRM, defense and government use cases.",
+    "capabilities": [
+     "predict equipment failure",
+     "optimize supply chain",
+     "detect fraud"
+    ]
+   },
+   {
+    "name": "C3 AI Ex Machina",
+    "description": "No-code predictive analytics tool.",
+    "capabilities": [
+     "build predictive analytics without code"
+    ]
+   }
+  ],
+  "capabilities": [
+   "unify enterprise data into object model",
+   "build ai applications",
+   "build ai agents",
+   "answer questions over enterprise data",
+   "cite sources",
+   "predict equipment failure",
+   "optimize supply chain",
+   "detect fraud",
+   "build predictive analytics without code"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Manufacturing & field operations",
+   "Public sector",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Type-system object model over federated enterprise data, with ML apps and LLM-based retrieval/agents on top.",
+  "integrations": [
+   "AWS",
+   "Microsoft Azure",
+   "Google Cloud",
+   "SAP"
+  ],
+  "customers_named": [
+   "US Air Force",
+   "Shell",
+   "Baker Hughes",
+   "Dow",
+   "Holcim"
+  ],
+  "differentiators": [
+   "Mature enterprise object model across industries",
+   "Strong defense and energy references"
+  ],
+  "news": [
+   "2025-07: Founder Tom Siebel stepped back as CEO for health reasons (verify)",
+   "2025-09: Stephen Ehikian named CEO (verify)"
+  ],
+  "primary": "DATA.ontology",
+  "categories": [
+   "DATA.ontology",
+   "APPLY.builders",
+   "MEM.rag",
+   "VERT.industrial",
+   "VERT.public"
+  ],
+  "model": "suite",
+  "unique_angle": "Type-system enterprise object model powering prebuilt AI apps",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Headcount roughly 900-1,200 per filings (left Unknown). Leadership-change dates and customers from memory (verify)."
  }
 ]

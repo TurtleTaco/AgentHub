@@ -1,0 +1,1030 @@
+[
+ {
+  "cid": "K0602",
+  "name": "OpenLink Software (Virtuoso)",
+  "website": "openlinksw.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Burlington",
+  "hq_country": "US",
+  "founded": 1992,
+  "founders": [
+   "Kingsley Idehen"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Bootstrapped",
+  "stage_raw": "Privately held; no disclosed outside funding (model knowledge)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "No disclosed venture funding",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Multi-model RDF/SQL server that links enterprise data into knowledge graphs, with an LLM layer for natural-language querying of linked data.",
+  "problem": "Enterprise data is siloed across databases and formats, hard to connect and query as knowledge.",
+  "products": [
+   {
+    "name": "Virtuoso Universal Server",
+    "description": "Multi-model server combining RDF graph store, SQL RDBMS and data virtualization for building enterprise knowledge graphs.",
+    "capabilities": [
+     "store rdf knowledge graphs",
+     "run sparql queries",
+     "virtualize relational data as linked data",
+     "federate heterogeneous data sources",
+     "apply owl reasoning"
+    ]
+   },
+   {
+    "name": "OpenLink AI Layer (OPAL)",
+    "description": "LLM-based assistant layer that queries Virtuoso knowledge graphs and web data via natural language (name from model knowledge).",
+    "capabilities": [
+     "answer questions over knowledge graphs",
+     "generate sparql from natural language",
+     "ground llm answers in linked data"
+    ]
+   },
+   {
+    "name": "OpenLink Universal Data Access drivers",
+    "description": "ODBC, JDBC and ADO.NET drivers connecting applications to diverse databases.",
+    "capabilities": [
+     "connect applications to databases"
+    ]
+   },
+   {
+    "name": "OpenLink Structured Data Sniffer",
+    "description": "Browser extension that detects and extracts structured metadata from web pages.",
+    "capabilities": [
+     "extract structured metadata from web pages"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store rdf knowledge graphs",
+   "run sparql queries",
+   "virtualize relational data as linked data",
+   "federate heterogeneous data sources",
+   "apply owl reasoning",
+   "answer questions over knowledge graphs",
+   "generate sparql from natural language",
+   "ground llm answers in linked data",
+   "connect applications to databases",
+   "extract structured metadata from web pages"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Symbolic RDF/SPARQL knowledge graphs with OWL reasoning, plus an LLM layer translating natural language into graph queries for grounded answers.",
+  "integrations": [
+   "ODBC/JDBC data sources",
+   "SPARQL endpoints",
+   "Linked Open Data (DBpedia)"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Long-standing multi-model RDF and SQL server; hosts DBpedia SPARQL endpoint",
+   "Data virtualization exposes relational sources as linked data"
+  ],
+  "news": [],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Decades-old linked-data server mixing RDF, SQL and data virtualization",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "All from model knowledge; employee count and current LLM product names unverified. Generic graph DB used for KGs, hence adjacent."
+ },
+ {
+  "cid": "K0601",
+  "name": "TypeDB (formerly Vaticle)",
+  "website": "typedb.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [
+   "Haikal Pribadi"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed private company (rounds unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Strongly-typed polymorphic database for modelling complex domain knowledge as entities, relations and attributes, used as a symbolic knowledge layer for applications and AI.",
+  "problem": "Relational and property-graph models struggle to represent complex, interconnected domain knowledge safely.",
+  "products": [
+   {
+    "name": "TypeDB",
+    "description": "Open-source polymorphic database with type-theoretic schema (entities, relations, attributes) and declarative inference for complex domain knowledge.",
+    "capabilities": [
+     "model domain knowledge with typed schema",
+     "store hypergraph relations",
+     "derive facts with functions and rules",
+     "query with typeql"
+    ]
+   },
+   {
+    "name": "TypeDB Cloud",
+    "description": "Managed TypeDB database-as-a-service.",
+    "capabilities": [
+     "host managed typedb clusters"
+    ]
+   },
+   {
+    "name": "TypeDB Studio",
+    "description": "IDE for authoring schemas and queries and exploring results.",
+    "capabilities": [
+     "author schemas and queries visually"
+    ]
+   },
+   {
+    "name": "TypeDB drivers",
+    "description": "Client drivers for Python, Java, Rust, Node and others.",
+    "capabilities": [
+     "connect applications via drivers"
+    ]
+   }
+  ],
+  "capabilities": [
+   "model domain knowledge with typed schema",
+   "store hypergraph relations",
+   "derive facts with functions and rules",
+   "query with typeql",
+   "host managed typedb clusters",
+   "author schemas and queries visually",
+   "connect applications via drivers"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Data & analytics teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Symbolic, not ML: type-theoretic schema and declarative inference; positioned as a knowledge layer for neuro-symbolic and AI applications.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Type-theoretic polymorphic model beyond property graphs",
+   "TypeDB 3.0 rewrite in Rust (unverified date)"
+  ],
+  "news": [
+   "2024-12: TypeDB 3.0 released, rewritten in Rust (unverified)"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph"
+  ],
+  "model": "infra",
+  "unique_angle": "Strong typing and inference rather than schemaless property graphs",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Company formerly Grakn Labs then Vaticle; renamed TypeDB (date unverified). Founding year c.2015-2016 unverified; funding unknown."
+ },
+ {
+  "cid": "K0573",
+  "name": "Neo4j",
+  "website": "neo4j.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Mateo",
+  "hq_country": "US",
+  "founded": 2007,
+  "founders": [
+   "Emil Eifrem",
+   "Johan Svensson",
+   "Peter Neubauer"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series F (2021); private",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series F $325M (2021-06) plus earlier rounds; >$500M total widely reported (unverified)",
+  "last_round": {
+   "type": "Series F",
+   "amount_usd_m": 325,
+   "date": "2021-06",
+   "leads": [
+    "Eurazeo"
+   ]
+  },
+  "valuation_usd_m": 2000,
+  "investors": [
+   "Eurazeo",
+   "GV",
+   "Morgan Stanley Expansion Capital",
+   "One Peak",
+   "Creandum",
+   "Greenbridge Partners",
+   "Eight Roads Ventures"
+  ],
+  "focus": "Graph database and knowledge-graph platform; LLM Graph Builder and GraphRAG turn enterprise data and documents into knowledge graphs that ground LLMs and agents.",
+  "problem": "Vector-only RAG misses relationships; enterprises need connected, explainable context for AI.",
+  "products": [
+   {
+    "name": "Neo4j Graph Database",
+    "description": "Native property graph database (Community/Enterprise) with Cypher query language and native vector indexes.",
+    "capabilities": [
+     "store property graphs",
+     "query with cypher",
+     "index vectors natively",
+     "enforce role-based access"
+    ]
+   },
+   {
+    "name": "Neo4j AuraDB",
+    "description": "Fully managed cloud graph database on AWS, Google Cloud and Azure.",
+    "capabilities": [
+     "host managed graph databases"
+    ]
+   },
+   {
+    "name": "Neo4j Graph Data Science / Aura Graph Analytics",
+    "description": "Library and serverless service of graph algorithms and embeddings.",
+    "capabilities": [
+     "run graph algorithms",
+     "generate graph embeddings",
+     "detect communities"
+    ]
+   },
+   {
+    "name": "LLM Knowledge Graph Builder",
+    "description": "Open-source app using LLMs to extract entities and relationships from PDFs, web pages and videos into a Neo4j knowledge graph.",
+    "capabilities": [
+     "extract entities from documents",
+     "build knowledge graphs from unstructured text",
+     "chat with knowledge graph"
+    ]
+   },
+   {
+    "name": "Neo4j GraphRAG",
+    "description": "Python package and framework integrations for graph-based retrieval-augmented generation.",
+    "capabilities": [
+     "retrieve with graphrag",
+     "combine vector and graph retrieval",
+     "generate cypher from natural language"
+    ]
+   },
+   {
+    "name": "Aura Agent",
+    "description": "Low-code builder for agents grounded in AuraDB knowledge graphs (announced 2025, unverified).",
+    "capabilities": [
+     "build agents on knowledge graphs"
+    ]
+   },
+   {
+    "name": "Neo4j MCP servers",
+    "description": "Model Context Protocol servers exposing graphs and graph-based memory to agents.",
+    "capabilities": [
+     "expose graph to agents via mcp",
+     "store agent memory in graph"
+    ]
+   },
+   {
+    "name": "Neo4j Bloom / Explore",
+    "description": "Visual graph exploration tool.",
+    "capabilities": [
+     "visualize graph data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store property graphs",
+   "query with cypher",
+   "index vectors natively",
+   "enforce role-based access",
+   "host managed graph databases",
+   "run graph algorithms",
+   "generate graph embeddings",
+   "detect communities",
+   "extract entities from documents",
+   "build knowledge graphs from unstructured text",
+   "chat with knowledge graph",
+   "retrieve with graphrag",
+   "combine vector and graph retrieval",
+   "generate cypher from natural language",
+   "build agents on knowledge graphs",
+   "expose graph to agents via mcp",
+   "store agent memory in graph",
+   "visualize graph data"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers",
+   "Engineering & R&D",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Property graph plus native vector index; LLMs extract entities into graphs; GraphRAG combines traversal and vector search to ground LLMs.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex",
+   "Amazon Bedrock",
+   "Google Vertex AI",
+   "Microsoft Azure",
+   "Snowflake"
+  ],
+  "customers_named": [
+   "NASA",
+   "UBS",
+   "Novartis",
+   "Walmart",
+   "eBay"
+  ],
+  "differentiators": [
+   "Most widely adopted graph database with large developer community",
+   "Open-source LLM Knowledge Graph Builder and GraphRAG tooling",
+   "Native vector search inside the graph"
+  ],
+  "news": [
+   "2024-11: reported surpassing $200M annual recurring revenue (unverified)",
+   "2025: announced Aura Agent and Infinigraph distributed architecture (unverified)"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "MEM.rag",
+   "MEM.memory",
+   "MEM.vector",
+   "APPLY.builders"
+  ],
+  "model": "infra",
+  "unique_angle": "Category leader packaging document-to-graph and GraphRAG for LLMs",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Swedish origin (Malmo), HQ San Mateo. Headcount ~800-1,000 unverified. Investor list and customer names from model knowledge. Marked core (vs other graph DBs adjacent) because of dedicated LLM KG Builder/GraphRAG products."
+ },
+ {
+  "cid": "K0575",
+  "name": "TigerGraph",
+  "website": "tigergraph.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Redwood City",
+  "hq_country": "US",
+  "founded": 2012,
+  "founders": [
+   "Yu Xu"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C (2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series C $105M (2021-02); ~$170M total often cited (unverified)",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 105,
+   "date": "2021-02",
+   "leads": [
+    "Tiger Global"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Tiger Global",
+   "AME Cloud Ventures"
+  ],
+  "focus": "Distributed graph database and analytics with hybrid vector search; CoPilot and GraphRAG ground LLMs in connected enterprise data.",
+  "problem": "Deep multi-hop questions over large connected enterprise data are slow and opaque for AI.",
+  "products": [
+   {
+    "name": "TigerGraph DB",
+    "description": "Distributed native parallel graph database for deep-link analytics, queried with GSQL and openCypher/GQL.",
+    "capabilities": [
+     "store large-scale graphs",
+     "run deep-link graph analytics",
+     "query with gsql"
+    ]
+   },
+   {
+    "name": "TigerGraph Savanna",
+    "description": "Managed cloud graph service with workspaces (launched 2024, unverified).",
+    "capabilities": [
+     "host managed graph workspaces"
+    ]
+   },
+   {
+    "name": "TigerVector",
+    "description": "Integrated vector search enabling hybrid graph and vector retrieval.",
+    "capabilities": [
+     "run hybrid vector and graph search"
+    ]
+   },
+   {
+    "name": "TigerGraph CoPilot / GraphRAG",
+    "description": "LLM assistant for natural-language graph querying and GraphRAG over documents ingested into graphs.",
+    "capabilities": [
+     "answer questions over graph data",
+     "generate graph queries from natural language",
+     "build knowledge graphs from documents",
+     "retrieve with graphrag"
+    ]
+   },
+   {
+    "name": "Graph Data Science Library",
+    "description": "In-database graph algorithms and feature engineering for ML.",
+    "capabilities": [
+     "run graph algorithms",
+     "engineer graph features for ml"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store large-scale graphs",
+   "run deep-link graph analytics",
+   "query with gsql",
+   "host managed graph workspaces",
+   "run hybrid vector and graph search",
+   "answer questions over graph data",
+   "generate graph queries from natural language",
+   "build knowledge graphs from documents",
+   "retrieve with graphrag",
+   "run graph algorithms",
+   "engineer graph features for ml"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Massively parallel graph engine with integrated vector search; CoPilot uses LLMs for natural-language querying and GraphRAG over connected data.",
+  "integrations": [
+   "LangChain",
+   "AWS",
+   "Google Cloud",
+   "Microsoft Azure",
+   "Apache Spark",
+   "Apache Kafka"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Distributed MPP graph engine for deep multi-hop analytics at scale",
+   "Hybrid graph plus vector search in one engine"
+  ],
+  "news": [
+   "2024: launched CoPilot, TigerVector and Savanna cloud (unverified dates)"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "MEM.rag",
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Scale-out parallel graph analytics with built-in vector search",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Headcount and post-2021 funding/ownership changes unverified. Generic graph DB, so adjacent."
+ },
+ {
+  "cid": "K0594",
+  "name": "Lettria",
+  "website": "lettria.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": 2019,
+  "founders": [
+   "Charles Borderie"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed startup (rounds unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Text-to-graph and GraphRAG platform converting enterprise documents into ontology-based knowledge graphs for accurate, explainable retrieval.",
+  "problem": "Vector RAG over complex regulated documents gives unverifiable, inaccurate answers.",
+  "products": [
+   {
+    "name": "Lettria GraphRAG",
+    "description": "Retrieval platform combining knowledge graphs and vectors for traceable answers over enterprise documents.",
+    "capabilities": [
+     "retrieve with graphrag",
+     "answer questions with traceable sources",
+     "combine vector and graph retrieval"
+    ]
+   },
+   {
+    "name": "Text-to-Graph",
+    "description": "Pipeline converting unstructured text into entities and relations aligned to an ontology.",
+    "capabilities": [
+     "extract entities and relations from text",
+     "build knowledge graphs from documents",
+     "map text to ontologies"
+    ]
+   },
+   {
+    "name": "Ontology Builder",
+    "description": "Tool to generate, edit and align domain ontologies from documents.",
+    "capabilities": [
+     "generate ontologies from documents",
+     "edit and align ontologies"
+    ]
+   }
+  ],
+  "capabilities": [
+   "retrieve with graphrag",
+   "answer questions with traceable sources",
+   "combine vector and graph retrieval",
+   "extract entities and relations from text",
+   "build knowledge graphs from documents",
+   "map text to ontologies",
+   "generate ontologies from documents",
+   "edit and align ontologies",
+   "parse complex documents"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM and NLP pipelines convert text into ontology-aligned knowledge graphs; GraphRAG retrieves over graph plus vectors for explainable answers.",
+  "integrations": [
+   "Amazon Neptune"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Ontology-first text-to-graph aligned to domain ontologies",
+   "Explainable, traceable retrieval for regulated sectors"
+  ],
+  "news": [
+   "2024: selected for AWS Generative AI Accelerator (unverified)"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "MEM.rag",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Ontology-aligned text-to-graph pipeline rather than a graph database",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founding year, founders (Charles Borderie as CEO/co-founder), funding, document-parsing and text-to-graph model releases unverified. Neptune integration inferred from AWS collaboration."
+ },
+ {
+  "cid": "K0595",
+  "name": "WhyHow.AI",
+  "website": "whyhow.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "US",
+  "founded": 2023,
+  "founders": [
+   "Chia Jeng Yang",
+   "Tom Smoker"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Early-stage (amount unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Knowledge-graph tooling that structures enterprise documents into schema-guided, modular graphs used as deterministic context for RAG and agents.",
+  "problem": "Unstructured RAG is non-deterministic; teams need controllable structured context for agents.",
+  "products": [
+   {
+    "name": "Knowledge Graph Studio",
+    "description": "Open-source platform to create, manage and query schema-guided knowledge graphs for RAG.",
+    "capabilities": [
+     "build schema-guided knowledge graphs",
+     "extract triples from documents",
+     "query graphs for rag",
+     "manage graph schemas"
+    ]
+   },
+   {
+    "name": "Knowledge Table",
+    "description": "Open-source tool extracting structured tables from documents, exportable as graphs.",
+    "capabilities": [
+     "extract structured tables from documents",
+     "convert tables to graphs"
+    ]
+   },
+   {
+    "name": "WhyHow SDK / API",
+    "description": "Developer SDK to create and query graphs programmatically.",
+    "capabilities": [
+     "create graphs via api"
+    ]
+   },
+   {
+    "name": "Rule-based retrieval",
+    "description": "Package adding rule-based filtering to vector retrieval.",
+    "capabilities": [
+     "filter retrieval with rules"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build schema-guided knowledge graphs",
+   "extract triples from documents",
+   "query graphs for rag",
+   "manage graph schemas",
+   "extract structured tables from documents",
+   "convert tables to graphs",
+   "create graphs via api",
+   "filter retrieval with rules"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Schema-guided LLM extraction builds small modular knowledge graphs used as deterministic, inspectable context for RAG and agents.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Modular small graphs for deterministic RAG",
+   "Open-source tooling (Knowledge Graph Studio, Knowledge Table)"
+  ],
+  "news": [
+   "2024: open-sourced Knowledge Graph Studio and Knowledge Table (unverified)"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "MEM.rag",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Schema-first modular graphs for deterministic retrieval, open source",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founders, HQ, funding and headcount unverified; possible later shift toward legal use cases unverified."
+ },
+ {
+  "cid": "K0619",
+  "name": "GoodData",
+  "website": "gooddata.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "US",
+  "founded": 2007,
+  "founders": [
+   "Roman Stanek"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed private company (latest round unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Total not verified (roughly $100M+ historically reported, unverified)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Andreessen Horowitz",
+   "General Catalyst",
+   "Intel Capital",
+   "Tenaya Capital"
+  ],
+  "focus": "Headless BI whose semantic layer (logical data model, metrics) grounds AI assistants and agents in governed business definitions.",
+  "problem": "AI analytics answers are wrong without consistent, governed business metric definitions.",
+  "products": [
+   {
+    "name": "GoodData Cloud",
+    "description": "Headless BI platform for dashboards and embedded analytics served via APIs.",
+    "capabilities": [
+     "build dashboards",
+     "embed analytics",
+     "serve metrics via api"
+    ]
+   },
+   {
+    "name": "Semantic layer (Logical Data Model, MAQL)",
+    "description": "Governed model of business entities and reusable metrics, managed as code.",
+    "capabilities": [
+     "define governed metrics",
+     "model business entities",
+     "version analytics as code"
+    ]
+   },
+   {
+    "name": "GoodData AI Assistant",
+    "description": "Natural-language assistant answering data questions and generating visualizations from the semantic layer.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate visualizations from prompts",
+     "explain metrics"
+    ]
+   },
+   {
+    "name": "GoodData.CN",
+    "description": "Containerized self-hosted edition for Kubernetes.",
+    "capabilities": [
+     "deploy analytics on kubernetes"
+    ]
+   },
+   {
+    "name": "GoodData MCP server / AI APIs",
+    "description": "Interfaces exposing the semantic layer to external agents (2025, unverified).",
+    "capabilities": [
+     "expose semantic layer to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build dashboards",
+   "embed analytics",
+   "serve metrics via api",
+   "define governed metrics",
+   "model business entities",
+   "version analytics as code",
+   "answer data questions in natural language",
+   "generate visualizations from prompts",
+   "explain metrics",
+   "deploy analytics on kubernetes",
+   "expose semantic layer to agents"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "LLM assistant and agents query a governed semantic layer (logical data model, MAQL metrics) rather than raw tables to improve accuracy.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "Amazon Redshift",
+   "PostgreSQL"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Headless semantic layer and metrics exposed via APIs to apps and agents",
+   "Analytics-as-code with self-hosted container option"
+  ],
+  "news": [],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "platform",
+  "unique_angle": "BI-native semantic layer served headless to agents",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; Czech engineering roots. Funding totals, latest round, headcount and MCP/AI API details unverified. Adjacent: primarily BI vendor."
+ },
+ {
+  "cid": "K0847",
+  "name": "Hyro",
+  "website": "hyro.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "US",
+  "founded": 2018,
+  "founders": [
+   "Israel Krush",
+   "Rom Cohen"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed; multiple rounds reported (amounts unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Conversational AI agents for health systems, auto-built from each system's own knowledge (websites, provider directories, policies, scheduling data) to answer patient calls and chats.",
+  "problem": "Health-system call centers are overloaded with repetitive patient questions and scheduling requests.",
+  "products": [
+   {
+    "name": "Hyro AI Agents (voice)",
+    "description": "Voice agents for health-system call centers handling patient requests.",
+    "capabilities": [
+     "answer patient calls",
+     "schedule appointments",
+     "route calls",
+     "handle prescription refills",
+     "search provider directories"
+    ]
+   },
+   {
+    "name": "Hyro chat and SMS agents",
+    "description": "Web chat and SMS agents for patient self-service.",
+    "capabilities": [
+     "answer patient questions on web",
+     "send sms follow-ups"
+    ]
+   },
+   {
+    "name": "Adaptive knowledge graph engine",
+    "description": "Automatically builds and syncs a knowledge graph from the health system's sites and directories.",
+    "capabilities": [
+     "crawl health system websites",
+     "sync provider and location data",
+     "keep answers current automatically"
+    ]
+   },
+   {
+    "name": "Conversational intelligence analytics",
+    "description": "Dashboard of patient conversation trends and outcomes.",
+    "capabilities": [
+     "analyze patient conversation trends"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer patient calls",
+   "schedule appointments",
+   "route calls",
+   "handle prescription refills",
+   "search provider directories",
+   "answer patient questions on web",
+   "send sms follow-ups",
+   "crawl health system websites",
+   "sync provider and location data",
+   "keep answers current automatically",
+   "analyze patient conversation trends"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Knowledge graph auto-built from the health system's own content and data, combined with LLMs for controllable, explainable patient-facing answers.",
+  "integrations": [
+   "Epic"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Healthcare agents auto-trained from the health system's own sites and directories",
+   "'Responsible AI' positioning with explainable knowledge graph"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "VERT.rnd"
+  ],
+  "model": "vertical",
+  "unique_angle": "Healthcare-specific, knowledge-graph-grounded patient agents",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; funding rounds and amounts, headcount, EHR integrations and named customers unverified. Customer-facing agent, hence adjacent."
+ }
+]
