@@ -23,7 +23,6 @@ top_acq = ", ".join(f"{p} ({k})" for p, k in by_parent.most_common(4))
 reg = collections.Counter(c["region"] for c in C)
 thin = sorted([r for r in M["catRows"] if r["players"] > 0], key=lambda r: r["players"])[:3]
 crowd = sorted(M["catRows"], key=lambda r: -r["players"])[:3]
-funnel = M["verra"]["funnel"]
 new = sum(1 for c in C if isinstance(c.get("founded"), int) and c["founded"] >= 2023)
 multi = sum(1 for c in C if len(c.get("domains") or []) >= 3)
 
@@ -35,7 +34,7 @@ T = [
     ["Crowded middle.", f"Most players: {', '.join(catname[r['id']] for r in crowd)}. 1 in {round(n / max(multi, 1))} companies spans 3+ domains."],
     ["White space.", f"Fewest players: {', '.join(catname[r['id']] for r in thin)}."],
     ["Incumbents are buying in.", f"{len(acq)} acquired companies in the set. Top buyers: {top_acq}."],
-    ["Verra's exact niche is tiny.", f"{len(funnel[0]['cids'])} answer from company knowledge; {len(funnel[2]['cids'])} also draft deliverables for services firms; {len(funnel[3]['cids'])} do it inside Office."],
+    ["Vertical memory is spreading.", "Biggest industry slices: " + ", ".join(f"{catname[r['id']]} ({r['players']})" for r in sorted([r for r in M["catRows"] if r["domain"] == "VERT"], key=lambda r: -r["players"])[:4]) + "."],
     ["US-led, Europe second.", f"{pct(reg['North America'])}% North America, {pct(reg['Europe'])}% Europe, {pct(reg['Asia-Pacific'])}% Asia-Pacific."],
     ["A new wave since 2023.", f"{new} companies with a known founding year started in 2023 or later."],
 ]

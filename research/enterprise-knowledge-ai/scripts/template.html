@@ -178,21 +178,6 @@ code { font-family: var(--font-mono); font-size: 12px; background: var(--surface
 .acq .who { font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
 .acq .who .mono { color: var(--muted); font-weight: 400; font-size: 12px; }
 .acq .chips { margin-top: 6px; }
-/* Verra lens */
-.ref { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px; align-items: start; }
-@media (max-width: 860px) { .ref { grid-template-columns: 1fr; } }
-.ref h2 { font-size: 24px; }
-.ref .one { font-size: 15px; margin: 6px 0 12px; }
-.funnel { display: grid; gap: 8px; }
-.funnel button { display: grid; grid-template-columns: minmax(0, 1fr) 56px; gap: 4px 10px; align-items: center; text-align: left; background: none; border: 1px solid var(--line); border-radius: var(--radius); padding: 8px 10px; cursor: pointer; }
-.funnel button:hover, .funnel button.on { border-color: var(--accent); }
-.funnel .fl { font-size: 13px; font-weight: 500; }
-.funnel .fv { font-family: var(--font-display); font-size: 22px; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
-.funnel .ft { grid-column: 1 / -1; height: 8px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
-.funnel .ft i { display: block; height: 100%; background: var(--accent); border-radius: 3px; }
-.funnel button:last-child .ft i { background: var(--mark); }
-.sim { display: inline-block; width: 64px; height: 8px; background: var(--surface-2); border-radius: 3px; overflow: hidden; vertical-align: middle; margin-right: 6px; }
-.sim i { display: block; height: 100%; background: var(--accent); }
 .loading { padding: 40px 0; color: var(--muted); }
 @media (max-width: 560px) {
   .bar-row { grid-template-columns: minmax(90px, 130px) 1fr 44px; }
@@ -208,11 +193,10 @@ code { font-family: var(--font-mono); font-size: 12px; background: var(--surface
     <div class="brand"><h1>Enterprise Knowledge AI Atlas</h1><span class="asof" id="asof">AI that captures what a company knows and distils it into AI</span></div>
     <nav class="tabs" aria-label="Sections">
       <a id="tab-overview" href="#overview"><span class="k">01</span>Overview</a>
-      <a id="tab-verra" href="#verra"><span class="k">02</span>Verra lens</a>
-      <a id="tab-map" href="#map"><span class="k">03</span>Mind map</a>
-      <a id="tab-overlap" href="#overlap"><span class="k">04</span>Overlaps &amp; white space</a>
-      <a id="tab-directory" href="#directory"><span class="k">05</span>Company directory</a>
-      <a id="tab-method" href="#method"><span class="k">06</span>Method</a>
+      <a id="tab-map" href="#map"><span class="k">02</span>Mind map</a>
+      <a id="tab-overlap" href="#overlap"><span class="k">03</span>Overlaps &amp; white space</a>
+      <a id="tab-directory" href="#directory"><span class="k">04</span>Company directory</a>
+      <a id="tab-method" href="#method"><span class="k">05</span>Method</a>
     </nav>
   </div>
 </header>
@@ -260,39 +244,6 @@ code { font-family: var(--font-mono); font-size: 12px; background: var(--surface
       <h2>Consolidation: who is buying</h2>
       <p class="sub">Acquirers with two or more deals in this dataset.</p>
       <div class="acq-grid" id="acqGrid"></div>
-    </div>
-  </section>
-
-  <!-- VERRA LENS -->
-  <section class="view" id="view-verra" hidden>
-    <div>
-      <h2 style="font-size:20px">Where Verra sits, and who it competes with</h2>
-      <p class="lede">Verra is the reference company: one vertical slice of this market. Competitors are ranked by how many of Verra's categories they share.</p>
-    </div>
-    <div class="section ref">
-      <div id="verraCard"></div>
-      <div>
-        <h3 style="font-size:16px">How narrow is Verra's niche?</h3>
-        <p class="sub" style="color:var(--muted);font-size:13px;margin:2px 0 10px">Each step adds one of Verra's traits. Click a step to list the companies.</p>
-        <div class="funnel" id="funnel"></div>
-      </div>
-    </div>
-    <div class="grid-2">
-      <div class="section">
-        <h2>Direct competitors</h2>
-        <p class="sub">Same core job: a firm's own past work turned into answers and deliverables.</p>
-        <ul class="co-list" id="directList"></ul>
-      </div>
-      <div class="section">
-        <h2>Partial overlap</h2>
-        <p class="sub">Share one or two of Verra's jobs, often horizontally or in another vertical.</p>
-        <ul class="co-list" id="partialList"></ul>
-      </div>
-    </div>
-    <div class="section">
-      <h2>Category overlap with Verra</h2>
-      <p class="sub">Companies sharing the most categories with Verra. Bar = share of Verra's categories covered.</p>
-      <div class="table-wrap" style="max-height:60vh"><table><thead><tr><th>Company</th><th>Overlap</th><th>Main focus</th><th>HQ</th><th class="r">Raised</th></tr></thead><tbody id="simBody"></tbody></table></div>
     </div>
   </section>
 
@@ -366,7 +317,7 @@ code { font-family: var(--font-mono); font-size: 12px; background: var(--surface
         <label>Buyer<select id="fcus"></select></label>
         <label>Captures from<select id="fsrc"></select></label>
         <label>Works inside<select id="fsur"></select></label>
-        <label>Sort by<select id="fsort"><option value="name">Name A–Z</option><option value="raised">Funding (high→low)</option><option value="founded">Newest first</option><option value="breadth">Breadth (most categories)</option><option value="verra">Overlap with Verra</option></select></label>
+        <label>Sort by<select id="fsort"><option value="name">Name A–Z</option><option value="raised">Funding (high→low)</option><option value="founded">Newest first</option><option value="breadth">Breadth (most categories)</option></select></label>
       </div>
       <p class="count-line" id="dirCount"></p>
       <div class="table-wrap" style="max-height:72vh"><table><thead><tr><th>Company</th><th>Main focus</th><th>HQ</th><th class="r">Founded</th><th>Stage</th><th class="r">Raised</th><th>Team</th></tr></thead><tbody id="dirBody"></tbody></table></div>
@@ -408,7 +359,7 @@ const EMP_PROXY = { '5001+': 5000, '1001-5000': 1500, '501-1000': 400, '201-500'
 const scale = c => c.total_raised_usd_m != null ? c.total_raised_usd_m : (EMP_PROXY[c.employees_bin] || 0);
 const sortByRaised = (a, b) => scale(b) - scale(a) || a.name.localeCompare(b.name);
 let byId = new Map();
-const VIEWS = ['overview', 'verra', 'map', 'overlap', 'directory', 'method'];
+const VIEWS = ['overview', 'map', 'overlap', 'directory', 'method'];
 
 function barRows(el, rows, { onClick, fmt = v => v } = {}) {
   const max = Math.max(1, ...rows.map(r => r.total ?? r.value));
@@ -441,7 +392,6 @@ function show(v) {
   if (v === 'overlap') ensureOverlap();
   if (v === 'directory') ensureDir();
   if (v === 'method') ensureMethod();
-  if (v === 'verra') ensureVerra();
 }
 
 /* ---------- overview ---------- */
@@ -479,39 +429,6 @@ function overview() {
   $('#acqGrid').innerHTML = DATA.acquirers.map(a => `<div class="acq"><div class="who"><span>${esc(a.name)}</span><span class="mono">${a.items.length} deals</span></div>
     <div class="chips">${a.items.map(x => `<span class="chip${x.cid ? ' btn' : ''}" ${x.cid ? `data-cid="${esc(x.cid)}"` : ''}>${esc(x.name)}${x.year ? ` <span class="mono" style="color:var(--faint)">${esc(x.year)}</span>` : ''}</span>`).join('')}</div></div>`).join('');
   $('#acqGrid').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
-}
-
-/* ---------- Verra lens ---------- */
-let verraReady = false;
-function ensureVerra() {
-  if (verraReady) return; verraReady = true;
-  const V = DATA.verra, v = byId.get(V.cid);
-  if (v) {
-    const lr = v.last_round || {};
-    $('#verraCard').innerHTML = `<h2>${esc(v.name)}</h2><p class="one">${esc(v.focus)}</p>
-      <dl class="facts">${[['HQ', [v.hq_city, v.hq_country].filter(Boolean).join(', ')], ['Founded', v.founded || '—'], ['Stage', v.stage_raw || v.stage], ['Raised', fmtM(v.total_raised_usd_m)], ['Lead', (lr.leads || []).join(', ') || '—'], ['Team', v.employees_bin]].map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>
-      <div class="group-label">Verra's categories</div>
-      <div class="chips">${v.categories.map(id => `<span class="chip btn ${id === v.primary ? 'solid' : ''}" data-cat="${esc(id)}"><i class="dot" style="background:${catById.get(id)?.color}"></i>${esc(catName(id))}${id === v.primary ? ' · main' : ''}</span>`).join('')}</div>
-      <p style="margin-top:12px"><button class="btn" type="button" id="verraOpen">Open full profile</button></p>`;
-    $('#verraOpen').addEventListener('click', () => openDrawer(v.cid));
-    $('#verraCard').querySelectorAll('[data-cat]').forEach(el => el.addEventListener('click', () => openCat(el.dataset.cat)));
-  }
-  const steps = V.funnel || [];
-  const max = Math.max(1, ...steps.map(s => s.cids.length));
-  $('#funnel').innerHTML = steps.map((s, i) => `<button type="button" data-i="${i}"><span class="fl">${esc(s.label)}</span><span class="fv">${s.cids.length}</span><span class="ft"><i style="width:${(s.cids.length / max * 100).toFixed(1)}%"></i></span></button>`).join('') + `<div id="funnelList"></div>`;
-  $('#funnel').querySelectorAll('button').forEach(b => b.addEventListener('click', () => {
-    $('#funnel').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b));
-    const l = steps[+b.dataset.i].cids.map(id => byId.get(id)).filter(Boolean).sort(sortByRaised);
-    $('#funnelList').innerHTML = `<div class="chips" style="margin-top:6px">${l.map(c => `<span class="chip btn" data-cid="${esc(c.cid)}">${esc(c.name)}</span>`).join('')}</div>`;
-    $('#funnelList').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
-  }));
-  const pick = t => DATA.companies.filter(c => c.verra === t && c.cid !== V.cid).sort((a, b) => (b.verra_sim || 0) - (a.verra_sim || 0) || sortByRaised(a, b));
-  const dl = pick('direct'), pl = pick('partial');
-  $('#directList').innerHTML = dl.length ? coListHTML(dl) : '<li class="sub">None tagged.</li>'; wireCoList($('#directList'));
-  $('#partialList').innerHTML = pl.length ? coListHTML(pl.slice(0, 60)) : '<li class="sub">None tagged.</li>'; wireCoList($('#partialList'));
-  const sims = DATA.companies.filter(c => c.cid !== V.cid && c.verra_sim > 0).sort((a, b) => b.verra_sim - a.verra_sim || sortByRaised(a, b)).slice(0, 60);
-  $('#simBody').innerHTML = sims.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.verra === 'direct' ? ' <span class="pill hot">direct</span>' : ''}</td><td class="mono" style="white-space:nowrap"><span class="sim"><i style="width:${Math.round(c.verra_sim * 100)}%"></i></span>${Math.round(c.verra_sim * 100)}%</td><td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td></tr>`).join('');
-  $('#simBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
 }
 
 /* ---------- mind map ---------- */
@@ -715,10 +632,10 @@ function ensureDir() {
 function renderDir() {
   const q = $('#fq').value.trim().toLowerCase(), dom = $('#fdom').value, reg = $('#freg').value, stg = $('#fstg').value, mod = $('#fmod').value, cus = $('#fcus').value, src = $('#fsrc').value, sur = $('#fsur').value, sort = $('#fsort').value;
   const l = DATA.companies.filter(c => (!dom || c.domains.includes(dom)) && (!reg || c.region === reg) && (!stg || c.stage === stg) && (!mod || c.model === mod) && (!cus || (c.customers || []).includes(cus)) && (!sur || (c.surfaces || []).includes(sur)) && (!src || (c.captures || []).includes(src)) && (!q || c._s.includes(q)));
-  const sorters = { name: (a, b) => a.name.localeCompare(b.name), raised: sortByRaised, founded: (a, b) => (b.founded || 0) - (a.founded || 0), breadth: (a, b) => b.categories.length - a.categories.length, verra: (a, b) => (b.verra_sim || 0) - (a.verra_sim || 0) || sortByRaised(a, b) };
+  const sorters = { name: (a, b) => a.name.localeCompare(b.name), raised: sortByRaised, founded: (a, b) => (b.founded || 0) - (a.founded || 0), breadth: (a, b) => b.categories.length - a.categories.length };
   l.sort(sorters[sort]);
   $('#dirCount').textContent = `${l.length} of ${DATA.companies.length} companies`;
-  $('#dirBody').innerHTML = l.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill bought">acq.</span>' : ''}${c.scope === 'adjacent' ? ' <span class="pill">adjacent</span>' : ''}${c.verra === 'direct' ? ' <span class="pill hot">Verra rival</span>' : ''}</td>
+  $('#dirBody').innerHTML = l.map(c => `<tr data-cid="${esc(c.cid)}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill bought">acq.</span>' : ''}${c.scope === 'adjacent' ? ' <span class="pill">adjacent</span>' : ''}</td>
     <td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${esc(c.founded || '—')}</td><td>${esc(c.stage)}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td><td class="mono" style="white-space:nowrap">${esc(c.employees_bin)}</td></tr>`).join('');
   $('#dirBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
 }
@@ -743,11 +660,10 @@ function openDrawer(cid) {
     <h2 id="dName">${esc(c.name)}</h2>
     <div class="tag-line">${site ? `<a class="chip" href="${esc(site)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>` : ''}
       ${c.status === 'acquired' ? `<span class="pill bought">acquired${c.parent ? ' by ' + esc(c.parent) : ''}</span>` : c.parent ? `<span class="pill">part of ${esc(c.parent)}</span>` : ''}
-      <span class="pill">${esc(c.scope)}</span>${c.verra && c.verra !== 'none' ? `<span class="pill hot">${c.verra === 'direct' ? 'direct Verra competitor' : 'partial Verra overlap'}</span>` : ''}${c.confidence ? `<span class="pill ${c.confidence === 'low' ? 'low' : ''}">confidence: ${esc(c.confidence)}</span>` : ''}</div>
+      <span class="pill">${esc(c.scope)}</span>${c.confidence ? `<span class="pill ${c.confidence === 'low' ? 'low' : ''}">confidence: ${esc(c.confidence)}</span>` : ''}</div>
     <p style="margin:0 0 6px;font-size:15px">${esc(c.focus || '')}</p>
     ${c.problem ? `<p style="margin:0 0 10px;color:var(--muted)"><b style="color:var(--ink)">Problem:</b> ${esc(c.problem)}</p>` : ''}
     ${c.unique_angle ? `<p style="margin:0 0 12px;color:var(--muted)"><b style="color:var(--ink)">Unique angle:</b> ${esc(c.unique_angle)}</p>` : ''}
-    ${c.verra_reason ? `<p style="margin:0 0 12px;color:var(--muted)"><b style="color:var(--ink)">Vs Verra:</b> ${esc(c.verra_reason)}</p>` : ''}
     <dl class="facts">${facts.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>
     <div class="dsec"><h4>Ontology</h4><div class="chips">${c.categories.map(id => `<span class="chip btn ${id === c.primary ? 'solid' : ''}" data-cat="${esc(id)}"><i class="dot" style="background:${catById.get(id)?.color}"></i>${esc(catName(id))}${id === c.primary ? ' · main' : ''}</span>`).join('')}</div></div>
     <div class="dsec"><h4>Products (${(c.products || []).length})</h4>${(c.products || []).map(p => `<div class="prod"><div class="pn">${esc(p.name)}</div><div class="pd">${esc(p.description || '')}</div><div class="chips">${(p.capabilities || []).map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div></div>`).join('')}</div>

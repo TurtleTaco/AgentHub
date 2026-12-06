@@ -6,7 +6,7 @@ Inputs : raw/profiles/*.json, ontology/ontology.json (falls back to ontology_v1_
 Outputs: data/companies.json, data/companies.csv, data/excluded_profiling.json,
          ontology/mindmap.json, site/index.html, site/companies.json
 """
-import json, glob, os, csv, itertools, collections, datetime
+import json, glob, os, csv, itertools, collections, datetime, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 J = lambda *p: os.path.join(ROOT, *p)
@@ -184,10 +184,18 @@ def main():
     # site
     os.makedirs(J("site"), exist_ok=True)
     tpl = open(J("scripts", "template.html")).read()
-    html = tpl.replace("/*__SUMMARY__*/null", json.dumps(summary, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
+    # the published page is market-wide: no reference-company lens
+    site_summary = {k: v for k, v in summary.items() if k != "verra"}
+    html = tpl.replace("/*__SUMMARY__*/null", json.dumps(site_summary, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
     open(J("site", "index.html"), "w").write(html)
+
+    def site_row(c):
+        r = {k: v for k, v in c.items() if k not in ("verra", "verra_reason", "verra_sim")}
+        if r.get("notes") and c["name"].lower() != "verra":
+            r["notes"] = " ".join(x for x in re.split(r"(?<=[.;])\s+", r["notes"]) if not re.search(r"verra", x, re.I)) or None
+        return r
     with open(J("site", "companies.json"), "w") as f:
-        f.write("[\n" + ",\n".join(json.dumps(c, ensure_ascii=False, separators=(",", ":")) for c in kept) + "\n]\n")
+        f.write("[\n" + ",\n".join(json.dumps(site_row(c), ensure_ascii=False, separators=(",", ":")) for c in kept) + "\n]\n")
     print(f"profiles {len(profiles)} kept {len(kept)} excluded {len(excluded)}")
     print("by domain (primary):", dict(dom_prim))
     print("verra:", verra["name"] if verra else None, "funnel:", [len(s["cids"]) for s in funnel])
