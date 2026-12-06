@@ -1218,5 +1218,185 @@
   "hq_country": "United States",
   "evidence_url": null,
   "notes": "source: model knowledge; acquired Jina AI 2025"
+ },
+ {
+  "name": "Amazon Web Services (Bedrock Knowledge Bases, Kendra, S3 Vectors, AgentCore Memory)",
+  "website": "aws.amazon.com",
+  "one_liner": "Managed RAG, enterprise search, vector storage and agent memory services that index company data for AI",
+  "segment": "hyperscaler RAG / memory services",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; S3 Vectors and Bedrock AgentCore (incl. Memory) announced 2025; also Textract, Neptune Analytics"
+ },
+ {
+  "name": "Microsoft (Azure AI Search, Document Intelligence, GraphRAG)",
+  "website": "azure.microsoft.com",
+  "one_liner": "Azure retrieval, document extraction and open-source GraphRAG used to ground copilots and agents in enterprise data",
+  "segment": "hyperscaler RAG / document AI",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; GraphRAG from Microsoft Research (2024); Foundry IQ knowledge layer announced 2025 (verify)"
+ },
+ {
+  "name": "Google Cloud (Vertex AI Search, RAG Engine, Document AI, Memory Bank)",
+  "website": "cloud.google.com",
+  "one_liner": "Vertex AI retrieval, RAG Engine, document parsing and agent memory services grounding models in company data",
+  "segment": "hyperscaler RAG / memory services",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Vertex AI RAG Engine 2024; Memory Bank 2025 (verify)"
+ },
+ {
+  "name": "Databricks (Mosaic AI, Agent Bricks, Vector Search)",
+  "website": "databricks.com",
+  "one_liner": "Lakehouse vector search, fine-tuning and Agent Bricks building domain agents and custom models on enterprise data",
+  "segment": "data platform: RAG + custom models",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; acquired MosaicML 2023 (~$1.3B), Neon 2025, Tecton 2025"
+ },
+ {
+  "name": "Snowflake (Cortex Search, Document AI)",
+  "website": "snowflake.com",
+  "one_liner": "Cortex Search, document extraction and Openflow pipelines turning governed enterprise data into RAG and agents",
+  "segment": "data platform: RAG + ingestion",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; acquired TruEra 2024, Datavolo 2024, Crunchy Data 2025"
+ },
+ {
+  "name": "Oracle (AI Vector Search)",
+  "website": "oracle.com",
+  "one_liner": "Oracle Database AI Vector Search letting enterprises run RAG directly over operational business data",
+  "segment": "database incumbent (vector)",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; vector search introduced in Oracle Database 23ai (2024)"
+ },
+ {
+  "name": "NVIDIA (NeMo Retriever, NV-Ingest)",
+  "website": "nvidia.com",
+  "one_liner": "NeMo Retriever microservices and AI-Q/RAG blueprints for multimodal enterprise document ingestion and retrieval",
+  "segment": "RAG microservices (incumbent)",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; acquired Gretel (synthetic data) 2025"
+ },
+ {
+  "name": "Cloudflare (AutoRAG / AI Search, Vectorize)",
+  "website": "cloudflare.com",
+  "one_liner": "Managed RAG pipeline and vector database on Cloudflare's edge indexing company content for AI apps",
+  "segment": "managed RAG (incumbent)",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; AutoRAG launched 2025, later renamed AI Search (verify)"
+ },
+ {
+  "name": "Rubrik (Annapurna)",
+  "website": "rubrik.com",
+  "one_liner": "Data-security vendor exposing backed-up enterprise data through secure, permission-aware retrieval APIs for gen AI",
+  "segment": "backup data to RAG",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Annapurna announced 2024; acquired Predibase 2025"
+ },
+ {
+  "name": "Cohesity (Gaia)",
+  "website": "cohesity.com",
+  "one_liner": "Gaia AI assistant running RAG search over enterprise backup and archive data",
+  "segment": "backup data to RAG",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Gaia launched 2024; merged with Veritas data protection business 2024"
+ },
+ {
+  "name": "VAST Data (InsightEngine)",
+  "website": "vastdata.com",
+  "one_liner": "AI data platform with InsightEngine that continuously embeds and indexes enterprise files for real-time RAG",
+  "segment": "AI storage / data platform for RAG",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; InsightEngine with NVIDIA announced 2024"
+ },
+ {
+  "name": "Ragas",
+  "website": "ragas.io",
+  "one_liner": "Open-source evaluation framework measuring faithfulness and retrieval quality of RAG and knowledge agents",
+  "segment": "RAG evaluation",
+  "scope": "core",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; YC W24 (Exploding Gradients)"
+ },
+ {
+  "name": "Cleanlab",
+  "website": "cleanlab.ai",
+  "one_liner": "Trustworthy Language Model scoring and remediation that detect bad answers and fix knowledge gaps in RAG agents",
+  "segment": "RAG trust / knowledge-gap detection",
+  "scope": "core",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Series A $25M (2023)"
+ },
+ {
+  "name": "Patronus AI",
+  "website": "patronus.ai",
+  "one_liner": "Evaluation platform and Lynx hallucination model checking LLM answers against enterprise source documents",
+  "segment": "RAG / hallucination evaluation",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Series A $17M (2024)"
+ },
+ {
+  "name": "Galileo",
+  "website": "galileo.ai",
+  "one_liner": "AI evaluation and observability platform with RAG context-adherence and chunk-attribution metrics",
+  "segment": "RAG evaluation / observability",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Series B $45M (2024)"
+ },
+ {
+  "name": "TruEra (TruLens)",
+  "website": "truera.com",
+  "one_liner": "TruLens RAG-triad evaluation (context relevance, groundedness, answer relevance) for knowledge apps",
+  "segment": "RAG evaluation",
+  "scope": "adjacent",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; acquired by Snowflake 2024; TruLens remains open source"
+ },
+ {
+  "name": "Giskard",
+  "website": "giskard.ai",
+  "one_liner": "LLM testing platform with RAG evaluation toolkit detecting hallucinations and retrieval failures in knowledge agents",
+  "segment": "RAG testing / red-teaming",
+  "scope": "adjacent",
+  "hq_country": "France",
+  "evidence_url": null,
+  "notes": "source: model knowledge; Paris"
+ },
+ {
+  "name": "Chonkie",
+  "website": "chonkie.ai",
+  "one_liner": "Open-source chunking library and API splitting documents into retrieval-ready chunks for RAG pipelines",
+  "segment": "chunking for RAG",
+  "scope": "core",
+  "hq_country": "United States",
+  "evidence_url": null,
+  "notes": "source: model knowledge; small startup (verify funding/batch)"
  }
 ]
