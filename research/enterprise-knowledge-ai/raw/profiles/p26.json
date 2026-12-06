@@ -1,0 +1,1806 @@
+[
+ {
+  "cid": "K0757",
+  "name": "StackOne",
+  "website": "stackone.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": 2021,
+  "founders": [
+   "Romain Sestier",
+   "Guillaume Lebedel"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (~$20M, 2024, GV-led per model memory; unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory suggests ~$4M seed (2023) + ~$20M Series A (2024); unverified, so left null",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": null,
+   "date": "2024",
+   "leads": [
+    "GV"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "GV"
+  ],
+  "focus": "Unified, permissioned connectors into HR, ATS, CRM, LMS and other SaaS systems so AI agents and SaaS products can read and act on customer data.",
+  "problem": "Building and maintaining dozens of SaaS integrations and agent tools is slow, brittle and risky.",
+  "products": [
+   {
+    "name": "StackOne Unified API",
+    "description": "Normalized APIs across HRIS, ATS, LMS, CRM, IAM, ticketing and documents categories with managed end-user auth.",
+    "capabilities": [
+     "normalize saas data models",
+     "provide prebuilt connectors",
+     "manage end-user authentication",
+     "sync hris and ats data",
+     "write back to source systems"
+    ]
+   },
+   {
+    "name": "StackOne AI agent toolset / MCP",
+    "description": "Exposes connector actions as tools and MCP servers so AI agents can securely call customer SaaS systems.",
+    "capabilities": [
+     "expose connectors as agent tools",
+     "host mcp servers",
+     "enforce permissioned access",
+     "log agent actions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "normalize saas data models",
+   "provide prebuilt connectors",
+   "manage end-user authentication",
+   "sync hris and ats data",
+   "write back to source systems",
+   "expose connectors as agent tools",
+   "host mcp servers",
+   "enforce permissioned access",
+   "log agent actions"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Integration infrastructure: unified schemas plus agent-callable tools/MCP servers with scoped permissions; no proprietary models.",
+  "integrations": [
+   "Workday",
+   "BambooHR",
+   "Greenhouse",
+   "Salesforce",
+   "HubSpot",
+   "Jira"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Agent-first connector layer covering HR and talent systems deeply",
+   "Real-time pass-through rather than cached sync (per positioning)"
+  ],
+  "news": [],
+  "primary": "MEM.connect",
+  "categories": [
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "European unified-API vendor repositioned as action/tool layer for AI agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "All facts from model memory; funding amounts, leads and founding year unverified. Integration list illustrative of categories, verify. Scoped adjacent: generic integration infra rather than knowledge capture."
+ },
+ {
+  "cid": "K0752",
+  "name": "Merge",
+  "website": "merge.dev",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Shensi Ding",
+   "Gil Feig"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B ($55M, 2022, led by Addition per model memory)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory: seed + $15M Series A (NEA, 2021) + $55M Series B (Addition, 2022), roughly $75M; unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 55,
+   "date": "2022",
+   "leads": [
+    "Addition"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "NEA",
+   "Addition"
+  ],
+  "focus": "Unified API and Agent Handler that give AI products permissioned access to customers' file storage, knowledge bases, ticketing, CRM, HR and accounting data.",
+  "problem": "AI products need secure, normalized access to many customer SaaS systems without building each integration.",
+  "products": [
+   {
+    "name": "Merge Unified API",
+    "description": "Single API across HRIS, ATS, accounting, ticketing, CRM, file storage and knowledge-base categories, with normalized models and sync.",
+    "capabilities": [
+     "normalize data across saas categories",
+     "sync file storage for rag",
+     "preserve source permissions",
+     "sync ticketing and crm data",
+     "provide prebuilt connectors"
+    ]
+   },
+   {
+    "name": "Merge Agent Handler",
+    "description": "Managed tool connections for AI agents: auth, MCP tool exposure, security rules and logging of agent tool calls (launched 2025).",
+    "capabilities": [
+     "connect agents to third-party tools",
+     "host mcp servers",
+     "manage agent authentication",
+     "log agent tool calls",
+     "apply data security rules"
+    ]
+   },
+   {
+    "name": "Merge Link",
+    "description": "Embeddable component letting end users authorize integrations inside the customer's product.",
+    "capabilities": [
+     "embed end-user authorization"
+    ]
+   },
+   {
+    "name": "Integration observability",
+    "description": "Monitoring and issue detection for customer integrations.",
+    "capabilities": [
+     "monitor integration health",
+     "detect sync issues"
+    ]
+   }
+  ],
+  "capabilities": [
+   "normalize data across saas categories",
+   "sync file storage for rag",
+   "preserve source permissions",
+   "sync ticketing and crm data",
+   "provide prebuilt connectors",
+   "connect agents to third-party tools",
+   "host mcp servers",
+   "manage agent authentication",
+   "log agent tool calls",
+   "apply data security rules",
+   "embed end-user authorization",
+   "monitor integration health",
+   "detect sync issues"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Customer interactions"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Connector infrastructure feeding RAG and agents: normalized syncs with permission metadata plus agent tool gateway; no own models.",
+  "integrations": [
+   "Google Drive",
+   "SharePoint",
+   "Box",
+   "Dropbox",
+   "Confluence",
+   "Notion",
+   "Jira",
+   "Zendesk",
+   "Salesforce",
+   "Workday"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Broad category coverage incl. file storage and knowledge bases with permissions",
+   "Agent Handler adds governed tool-calling for agents"
+  ],
+  "news": [
+   "2025: launched Agent Handler for AI agent tool access (model memory, verify month)"
+  ],
+  "primary": "MEM.connect",
+  "categories": [
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Largest unified-API player pivoting to permission-aware data feeds for AI.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Founders/HQ fairly well known; funding totals and Agent Handler launch timing from model memory, unverified. Headcount unknown. Adjacent: generic integration layer."
+ },
+ {
+  "cid": "K0710",
+  "name": "Instabase",
+  "website": "instabase.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2015,
+  "founders": [
+   "Anant Bhardwaj"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series D (amount/date unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory: well over $250M across rounds incl. $105M (2020, $1.24B valuation) and later Series D; unverified",
+  "last_round": {
+   "type": "Series D",
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Andreessen Horowitz",
+   "Greylock",
+   "NEA"
+  ],
+  "focus": "AI Hub that ingests enterprise unstructured documents (forms, contracts, statements) and turns them into extracted data, workflows and conversational answers.",
+  "problem": "Critical operational knowledge sits in messy documents that are slow and costly to process manually.",
+  "products": [
+   {
+    "name": "AI Hub",
+    "description": "Platform of AI apps for understanding unstructured content: chat with files, build extraction apps, automate document workflows.",
+    "capabilities": [
+     "answer questions over files",
+     "extract data from documents",
+     "classify documents",
+     "summarize documents"
+    ]
+   },
+   {
+    "name": "AI Hub Converse",
+    "description": "Conversational interface to upload or connect document collections and ask questions with cited answers.",
+    "capabilities": [
+     "chat with document collections",
+     "cite source passages"
+    ]
+   },
+   {
+    "name": "AI Hub Build / Automate",
+    "description": "Low-code building and production deployment of document understanding and extraction workflows with validation and human review.",
+    "capabilities": [
+     "build document workflows",
+     "validate extracted data",
+     "route to human review",
+     "deploy production pipelines"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions over files",
+   "extract data from documents",
+   "classify documents",
+   "summarize documents",
+   "chat with document collections",
+   "cite source passages",
+   "build document workflows",
+   "validate extracted data",
+   "route to human review",
+   "deploy production pipelines"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Investment & financial firms",
+   "Operations & process excellence",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Document understanding stack combining OCR/layout models with LLMs for extraction, classification and Q&A; low-code app builder.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Long track record in regulated banking/insurance document automation",
+   "Deployable in private cloud / on-prem"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "APPLY.builders",
+   "SEARCH.search"
+  ],
+  "model": "platform",
+  "unique_angle": "Enterprise IDP veteran with full app layer, not just a parsing API.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Company and positioning well known; funding round details (incl. reported QIA-led round and valuation changes) uncertain in model memory; left null. Deployment options from memory."
+ },
+ {
+  "cid": "K0982",
+  "name": "Lilac",
+  "website": "lilacml.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "Databricks",
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Nikhil Thorat",
+   "Daniel Smilkov"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Databricks (2024)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Pre-acquisition funding unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Open-source tooling to explore, cluster, enrich and clean unstructured text datasets used for LLM fine-tuning and RAG.",
+  "problem": "Teams cannot see or curate the quality of the text data feeding their LLMs.",
+  "products": [
+   {
+    "name": "Lilac (open source)",
+    "description": "Dataset explorer for unstructured text with clustering, semantic search, concept signals, PII and near-duplicate detection.",
+    "capabilities": [
+     "cluster text datasets",
+     "semantic search over datasets",
+     "detect pii",
+     "detect near-duplicates",
+     "enrich data with signals",
+     "curate fine-tuning data"
+    ]
+   },
+   {
+    "name": "Lilac Garden",
+    "description": "Hosted accelerated compute for clustering and enriching large datasets.",
+    "capabilities": [
+     "accelerate dataset clustering"
+    ]
+   }
+  ],
+  "capabilities": [
+   "cluster text datasets",
+   "semantic search over datasets",
+   "detect pii",
+   "detect near-duplicates",
+   "enrich data with signals",
+   "curate fine-tuning data",
+   "accelerate dataset clustering"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Embeddings, clustering and LLM labelling to explore and filter text corpora; integrated into Databricks Mosaic AI after acquisition.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Founded by ex-Google PAIR visualization researchers"
+  ],
+  "news": [
+   "2024-03: acquired by Databricks; team joined Mosaic AI"
+  ],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "KB.quality"
+  ],
+  "model": "infra",
+  "unique_angle": "Data-quality explorer for LLM training/RAG corpora rather than a retrieval engine.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Acquisition per batch and model memory. Founders from memory. HQ city unknown. Funding unknown. Product no longer independent."
+ },
+ {
+  "cid": "K0699",
+  "name": "Datavolo",
+  "website": "datavolo.io",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Snowflake",
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Joe Witt"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Snowflake (2024)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Pre-acquisition raise (reported ~$21M Series A) unverified",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Apache NiFi-based multimodal data pipelines that parse, chunk and embed unstructured enterprise data and load it into vector stores and warehouses for AI.",
+  "problem": "Moving messy unstructured enterprise data into AI-ready form requires fragile custom pipelines.",
+  "products": [
+   {
+    "name": "Datavolo platform",
+    "description": "Managed NiFi-based dataflow platform with processors for document parsing, chunking, embedding and loading to vector databases.",
+    "capabilities": [
+     "ingest multimodal unstructured data",
+     "parse and chunk documents",
+     "generate embeddings",
+     "load vector stores",
+     "build pipelines visually",
+     "track data provenance"
+    ]
+   },
+   {
+    "name": "Snowflake Openflow",
+    "description": "Snowflake's managed integration service built on Datavolo/NiFi, connecting enterprise sources into Snowflake for AI (announced 2025).",
+    "capabilities": [
+     "connect enterprise sources to snowflake",
+     "run managed nifi pipelines"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest multimodal unstructured data",
+   "parse and chunk documents",
+   "generate embeddings",
+   "load vector stores",
+   "build pipelines visually",
+   "track data provenance",
+   "connect enterprise sources to snowflake",
+   "run managed nifi pipelines"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Dataflow engine (Apache NiFi) with AI-specific processors calling parsers and embedding models; provenance tracking.",
+  "integrations": [
+   "Apache NiFi",
+   "Snowflake"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Led by Apache NiFi creator",
+   "Became basis of Snowflake Openflow"
+  ],
+  "news": [
+   "2024-11: acquired by Snowflake",
+   "2025-06: Snowflake announced Openflow built on Datavolo/NiFi"
+  ],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source NiFi dataflow lineage applied to unstructured AI ingestion.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Acquisition per batch and memory. Co-founder list may be incomplete (possibly Luke Roquet). HQ city unknown. Openflow date from memory."
+ },
+ {
+  "cid": "K0700",
+  "name": "Instill AI",
+  "website": "instill.tech",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [
+   "Ping-Lin Chang"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed (model memory, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Open-source unstructured-data and AI pipeline platform that converts files into RAG-ready content and orchestrates model pipelines for document AI apps.",
+  "problem": "Unstructured data ETL and model orchestration for AI apps is complex to build and operate.",
+  "products": [
+   {
+    "name": "Instill Core",
+    "description": "Open-source stack with pipeline builder (VDP), model serving and artifact handling for unstructured data.",
+    "capabilities": [
+     "build ai pipelines",
+     "serve models",
+     "convert files to markdown",
+     "chunk and embed documents"
+    ]
+   },
+   {
+    "name": "Instill Cloud",
+    "description": "Managed version of Instill Core with no-code pipeline console.",
+    "capabilities": [
+     "run managed pipelines",
+     "build pipelines without code"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build ai pipelines",
+   "serve models",
+   "convert files to markdown",
+   "chunk and embed documents",
+   "run managed pipelines",
+   "build pipelines without code"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Pipeline orchestration over third-party and open models with unstructured-data processing components.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "APPLY.builders"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source end-to-end unstructured ETL plus model serving in one stack.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Mostly model memory; HQ uncertain (possibly London with Taiwan team), founding year (~2020) and funding unverified."
+ },
+ {
+  "cid": "K0769",
+  "name": "Activeloop",
+  "website": "activeloop.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2018,
+  "founders": [
+   "Davit Buniatyan"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A ($11M, 2022, per model memory)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory: ~$11M Series A plus YC/seed; total unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 11,
+   "date": "2022",
+   "leads": [
+    "Streamlined Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator",
+   "Streamlined Ventures",
+   "Samsung Next"
+  ],
+  "focus": "Deep Lake multimodal AI database storing documents, images, video and embeddings in a tensor format for retrieval and model training.",
+  "problem": "Multimodal enterprise data is hard to store, version and retrieve for AI at scale.",
+  "products": [
+   {
+    "name": "Deep Lake",
+    "description": "Multimodal database/data lake for AI storing tensors and embeddings on object storage, with vector search and streaming to training.",
+    "capabilities": [
+     "store multimodal data",
+     "vector search",
+     "version datasets",
+     "stream data to model training"
+    ]
+   },
+   {
+    "name": "Deep Memory",
+    "description": "Learned embedding transformation that improves retrieval accuracy on a customer's own data.",
+    "capabilities": [
+     "improve retrieval accuracy"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store multimodal data",
+   "vector search",
+   "version datasets",
+   "stream data to model training",
+   "improve retrieval accuracy"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Tensor-native storage format on object storage with vector indexes; retrieval tuning via learned query transforms.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex",
+   "PyTorch"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Single store for RAG retrieval and deep-learning training data"
+  ],
+  "news": [],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Tensor data lake heritage; multimodal storage beyond pure vector DB.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "YC S18. Funding details from model memory, unverified. Possible 2025 agentic retrieval product (L0) not confirmed, omitted."
+ },
+ {
+  "cid": "K0736",
+  "name": "Superlinked",
+  "website": "superlinked.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [
+   "Daniel Svonava",
+   "Ben Gutkovich"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed $9.5M (Index Ventures, 2024)",
+  "total_raised_usd_m": 9.5,
+  "total_raised_text": "Seed $9.5M (batch note + model memory); earlier pre-seed amounts unknown",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 9.5,
+   "date": "2024",
+   "leads": [
+    "Index Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Index Ventures",
+   "Theory Ventures"
+  ],
+  "focus": "Vector compute framework encoding structured and unstructured enterprise data into multi-attribute embeddings for search, recommendations and RAG retrieval.",
+  "problem": "Text-only embeddings miss numeric, categorical and recency signals, hurting retrieval quality.",
+  "products": [
+   {
+    "name": "Superlinked framework",
+    "description": "Open-source Python framework to define multi-attribute embedding spaces and queries over vector databases.",
+    "capabilities": [
+     "encode multi-attribute embeddings",
+     "combine text numeric and categorical signals",
+     "weight attributes at query time",
+     "build semantic search and recommendations"
+    ]
+   },
+   {
+    "name": "Superlinked Server",
+    "description": "Deploys Superlinked pipelines as a REST service on top of supported vector databases.",
+    "capabilities": [
+     "serve retrieval api",
+     "integrate with vector databases"
+    ]
+   }
+  ],
+  "capabilities": [
+   "encode multi-attribute embeddings",
+   "combine text numeric and categorical signals",
+   "weight attributes at query time",
+   "build semantic search and recommendations",
+   "serve retrieval api",
+   "integrate with vector databases"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Mixture-of-encoders: combines specialised encoders per attribute into one vector, sits above vector databases.",
+  "integrations": [
+   "Redis",
+   "Qdrant",
+   "MongoDB"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Multi-attribute vectors rather than text-only embeddings"
+  ],
+  "news": [],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Compute layer above vector DBs for structured+unstructured embeddings.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Seed per batch note. Founding year (~2021) and HQ (UK vs San Francisco) uncertain. Theory Ventures participation from memory."
+ },
+ {
+  "cid": "K0764",
+  "name": "Chroma",
+  "website": "trychroma.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Jeff Huber",
+   "Anton Troynikov"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed $18M (2023)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "$18M seed (2023, Quiet Capital-led per memory) plus earlier pre-seed; total ~$20M unverified",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 18,
+   "date": "2023-04",
+   "leads": [
+    "Quiet Capital"
+   ]
+  },
+  "valuation_usd_m": 75,
+  "investors": [
+   "Quiet Capital"
+  ],
+  "focus": "Open-source embedding database and serverless Chroma Cloud used by developers to store and retrieve company knowledge for AI apps and agents.",
+  "problem": "AI apps need simple, cheap retrieval over their own data.",
+  "products": [
+   {
+    "name": "Chroma (open source)",
+    "description": "Developer-friendly embedding database for local and self-hosted retrieval.",
+    "capabilities": [
+     "store embeddings",
+     "vector search",
+     "metadata filtering",
+     "full-text search"
+    ]
+   },
+   {
+    "name": "Chroma Cloud",
+    "description": "Serverless, object-storage-backed hosted Chroma with hybrid, regex search and collection forking.",
+    "capabilities": [
+     "serverless vector search",
+     "regex search",
+     "fork collections"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store embeddings",
+   "vector search",
+   "metadata filtering",
+   "full-text search",
+   "serverless vector search",
+   "regex search",
+   "fork collections"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Embedding store with pluggable embedding functions; research on context engineering (context rot).",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Very large open-source developer adoption",
+   "Positions on context engineering research"
+  ],
+  "news": [
+   "2025-07: published 'Context Rot' research on long-context degradation (model memory)",
+   "2025: Chroma Cloud generally available (model memory)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.memory"
+  ],
+  "model": "infra",
+  "unique_angle": "Developer-first OSS default for prototyping RAG; context-engineering voice.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Seed per batch note; lead and $75M valuation from model memory. 2025 items unverified."
+ },
+ {
+  "cid": "K0770",
+  "name": "KX (KDB.AI)",
+  "website": "kx.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": 1993,
+  "founders": [
+   "Arthur Whitney",
+   "Janet Lustgarten"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Growth/PE",
+  "stage_raw": "PE-owned (TA Associates acquired KX from FD Technologies, 2024-25 per model memory)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Not applicable (formerly part of listed FD Technologies; now PE-owned)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "TA Associates"
+  ],
+  "focus": "Time-series database vendor (kdb+) offering KDB.AI vector database for temporal similarity and hybrid retrieval over structured and unstructured data.",
+  "problem": "Firms need fast retrieval combining time-series and unstructured data for AI in real time.",
+  "products": [
+   {
+    "name": "KDB.AI",
+    "description": "Vector database with hybrid and temporal similarity search, optimised for time-series plus unstructured retrieval.",
+    "capabilities": [
+     "vector search",
+     "hybrid search",
+     "temporal similarity search",
+     "metadata filtering"
+    ]
+   },
+   {
+    "name": "kdb+ / kdb Insights",
+    "description": "High-performance columnar time-series database and analytics platform.",
+    "capabilities": [
+     "store time-series data",
+     "real-time analytics"
+    ]
+   },
+   {
+    "name": "KDB-X",
+    "description": "Next-generation unified kdb platform with AI libraries (announced 2025, per model memory).",
+    "capabilities": [
+     "unify time-series and vector workloads"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "hybrid search",
+   "temporal similarity search",
+   "metadata filtering",
+   "store time-series data",
+   "real-time analytics",
+   "unify time-series and vector workloads"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Investment & financial firms",
+   "Manufacturing & field operations",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Vector indexes integrated into time-series engine; temporal similarity search for pattern matching.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Capital-markets-grade time-series heritage",
+   "Temporal similarity search"
+  ],
+  "news": [
+   "2024: TA Associates agreed to acquire KX from FD Technologies (model memory, verify)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Time-series native vector search for finance and industrial data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "HQ unclear post-separation (historically Newry, NI and US offices). Headcount unknown. KDB-X naming/date from memory."
+ },
+ {
+  "cid": "K0761",
+  "name": "Pinecone",
+  "website": "pinecone.io",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Edo Liberty"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $100M at $750M (2023)",
+  "total_raised_usd_m": 138,
+  "total_raised_text": "$10M seed (2021) + $28M Series A (2022) + $100M Series B (2023) per model memory",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 100,
+   "date": "2023-04",
+   "leads": [
+    "Andreessen Horowitz"
+   ]
+  },
+  "valuation_usd_m": 750,
+  "investors": [
+   "Andreessen Horowitz",
+   "ICONIQ Growth",
+   "Menlo Ventures",
+   "Wing VC"
+  ],
+  "focus": "Managed serverless vector database plus Pinecone Assistant and hosted inference, used to store embeddings of company knowledge for retrieval and RAG.",
+  "problem": "Production RAG needs scalable, low-ops retrieval over large embedding collections.",
+  "products": [
+   {
+    "name": "Pinecone Database",
+    "description": "Serverless managed vector database with namespaces, metadata filtering and hybrid (sparse+dense) search.",
+    "capabilities": [
+     "vector search",
+     "hybrid search",
+     "metadata filtering",
+     "serverless scaling",
+     "multi-tenant namespaces"
+    ]
+   },
+   {
+    "name": "Pinecone Assistant",
+    "description": "Managed RAG service: upload documents and get grounded chat answers with citations via API.",
+    "capabilities": [
+     "upload and chunk documents",
+     "answer questions with citations",
+     "evaluate answer quality"
+    ]
+   },
+   {
+    "name": "Pinecone Inference",
+    "description": "Hosted embedding and reranking models, including proprietary sparse embedding model.",
+    "capabilities": [
+     "generate embeddings",
+     "rerank results"
+    ]
+   },
+   {
+    "name": "Pinecone BYOC",
+    "description": "Bring-your-own-cloud deployment of Pinecone in the customer's cloud account.",
+    "capabilities": [
+     "deploy in customer cloud"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "hybrid search",
+   "metadata filtering",
+   "serverless scaling",
+   "multi-tenant namespaces",
+   "upload and chunk documents",
+   "answer questions with citations",
+   "evaluate answer quality",
+   "generate embeddings",
+   "rerank results",
+   "deploy in customer cloud"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Proprietary serverless vector index on object storage; hosted embedding/rerank models; managed RAG assistant.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex",
+   "Amazon Bedrock",
+   "Azure",
+   "Google Cloud"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Category-defining managed vector DB",
+   "Integrated inference and assistant layer"
+  ],
+  "news": [
+   "2025-09: Ash Ashutosh named CEO; founder Edo Liberty moved to chief scientist (model memory)",
+   "2025: reports Pinecone explored a sale (unverified)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Fully managed serverless vector DB moving up-stack to RAG assistant.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Funding per batch note and memory. 2025 CEO change and sale reports from model memory, verify. Headcount approximate."
+ },
+ {
+  "cid": "K0763",
+  "name": "Qdrant",
+  "website": "qdrant.tech",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Berlin",
+  "hq_country": "Germany",
+  "founded": 2021,
+  "founders": [
+   "André Zayarni",
+   "Andrey Vasnetsov"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A $28M (Spark Capital, 2024)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "$7.5M seed (2023, Unusual Ventures) + $28M Series A (2024) per memory, ~$35M+; unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 28,
+   "date": "2024-01",
+   "leads": [
+    "Spark Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Spark Capital",
+   "Unusual Ventures",
+   "42CAP",
+   "IBB Ventures"
+  ],
+  "focus": "Open-source high-performance vector search engine (Rust) with managed, hybrid and private cloud for RAG and agent retrieval over company data.",
+  "problem": "Teams need fast, filterable, self-hostable vector search at scale.",
+  "products": [
+   {
+    "name": "Qdrant (open source)",
+    "description": "Rust vector search engine with payload filtering, hybrid sparse/dense search and quantization.",
+    "capabilities": [
+     "vector search",
+     "payload filtering",
+     "hybrid search",
+     "vector quantization"
+    ]
+   },
+   {
+    "name": "Qdrant Cloud",
+    "description": "Managed Qdrant clusters on major clouds.",
+    "capabilities": [
+     "managed vector clusters"
+    ]
+   },
+   {
+    "name": "Qdrant Hybrid Cloud / Private Cloud",
+    "description": "Qdrant deployed in customer Kubernetes or fully private environments managed from Qdrant's control plane.",
+    "capabilities": [
+     "deploy in customer infrastructure"
+    ]
+   },
+   {
+    "name": "Qdrant Cloud Inference",
+    "description": "Embedding generation inside Qdrant Cloud (2025, per memory).",
+    "capabilities": [
+     "generate embeddings"
+    ]
+   },
+   {
+    "name": "FastEmbed",
+    "description": "Lightweight open-source embedding library.",
+    "capabilities": [
+     "generate embeddings locally"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "payload filtering",
+   "hybrid search",
+   "vector quantization",
+   "managed vector clusters",
+   "deploy in customer infrastructure",
+   "generate embeddings",
+   "generate embeddings locally"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Rust HNSW-based engine with filtering-aware indexing, quantization and sparse vectors.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Strong OSS performance and filtering",
+   "Hybrid/private deployment for European sovereignty"
+  ],
+  "news": [
+   "2024-01: $28M Series A led by Spark Capital",
+   "2025: launched Cloud Inference (model memory)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "European OSS vector engine with sovereign/private deployment focus.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Series A per batch note. Seed and 2025 launches from model memory, unverified."
+ },
+ {
+  "cid": "K0767",
+  "name": "turbopuffer",
+  "website": "turbopuffer.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": 2023,
+  "founders": [
+   "Simon Eskildsen",
+   "Justine Li"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Funding not reliably known",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Serverless vector and full-text search engine built on object storage, used by AI products to index customer and company knowledge at very large scale cheaply.",
+  "problem": "Memory-resident vector databases are too expensive for billions of per-tenant vectors.",
+  "products": [
+   {
+    "name": "turbopuffer",
+    "description": "Search engine storing indexes on object storage with caching; vector, BM25 full-text and hybrid queries per namespace.",
+    "capabilities": [
+     "vector search",
+     "bm25 full-text search",
+     "hybrid search",
+     "store indexes on object storage",
+     "isolate tenants by namespace"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "bm25 full-text search",
+   "hybrid search",
+   "store indexes on object storage",
+   "isolate tenants by namespace"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Object-storage-first architecture with SSD/memory caching, trading cold-query latency for cost.",
+  "integrations": [],
+  "customers_named": [
+   "Cursor",
+   "Notion",
+   "Linear"
+  ],
+  "differentiators": [
+   "Order-of-magnitude lower cost via object storage",
+   "Proven at Cursor/Notion scale"
+  ],
+  "news": [],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Object-storage-native search; cost leader for massive multi-tenant indexes.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Founder and customers per batch note/memory. HQ (possibly Canada) and funding unknown; BYOC-style deployment from memory, verify."
+ },
+ {
+  "cid": "K0762",
+  "name": "Weaviate",
+  "website": "weaviate.io",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Amsterdam",
+  "hq_country": "Netherlands",
+  "founded": 2019,
+  "founders": [
+   "Bob van Luijt",
+   "Etienne Dilocker"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B $50M (Index Ventures, 2023)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A $16M (2022) + Series B $50M (2023) plus seed; ~$68M per memory, unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 50,
+   "date": "2023-04",
+   "leads": [
+    "Index Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Index Ventures",
+   "Battery Ventures",
+   "NEA",
+   "Cortical Ventures",
+   "Zetta Venture Partners",
+   "ING Ventures"
+  ],
+  "focus": "Open-source AI-native vector database with hybrid search, built-in embeddings and data agents for retrieval and RAG over enterprise data.",
+  "problem": "Developers need a vector database plus retrieval tooling to build reliable RAG and agents.",
+  "products": [
+   {
+    "name": "Weaviate Database",
+    "description": "Open-source vector database with hybrid search, multi-tenancy and modular model integrations.",
+    "capabilities": [
+     "vector search",
+     "hybrid search",
+     "multi-tenancy",
+     "integrate embedding models"
+    ]
+   },
+   {
+    "name": "Weaviate Cloud",
+    "description": "Serverless, dedicated enterprise and bring-your-own-cloud hosted offerings.",
+    "capabilities": [
+     "managed vector clusters",
+     "deploy in customer cloud"
+    ]
+   },
+   {
+    "name": "Weaviate Embeddings",
+    "description": "Hosted embedding service inside Weaviate Cloud.",
+    "capabilities": [
+     "generate embeddings"
+    ]
+   },
+   {
+    "name": "Weaviate Agents (Query, Transformation, Personalization)",
+    "description": "Pre-built agents that answer natural-language queries, transform/enrich data and personalise results (2025).",
+    "capabilities": [
+     "answer natural-language queries over data",
+     "enrich and transform data with llms",
+     "personalize search results"
+    ]
+   },
+   {
+    "name": "Elysia / Verba",
+    "description": "Open-source agentic RAG and chat applications on top of Weaviate.",
+    "capabilities": [
+     "agentic rag over collections",
+     "chat with documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "hybrid search",
+   "multi-tenancy",
+   "integrate embedding models",
+   "managed vector clusters",
+   "deploy in customer cloud",
+   "generate embeddings",
+   "answer natural-language queries over data",
+   "enrich and transform data with llms",
+   "personalize search results",
+   "agentic rag over collections",
+   "chat with documents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "HNSW vector index plus BM25 hybrid; modules for third-party models; LLM-powered data agents.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex",
+   "OpenAI",
+   "Cohere",
+   "Hugging Face"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Moving up-stack with data agents",
+   "Strong OSS community and BYOC"
+  ],
+  "news": [
+   "2025: launched Query, Transformation and Personalization Agents (model memory)",
+   "2025: released Elysia open-source agentic RAG app (model memory)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.rag",
+   "APPLY.builders"
+  ],
+  "model": "infra",
+  "unique_angle": "OSS vector DB adding native agents for querying and transforming data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Series B per batch note. Other investors and 2025 product names from model memory, verify."
+ },
+ {
+  "cid": "K0765",
+  "name": "Zilliz",
+  "website": "zilliz.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Redwood City",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Charles Xie"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B extension $60M (2022), total ~$113M per model memory",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory: ~$113M total incl. $60M Series B (2022); unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 60,
+   "date": "2022",
+   "leads": [
+    "Prosperity7 Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Prosperity7 Ventures",
+   "Temasek (Pavilion Capital)",
+   "Hillhouse Capital",
+   "5Y Capital"
+  ],
+  "focus": "Company behind open-source Milvus and managed Zilliz Cloud vector databases for large-scale enterprise retrieval and RAG.",
+  "problem": "Billion-scale vector search needs high performance and managed operations.",
+  "products": [
+   {
+    "name": "Milvus",
+    "description": "Open-source distributed vector database (LF AI & Data) with GPU indexing and hybrid search.",
+    "capabilities": [
+     "vector search",
+     "hybrid search",
+     "gpu-accelerated indexing",
+     "distributed scaling"
+    ]
+   },
+   {
+    "name": "Zilliz Cloud",
+    "description": "Managed Milvus in serverless, dedicated and BYOC options.",
+    "capabilities": [
+     "managed vector clusters",
+     "serverless vector search",
+     "deploy in customer cloud"
+    ]
+   },
+   {
+    "name": "Milvus Lite / Attu / VectorDBBench",
+    "description": "Embedded Milvus, admin GUI and open benchmark tool.",
+    "capabilities": [
+     "run embedded vector db",
+     "benchmark vector databases"
+    ]
+   },
+   {
+    "name": "DeepSearcher",
+    "description": "Open-source deep-research agent over private data using Milvus (2025, per memory).",
+    "capabilities": [
+     "agentic research over private data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "hybrid search",
+   "gpu-accelerated indexing",
+   "distributed scaling",
+   "managed vector clusters",
+   "serverless vector search",
+   "deploy in customer cloud",
+   "run embedded vector db",
+   "benchmark vector databases",
+   "agentic research over private data"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Distributed vector engine (Knowhere) with multiple index types incl. GPU; managed cloud.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Most-starred OSS vector DB (Milvus)",
+   "Billion-scale distributed architecture"
+  ],
+  "news": [],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Distributed billion-scale OSS vector DB with US/China roots.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "China origin (Shanghai), US HQ per batch. Funding/investors from model memory; headcount unknown."
+ },
+ {
+  "cid": "K0772",
+  "name": "DataStax",
+  "website": "datastax.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "IBM",
+  "hq_city": "Santa Clara",
+  "hq_country": "United States",
+  "founded": 2010,
+  "founders": [
+   "Jonathan Ellis",
+   "Matt Pfeil"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by IBM (announced 2025-02, closed 2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Pre-acquisition: last round $115M at $1.6B (2022, per memory); total unverified",
+  "last_round": {
+   "type": "Series D+",
+   "amount_usd_m": 115,
+   "date": "2022-06",
+   "leads": [
+    "Goldman Sachs Asset Management"
+   ]
+  },
+  "valuation_usd_m": 1600,
+  "investors": [],
+  "focus": "Astra DB vector database and Langflow visual builder for creating RAG and agent applications over enterprise data; now part of IBM watsonx.",
+  "problem": "Enterprises need scalable vector data plus easy tooling to build RAG/agent apps.",
+  "products": [
+   {
+    "name": "Astra DB",
+    "description": "Serverless Cassandra-based database with vector search and automatic embedding (Vectorize).",
+    "capabilities": [
+     "vector search",
+     "serverless scaling",
+     "generate embeddings automatically"
+    ]
+   },
+   {
+    "name": "Langflow",
+    "description": "Open-source visual low-code builder for RAG pipelines and multi-agent apps (acquired 2024).",
+    "capabilities": [
+     "build rag pipelines visually",
+     "build multi-agent workflows",
+     "deploy flows as apis"
+    ]
+   },
+   {
+    "name": "DataStax Enterprise / Hyper-Converged Database",
+    "description": "Self-managed Cassandra-based databases with vector search for on-prem deployments.",
+    "capabilities": [
+     "self-managed vector database"
+    ]
+   },
+   {
+    "name": "DataStax AI Platform (with NVIDIA)",
+    "description": "Bundled stack of Astra DB, Langflow and NVIDIA AI for enterprise RAG.",
+    "capabilities": [
+     "deploy enterprise rag stack"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "serverless scaling",
+   "generate embeddings automatically",
+   "build rag pipelines visually",
+   "build multi-agent workflows",
+   "deploy flows as apis",
+   "self-managed vector database",
+   "deploy enterprise rag stack"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Distributed NoSQL with vector indexes plus visual orchestration of LLM/RAG components.",
+  "integrations": [
+   "Apache Cassandra",
+   "LangChain",
+   "NVIDIA NIM",
+   "IBM watsonx"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Langflow builder plus vector DB in one stack",
+   "Now inside IBM watsonx"
+  ],
+  "news": [
+   "2024-04: acquired Langflow",
+   "2025-02: IBM announced acquisition of DataStax",
+   "2025-05: IBM completed acquisition (model memory)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "APPLY.builders",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Cassandra-scale vector DB bundled with Langflow agent builder.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Acquisition per batch. Funding/valuation and close date from model memory. Headcount bin approximate."
+ }
+]

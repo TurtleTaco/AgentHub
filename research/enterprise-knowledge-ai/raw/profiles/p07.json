@@ -1,0 +1,1798 @@
+[
+ {
+  "cid": "K0863",
+  "name": "Poolside",
+  "website": "poolside.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": 2023,
+  "founders": [
+   "Jason Warner",
+   "Eiso Kant"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (Oct 2024); larger 2025 round reported, close unverified",
+  "total_raised_usd_m": 626,
+  "total_raised_text": "$126M seed (2023) + $500M Series B (2024) from model knowledge; excludes reported 2025 raise (~$2B at ~$12B incl. up to $1B from Nvidia), unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 500,
+   "date": "2024-10",
+   "leads": [
+    "Bain Capital Ventures"
+   ]
+  },
+  "valuation_usd_m": 3000,
+  "investors": [
+   "Redpoint Ventures",
+   "Bain Capital Ventures",
+   "DST Global",
+   "Nvidia",
+   "Felicis",
+   "Xavier Niel"
+  ],
+  "focus": "Foundation models for software engineering that are deployed inside an enterprise and adapted to its own codebase, practices and internal libraries.",
+  "problem": "Generic coding assistants ignore a company's proprietary code, conventions and security requirements.",
+  "products": [
+   {
+    "name": "poolside Assistant",
+    "description": "IDE coding assistant (VS Code, JetBrains) with chat and completion, running on models deployed in the customer's environment.",
+    "capabilities": [
+     "generate code",
+     "complete code",
+     "answer codebase questions",
+     "explain code"
+    ]
+   },
+   {
+    "name": "poolside Agent",
+    "description": "Agentic coding that plans and executes multi-step software tasks across a repository.",
+    "capabilities": [
+     "execute coding tasks",
+     "refactor code",
+     "write tests"
+    ]
+   },
+   {
+    "name": "Malibu and Point models",
+    "description": "Proprietary code foundation models (agent model and completion model); offered via VPC/on-prem and Amazon Bedrock.",
+    "capabilities": [
+     "serve code models",
+     "deploy models in vpc"
+    ]
+   },
+   {
+    "name": "Enterprise fine-tuning",
+    "description": "Adapts models to a customer's codebase and internal knowledge inside their own infrastructure.",
+    "capabilities": [
+     "fine-tune on company code",
+     "index private repositories"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate code",
+   "complete code",
+   "answer codebase questions",
+   "explain code",
+   "execute coding tasks",
+   "refactor code",
+   "write tests",
+   "serve code models",
+   "deploy models in vpc",
+   "fine-tune on company code",
+   "index private repositories"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Trains its own code foundation models with reinforcement learning from code execution feedback; deploys behind the firewall and adapts to customer code.",
+  "integrations": [
+   "VS Code",
+   "JetBrains",
+   "Amazon Bedrock"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Own frontier-scale code models, not a wrapper",
+   "Deploys fully inside customer VPC or on-prem",
+   "Adapts models to each enterprise's codebase"
+  ],
+  "news": [
+   "2024-10: $500M Series B led by Bain Capital Ventures at ~$3B valuation",
+   "2025-10: reported ~$2B raise at ~$12B valuation with Nvidia up to $1B (unverified)",
+   "2025-10: announced Project Horizon 2GW AI data center in West Texas with CoreWeave (unverified)"
+  ],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "VERT.code"
+  ],
+  "model": "infra",
+  "unique_angle": "Owns its code foundation models and fine-tunes them on each enterprise's private codebase.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge only. HQ moved from US to Paris in 2023; US offices too. 2025 mega-round and data-center details unverified. Scope adjacent: primarily a foundation-model lab; enterprise-code fine-tuning is the knowledge angle."
+ },
+ {
+  "cid": "K0135",
+  "name": "Qurrent",
+  "website": "qurrent.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A $15M (Mar 2026)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A $15M per batch evidence (Axios, Mar 2026); prior rounds unknown",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 15,
+   "date": "2026-03",
+   "leads": [
+    "Cervin Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Cervin Ventures"
+  ],
+  "focus": "Builds AI digital workers that learn an enterprise's knowledge-work processes and SOPs and execute them end to end alongside staff.",
+  "problem": "Enterprises want process automation of judgment-heavy knowledge work, not just copilots.",
+  "products": [
+   {
+    "name": "Qurrent Digital Workers",
+    "description": "Custom AI agents built per client to execute specific back-office and operations workflows the way the company does them.",
+    "capabilities": [
+     "learn company processes",
+     "execute knowledge-work tasks",
+     "escalate exceptions to humans"
+    ]
+   },
+   {
+    "name": "Digital workforce delivery",
+    "description": "Engineers design, deploy and maintain the digital workers with the customer.",
+    "capabilities": [
+     "design agent workflows",
+     "maintain deployed agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "learn company processes",
+   "execute knowledge-work tasks",
+   "escalate exceptions to humans",
+   "design agent workflows",
+   "maintain deployed agents"
+  ],
+  "captures": [
+   "Workflows & screen activity",
+   "Documents & content"
+  ],
+  "customers": [
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "People-delivered service",
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM-based agents encoding client SOPs and process knowledge, deployed and tuned by the vendor's team.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Delivers finished digital workers rather than a builder tool"
+  ],
+  "news": [
+   "2026-03: $15M Series A led by Cervin Ventures"
+  ],
+  "primary": "APPLY.workers",
+  "categories": [
+   "APPLY.workers",
+   "APPLY.services"
+  ],
+  "model": "services",
+  "unique_angle": "Outcome-based digital workers built and run for the customer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.axios.com/pro/enterprise-software-deals/2026/03/12/exclusive-digital-workforce-qurrent-venture-enterprise"
+  ],
+  "notes": "Funding from batch evidence (Axios). Founders, HQ city, product names and degree of knowledge grounding unverified; profile largely inferred from one-liner. Carried over from v1 key K0577."
+ },
+ {
+  "cid": "K0993",
+  "name": "Silo AI",
+  "website": "silo.ai",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "AMD",
+  "hq_city": "Helsinki",
+  "hq_country": "Finland",
+  "founded": 2017,
+  "founders": [
+   "Peter Sarlin",
+   "Tero Ojanperä"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": 300,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by AMD (2024, ~$665M cash)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Pre-acquisition funding not confirmed",
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": 665,
+   "date": "2024-07",
+   "leads": [
+    "AMD"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Applied AI lab that built custom models and LLMs on enterprise data, plus open multilingual European LLMs; now AMD's AI software and services unit.",
+  "problem": "Enterprises lacked expertise to build and own custom AI models on their data.",
+  "products": [
+   {
+    "name": "SiloGen",
+    "description": "Generative AI platform for building and fine-tuning domain-specific LLMs on enterprise data.",
+    "capabilities": [
+     "fine-tune llms on company data",
+     "build domain models",
+     "deploy private llms"
+    ]
+   },
+   {
+    "name": "Poro and Viking",
+    "description": "Open multilingual LLMs for Nordic and European languages trained on the LUMI supercomputer.",
+    "capabilities": [
+     "provide open base models"
+    ]
+   },
+   {
+    "name": "Applied AI services",
+    "description": "Consulting teams building custom AI solutions for industrial and enterprise clients.",
+    "capabilities": [
+     "deliver custom ai projects"
+    ]
+   }
+  ],
+  "capabilities": [
+   "fine-tune llms on company data",
+   "build domain models",
+   "deploy private llms",
+   "provide open base models",
+   "deliver custom ai projects"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Manufacturing & field operations",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "People-delivered service",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Trains and fine-tunes LLMs (own open models as base) on client data with services-led delivery.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Large European AI services team",
+   "Own open Nordic-language LLMs"
+  ],
+  "news": [
+   "2024-07: AMD agreed to acquire Silo AI for ~$665M in cash",
+   "2024-08: AMD acquisition completed"
+  ],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "APPLY.services"
+  ],
+  "model": "services",
+  "unique_angle": "Services-heavy custom-LLM lab, now inside a chipmaker.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founder list may be incomplete. Headcount ~300 at acquisition (approx). Post-acquisition operates within AMD AI Group; standalone enterprise offering may be reduced."
+ },
+ {
+  "cid": "K0981",
+  "name": "MosaicML",
+  "website": "mosaicml.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "Databricks",
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Naveen Rao",
+   "Hanlin Tang",
+   "Jonathan Frankle",
+   "Michael Carbin"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Databricks (2023, ~$1.3B)",
+  "total_raised_usd_m": 64,
+  "total_raised_text": "~$64M pre-acquisition per model knowledge (unverified)",
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": 1300,
+   "date": "2023-06",
+   "leads": [
+    "Databricks"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Lux Capital",
+   "DCVC",
+   "Playground Global",
+   "AME Cloud Ventures"
+  ],
+  "focus": "Platform for training and fine-tuning custom LLMs on enterprise data; now Databricks Mosaic AI for building models and agents on governed company data.",
+  "problem": "Training or customizing LLMs on proprietary data was too costly and complex.",
+  "products": [
+   {
+    "name": "Mosaic AI Model Training (ex-MosaicML Training)",
+    "description": "Pretraining and fine-tuning of LLMs on customer data in Databricks.",
+    "capabilities": [
+     "pretrain llms",
+     "fine-tune on company data"
+    ]
+   },
+   {
+    "name": "MPT models",
+    "description": "Open MPT-7B/MPT-30B base models released 2023.",
+    "capabilities": [
+     "provide open base models"
+    ]
+   },
+   {
+    "name": "Composer, LLM Foundry, StreamingDataset",
+    "description": "Open-source libraries for efficient training and data streaming.",
+    "capabilities": [
+     "optimize model training",
+     "stream training data"
+    ]
+   },
+   {
+    "name": "Mosaic AI (Databricks)",
+    "description": "Agent Framework, Vector Search, Model Serving and Agent Bricks for agents over lakehouse data.",
+    "capabilities": [
+     "build rag agents",
+     "serve models",
+     "search vectors",
+     "evaluate agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "pretrain llms",
+   "fine-tune on company data",
+   "provide open base models",
+   "optimize model training",
+   "stream training data",
+   "build rag agents",
+   "serve models",
+   "search vectors",
+   "evaluate agents"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Efficient distributed training and fine-tuning stack; now integrated with Unity Catalog governance for RAG and agents on lakehouse data.",
+  "integrations": [
+   "Databricks",
+   "Unity Catalog"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Efficient custom LLM training at low cost",
+   "Integrated with lakehouse governance after acquisition"
+  ],
+  "news": [
+   "2025-06: Databricks launched Agent Bricks under Mosaic AI (unverified date)"
+  ],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "MEM.rag",
+   "APPLY.builders"
+  ],
+  "model": "infra",
+  "unique_angle": "Custom-model training stack absorbed into the Databricks data platform.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Pre-acquisition raise (~$64M) unverified. No longer standalone; Naveen Rao reportedly left Databricks in 2025 to found a new company (unverified)."
+ },
+ {
+  "cid": "K0743",
+  "name": "Prem AI",
+  "website": "premai.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [
+   "Filippo Pedrazzini"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Autonomous fine-tuning studio that turns an enterprise's private data into small, owned language models deployed in sovereign or on-prem environments.",
+  "problem": "Enterprises want private, cheap, accurate models without ML teams or sending data to public APIs.",
+  "products": [
+   {
+    "name": "Prem Studio",
+    "description": "Autonomous fine-tuning and evaluation workspace that builds task-specific small models from enterprise datasets.",
+    "capabilities": [
+     "fine-tune slms on company data",
+     "generate synthetic training data",
+     "evaluate models",
+     "deploy private models"
+    ]
+   },
+   {
+    "name": "Prem small models",
+    "description": "Open small language models released by Prem as bases for customization.",
+    "capabilities": [
+     "provide open base models"
+    ]
+   }
+  ],
+  "capabilities": [
+   "fine-tune slms on company data",
+   "generate synthetic training data",
+   "evaluate models",
+   "deploy private models",
+   "provide open base models"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Public sector",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Agentic pipeline automates data preparation, fine-tuning and evaluation of small models; emphasises privacy and sovereign deployment.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Autonomous fine-tuning with minimal ML expertise",
+   "Sovereign / on-prem small-model focus"
+  ],
+  "news": [],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models"
+  ],
+  "model": "infra",
+  "unique_angle": "Automates the full SLM fine-tuning loop for sovereign deployments.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ (possibly Switzerland), founding year, funding and full founder list unverified. Product names may have changed."
+ },
+ {
+  "cid": "K0924",
+  "name": "Gainsight (Staircase AI)",
+  "website": "gainsight.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2009,
+  "founders": [],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Growth/PE",
+  "stage_raw": "Owned by Vista Equity Partners (acquired 2020, ~$1.1B)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Vista Equity Partners"
+  ],
+  "focus": "Customer success suite; Staircase AI mines customer emails, calls and tickets into relationship and account-health knowledge for CS and account teams.",
+  "problem": "Customer-facing teams lack a reliable view of account health and relationships.",
+  "products": [
+   {
+    "name": "Staircase AI",
+    "description": "Relationship intelligence analysing emails, meetings and tickets to score sentiment, stakeholder engagement and churn risk.",
+    "capabilities": [
+     "analyze customer emails",
+     "analyze customer calls",
+     "score account health",
+     "map stakeholder relationships",
+     "detect churn risk"
+    ]
+   },
+   {
+    "name": "Gainsight CS",
+    "description": "Customer success platform with health scores, playbooks and AI summaries.",
+    "capabilities": [
+     "track customer health",
+     "run cs playbooks",
+     "summarize accounts"
+    ]
+   },
+   {
+    "name": "Gainsight PX",
+    "description": "Product analytics and in-app guidance for SaaS products.",
+    "capabilities": [
+     "capture product usage",
+     "deliver in-app guides"
+    ]
+   },
+   {
+    "name": "Customer Communities and Customer Education",
+    "description": "Community (ex-inSided) and customer education (ex-Northpass) products.",
+    "capabilities": [
+     "host customer community",
+     "deliver customer training"
+    ]
+   }
+  ],
+  "capabilities": [
+   "analyze customer emails",
+   "analyze customer calls",
+   "score account health",
+   "map stakeholder relationships",
+   "detect churn risk",
+   "track customer health",
+   "run cs playbooks",
+   "summarize accounts",
+   "capture product usage",
+   "deliver in-app guides",
+   "host customer community",
+   "deliver customer training"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "NLP/LLM analysis of customer communications to infer sentiment, relationships and risk signals feeding CS workflows.",
+  "integrations": [
+   "Salesforce",
+   "Gmail",
+   "Outlook",
+   "Zoom",
+   "Zendesk",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Large CS installed base",
+   "Relationship graph from raw communications"
+  ],
+  "news": [
+   "2024: acquired Staircase AI (unverified month)"
+  ],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "CONV.comms",
+   "FLOW.dap"
+  ],
+  "model": "suite",
+  "unique_angle": "Brings communication-mined relationship intelligence into an established CS suite.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Overlaps K0875 (Staircase AI); treat K0924 as the canonical entry. Headcount bin approximate. Reported 2024 CEO change (Chuck Ganapathi) and 2025 Skilljar acquisition unverified, omitted from news. Founders omitted (complex founding history)."
+ },
+ {
+  "cid": "K0954",
+  "name": "Condens",
+  "website": "condens.io",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Germany",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "UX research repository that captures interview recordings, notes and findings and turns them into searchable, reusable organisational insight knowledge.",
+  "problem": "User-research findings get lost in slides and are not reused across the organisation.",
+  "products": [
+   {
+    "name": "Condens research repository",
+    "description": "Central repository for research sessions, highlights, tags and insights with stakeholder-friendly access.",
+    "capabilities": [
+     "store research sessions",
+     "tag highlights",
+     "publish insights",
+     "search research archive"
+    ]
+   },
+   {
+    "name": "Condens AI",
+    "description": "AI transcription, summarisation, auto-tagging and question answering over research data.",
+    "capabilities": [
+     "transcribe interviews",
+     "summarize sessions",
+     "auto-tag findings",
+     "answer questions over research"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store research sessions",
+   "tag highlights",
+   "publish insights",
+   "search research archive",
+   "transcribe interviews",
+   "summarize sessions",
+   "auto-tag findings",
+   "answer questions over research"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Marketing & brand teams",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM-assisted transcription, synthesis and Q&A over a structured research repository.",
+  "integrations": [
+   "Zoom"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Repository-first design for research ops",
+   "Stakeholder self-serve access to insights"
+  ],
+  "news": [],
+  "primary": "CONV.voc",
+  "categories": [
+   "CONV.voc"
+  ],
+  "model": "point",
+  "unique_angle": "Lean, privacy-minded European research repository for research ops teams.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Customer/UX research repositories turning interviews into reusable insight memory",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ city (believed Munich), founding year, founders and funding unverified. Scope adjacent: captures external customer voice into internal insight memory."
+ },
+ {
+  "cid": "K0952",
+  "name": "Dovetail",
+  "website": "dovetail.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Sydney",
+  "hq_country": "Australia",
+  "founded": 2017,
+  "founders": [
+   "Benjamin Humphrey",
+   "Bradley Ayers"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A $63M (2022) led by Accel",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A $63M (2022); earlier seed amounts unknown, so total not computed",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 63,
+   "date": "2022-09",
+   "leads": [
+    "Accel"
+   ]
+  },
+  "valuation_usd_m": 700,
+  "investors": [
+   "Accel"
+  ],
+  "focus": "Customer insights hub that ingests interviews, calls, tickets and feedback and distils them into a searchable research repository and AI answers about customers.",
+  "problem": "Customer knowledge is scattered across calls, tickets and research and never synthesised.",
+  "products": [
+   {
+    "name": "Dovetail Projects",
+    "description": "Research analysis workspace for transcripts, highlights, tags and synthesis boards.",
+    "capabilities": [
+     "transcribe interviews",
+     "tag highlights",
+     "synthesize themes"
+    ]
+   },
+   {
+    "name": "Dovetail Channels",
+    "description": "Continuous classification of feedback from support tickets, calls, reviews and surveys into themes.",
+    "capabilities": [
+     "classify customer feedback",
+     "track feedback themes"
+    ]
+   },
+   {
+    "name": "Insights repository",
+    "description": "Published insights and searchable archive of research for the organisation.",
+    "capabilities": [
+     "publish insights",
+     "search research archive"
+    ]
+   },
+   {
+    "name": "Dovetail AI (Magic / Ask)",
+    "description": "AI summaries, clustering and natural-language questions over all customer data.",
+    "capabilities": [
+     "summarize sessions",
+     "cluster themes",
+     "answer questions over customer data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "transcribe interviews",
+   "tag highlights",
+   "synthesize themes",
+   "classify customer feedback",
+   "track feedback themes",
+   "publish insights",
+   "search research archive",
+   "summarize sessions",
+   "cluster themes",
+   "answer questions over customer data"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Marketing & brand teams",
+   "Engineering & R&D",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM summarisation, classification and retrieval-based Q&A across research and feedback data.",
+  "integrations": [
+   "Zoom",
+   "Zendesk",
+   "Intercom",
+   "Salesforce",
+   "Jira",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Category leader in research repositories",
+   "Extends from research to continuous feedback analysis"
+  ],
+  "news": [],
+  "primary": "CONV.voc",
+  "categories": [
+   "CONV.voc",
+   "CONV.revenue"
+  ],
+  "model": "point",
+  "unique_angle": "Largest research-repository player expanding into continuous customer intelligence.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Customer/UX research repositories turning interviews into reusable insight memory",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. $63M Series A at ~$700M valuation (2022) from memory; headcount after 2023-24 layoffs unknown. Product naming (Channels, Magic) may have changed."
+ },
+ {
+  "cid": "K0955",
+  "name": "Looppanel",
+  "website": "looppanel.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "India",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI user-research tool that records and transcribes interviews and calls, auto-analyses them and builds a searchable repository of customer insights.",
+  "problem": "Analysing hours of user interviews manually is slow and insights are not reused.",
+  "products": [
+   {
+    "name": "Looppanel",
+    "description": "Interview recording, transcription, AI notes, tagging and analysis with a searchable research repository.",
+    "capabilities": [
+     "record interviews",
+     "transcribe interviews",
+     "generate interview notes",
+     "auto-tag findings",
+     "search research archive",
+     "answer questions over research"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record interviews",
+   "transcribe interviews",
+   "generate interview notes",
+   "auto-tag findings",
+   "search research archive",
+   "answer questions over research"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Marketing & brand teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Meeting bot"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Meeting capture plus LLM transcription, summarisation, tagging and retrieval over research sessions.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Fast AI analysis of interviews",
+   "Affordable for small research teams"
+  ],
+  "news": [],
+  "primary": "CONV.voc",
+  "categories": [
+   "CONV.voc",
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Interview-recorder-first research repository with automated analysis.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Customer/UX research repositories turning interviews into reusable insight memory",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; founders, founding year, HQ city and funding unverified."
+ },
+ {
+  "cid": "K0953",
+  "name": "Marvin",
+  "website": "heymarvin.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Prayag Narula"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI qualitative research repository that captures interviews and customer calls, auto-analyses them and makes customer insights searchable across the company.",
+  "problem": "Qualitative customer insight is siloed and slow to analyse.",
+  "products": [
+   {
+    "name": "Marvin research repository",
+    "description": "Central store for interviews, calls, surveys and notes with tagging and AI search.",
+    "capabilities": [
+     "store research sessions",
+     "tag highlights",
+     "search research archive",
+     "answer questions over research"
+    ]
+   },
+   {
+    "name": "AI note-taker",
+    "description": "Joins calls to record, transcribe and summarise interviews.",
+    "capabilities": [
+     "record interviews",
+     "transcribe interviews",
+     "summarize sessions"
+    ]
+   },
+   {
+    "name": "AI-moderated interviews",
+    "description": "AI interviewer that runs user interviews at scale.",
+    "capabilities": [
+     "conduct ai interviews"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store research sessions",
+   "tag highlights",
+   "search research archive",
+   "answer questions over research",
+   "record interviews",
+   "transcribe interviews",
+   "summarize sessions",
+   "conduct ai interviews"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Marketing & brand teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Meeting bot"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM transcription, auto-coding and retrieval-based Q&A over qualitative data; AI interviewer for data collection.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Combines repository, note-taker and AI interviewer"
+  ],
+  "news": [],
+  "primary": "CONV.voc",
+  "categories": [
+   "CONV.voc",
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Adds AI-moderated interviews to a qualitative research repository.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Customer/UX research repositories turning interviews into reusable insight memory",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; co-founder list, HQ city, founding year and funding unverified. AI-moderated interview feature believed launched 2024-25 (unverified)."
+ },
+ {
+  "cid": "K0934",
+  "name": "ASAPP",
+  "website": "asapp.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2014,
+  "founders": [
+   "Gustavo Sapoznik"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Late-stage VC; reported 2019 (~$185M) and 2021 (~$120M) rounds, unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Reportedly ~$400M across rounds (model knowledge, unverified); not set",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Dragoneer Investment Group",
+   "Fidelity"
+  ],
+  "focus": "Contact-center AI whose GenerativeAgent resolves voice and chat issues autonomously, grounded in the company's policies, knowledge and back-end systems.",
+  "problem": "Contact centers are costly and human agents cannot scale with consistent quality.",
+  "products": [
+   {
+    "name": "GenerativeAgent",
+    "description": "Autonomous voice and chat agent that follows company policies and knowledge, calls APIs and escalates to humans in the loop.",
+    "capabilities": [
+     "resolve customer issues autonomously",
+     "ground answers in company knowledge",
+     "call backend apis",
+     "escalate to human agents"
+    ]
+   },
+   {
+    "name": "AutoSummary",
+    "description": "Automatic post-call summaries and dispositions.",
+    "capabilities": [
+     "summarize customer calls"
+    ]
+   },
+   {
+    "name": "AutoCompose",
+    "description": "Suggested responses for human agents.",
+    "capabilities": [
+     "suggest agent responses"
+    ]
+   },
+   {
+    "name": "AutoTranscribe",
+    "description": "Real-time contact-center speech transcription.",
+    "capabilities": [
+     "transcribe calls"
+    ]
+   }
+  ],
+  "capabilities": [
+   "resolve customer issues autonomously",
+   "ground answers in company knowledge",
+   "call backend apis",
+   "escalate to human agents",
+   "summarize customer calls",
+   "suggest agent responses",
+   "transcribe calls"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Documents & content"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Proprietary speech and language models plus LLM agents grounded in policies/knowledge with human-in-the-loop oversight.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Long-standing contact-center AI research lab",
+   "Human-in-the-loop autonomous agent design"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support"
+  ],
+  "model": "point",
+  "unique_angle": "Research-heavy autonomous voice/chat agent for large enterprise contact centers.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding totals, round dates and valuation unverified; employees unknown. Named customers (large airlines/telecoms) not listed pending verification."
+ },
+ {
+  "cid": "K0966",
+  "name": "Assembled",
+  "website": "assembled.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2018,
+  "founders": [
+   "Ryan Wang"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2021) led by NEA",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series B ~$51M (2021); total ~$70M reported, unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 51,
+   "date": "2021",
+   "leads": [
+    "NEA"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "NEA"
+  ],
+  "focus": "Support operations platform combining workforce management with AI agents and agent copilots grounded in the company's help content, macros and past tickets.",
+  "problem": "Support teams struggle to staff, scale and keep AI answers accurate across channels.",
+  "products": [
+   {
+    "name": "Assembled Workforce Management",
+    "description": "Forecasting, scheduling and real-time management for in-house and BPO support teams.",
+    "capabilities": [
+     "forecast support volume",
+     "schedule agents"
+    ]
+   },
+   {
+    "name": "Assembled AI Agents",
+    "description": "Autonomous chat, email and voice agents answering customers from company knowledge.",
+    "capabilities": [
+     "resolve customer issues autonomously",
+     "ground answers in company knowledge"
+    ]
+   },
+   {
+    "name": "Assembled Assist",
+    "description": "Copilot for human agents drafting replies from knowledge base and past tickets.",
+    "capabilities": [
+     "suggest agent responses",
+     "retrieve knowledge for agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "forecast support volume",
+   "schedule agents",
+   "resolve customer issues autonomously",
+   "ground answers in company knowledge",
+   "suggest agent responses",
+   "retrieve knowledge for agents"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Documents & content"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM agents and copilots using retrieval over help center, macros and historical tickets, tied into WFM data.",
+  "integrations": [
+   "Zendesk",
+   "Salesforce",
+   "Intercom",
+   "Kustomer"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Unifies human workforce management with AI agents"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support"
+  ],
+  "model": "point",
+  "unique_angle": "Blends AI agents with WFM so humans and bots are planned together.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Co-founders beyond Ryan Wang, funding amounts and AI product names unverified."
+ },
+ {
+  "cid": "K0935",
+  "name": "Cognigy",
+  "website": "cognigy.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "NICE",
+  "hq_city": "Düsseldorf",
+  "hq_country": "Germany",
+  "founded": 2016,
+  "founders": [
+   "Philipp Heltewig",
+   "Sascha Poggemann",
+   "Benjamin Mayr"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by NICE (2025, ~$955M)",
+  "total_raised_usd_m": 175,
+  "total_raised_text": "~$175M incl. $100M Series C (2024) per model knowledge; approximate",
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": 955,
+   "date": "2025-07",
+   "leads": [
+    "NICE"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Eurazeo",
+   "Insight Partners",
+   "DTCP",
+   "Global Brain"
+  ],
+  "focus": "Enterprise conversational and agentic AI for customer service, with Knowledge AI grounding voice and chat agents in company content and processes.",
+  "problem": "Large contact centers need automated, accurate service across voice and digital channels.",
+  "products": [
+   {
+    "name": "Cognigy.AI",
+    "description": "Low-code agentic AI platform for building voice and chat customer-service agents.",
+    "capabilities": [
+     "build ai agents",
+     "design conversation flows",
+     "automate voice and chat"
+    ]
+   },
+   {
+    "name": "Knowledge AI",
+    "description": "RAG over company documents and sites to ground agent answers.",
+    "capabilities": [
+     "ingest company content",
+     "ground answers in company knowledge"
+    ]
+   },
+   {
+    "name": "Agent Copilot",
+    "description": "Real-time assist for human agents with suggestions and knowledge.",
+    "capabilities": [
+     "suggest agent responses",
+     "retrieve knowledge for agents"
+    ]
+   },
+   {
+    "name": "Voice Gateway and Live Agent",
+    "description": "Telephony connectivity and native agent desktop.",
+    "capabilities": [
+     "connect telephony",
+     "route to human agents"
+    ]
+   },
+   {
+    "name": "Cognigy Insights and Simulator",
+    "description": "Analytics and simulation testing of agents.",
+    "capabilities": [
+     "analyze conversations",
+     "test ai agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build ai agents",
+   "design conversation flows",
+   "automate voice and chat",
+   "ingest company content",
+   "ground answers in company knowledge",
+   "suggest agent responses",
+   "retrieve knowledge for agents",
+   "connect telephony",
+   "route to human agents",
+   "analyze conversations",
+   "test ai agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Low-code orchestration of LLM agents with RAG knowledge and model choice, plus NLU and telephony stack.",
+  "integrations": [
+   "Genesys",
+   "Salesforce",
+   "Microsoft Dynamics",
+   "NICE CXone",
+   "Zendesk"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Enterprise voice + digital agent platform",
+   "On-prem and private-cloud options",
+   "Now integrated with NICE CXone"
+  ],
+  "news": [
+   "2024-05: $100M Series C led by Eurazeo",
+   "2025-07: NICE agreed to acquire Cognigy for ~$955M",
+   "2025-09: acquisition completed (unverified month)"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "APPLY.builders"
+  ],
+  "model": "point",
+  "unique_angle": "Enterprise-grade agent builder for contact centers, now part of NICE.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding totals approximate; closing month of NICE deal unverified. Headcount unknown."
+ },
+ {
+  "cid": "K0936",
+  "name": "Genesys",
+  "website": "genesys.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Menlo Park",
+  "hq_country": "United States",
+  "founded": 1990,
+  "founders": [
+   "Gregory Shenkman",
+   "Alec Miloslavsky"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Growth/PE",
+  "stage_raw": "Private; owned by Permira and Hellman & Friedman; Salesforce and ServiceNow invested 2025",
+  "total_raised_usd_m": null,
+  "total_raised_text": "PE-owned; 2025 strategic investment $1.5B ($750M each from Salesforce and ServiceNow) per model knowledge",
+  "last_round": {
+   "type": "Strategic investment",
+   "amount_usd_m": 1500,
+   "date": "2025-07",
+   "leads": [
+    "Salesforce",
+    "ServiceNow"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Permira",
+   "Hellman & Friedman",
+   "Salesforce",
+   "ServiceNow"
+  ],
+  "focus": "Contact-center suite whose AI virtual agents, agent copilot and knowledge workbench answer customers and agents from curated company knowledge.",
+  "problem": "Enterprises need consistent, automated customer service at scale across channels.",
+  "products": [
+   {
+    "name": "Genesys Cloud AI Virtual Agent",
+    "description": "LLM-powered virtual agents for voice and digital that answer from knowledge and complete tasks.",
+    "capabilities": [
+     "resolve customer issues autonomously",
+     "ground answers in company knowledge"
+    ]
+   },
+   {
+    "name": "Genesys Cloud Agent Copilot",
+    "description": "Real-time assist, knowledge surfacing and auto-summaries for human agents.",
+    "capabilities": [
+     "suggest agent responses",
+     "retrieve knowledge for agents",
+     "summarize customer calls"
+    ]
+   },
+   {
+    "name": "Knowledge Workbench",
+    "description": "Knowledge management for creating, curating and serving articles to bots and agents.",
+    "capabilities": [
+     "author knowledge articles",
+     "manage knowledge base"
+    ]
+   },
+   {
+    "name": "Genesys Cloud AI Studio",
+    "description": "Tools to build and tune AI agents, prompts and guides.",
+    "capabilities": [
+     "build ai agents"
+    ]
+   },
+   {
+    "name": "Speech and Text Analytics",
+    "description": "Analysis of interactions for topics, sentiment and quality.",
+    "capabilities": [
+     "analyze conversations"
+    ]
+   }
+  ],
+  "capabilities": [
+   "resolve customer issues autonomously",
+   "ground answers in company knowledge",
+   "suggest agent responses",
+   "retrieve knowledge for agents",
+   "summarize customer calls",
+   "author knowledge articles",
+   "manage knowledge base",
+   "build ai agents",
+   "analyze conversations"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Documents & content"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Native AI layer in Genesys Cloud combining LLM agents, knowledge retrieval and interaction analytics.",
+  "integrations": [
+   "Salesforce",
+   "ServiceNow",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Large installed contact-center base",
+   "Knowledge Workbench native to CCaaS"
+  ],
+  "news": [
+   "2025-07: Salesforce and ServiceNow each invested $750M in Genesys (unverified month)"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support"
+  ],
+  "model": "suite",
+  "unique_angle": "CCaaS incumbent embedding knowledge-grounded AI agents across its cloud base.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; profile limited to AI/knowledge products. Headcount ~6,000+ (approx). 2025 investment amount and timing from memory."
+ },
+ {
+  "cid": "K0962",
+  "name": "Lorikeet",
+  "website": "lorikeetcx.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Sydney",
+  "hq_country": "Australia",
+  "founded": 2023,
+  "founders": [
+   "Steve Hind",
+   "Jamie Hall"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Seed and reportedly Series A (2025), unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Blackbird Ventures",
+   "Square Peg Capital"
+  ],
+  "focus": "AI support concierge that encodes a company's SOPs, policies and knowledge to resolve complex tickets end to end for regulated industries like fintech and health.",
+  "problem": "Regulated support teams need AI that follows procedures exactly, not just FAQ deflection.",
+  "products": [
+   {
+    "name": "Lorikeet AI concierge",
+    "description": "Chat, email and voice support agent that executes multi-step workflows and SOPs, taking actions in back-office systems.",
+    "capabilities": [
+     "execute support workflows",
+     "follow company sops",
+     "resolve customer issues autonomously",
+     "take actions in backend systems"
+    ]
+   },
+   {
+    "name": "Workflow builder",
+    "description": "Tools to encode support procedures and policies the agent follows.",
+    "capabilities": [
+     "encode sops as workflows",
+     "test ai agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "execute support workflows",
+   "follow company sops",
+   "resolve customer issues autonomously",
+   "take actions in backend systems",
+   "encode sops as workflows",
+   "test ai agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Workflows & screen activity",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM agents constrained by explicitly encoded workflows and SOPs with compliance guardrails.",
+  "integrations": [
+   "Zendesk",
+   "Intercom",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Workflow/SOP execution over FAQ answering",
+   "Regulated-industry focus"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "APPLY.workers"
+  ],
+  "model": "point",
+  "unique_angle": "SOP-executing support agent for regulated industries.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Website lorikeetcx.ai from memory (batch had null). Funding amounts and Series A lead unverified; investor list unverified."
+ },
+ {
+  "cid": "K0965",
+  "name": "Maven AGI",
+  "website": "mavenagi.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Boston",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Jonathan Corbin"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Reportedly Series B ~$50M (2025), unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Reportedly ~$20M Series A (2024) + ~$50M Series B (2025); unverified, not summed",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": null,
+   "date": "2025",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Enterprise AI support agents that connect across a company's knowledge systems, ticket history and business apps to answer and resolve customer inquiries.",
+  "problem": "Support knowledge is spread across many systems, limiting automated resolution.",
+  "products": [
+   {
+    "name": "Maven AGI platform",
+    "description": "AI agents for customer and agent support across chat, email and voice, grounded in connected knowledge and systems.",
+    "capabilities": [
+     "resolve customer issues autonomously",
+     "connect knowledge sources",
+     "ground answers in company knowledge",
+     "take actions in backend systems"
+    ]
+   },
+   {
+    "name": "Agent copilot",
+    "description": "Assist for human agents with drafted answers and knowledge lookup.",
+    "capabilities": [
+     "suggest agent responses",
+     "retrieve knowledge for agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "resolve customer issues autonomously",
+   "connect knowledge sources",
+   "ground answers in company knowledge",
+   "take actions in backend systems",
+   "suggest agent responses",
+   "retrieve knowledge for agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM agents with retrieval across many integrated enterprise knowledge sources and app actions.",
+  "integrations": [
+   "Zendesk",
+   "Salesforce",
+   "Confluence",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Broad knowledge-source integration for enterprise support"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support"
+  ],
+  "model": "point",
+  "unique_angle": "Enterprise-wide knowledge connectivity behind a support agent.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founded by ex-HubSpot leaders; other co-founders, round amounts and leads (possibly Dell Technologies Capital for Series B) unverified."
+ }
+]

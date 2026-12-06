@@ -1,0 +1,2014 @@
+[
+ {
+  "cid": "K0365",
+  "name": "Kapa.ai",
+  "website": "kapa.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Emil Soerensen",
+   "Finn Bauer"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed (Y Combinator S23)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model knowledge suggests a ~$3.2M seed (2024) after YC; unverified, left null",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Ingests technical documentation, forums, GitHub and support tickets and turns them into a cited AI assistant answering developer and customer product questions.",
+  "problem": "Developers and support teams cannot find accurate answers buried across sprawling technical docs and tickets.",
+  "products": [
+   {
+    "name": "Kapa website widget",
+    "description": "Embeddable Ask-AI widget on docs sites answering developer questions with citations from indexed technical sources.",
+    "capabilities": [
+     "answer product questions",
+     "cite sources",
+     "embed docs widget"
+    ]
+   },
+   {
+    "name": "Kapa community and support bots",
+    "description": "Bots for Slack, Discord and support desks (e.g. Zendesk) that answer questions and deflect tickets.",
+    "capabilities": [
+     "answer in slack and discord",
+     "deflect support tickets",
+     "draft ticket replies"
+    ]
+   },
+   {
+    "name": "Kapa API and MCP",
+    "description": "API (and MCP access) to embed kapa answers in custom products, IDEs and agent workflows.",
+    "capabilities": [
+     "expose answers via api",
+     "serve knowledge to agents"
+    ]
+   },
+   {
+    "name": "Kapa analytics",
+    "description": "Dashboard of questions asked, unanswered queries and documentation gaps.",
+    "capabilities": [
+     "detect documentation gaps",
+     "analyze user questions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer product questions",
+   "cite sources",
+   "embed docs widget",
+   "answer in slack and discord",
+   "deflect support tickets",
+   "draft ticket replies",
+   "expose answers via api",
+   "serve knowledge to agents",
+   "detect documentation gaps",
+   "analyze user questions",
+   "ingest docs, forums and tickets",
+   "sync knowledge sources"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG over continuously synced technical sources (docs, GitHub, forums, tickets) with LLM answer generation, citations and hallucination guardrails tuned for technical content.",
+  "integrations": [
+   "Slack",
+   "Discord",
+   "Zendesk",
+   "GitHub",
+   "Docusaurus"
+  ],
+  "customers_named": [
+   "Docker",
+   "OpenAI",
+   "Grafana Labs"
+  ],
+  "differentiators": [
+   "Specialized accuracy on technical documentation questions",
+   "Docs-gap analytics feed back into documentation teams"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "OUT.support"
+  ],
+  "model": "point",
+  "unique_angle": "Purpose-built for developer-facing technical docs rather than generic support content.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "All from model knowledge (no evidence URLs in batch). Founders, seed amount and named customers unverified; HQ may also be Copenhagen-linked team."
+ },
+ {
+  "cid": "K0371",
+  "name": "Markprompt",
+  "website": "markprompt.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": 2023,
+  "founders": [
+   "Michael Fester"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Uses product documentation, help-center content and past tickets to power AI that answers customers and assists support agents.",
+  "problem": "Support teams spend time answering repetitive product questions already covered in docs.",
+  "products": [
+   {
+    "name": "Markprompt AI support agent",
+    "description": "AI agent answering customer questions and resolving tickets from docs, knowledge base and past tickets.",
+    "capabilities": [
+     "answer customer questions",
+     "resolve support tickets",
+     "triage tickets"
+    ]
+   },
+   {
+    "name": "Markprompt docs search and chat",
+    "description": "Embeddable search and chat component for documentation sites (originally open-source GPT docs Q&A).",
+    "capabilities": [
+     "embed docs chat",
+     "search documentation"
+    ]
+   },
+   {
+    "name": "Markprompt agent assist",
+    "description": "Copilot for human agents suggesting answers inside helpdesks.",
+    "capabilities": [
+     "draft ticket replies",
+     "suggest answers to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customer questions",
+   "resolve support tickets",
+   "triage tickets",
+   "embed docs chat",
+   "search documentation",
+   "draft ticket replies",
+   "suggest answers to agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG over docs and support content with LLM generation; started as open-source GPT-4 prompt over Markdown docs.",
+  "integrations": [
+   "Zendesk",
+   "Salesforce",
+   "GitHub"
+  ],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.docs"
+  ],
+  "model": "point",
+  "unique_angle": "Evolved from open-source docs Q&A into helpdesk-integrated AI support agent.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founder (Michael Fester, ex-Motif) and repositioning toward customer support unverified; HQ, funding, headcount unknown. Integrations inferred."
+ },
+ {
+  "cid": "K0370",
+  "name": "RunLLM",
+  "website": "runllm.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Berkeley",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Vikram Sreekanti",
+   "Joseph E. Gonzalez",
+   "Chenggang Wu"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed (pivot from Aqueduct); round details unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown; predecessor Aqueduct raised a seed (investor details unverified)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Learns a technical product from its docs, code, and support tickets to build an AI support engineer that answers, debugs and flags documentation gaps.",
+  "problem": "Technical products overwhelm support and DevRel teams with complex, code-level customer questions.",
+  "products": [
+   {
+    "name": "RunLLM AI Support Engineer",
+    "description": "Agent answering technical customer questions in Slack, Discord, Zendesk and docs widgets using docs, code and ticket history.",
+    "capabilities": [
+     "answer technical questions",
+     "debug customer code",
+     "analyze logs",
+     "deflect support tickets"
+    ]
+   },
+   {
+    "name": "RunLLM insights",
+    "description": "Analytics on questions, topics and documentation gaps with suggested doc updates.",
+    "capabilities": [
+     "detect documentation gaps",
+     "suggest doc updates",
+     "analyze user questions"
+    ]
+   },
+   {
+    "name": "Custom fine-tuned product models",
+    "description": "Per-customer fine-tuned LLM trained on the product's documentation and code.",
+    "capabilities": [
+     "fine-tune models on product data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer technical questions",
+   "debug customer code",
+   "analyze logs",
+   "deflect support tickets",
+   "detect documentation gaps",
+   "suggest doc updates",
+   "analyze user questions",
+   "fine-tune models on product data"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Combines per-customer fine-tuned models with RAG over docs, code and tickets plus agentic reasoning for multi-step debugging.",
+  "integrations": [
+   "Slack",
+   "Discord",
+   "Zendesk",
+   "GitHub"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Fine-tunes a custom model per product, not just RAG",
+   "Founded by Berkeley RISELab systems researchers"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "OUT.support",
+   "MEM.models"
+  ],
+  "model": "point",
+  "unique_angle": "Per-product fine-tuned models plus code awareness for deep technical support.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Pivoted from Aqueduct (ML ops). Funding amounts unverified; possible 2025 broadening toward AI SRE/ops use cases unverified. Customers not named to avoid guessing."
+ },
+ {
+  "cid": "K0690",
+  "name": "Kinetica",
+  "website": "kinetica.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Arlington",
+  "hq_country": "United States",
+  "founded": 2016,
+  "founders": [
+   "Amit Vij",
+   "Nima Negahban"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A ($50M, 2017) per model knowledge",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A ~$50M (2017) known from model knowledge; full total unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 50,
+   "date": "2017",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Canvas Ventures",
+   "Meritech Capital"
+  ],
+  "focus": "GPU-accelerated real-time analytics database whose native LLM generates SQL using captured enterprise schema context, rules and example queries.",
+  "problem": "Business users cannot query large real-time enterprise datasets without SQL expertise.",
+  "products": [
+   {
+    "name": "Kinetica database",
+    "description": "GPU-accelerated real-time analytics database with vector, geospatial, time-series and graph support.",
+    "capabilities": [
+     "run real-time analytics",
+     "store vector embeddings",
+     "run vector search",
+     "analyze geospatial data"
+    ]
+   },
+   {
+    "name": "Kinetica SQL-GPT / native LLM",
+    "description": "Conversational query that turns natural language into SQL using stored 'context' objects (table descriptions, rules, sample Q&A).",
+    "capabilities": [
+     "generate sql from natural language",
+     "store business context for text-to-sql",
+     "run native llm in database"
+    ]
+   },
+   {
+    "name": "Kinetica Workbench",
+    "description": "Notebook-style interface for SQL, visualization and conversational analytics.",
+    "capabilities": [
+     "visualize query results",
+     "author sql workbooks"
+    ]
+   }
+  ],
+  "capabilities": [
+   "run real-time analytics",
+   "store vector embeddings",
+   "run vector search",
+   "analyze geospatial data",
+   "generate sql from natural language",
+   "store business context for text-to-sql",
+   "run native llm in database",
+   "visualize query results",
+   "author sql workbooks"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "In-database native LLM fine-tuned for Kinetica SQL plus option for external LLMs; context objects encode schema semantics and few-shot examples.",
+  "integrations": [
+   "AWS",
+   "Azure",
+   "Kafka"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "GPU-speed querying of massive real-time data",
+   "Native LLM runs inside the database"
+  ],
+  "news": [],
+  "primary": "DATA.context",
+  "categories": [
+   "DATA.context",
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Text-to-SQL context baked into a GPU real-time database, not a separate layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Origins in US Army/intelligence project (GIS Federal, ~2009); company incorporated as Kinetica ~2016. Funding/investors and headcount unverified."
+ },
+ {
+  "cid": "K0660",
+  "name": "MindsDB",
+  "website": "mindsdb.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Jorge Torres",
+   "Adam Carrigan"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed seed/Series rounds (Benchmark, NVentures) per model knowledge",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Reported roughly $50M+ across rounds incl. Benchmark-led round and NVIDIA NVentures investment (2023); unverified, left null",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Benchmark",
+   "Mayfield",
+   "NVentures (NVIDIA)"
+  ],
+  "focus": "Open-source federated query engine that connects enterprise databases, warehouses and apps, adds knowledge bases over unstructured data, and lets AI agents answer questions across them.",
+  "problem": "AI agents cannot reliably reach and reason over data scattered across many enterprise databases and apps.",
+  "products": [
+   {
+    "name": "MindsDB (open-source engine)",
+    "description": "Federated SQL query engine with 200+ data integrations unifying databases, SaaS apps and files for AI.",
+    "capabilities": [
+     "federate queries across sources",
+     "connect enterprise data sources",
+     "unify structured and unstructured data"
+    ]
+   },
+   {
+    "name": "Minds",
+    "description": "AI 'minds' / agents that answer natural-language questions over connected enterprise data via an OpenAI-compatible API.",
+    "capabilities": [
+     "answer questions over databases",
+     "generate sql from natural language",
+     "build data agents"
+    ]
+   },
+   {
+    "name": "Knowledge Bases",
+    "description": "Managed semantic index over unstructured data queryable alongside structured data in SQL.",
+    "capabilities": [
+     "index unstructured documents",
+     "run semantic search",
+     "hybrid search"
+    ]
+   },
+   {
+    "name": "MindsDB MCP server",
+    "description": "Federated MCP server exposing all connected data sources to agents and LLM clients.",
+    "capabilities": [
+     "serve data to agents via mcp"
+    ]
+   }
+  ],
+  "capabilities": [
+   "federate queries across sources",
+   "connect enterprise data sources",
+   "unify structured and unstructured data",
+   "answer questions over databases",
+   "generate sql from natural language",
+   "build data agents",
+   "index unstructured documents",
+   "run semantic search",
+   "hybrid search",
+   "serve data to agents via mcp"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "SQL-native orchestration layer: federated query plus embedded ML/LLM calls, knowledge-base RAG and agents with model choice.",
+  "integrations": [
+   "PostgreSQL",
+   "MySQL",
+   "Snowflake",
+   "Salesforce",
+   "Slack",
+   "OpenAI"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source with very large integration catalog",
+   "Unifies structured federation and unstructured knowledge bases in SQL"
+  ],
+  "news": [],
+  "primary": "MEM.connect",
+  "categories": [
+   "MEM.connect",
+   "DATA.context",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "SQL-first federated access layer for agents rather than a catalog or vector DB.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Federated query / live data-access layers for AI agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding totals and investor list partly unverified; earlier ML-in-database positioning shifted to agents/MCP 2024-2025."
+ },
+ {
+  "cid": "K0584",
+  "name": "data.world",
+  "website": "data.world",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "ServiceNow",
+  "hq_city": "Austin",
+  "hq_country": "United States",
+  "founded": 2016,
+  "founders": [
+   "Brett Hurt",
+   "Matt Laessig",
+   "Jon Loyens",
+   "Bryon Jacob"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by ServiceNow (announced 2025-05)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Reported >$130M raised before acquisition (model knowledge; unverified), left null",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Shasta Ventures",
+   "Vulcan Capital",
+   "Workday Ventures"
+  ],
+  "focus": "Knowledge-graph-based data catalog capturing business glossary, metadata and context; AI Context Engine grounds LLM answers on enterprise data.",
+  "problem": "LLMs and analysts misread enterprise data without business meaning, lineage and governed context.",
+  "products": [
+   {
+    "name": "data.world Data Catalog Platform",
+    "description": "Knowledge-graph-based catalog with glossary, lineage and governance over enterprise data assets.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "govern data access"
+    ]
+   },
+   {
+    "name": "AI Context Engine",
+    "description": "Knowledge-graph context layer that lets LLMs and copilots answer questions over enterprise data accurately.",
+    "capabilities": [
+     "ground llm answers in data context",
+     "generate queries from natural language",
+     "explain answers with lineage"
+    ]
+   },
+   {
+    "name": "Archie Bots",
+    "description": "AI agents automating catalog curation, metadata enrichment and governance tasks.",
+    "capabilities": [
+     "automate metadata curation",
+     "enrich metadata with ai"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "govern data access",
+   "ground llm answers in data context",
+   "generate queries from natural language",
+   "explain answers with lineage",
+   "automate metadata curation",
+   "enrich metadata with ai"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RDF/SPARQL knowledge graph models metadata and semantics; LLMs query the graph for grounded, explainable answers.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Tableau",
+   "dbt"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Knowledge-graph architecture under the catalog",
+   "Published benchmarks showing KG boosts LLM text-to-SQL accuracy"
+  ],
+  "news": [
+   "2025-05: ServiceNow announced acquisition of data.world to power its Workflow Data Fabric"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.graph",
+   "DATA.context"
+  ],
+  "model": "suite",
+  "unique_angle": "Catalog built natively on a knowledge graph, now inside ServiceNow.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Acquisition announced May 2025 (close date unverified). Employee bin is pre-acquisition estimate. Funding total and investors unverified."
+ },
+ {
+  "cid": "K0638",
+  "name": "Actian (Zeenea)",
+  "website": "actian.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": "HCLSoftware (HCLTech)",
+  "hq_city": "Round Rock",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Actian is a division of HCLSoftware (HCLTech acquired Actian 2021); Actian acquired Zeenea 2024",
+  "total_raised_usd_m": null,
+  "total_raised_text": "n/a (subsidiary)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Actian Data Intelligence Platform (ex-Zeenea) uses a knowledge-graph catalog to capture business metadata, glossary and data products for governed discovery and AI readiness.",
+  "problem": "Enterprises lack trusted, findable, well-defined data for analytics and AI.",
+  "products": [
+   {
+    "name": "Actian Data Intelligence Platform (ex-Zeenea)",
+    "description": "Knowledge-graph-powered metadata catalog with glossary, lineage, data marketplace and data contracts.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "publish data products",
+     "define data contracts"
+    ]
+   },
+   {
+    "name": "Actian Data Observability",
+    "description": "Monitoring of data quality and freshness feeding trusted data to analytics and AI.",
+    "capabilities": [
+     "monitor data quality"
+    ]
+   },
+   {
+    "name": "Actian Data Platform / Vector",
+    "description": "Hybrid analytics database and integration platform (context for the catalog).",
+    "capabilities": [
+     "integrate data",
+     "run analytics"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "publish data products",
+   "define data contracts",
+   "monitor data quality",
+   "integrate data",
+   "run analytics"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Knowledge-graph metadata model with AI-assisted documentation, search and marketplace discovery.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Power BI",
+   "Tableau"
+  ],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [
+   "2024: Actian acquired Zeenea (Paris data catalog)",
+   "2025: Zeenea relaunched as Actian Data Intelligence Platform"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.graph"
+  ],
+  "model": "suite",
+  "unique_angle": "Catalog/marketplace bolted onto a legacy database vendor inside HCLSoftware.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Ingres roots (1980); renamed Actian 2011; Zeenea founded 2017 in Paris. Founded set null because ambiguous. Employee count and exact 2025 launch month unverified."
+ },
+ {
+  "cid": "K0627",
+  "name": "Alation",
+  "website": "alation.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Redwood City",
+  "hq_country": "United States",
+  "founded": 2012,
+  "founders": [
+   "Satyen Sangani",
+   "Aaron Kalb",
+   "Feng Niu",
+   "Venky Ganti"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series E (2022)",
+  "total_raised_usd_m": 340,
+  "total_raised_text": "~$340M total reported after $123M Series E (model knowledge)",
+  "last_round": {
+   "type": "Series E",
+   "amount_usd_m": 123,
+   "date": "2022-11",
+   "leads": [
+    "Thoma Bravo",
+    "Sanabil Investments",
+    "Costanoa Ventures"
+   ]
+  },
+  "valuation_usd_m": 1700,
+  "investors": [
+   "Thoma Bravo",
+   "Sanabil Investments",
+   "Costanoa Ventures",
+   "Icon Ventures",
+   "Salesforce Ventures",
+   "Databricks Ventures",
+   "Snowflake Ventures",
+   "Riverwood Capital",
+   "Sapphire Ventures",
+   "DCVC"
+  ],
+  "focus": "Data intelligence platform capturing business definitions, usage behavior and lineage, now powering agentic catalog and AI agents that answer data questions.",
+  "problem": "Data consumers and AI agents can't find, trust or correctly interpret enterprise data.",
+  "products": [
+   {
+    "name": "Alation Data Catalog",
+    "description": "Behavior-driven catalog with search, glossary, curation and query-log-based popularity.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "mine query logs for usage",
+     "search data assets"
+    ]
+   },
+   {
+    "name": "Alation Data Governance / Policy Center",
+    "description": "Stewardship workflows, policies and compliance for governed data.",
+    "capabilities": [
+     "govern data policies",
+     "assign data stewardship"
+    ]
+   },
+   {
+    "name": "Alation Data Quality",
+    "description": "Data quality monitoring tied to catalog assets (launched 2025).",
+    "capabilities": [
+     "monitor data quality"
+    ]
+   },
+   {
+    "name": "ALLIE AI",
+    "description": "Generative AI copilot that writes descriptions, suggests stewards and enables natural-language search.",
+    "capabilities": [
+     "generate data documentation",
+     "search data in natural language"
+    ]
+   },
+   {
+    "name": "Alation Agentic Platform / AI Agent SDK",
+    "description": "Agents (documentation, quality, data-product builder) and SDK/MCP that give external agents catalog context.",
+    "capabilities": [
+     "serve metadata context to agents",
+     "build data products",
+     "automate catalog curation"
+    ]
+   },
+   {
+    "name": "Chat with Your Data (Numbers Station)",
+    "description": "Analytics agents for text-to-SQL grounded in catalog semantics, from the Numbers Station acquisition.",
+    "capabilities": [
+     "generate sql from natural language",
+     "answer business data questions"
+    ]
+   },
+   {
+    "name": "Data Products Marketplace",
+    "description": "Marketplace to publish and consume curated data products.",
+    "capabilities": [
+     "publish data products"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "mine query logs for usage",
+   "search data assets",
+   "govern data policies",
+   "assign data stewardship",
+   "monitor data quality",
+   "generate data documentation",
+   "search data in natural language",
+   "serve metadata context to agents",
+   "build data products",
+   "automate catalog curation",
+   "generate sql from natural language",
+   "answer business data questions",
+   "publish data products"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "IT & knowledge management",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Behavioral metadata from query logs plus curated glossary feed LLM copilots and agents; MCP/SDK exposes context to external agents.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Tableau",
+   "Power BI",
+   "dbt",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Behavioral analysis of query logs as context",
+   "Numbers Station agentic text-to-SQL"
+  ],
+  "news": [
+   "2025: Acquired Numbers Station to add agentic analytics (month unverified)",
+   "2025: Launched agentic platform and AI Agent SDK"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.context"
+  ],
+  "model": "platform",
+  "unique_angle": "Usage-behavior metadata plus acquired text-to-SQL agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge; Series E amount/valuation (>$1.7B) and Numbers Station deal (2025) from memory, verify month. Browser extension (Alation Anywhere) from memory."
+ },
+ {
+  "cid": "K0639",
+  "name": "Alex Solutions",
+  "website": "alexsolutions.com.au",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Sydney",
+  "hq_country": "Australia",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Augmented data catalog capturing enterprise data knowledge: business glossary, automated lineage, classification and governance metadata.",
+  "problem": "Enterprises lack a governed, documented view of what their data means and where it flows.",
+  "products": [
+   {
+    "name": "Alex Augmented Data Catalog",
+    "description": "Automated metadata harvesting, search and business glossary across enterprise systems.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "harvest metadata automatically"
+    ]
+   },
+   {
+    "name": "Alex Data Lineage",
+    "description": "Automated end-to-end lineage including code-level parsing.",
+    "capabilities": [
+     "trace data lineage",
+     "parse code for lineage"
+    ]
+   },
+   {
+    "name": "Alex Data Governance & Privacy",
+    "description": "Stewardship workflows, policy management and sensitive-data classification.",
+    "capabilities": [
+     "govern data policies",
+     "classify sensitive data"
+    ]
+   },
+   {
+    "name": "Alex Data Quality",
+    "description": "Data quality rules and scoring linked to catalog assets.",
+    "capabilities": [
+     "monitor data quality"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "harvest metadata automatically",
+   "parse code for lineage",
+   "govern data policies",
+   "classify sensitive data",
+   "monitor data quality"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "ML-assisted metadata harvesting, classification and lineage; generative AI features unverified.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog"
+  ],
+  "model": "point",
+  "unique_angle": "Australian catalog vendor emphasizing automated lineage for regulated enterprises.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ city, founding year, founders, funding and headcount unverified. AI feature set not confirmed."
+ },
+ {
+  "cid": "K0626",
+  "name": "Atlan",
+  "website": "atlan.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Prukalpa Sankar",
+   "Varun Banka"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C (2024-05)",
+  "total_raised_usd_m": 206,
+  "total_raised_text": "~$206M total reported after $105M Series C (model knowledge; verify)",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 105,
+   "date": "2024-05",
+   "leads": [
+    "GIC",
+    "Meritech Capital"
+   ]
+  },
+  "valuation_usd_m": 750,
+  "investors": [
+   "GIC",
+   "Meritech Capital",
+   "Salesforce Ventures",
+   "Insight Partners",
+   "Peak XV Partners"
+  ],
+  "focus": "Active metadata platform capturing glossary, lineage, usage and ownership, positioned as the governed context layer that makes enterprise AI and agents understand data.",
+  "problem": "AI agents and data teams lack trusted business context about enterprise data.",
+  "products": [
+   {
+    "name": "Atlan Data Catalog",
+    "description": "Active metadata catalog with search, glossary, ownership and collaboration across the data stack.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "search data assets",
+     "sync active metadata"
+    ]
+   },
+   {
+    "name": "Atlan Lineage",
+    "description": "Column-level automated lineage across warehouses, pipelines and BI.",
+    "capabilities": [
+     "trace column-level lineage"
+    ]
+   },
+   {
+    "name": "Atlan AI",
+    "description": "Generative AI copilot writing documentation, suggesting glossary terms and enabling natural-language search.",
+    "capabilities": [
+     "generate data documentation",
+     "search data in natural language"
+    ]
+   },
+   {
+    "name": "Data Quality Studio",
+    "description": "Native data quality checks (built with Snowflake) tied to catalog assets.",
+    "capabilities": [
+     "monitor data quality"
+    ]
+   },
+   {
+    "name": "AI Governance",
+    "description": "Registry and governance for AI models, use cases and their data.",
+    "capabilities": [
+     "govern ai models"
+    ]
+   },
+   {
+    "name": "Atlan MCP server / context layer",
+    "description": "Exposes metadata context to AI agents and copilots via MCP and APIs.",
+    "capabilities": [
+     "serve metadata context to agents"
+    ]
+   },
+   {
+    "name": "Atlan browser extension",
+    "description": "Surfaces catalog context inside BI tools and SaaS apps.",
+    "capabilities": [
+     "surface context in bi tools"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "search data assets",
+   "sync active metadata",
+   "trace column-level lineage",
+   "generate data documentation",
+   "search data in natural language",
+   "monitor data quality",
+   "govern ai models",
+   "serve metadata context to agents",
+   "surface context in bi tools"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "IT & knowledge management",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Active metadata graph (metadata lakehouse) plus LLM copilots; exposes governed context to external agents via MCP.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "Tableau",
+   "Looker",
+   "Slack",
+   "Jira"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Active metadata pushed into tools where people work",
+   "'Context layer for AI' positioning with MCP"
+  ],
+  "news": [
+   "2024-05: Raised $105M Series C at ~$750M valuation (GIC, Meritech)",
+   "2025: Repositioned as context layer for enterprise AI agents"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.context",
+   "MEM.memory"
+  ],
+  "model": "platform",
+  "unique_angle": "Active, collaborative metadata positioned explicitly as AI agents' context layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Company has Singapore/India roots; HQ city unclear (New York often cited) so left null. Round figures from memory; verify."
+ },
+ {
+  "cid": "K0631",
+  "name": "Coalesce (incl. CastorDoc)",
+  "website": "coalesce.io",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Armon Petrossian",
+   "Satish Jayanthi"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B per model knowledge",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Reported ~$80M across Series A/B (model knowledge; unverified), left null",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "11.2 Capital",
+   "GreatPoint Ventures"
+  ],
+  "focus": "Data transformation platform plus Coalesce Catalog (ex-CastorDoc) that captures documentation, lineage and business context so people and AI can answer data questions.",
+  "problem": "Data teams struggle to build documented pipelines and give business users trusted answers.",
+  "products": [
+   {
+    "name": "Coalesce Transform",
+    "description": "Column-aware visual and code data transformation for Snowflake, Databricks and other warehouses.",
+    "capabilities": [
+     "build data transformations",
+     "generate pipeline documentation"
+    ]
+   },
+   {
+    "name": "Coalesce Catalog (ex-CastorDoc)",
+    "description": "AI data catalog with lineage, documentation and AI assistant answering data questions in Slack/Teams.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "answer data questions in slack",
+     "generate data documentation"
+    ]
+   },
+   {
+    "name": "Coalesce Copilot",
+    "description": "AI assistant generating transformations and documentation.",
+    "capabilities": [
+     "generate sql transformations"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build data transformations",
+   "generate pipeline documentation",
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "answer data questions in slack",
+   "generate data documentation",
+   "generate sql transformations"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM assistants over column-level metadata and lineage for documentation, SQL generation and data Q&A.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "Slack",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [
+   "2025: Acquired CastorDoc (Paris), relaunched as Coalesce Catalog (month unverified)"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.context"
+  ],
+  "model": "point",
+  "unique_angle": "Combines transformation and catalog so context is generated where pipelines are built.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Main product is transformation (adjacent); catalog via CastorDoc acquisition (2025, verify). Funding totals and headcount unverified."
+ },
+ {
+  "cid": "K0633",
+  "name": "Collate (OpenMetadata)",
+  "website": "getcollate.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Suresh Srinivas",
+   "Sriharsha Chintalapani"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed (Unusual Ventures-led seed per model knowledge)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Unusual Ventures"
+  ],
+  "focus": "Commercial OpenMetadata: unified metadata graph of glossary, lineage, quality and ownership with AI agents that document and govern data.",
+  "problem": "Fragmented metadata tools leave data poorly documented, governed and hard to trust.",
+  "products": [
+   {
+    "name": "OpenMetadata",
+    "description": "Open-source unified metadata platform: discovery, glossary, lineage, quality, collaboration.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "profile data",
+     "collaborate on data assets"
+    ]
+   },
+   {
+    "name": "Collate (managed OpenMetadata)",
+    "description": "SaaS version with enterprise governance, observability and data contracts.",
+    "capabilities": [
+     "monitor data quality",
+     "define data contracts",
+     "govern data policies"
+    ]
+   },
+   {
+    "name": "Collate AI agents",
+    "description": "AI agents for auto-documentation, tiering, classification and data-quality test generation; chat over metadata.",
+    "capabilities": [
+     "generate data documentation",
+     "classify data assets",
+     "generate data quality tests",
+     "chat with metadata"
+    ]
+   },
+   {
+    "name": "OpenMetadata MCP server",
+    "description": "Exposes metadata graph to AI agents via MCP.",
+    "capabilities": [
+     "serve metadata context to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "profile data",
+   "collaborate on data assets",
+   "monitor data quality",
+   "define data contracts",
+   "govern data policies",
+   "generate data documentation",
+   "classify data assets",
+   "generate data quality tests",
+   "chat with metadata",
+   "serve metadata context to agents"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Schema-first unified metadata graph plus LLM agents for documentation, classification and Q&A; MCP for external agents.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "Airflow",
+   "Looker",
+   "Tableau"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Popular open-source core (OpenMetadata)",
+   "Founders built Uber's Databook and Hadoop metadata"
+  ],
+  "news": [],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.context"
+  ],
+  "model": "point",
+  "unique_angle": "Open-source unified metadata standard with AI agents on top.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founders ex-Uber/Hortonworks. HQ city (Bay Area), funding amounts and headcount unverified."
+ },
+ {
+  "cid": "K0628",
+  "name": "Collibra",
+  "website": "collibra.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Brussels",
+  "hq_country": "Belgium",
+  "founded": 2008,
+  "founders": [
+   "Felix Van de Maele",
+   "Stijn Christiaens",
+   "Pieter De Leenheer",
+   "Damien Trog"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series G (2021-11)",
+  "total_raised_usd_m": 596,
+  "total_raised_text": "~$596M total reported after $250M Series G (model knowledge)",
+  "last_round": {
+   "type": "Series G",
+   "amount_usd_m": 250,
+   "date": "2021-11",
+   "leads": [
+    "Sequoia Capital Global Equities"
+   ]
+  },
+  "valuation_usd_m": 5250,
+  "investors": [
+   "Sequoia Capital",
+   "Index Ventures",
+   "ICONIQ Growth",
+   "Battery Ventures",
+   "CapitalG",
+   "Tiger Global",
+   "Durable Capital",
+   "Dawn Capital"
+  ],
+  "focus": "Data intelligence platform capturing business glossary, policies, lineage and quality to give AI and people trusted, governed context on enterprise data.",
+  "problem": "Enterprises can't trust or govern data and AI use without shared definitions and lineage.",
+  "products": [
+   {
+    "name": "Collibra Data Catalog",
+    "description": "Enterprise catalog with search, glossary and stewardship across data sources.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "search data assets"
+    ]
+   },
+   {
+    "name": "Collibra Data Governance",
+    "description": "Policies, workflows, operating model and stewardship.",
+    "capabilities": [
+     "govern data policies",
+     "assign data stewardship"
+    ]
+   },
+   {
+    "name": "Collibra Data Quality & Observability",
+    "description": "ML-based data quality monitoring (from OwlDQ).",
+    "capabilities": [
+     "monitor data quality",
+     "detect data anomalies"
+    ]
+   },
+   {
+    "name": "Collibra Protect / Data Privacy",
+    "description": "Policy-based access control and privacy compliance.",
+    "capabilities": [
+     "control data access",
+     "manage privacy compliance"
+    ]
+   },
+   {
+    "name": "Collibra AI Governance",
+    "description": "Register, assess and monitor AI use cases, models and their data.",
+    "capabilities": [
+     "govern ai models",
+     "register ai use cases"
+    ]
+   },
+   {
+    "name": "Collibra AI copilot",
+    "description": "Generative AI for natural-language search and auto-generated descriptions.",
+    "capabilities": [
+     "search data in natural language",
+     "generate data documentation"
+    ]
+   },
+   {
+    "name": "Data Marketplace",
+    "description": "Shop for governed data products.",
+    "capabilities": [
+     "publish data products"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "search data assets",
+   "govern data policies",
+   "assign data stewardship",
+   "monitor data quality",
+   "detect data anomalies",
+   "control data access",
+   "manage privacy compliance",
+   "govern ai models",
+   "register ai use cases",
+   "search data in natural language",
+   "generate data documentation",
+   "publish data products"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Security & compliance teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Governed metadata graph (glossary, policies, lineage) supplies trusted context; generative AI copilot and AI governance modules.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "Tableau",
+   "Power BI",
+   "SAP"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Deep governance and AI-governance for regulated enterprises",
+   "Long-standing leader in data governance"
+  ],
+  "news": [
+   "2025: Acquired Raito (data access governance) (month unverified)"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.context",
+   "KB.quality"
+  ],
+  "model": "platform",
+  "unique_angle": "Governance-first catalog extended to AI governance for regulated enterprises.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge. US HQ New York. Headcount ~1,000 (borderline bin). Raito acquisition (2025) from memory; verify. Earlier acquisitions OwlDQ (2021), Husprey (2023)."
+ },
+ {
+  "cid": "K0635",
+  "name": "Dataedo",
+  "website": "dataedo.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Poland",
+  "founded": null,
+  "founders": [
+   "Piotr Kononow"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Bootstrapped",
+  "stage_raw": "Bootstrapped (no known VC; unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "No known external funding",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Data catalog and documentation tool capturing table descriptions, ERDs, business glossary and lineage, with AI-generated documentation.",
+  "problem": "Databases are undocumented, so analysts don't know what data means or where it comes from.",
+  "products": [
+   {
+    "name": "Dataedo Data Catalog",
+    "description": "Catalog and data dictionary with business glossary, ER diagrams and lineage.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "build data dictionary",
+     "draw er diagrams"
+    ]
+   },
+   {
+    "name": "Dataedo Portal",
+    "description": "Web portal publishing documentation and glossary to business users.",
+    "capabilities": [
+     "publish data documentation"
+    ]
+   },
+   {
+    "name": "Dataedo AI autodocumentation",
+    "description": "AI-generated descriptions for tables and columns.",
+    "capabilities": [
+     "generate data documentation"
+    ]
+   },
+   {
+    "name": "Dataedo Data Quality / profiling",
+    "description": "Data profiling and quality checks.",
+    "capabilities": [
+     "profile data",
+     "monitor data quality"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "build data dictionary",
+   "draw er diagrams",
+   "publish data documentation",
+   "generate data documentation",
+   "profile data",
+   "monitor data quality"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Metadata scanning plus LLM-generated descriptions; mostly documentation-centric.",
+  "integrations": [
+   "SQL Server",
+   "Oracle",
+   "Snowflake",
+   "Power BI"
+  ],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog"
+  ],
+  "model": "point",
+  "unique_angle": "Affordable documentation-first catalog for mid-market database teams.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founder, city, founding year (~2015), funding and AI features unverified."
+ },
+ {
+  "cid": "K0634",
+  "name": "DataGalaxy",
+  "website": "datagalaxy.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Lyon",
+  "hq_country": "France",
+  "founded": 2015,
+  "founders": [
+   "Laurent Dresse"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Venture-backed (round details unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Data and AI product governance platform mapping business glossary, data knowledge, lineage and AI use cases into a shared catalog.",
+  "problem": "Organizations can't align data, AI products and business meaning under governance.",
+  "products": [
+   {
+    "name": "DataGalaxy Data & AI Product Governance Platform",
+    "description": "Catalog with business glossary, lineage, usage mapping and data product portfolio.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "publish data products",
+     "map data usages"
+    ]
+   },
+   {
+    "name": "AI governance / AI product register",
+    "description": "Inventory and governance of AI models and use cases.",
+    "capabilities": [
+     "govern ai models",
+     "register ai use cases"
+    ]
+   },
+   {
+    "name": "DataGalaxy AI assistant",
+    "description": "AI features for auto-documentation and conversational search of the catalog.",
+    "capabilities": [
+     "generate data documentation",
+     "search data in natural language"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "publish data products",
+   "map data usages",
+   "govern ai models",
+   "register ai use cases",
+   "generate data documentation",
+   "search data in natural language"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Collaborative metadata model with AI-assisted documentation and discovery.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Power BI",
+   "Tableau"
+  ],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog"
+  ],
+  "model": "point",
+  "unique_angle": "Value-driven data and AI product portfolio governance, European focus.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Founding year, founder, funding, browser extension and AI assistant naming unverified."
+ },
+ {
+  "cid": "K0632",
+  "name": "DataHub (Acryl Data)",
+  "website": "acryldata.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Swaroop Jagadish",
+   "Shirshanka Das"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2025) per model knowledge",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Seed + Series A (8VC-led) + ~$35M Series B (2025, Bessemer-led); total unverified, left null",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 35,
+   "date": "2025",
+   "leads": [
+    "Bessemer Venture Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Bessemer Venture Partners",
+   "8VC",
+   "Insight Partners",
+   "LinkedIn"
+  ],
+  "focus": "Open-source DataHub metadata platform capturing lineage, ownership, documentation and quality, serving context to AI agents via MCP.",
+  "problem": "Data and AI teams lack reliable, real-time context on data assets and their lineage.",
+  "products": [
+   {
+    "name": "DataHub Core (open source)",
+    "description": "Event-driven metadata platform for discovery, lineage, glossary and governance originating at LinkedIn.",
+    "capabilities": [
+     "catalog data assets",
+     "manage business glossary",
+     "trace data lineage",
+     "search data assets",
+     "stream metadata changes"
+    ]
+   },
+   {
+    "name": "DataHub Cloud",
+    "description": "Managed DataHub with observability, governance forms, compliance and automations.",
+    "capabilities": [
+     "monitor data quality",
+     "automate data governance",
+     "define data contracts"
+    ]
+   },
+   {
+    "name": "Ask DataHub / AI docs",
+    "description": "AI assistant and auto-documentation answering questions about data assets.",
+    "capabilities": [
+     "generate data documentation",
+     "chat with metadata"
+    ]
+   },
+   {
+    "name": "DataHub MCP server",
+    "description": "Gives AI agents and IDE copilots lineage and metadata context.",
+    "capabilities": [
+     "serve metadata context to agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "catalog data assets",
+   "manage business glossary",
+   "trace data lineage",
+   "search data assets",
+   "stream metadata changes",
+   "monitor data quality",
+   "automate data governance",
+   "define data contracts",
+   "generate data documentation",
+   "chat with metadata",
+   "serve metadata context to agents"
+  ],
+  "captures": [
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Real-time metadata graph with event streaming; LLM documentation and assistants; MCP exposes context to agents.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "dbt",
+   "Airflow",
+   "Looker",
+   "Kafka"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Widely adopted open-source project from LinkedIn",
+   "Real-time event-driven metadata graph"
+  ],
+  "news": [
+   "2025: Raised ~$35M Series B led by Bessemer and rebranded company as DataHub (verify)"
+  ],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.context"
+  ],
+  "model": "platform",
+  "unique_angle": "Largest open-source metadata community, now pitched as AI context backbone.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Website may now be datahub.com. Series B amount/date and investor list from memory; verify."
+ }
+]
