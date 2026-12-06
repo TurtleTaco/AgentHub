@@ -6,3 +6,5 @@
 - ~20 KM/RFP entries marked "verify" in v2-02 notes
 - Data/graph entries marked "(verify)" in v2-05 notes
 - Thin-evidence carry-overs flagged in v2-00a/v2-00b notes (UK bid / GovCon tools)
+- Regions still thin: Southeast Asia, Middle East, Latin America
+- Acquired retrieval infra (Neeva, Rockset, MosaicML, Lilac...) and regional sovereign LLMs: likely out or adjacent; confirm in profiling
