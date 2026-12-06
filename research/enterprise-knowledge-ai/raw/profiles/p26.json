@@ -1700,7 +1700,7 @@
   "total_raised_usd_m": null,
   "total_raised_text": "Pre-acquisition: last round $115M at $1.6B (2022, per memory); total unverified",
   "last_round": {
-   "type": "Series D+",
+   "type": "Late-stage (unspecified)",
    "amount_usd_m": 115,
    "date": "2022-06",
    "leads": [
@@ -1802,5 +1802,895 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Acquisition per batch. Funding/valuation and close date from model memory. Headcount bin approximate."
+ },
+ {
+  "cid": "K0766",
+  "name": "LanceDB",
+  "website": "lancedb.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Chang She",
+   "Lei Xu"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A ~$30M (2025, verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Seed (~$8M, 2024) + Series A ~$30M (2025) per batch note/memory; unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 30,
+   "date": "2025",
+   "leads": [
+    "Theory Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Theory Ventures",
+   "CRV",
+   "Y Combinator"
+  ],
+  "focus": "Multimodal lakehouse and vector database on the open Lance columnar format for storing, searching and training on AI data such as text, images and video.",
+  "problem": "Multimodal AI data is scattered across formats ill-suited to search, analytics and training.",
+  "products": [
+   {
+    "name": "Lance format",
+    "description": "Open-source columnar data format optimised for ML and random access with versioning.",
+    "capabilities": [
+     "store multimodal data",
+     "version datasets",
+     "fast random access"
+    ]
+   },
+   {
+    "name": "LanceDB OSS",
+    "description": "Embedded open-source vector database built on Lance.",
+    "capabilities": [
+     "vector search",
+     "full-text search",
+     "hybrid search"
+    ]
+   },
+   {
+    "name": "LanceDB Cloud / Enterprise",
+    "description": "Serverless and enterprise multimodal lakehouse with search, feature engineering and training data loading.",
+    "capabilities": [
+     "serverless vector search",
+     "feature engineering on multimodal data",
+     "load training data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store multimodal data",
+   "version datasets",
+   "fast random access",
+   "vector search",
+   "full-text search",
+   "hybrid search",
+   "serverless vector search",
+   "feature engineering on multimodal data",
+   "load training data"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Open columnar format on object storage unifying vector search, analytics and training pipelines.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex",
+   "Apache Arrow",
+   "DuckDB"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open Lance format underpins search and training",
+   "Founder co-created pandas"
+  ],
+  "news": [],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.models"
+  ],
+  "model": "infra",
+  "unique_angle": "Lakehouse-style multimodal data layer rather than standalone vector DB.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Series A amount per batch note (verify); lead and seed from model memory. Customers such as Midjourney/Runway recalled but not confirmed, omitted."
+ },
+ {
+  "cid": "K0771",
+  "name": "Epsilla",
+  "website": "epsilla.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator S23",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Open-source vector database plus no-code RAG and agent platform for building knowledge assistants over a company's private documents and data.",
+  "problem": "Non-technical teams struggle to build accurate assistants over private knowledge.",
+  "products": [
+   {
+    "name": "Epsilla Vector Database",
+    "description": "Open-source high-performance vector database.",
+    "capabilities": [
+     "vector search",
+     "hybrid search"
+    ]
+   },
+   {
+    "name": "Epsilla Cloud / no-code RAG agent platform",
+    "description": "Hosted platform to connect data sources and build, evaluate and deploy RAG chatbots and agents without code.",
+    "capabilities": [
+     "connect private data sources",
+     "build rag agents without code",
+     "evaluate rag answers",
+     "deploy knowledge chatbots"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "hybrid search",
+   "connect private data sources",
+   "build rag agents without code",
+   "evaluate rag answers",
+   "deploy knowledge chatbots"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Own vector engine underneath a managed RAG/agent builder using third-party LLMs.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "APPLY.builders",
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Vertically integrated: own vector DB plus no-code RAG builder.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "YC S23 per batch. Founders, HQ city, funding and any 2025 pivot unverified (model memory only)."
+ },
+ {
+  "cid": "K0773",
+  "name": "Redis",
+  "website": "redis.io",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2011,
+  "founders": [
+   "Ofer Bengal",
+   "Yiftach Shoolman"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Late-stage private (Series G $110M at >$2B, 2021, per memory)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory: ~$350M total, last $110M Series G (2021, Tiger Global); unverified",
+  "last_round": {
+   "type": "Series G",
+   "amount_usd_m": 110,
+   "date": "2021",
+   "leads": [
+    "Tiger Global"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "In-memory database adding vector search, semantic caching and an agent memory server so AI apps can store and recall knowledge and conversation context.",
+  "problem": "AI apps need low-latency retrieval, caching and memory without another database.",
+  "products": [
+   {
+    "name": "Redis Query Engine / vector sets",
+    "description": "Vector similarity and hybrid search inside Redis; vector sets data type added in Redis 8.",
+    "capabilities": [
+     "vector search",
+     "hybrid search",
+     "real-time indexing"
+    ]
+   },
+   {
+    "name": "Redis LangCache",
+    "description": "Managed semantic cache for LLM responses (2025).",
+    "capabilities": [
+     "cache llm responses semantically",
+     "reduce llm cost"
+    ]
+   },
+   {
+    "name": "Redis Agent Memory Server",
+    "description": "Open-source short- and long-term memory service for agents.",
+    "capabilities": [
+     "store agent long-term memory",
+     "manage session memory",
+     "extract memories from conversations"
+    ]
+   },
+   {
+    "name": "RedisVL",
+    "description": "Python client library for vector and AI workloads on Redis.",
+    "capabilities": [
+     "build retrieval pipelines"
+    ]
+   }
+  ],
+  "capabilities": [
+   "vector search",
+   "hybrid search",
+   "real-time indexing",
+   "cache llm responses semantically",
+   "reduce llm cost",
+   "store agent long-term memory",
+   "manage session memory",
+   "extract memories from conversations",
+   "build retrieval pipelines"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "In-memory data structures with vector indexes; semantic caching and memory services for agent frameworks.",
+  "integrations": [
+   "LangChain",
+   "LlamaIndex",
+   "LangGraph"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Ubiquitous installed base",
+   "Sub-millisecond latency for memory and caching"
+  ],
+  "news": [
+   "2025-05: Redis 8 released with vector sets and AGPL open-source option (model memory)",
+   "2025: launched LangCache semantic caching (model memory)"
+  ],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector",
+   "MEM.memory"
+  ],
+  "model": "infra",
+  "unique_angle": "Incumbent real-time database positioning as agent memory and cache layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Founding refers to Redis Labs (Redis created by Salvatore Sanfilippo). HQ city (Mountain View?) unverified; headcount unknown. Funding from memory. Reported 2025 Decodable acquisition unverified, omitted."
+ },
+ {
+  "cid": "K0768",
+  "name": "Marqo",
+  "website": "marqo.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Melbourne",
+  "hq_country": "Australia",
+  "founded": 2022,
+  "founders": [
+   "Tom Hamer",
+   "Jesse Clark"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A $12.5M (Lightspeed, 2023, per memory)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Model memory: $5.2M seed (2022) + $12.5M Series A (2023), ~$17.7M; unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 12.5,
+   "date": "2023",
+   "leads": [
+    "Lightspeed Venture Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Lightspeed Venture Partners",
+   "Blackbird Ventures"
+  ],
+  "focus": "Tensor search engine that generates and searches embeddings end-to-end, now focused on AI product search and discovery for ecommerce catalogs.",
+  "problem": "Keyword ecommerce search misses shopper intent, hurting conversion.",
+  "products": [
+   {
+    "name": "Marqo (open source)",
+    "description": "End-to-end vector search engine with built-in embedding generation for text and images.",
+    "capabilities": [
+     "generate embeddings",
+     "vector search",
+     "multimodal search"
+    ]
+   },
+   {
+    "name": "Marqo Cloud / Ecommerce Search",
+    "description": "Managed AI product search and recommendations for online retailers.",
+    "capabilities": [
+     "ai product search",
+     "product recommendations",
+     "fine-tune embeddings on catalog data"
+    ]
+   },
+   {
+    "name": "Marqo Ecommerce embedding models",
+    "description": "Open embedding models trained for product search.",
+    "capabilities": [
+     "embed product catalogs"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate embeddings",
+   "vector search",
+   "multimodal search",
+   "ai product search",
+   "product recommendations",
+   "fine-tune embeddings on catalog data",
+   "embed product catalogs"
+  ],
+  "captures": [
+   "Structured data",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Marketing & brand teams",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Embedding generation plus vector search in one engine; domain-tuned multimodal models for retail.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Embedding generation built into search engine",
+   "Ecommerce-tuned models"
+  ],
+  "news": [],
+  "primary": "MEM.vector",
+  "categories": [
+   "MEM.vector"
+  ],
+  "model": "infra",
+  "unique_angle": "Vector search vendor that verticalized into ecommerce product discovery.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Borderline out of scope: current focus is shopper-facing ecommerce search, not internal company knowledge. Funding from model memory."
+ },
+ {
+  "cid": "K0591",
+  "name": "Ontoforce (DISQOVER)",
+  "website": "ontoforce.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Ghent",
+  "hq_country": "Belgium",
+  "founded": 2011,
+  "founders": [
+   "Hans Constandt"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed (rounds unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "DISQOVER knowledge discovery platform linking pharma companies' internal and public life-science data into a searchable knowledge graph for R&D teams.",
+  "problem": "R&D data is siloed across internal systems and public sources, slowing discovery decisions.",
+  "products": [
+   {
+    "name": "DISQOVER",
+    "description": "Semantic search and knowledge discovery platform building a linked-data knowledge graph over internal and public life-science sources.",
+    "capabilities": [
+     "build life-science knowledge graph",
+     "semantic search across sources",
+     "link internal and public data",
+     "faceted exploration of entities"
+    ]
+   },
+   {
+    "name": "DISQOVER Data Ingestion Engine",
+    "description": "Pipelines that ingest, harmonise and link heterogeneous data sources into DISQOVER.",
+    "capabilities": [
+     "ingest heterogeneous data",
+     "harmonize ontologies"
+    ]
+   },
+   {
+    "name": "DISQOVER Public",
+    "description": "Free edition over integrated public life-science data sources.",
+    "capabilities": [
+     "search public life-science data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build life-science knowledge graph",
+   "semantic search across sources",
+   "link internal and public data",
+   "faceted exploration of entities",
+   "ingest heterogeneous data",
+   "harmonize ontologies",
+   "search public life-science data"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Semantic-web knowledge graph with ontology harmonisation; generative AI features likely added (unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Pre-integrated public life-science sources",
+   "Pharma-specific ontologies"
+  ],
+  "news": [],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd",
+   "DATA.graph",
+   "SEARCH.search"
+  ],
+  "model": "vertical",
+  "unique_angle": "Life-science knowledge graph blending internal and public data for discovery.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Founder/HQ from model memory; funding, headcount and recent GenAI features unverified."
+ },
+ {
+  "cid": "K0565",
+  "name": "Kaltura",
+  "website": "kaltura.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2006,
+  "founders": [
+   "Ron Yekutiel",
+   "Shay David",
+   "Michal Tsur"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (NASDAQ: KLTR, IPO 2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Enterprise video platform whose Genie conversational AI and agents answer questions from an organization's recorded meetings, trainings and events.",
+  "problem": "Knowledge locked in hours of recorded video is hard to find and reuse.",
+  "products": [
+   {
+    "name": "Kaltura Genie",
+    "description": "Conversational AI that searches and answers questions from an organisation's video library with clips and citations.",
+    "capabilities": [
+     "answer questions from video library",
+     "cite video clips",
+     "semantic search over video"
+    ]
+   },
+   {
+    "name": "Kaltura Video Portal (MediaSpace)",
+    "description": "Internal video hub for publishing and searching company videos.",
+    "capabilities": [
+     "host internal video",
+     "search video transcripts"
+    ]
+   },
+   {
+    "name": "Kaltura REACH",
+    "description": "Captioning, translation, chaptering and AI enrichment of video content.",
+    "capabilities": [
+     "transcribe video",
+     "translate captions",
+     "generate chapters and summaries"
+    ]
+   },
+   {
+    "name": "Kaltura Content Lab",
+    "description": "AI repurposing of videos into summaries, clips and quizzes.",
+    "capabilities": [
+     "generate clips and summaries",
+     "create quizzes from video"
+    ]
+   },
+   {
+    "name": "Kaltura Town Halls / Events / Meetings",
+    "description": "Live and virtual event products that record content into the library.",
+    "capabilities": [
+     "record live events"
+    ]
+   },
+   {
+    "name": "Kaltura AI agents / avatars",
+    "description": "Conversational video agents and avatars (via 2025 eSelf.ai acquisition, per memory).",
+    "capabilities": [
+     "conversational avatar agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions from video library",
+   "cite video clips",
+   "semantic search over video",
+   "host internal video",
+   "search video transcripts",
+   "transcribe video",
+   "translate captions",
+   "generate chapters and summaries",
+   "generate clips and summaries",
+   "create quizzes from video",
+   "record live events",
+   "conversational avatar agents"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "HR & L&D",
+   "Marketing & brand teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Transcription and enrichment of video, then RAG over transcripts/metadata with LLMs; avatar agents.",
+  "integrations": [
+   "Zoom",
+   "Microsoft Teams",
+   "LMS platforms"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Large enterprise/education video installed base",
+   "Genie answers with video clips"
+  ],
+  "news": [
+   "2025: acquired eSelf.ai for conversational avatars (model memory, verify)"
+  ],
+  "primary": "PEOPLE.community",
+  "categories": [
+   "PEOPLE.community",
+   "PEOPLE.learning",
+   "KB.intranet"
+  ],
+  "model": "suite",
+  "unique_angle": "Video platform incumbent turning video libraries into answer engines.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Fourth co-founder possibly Dror Shimoni (unverified). Headcount approximate. eSelf deal from memory."
+ },
+ {
+  "cid": "K0564",
+  "name": "Panopto",
+  "website": "panopto.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Seattle",
+  "hq_country": "United States",
+  "founded": 2007,
+  "founders": [
+   "Eric Burns"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Private, reportedly PE-backed (unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Video platform for recording, indexing and searching training, lectures, meetings and expertise as searchable video knowledge for enterprises and universities.",
+  "problem": "Recorded expertise and training are unsearchable and get lost.",
+  "products": [
+   {
+    "name": "Panopto video platform",
+    "description": "Record, host, manage and share video across organisation and LMS.",
+    "capabilities": [
+     "record screen and camera",
+     "host internal video",
+     "share video via lms"
+    ]
+   },
+   {
+    "name": "Smart Search",
+    "description": "Indexes spoken words and on-screen text (ASR + OCR) so users can search inside videos.",
+    "capabilities": [
+     "search spoken words in video",
+     "search on-screen text"
+    ]
+   },
+   {
+    "name": "Panopto Access / AI features",
+    "description": "AI captions, translation, summaries and accessibility tools.",
+    "capabilities": [
+     "generate captions",
+     "translate video",
+     "summarize video"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record screen and camera",
+   "host internal video",
+   "share video via lms",
+   "search spoken words in video",
+   "search on-screen text",
+   "generate captions",
+   "translate video",
+   "summarize video"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Documents & content"
+  ],
+  "customers": [
+   "HR & L&D",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Desktop / screen capture"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Speech recognition and OCR indexing of video with LLM summaries.",
+  "integrations": [
+   "Canvas",
+   "Moodle",
+   "Blackboard",
+   "Zoom",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Deep inside-video search (speech + slides)",
+   "Strong higher-ed footprint"
+  ],
+  "news": [],
+  "primary": "PEOPLE.community",
+  "categories": [
+   "PEOPLE.community",
+   "PEOPLE.learning"
+  ],
+  "model": "point",
+  "unique_angle": "Lecture-capture leader marketing 'video knowledge management'.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Co-founder list incomplete (Ari Bixhorn possibly, unverified). Ownership/PE status unverified. Primarily higher-ed, enterprise secondary."
+ },
+ {
+  "cid": "K0567",
+  "name": "Rewatch",
+  "website": "rewatch.com",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Atlassian",
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Atlassian (2024)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Video hub that records meetings and demos and turns company video into a searchable, AI-answerable knowledge base with notes and summaries.",
+  "problem": "Decisions and knowledge shared in meetings disappear after the call.",
+  "products": [
+   {
+    "name": "Rewatch video hub",
+    "description": "Central library of company meeting recordings and async videos with transcripts and channels.",
+    "capabilities": [
+     "record meetings",
+     "host internal video",
+     "search transcripts"
+    ]
+   },
+   {
+    "name": "Rewatch AI meeting notes",
+    "description": "Automatic notes, summaries and action items from meetings, with Q&A over recordings.",
+    "capabilities": [
+     "summarize meetings",
+     "extract action items",
+     "answer questions over meetings"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record meetings",
+   "host internal video",
+   "search transcripts",
+   "summarize meetings",
+   "extract action items",
+   "answer questions over meetings"
+  ],
+  "captures": [
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Meeting bot"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Transcription plus LLM summarisation and search over meeting video; folded into Atlassian Loom.",
+  "integrations": [
+   "Zoom",
+   "Google Meet",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Video library as system of record for meetings"
+  ],
+  "news": [
+   "2024: acquired by Atlassian; technology folded into Loom AI meeting notes"
+  ],
+  "primary": "CONV.meetings",
+  "categories": [
+   "CONV.meetings",
+   "PEOPLE.community"
+  ],
+  "model": "point",
+  "unique_angle": "Video-library-first meeting memory, now part of Loom/Atlassian.",
+  "verra": "partial",
+  "verra_reason": "Searchable org memory of meetings; enterprise-memory job but not deliverable drafting.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Acquisition per batch note. Founders, HQ city and funding unknown in model memory. Standalone product likely sunset."
  }
 ]

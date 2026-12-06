@@ -1,0 +1,1470 @@
+[
+ {
+  "cid": "K0751",
+  "name": "Paragon",
+  "website": "useparagon.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Brandon Foo"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Y Combinator alum; later venture rounds unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown; recollection of a ~$13M Series A (2022) is unverified",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Embedded integration platform that syncs customers' SaaS data (files, CRM, tickets) with permissions into AI products, and exposes third-party app actions as agent tools.",
+  "problem": "AI product builders need reliable, permission-aware access to their customers' third-party app data.",
+  "products": [
+   {
+    "name": "Paragon Connect",
+    "description": "White-labeled embedded iPaaS (Connect Portal, workflows) letting SaaS products ship native integrations with 100+ third-party apps.",
+    "capabilities": [
+     "embed native integrations",
+     "manage end-user oauth",
+     "build integration workflows",
+     "monitor integration runs"
+    ]
+   },
+   {
+    "name": "Managed Sync",
+    "description": "Managed ingestion pipelines syncing files, CRM and ticket data plus access permissions from customers' apps for RAG.",
+    "capabilities": [
+     "sync third-party app data",
+     "normalize data schemas",
+     "sync access permissions",
+     "ingest files for rag"
+    ]
+   },
+   {
+    "name": "ActionKit",
+    "description": "API exposing pre-built third-party app actions as tools AI agents can call.",
+    "capabilities": [
+     "expose app actions as agent tools",
+     "execute actions in third-party apps"
+    ]
+   }
+  ],
+  "capabilities": [
+   "embed native integrations",
+   "manage end-user oauth",
+   "build integration workflows",
+   "monitor integration runs",
+   "sync third-party app data",
+   "normalize data schemas",
+   "sync access permissions",
+   "ingest files for rag",
+   "expose app actions as agent tools",
+   "execute actions in third-party apps"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "No proprietary models; provides connectors, permission-aware sync pipelines and tool-calling actions that feed customer data into third-party LLM apps and agents.",
+  "integrations": [
+   "Salesforce",
+   "HubSpot",
+   "Slack",
+   "Google Drive",
+   "SharePoint",
+   "Notion",
+   "Jira",
+   "Zendesk",
+   "Dropbox",
+   "Box"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Embedded, white-labeled integrations sold to SaaS and AI product builders",
+   "Combines data sync for RAG with agent action tools"
+  ],
+  "news": [],
+  "primary": "MEM.connect",
+  "categories": [
+   "MEM.connect"
+  ],
+  "model": "infra",
+  "unique_angle": "Embedded integrations for AI product builders rather than for internal enterprise IT.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "All facts from model knowledge. Founded ~2019 and YC S20 recalled but not verified; co-founder list incomplete; funding amounts unverified; self-hosted deployment option possible but unverified."
+ },
+ {
+  "cid": "K0807",
+  "name": "Document Crunch",
+  "website": "documentcrunch.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Atlanta",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Josh Levy"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (recalled ~$21.5M, 2024; unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown; Series A amount recalled from model knowledge only",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI that reads construction contracts and project documents to surface obligations, risks and requirements and answer project teams' questions with citations.",
+  "problem": "Construction teams miss contract obligations and risks buried in long project documents.",
+  "products": [
+   {
+    "name": "Document Crunch contract review",
+    "description": "AI review of construction contracts that flags risk clauses and extracts obligations, notice and payment requirements.",
+    "capabilities": [
+     "review construction contracts",
+     "flag contract risks",
+     "extract obligations",
+     "summarize contract terms"
+    ]
+   },
+   {
+    "name": "Crunch AI chat (name unverified)",
+    "description": "Chat assistant answering project-team questions across contracts and project documents with clause citations.",
+    "capabilities": [
+     "answer document questions",
+     "cite contract clauses"
+    ]
+   },
+   {
+    "name": "Specification review (unverified)",
+    "description": "Review of project specifications to surface requirements and risks for project teams.",
+    "capabilities": [
+     "review specifications",
+     "extract spec requirements"
+    ]
+   }
+  ],
+  "capabilities": [
+   "review construction contracts",
+   "flag contract risks",
+   "extract obligations",
+   "summarize contract terms",
+   "answer document questions",
+   "cite contract clauses",
+   "review specifications",
+   "extract spec requirements"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AEC & construction"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM-based document analysis trained on construction-contract language to classify clauses, extract obligations and answer questions with citations.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Construction-contract domain focus founded by a construction attorney",
+   "Puts risk review in project teams' hands, not only lawyers'"
+  ],
+  "news": [],
+  "primary": "VERT.aec",
+  "categories": [
+   "VERT.aec"
+  ],
+  "model": "vertical",
+  "unique_angle": "Contract- and risk-centric document AI rather than broad project knowledge search.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Borderline legal-AI (contract risk); kept as AEC project-document AI. Founder Josh Levy recalled; founding year (~2019-2020), funding amount/leads and product names unverified."
+ },
+ {
+  "cid": "K0811",
+  "name": "Procore (Procore Helix)",
+  "website": "procore.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Carpinteria",
+  "hq_country": "United States",
+  "founded": 2002,
+  "founders": [
+   "Craig 'Tooey' Courtemanche"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (NYSE: PCOR, IPO 2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Public company; not meaningful",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Helix intelligence layer over Procore construction project data (documents, drawings, RFIs, submittals, logs) powering a Q&A assistant, agent builder and pre-built construction agents.",
+  "problem": "Construction project information is scattered across documents and records, slowing answers and admin work.",
+  "products": [
+   {
+    "name": "Procore Helix",
+    "description": "AI intelligence layer across Procore's construction project data that powers its assistants and agents.",
+    "capabilities": [
+     "unify project data for ai",
+     "answer project questions",
+     "summarize project documents"
+    ]
+   },
+   {
+    "name": "Procore AI assistant (Copilot/Assist; name unverified)",
+    "description": "Conversational assistant answering questions over project documents, drawings, specs and records with source citations.",
+    "capabilities": [
+     "answer project questions",
+     "search drawings and specs",
+     "cite source documents"
+    ]
+   },
+   {
+    "name": "Agent Builder",
+    "description": "Builder for custom construction agents running on Procore project data.",
+    "capabilities": [
+     "build custom agents",
+     "automate project workflows"
+    ]
+   },
+   {
+    "name": "Procore AI Agents",
+    "description": "Pre-built agents for construction tasks, e.g. RFI creation and daily log agents.",
+    "capabilities": [
+     "draft rfis",
+     "generate daily logs",
+     "automate project workflows"
+    ]
+   }
+  ],
+  "capabilities": [
+   "unify project data for ai",
+   "answer project questions",
+   "summarize project documents",
+   "search drawings and specs",
+   "cite source documents",
+   "build custom agents",
+   "automate project workflows",
+   "draft rfis",
+   "generate daily logs"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AEC & construction"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs over Procore's unified project data model (Helix) for retrieval-grounded Q&A, plus configurable agents acting inside Procore workflows.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Largest installed base of construction project data",
+   "AI agents act natively inside project management workflows"
+  ],
+  "news": [
+   "2024-10: Introduced Procore Helix intelligence layer at Groundbreak"
+  ],
+  "primary": "VERT.aec",
+  "categories": [
+   "VERT.aec",
+   "APPLY.builders",
+   "SEARCH.search"
+  ],
+  "model": "suite",
+  "unique_angle": "Incumbent construction system of record adding AI over its own project data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Incumbent; only knowledge-AI products profiled. Employees ~4,000 (model knowledge). Ajei Gopal reported as CEO from 2025 (unverified). Assistant and agent product names unverified. Possible acquisition of Datagrid (recalled ~late 2025/early 2026) unverified."
+ },
+ {
+  "cid": "K0810",
+  "name": "Civils.ai",
+  "website": "civils.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI for civil engineering and construction teams to search, query and check project documents, specifications and drawings.",
+  "problem": "Engineers spend hours searching and cross-checking specs and project documents.",
+  "products": [
+   {
+    "name": "Civils.ai platform",
+    "description": "AI search, Q&A and specification/compliance checks over civil engineering and construction project documents.",
+    "capabilities": [
+     "search project documents",
+     "answer document questions",
+     "check specification compliance",
+     "review drawings"
+    ]
+   }
+  ],
+  "capabilities": [
+   "search project documents",
+   "answer document questions",
+   "check specification compliance",
+   "review drawings"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AEC & construction"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM retrieval over project documents with engineering-specific document checking workflows (details unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Civil-engineering specialisation"
+  ],
+  "news": [],
+  "primary": "VERT.aec",
+  "categories": [
+   "VERT.aec"
+  ],
+  "model": "vertical",
+  "unique_angle": "Civil-engineering-specific document checks rather than general construction management.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ city, founders, funding and product modules unverified."
+ },
+ {
+  "cid": "K0806",
+  "name": "Trunk Tools",
+  "website": "trunktools.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Sarah Buchner"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (~$40M, 2025, led by Insight Partners; unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$70M total recalled (Series A ~$20M 2024 led by Redpoint + Series B ~$40M 2025); unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 40,
+   "date": "2025",
+   "leads": [
+    "Insight Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Insight Partners",
+   "Redpoint Ventures"
+  ],
+  "focus": "Indexes construction project documents, specs, drawings and schedules into a unified brain so field teams get instant answers and AI agents automate project workflows.",
+  "problem": "Field teams waste time hunting through thousands of project documents for answers.",
+  "products": [
+   {
+    "name": "TrunkText",
+    "description": "Text/chat assistant letting field teams ask questions of project documents, specs and drawings by SMS or app.",
+    "capabilities": [
+     "answer document questions",
+     "search drawings and specs",
+     "answer via sms"
+    ]
+   },
+   {
+    "name": "Trunk Tools agents (names unverified)",
+    "description": "AI agents automating construction workflows such as submittal review, schedule and RFI tasks.",
+    "capabilities": [
+     "review submittals",
+     "automate project workflows",
+     "draft rfis"
+    ]
+   },
+   {
+    "name": "Trunk Tools Brain (name unverified)",
+    "description": "Data layer that ingests and structures project data across construction systems.",
+    "capabilities": [
+     "index project documents",
+     "unify project data for ai"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer document questions",
+   "search drawings and specs",
+   "answer via sms",
+   "review submittals",
+   "automate project workflows",
+   "draft rfis",
+   "index project documents",
+   "unify project data for ai"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AEC & construction"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM retrieval and agentic workflows over a structured index of each project's documents and system data.",
+  "integrations": [
+   "Procore",
+   "Autodesk Construction Cloud"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Field-first access via text messaging",
+   "Agents that execute construction workflows, not only search"
+  ],
+  "news": [],
+  "primary": "VERT.aec",
+  "categories": [
+   "VERT.aec",
+   "PEOPLE.frontline",
+   "APPLY.workers"
+  ],
+  "model": "vertical",
+  "unique_angle": "Field-worker answers via SMS plus construction workflow agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge plus batch note. Funding amounts, dates, co-founders and product names unverified; integrations recalled, unverified."
+ },
+ {
+  "cid": "K0809",
+  "name": "Datagrid",
+  "website": "datagrid.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI agents for construction and other industries that read and reason across project documents and connected systems to automate document-heavy work.",
+  "problem": "Project teams manually cross-reference documents and systems for routine reviews and reports.",
+  "products": [
+   {
+    "name": "Datagrid AI agents",
+    "description": "Agents connected to project systems that search, compare and extract from documents and automate document workflows.",
+    "capabilities": [
+     "connect project systems",
+     "answer document questions",
+     "compare documents",
+     "automate document workflows"
+    ]
+   }
+  ],
+  "capabilities": [
+   "connect project systems",
+   "answer document questions",
+   "compare documents",
+   "automate document workflows"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AEC & construction"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Agentic LLM workflows reasoning across documents and connected construction systems (details unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Agents span multiple connected systems rather than one repository"
+  ],
+  "news": [],
+  "primary": "VERT.aec",
+  "categories": [
+   "VERT.aec",
+   "APPLY.workers"
+  ],
+  "model": "vertical",
+  "unique_angle": "Cross-system document agents for construction rather than a single project database.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ city, founders, funding unverified. Possible acquisition by Procore (recalled ~late 2025/early 2026) unverified; status left active pending verification."
+ },
+ {
+  "cid": "K0002",
+  "name": "Acceler8",
+  "website": null,
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "a16z speedrun SR006 (cohort 2026-01)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "a16z speedrun"
+  ],
+  "focus": "Enterprise AI platform for consulting and analysis work built by an ex-McKinsey team; whether it captures and reuses firm knowledge is unverified.",
+  "problem": "Consulting-style analysis work is slow and manual.",
+  "products": [
+   {
+    "name": "Acceler8 platform",
+    "description": "AI platform supporting consulting and analysis workflows; product details unverified.",
+    "capabilities": [
+     "automate consulting analysis"
+    ]
+   }
+  ],
+  "capabilities": [
+   "automate consulting analysis"
+  ],
+  "captures": [],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "Unknown; LLM-based analysis tooling (unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "APPLY.draft"
+  ],
+  "model": "vertical",
+  "unique_angle": "Unknown; ex-McKinsey team building consulting analysis AI.",
+  "verra": "partial",
+  "verra_reason": "Consulting-work AI from ex-McKinsey team; grounding in firm's own past work unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://eu.36kr.com/en/p/3786499459685632"
+  ],
+  "notes": "Details from batch (36Kr profile) only. Scope uncertain: may be analysis tooling rather than firm-knowledge capture, hence adjacent. HQ, founders, funding amount unknown."
+ },
+ {
+  "cid": "K0128",
+  "name": "Presia",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "a16z speedrun SR005 (2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "a16z speedrun"
+  ],
+  "focus": "AI agents for management consulting firms that automate consulting work such as research, analysis and deliverable drafting; grounding in firm knowledge unverified.",
+  "problem": "Consulting firms spend junior hours on repetitive research, analysis and deliverable work.",
+  "products": [
+   {
+    "name": "Presia consulting agents",
+    "description": "AI agents automating management consulting workflows; product details unverified.",
+    "capabilities": [
+     "automate consulting workflows",
+     "draft consulting deliverables"
+    ]
+   }
+  ],
+  "capabilities": [
+   "automate consulting workflows",
+   "draft consulting deliverables"
+  ],
+  "captures": [],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "LLM agents for consulting tasks (details unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "APPLY.draft"
+  ],
+  "model": "vertical",
+  "unique_angle": "Agent automation for consulting firms; firm-memory depth unknown.",
+  "verra": "partial",
+  "verra_reason": "Agents automating consulting-firm work; use of firm's past work unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://eu.36kr.com/en/p/3786499459685632"
+  ],
+  "notes": "Batch note: reported USD 270K ARR in three months. Website, HQ city, founders, funding amount unknown."
+ },
+ {
+  "cid": "K0143",
+  "name": "Riplo",
+  "website": "riplo.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Pre-seed GBP 2.3M (2026-03)",
+  "total_raised_usd_m": 3.0,
+  "total_raised_text": "GBP 2.3M pre-seed converted at ~1.3 USD/GBP (approx.)",
+  "last_round": {
+   "type": "Pre-seed",
+   "amount_usd_m": 3.0,
+   "date": "2026-03",
+   "leads": [
+    "Cherry Ventures",
+    "Blue Lion"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Cherry Ventures",
+   "Blue Lion",
+   "QuantumBlack founders (angels)"
+  ],
+  "focus": "Agentic operating system for consulting firms that produces slides, analyses and reports within firm workflows; grounding in the firm's past work unverified.",
+  "problem": "Consultants spend most of their time manually building slides, analyses and reports.",
+  "products": [
+   {
+    "name": "Riplo platform",
+    "description": "Agentic workspace for consulting teams generating slides, analyses and reports inside firm workflows.",
+    "capabilities": [
+     "generate consulting slides",
+     "run analyses",
+     "draft reports",
+     "orchestrate consulting workflows"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate consulting slides",
+   "run analyses",
+   "draft reports",
+   "orchestrate consulting workflows"
+  ],
+  "captures": [],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM agents orchestrating consulting workflows end to end (details unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Backed by QuantumBlack founders as angels",
+   "Positions as full operating system for consulting work"
+  ],
+  "news": [
+   "2026-03: Raised GBP 2.3M pre-seed led by Cherry Ventures and Blue Lion"
+  ],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "APPLY.draft"
+  ],
+  "model": "vertical",
+  "unique_angle": "Operating-system framing for consulting delivery rather than a search tool.",
+  "verra": "partial",
+  "verra_reason": "Drafts consulting deliverables for consulting firms; reuse of firm's past work unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://tech.eu/2026/03/31/riplo-raises-ps23m-to-build-an-ai-operating-system-for-consulting/"
+  ],
+  "notes": "Funding facts from batch note (tech.eu); USD figure is an approximate conversion. Founders, founding year, product modules unverified."
+ },
+ {
+  "cid": "K0040",
+  "name": "Cigno",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Geneva",
+  "hq_country": "Switzerland",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "1.5M (CHF/EUR) round, 2026-05, consulting & FS business angels",
+  "total_raised_usd_m": null,
+  "total_raised_text": "1.5M in CHF or EUR (currency unclear in sources); not converted",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": null,
+   "date": "2026-05",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Vertical AI platform for management consulting firms (product 'wpyit'); whether it captures firm knowledge from past engagements is unverified.",
+  "problem": "Management consulting firms lack AI built for their workflows and knowledge.",
+  "products": [
+   {
+    "name": "wpyit",
+    "description": "Cigno's AI platform for management consulting firms; features unverified.",
+    "capabilities": [
+     "assist consulting work"
+    ]
+   }
+  ],
+  "capabilities": [
+   "assist consulting work"
+  ],
+  "captures": [],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "Unknown (unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [
+   "2026-05: Raised 1.5M (CHF/EUR) from consulting and financial-services business angels"
+  ],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps"
+  ],
+  "model": "vertical",
+  "unique_angle": "Unknown; consulting-specific vertical platform from Geneva.",
+  "verra": "partial",
+  "verra_reason": "Vertical AI for consulting firms; possible direct Verra peer if it indexes past work.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://dealroom.co/news/131174-cigno-raises-1-5m-to-build-ai-for-management-consulting-firms/"
+  ],
+  "notes": "Batch: Geneva (some sources say Paris); flagged as a direct Verra-segment candidate but product scope unverified. Investors are unnamed business angels."
+ },
+ {
+  "cid": "K0101",
+  "name": "Kenley",
+  "website": "kenley.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "1-10",
+  "employees_approx": 6,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Y Combinator S24",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Unknown beyond YC investment",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Indexes consulting and advisory firms' past work into a private knowledge graph that powers firm search, research agents and proposal/deck drafting.",
+  "problem": "Advisory firms can't find or reuse past work, slowing research and proposals.",
+  "products": [
+   {
+    "name": "Firm knowledge graph",
+    "description": "Private knowledge graph built from a firm's documents and past engagements.",
+    "capabilities": [
+     "index past engagements",
+     "build firm knowledge graph"
+    ]
+   },
+   {
+    "name": "Firm search",
+    "description": "Search and cited answers across the firm's past work.",
+    "capabilities": [
+     "search firm knowledge",
+     "answer questions with citations"
+    ]
+   },
+   {
+    "name": "Research agents",
+    "description": "Agents that research questions using firm knowledge.",
+    "capabilities": [
+     "run research agents"
+    ]
+   },
+   {
+    "name": "Deck drafting",
+    "description": "Drafts proposal and deliverable decks from past work.",
+    "capabilities": [
+     "draft proposal decks",
+     "draft slides from past work"
+    ]
+   }
+  ],
+  "capabilities": [
+   "index past engagements",
+   "build firm knowledge graph",
+   "search firm knowledge",
+   "answer questions with citations",
+   "run research agents",
+   "draft proposal decks",
+   "draft slides from past work"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Builds a private knowledge graph over firm documents; LLM agents retrieve from it for search, research and deck drafting.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Knowledge-graph structure over advisory past work",
+   "Palantir-experienced technical founder"
+  ],
+  "news": [],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "APPLY.draft",
+   "SEARCH.search",
+   "DATA.graph"
+  ],
+  "model": "vertical",
+  "unique_angle": "Knowledge-graph-first institutional memory for advisory firms.",
+  "verra": "direct",
+  "verra_reason": "Institutional memory over advisory firms' past work powering search, research agents and deck drafting.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.ycombinator.com/companies/kenley"
+  ],
+  "notes": "From batch notes (YC S24, SF, CTO ex-Palantir, team ~6); founders' names and funding beyond YC unknown. Product names are descriptive, not confirmed brand names."
+ },
+ {
+  "cid": "K0184",
+  "name": "Verra",
+  "website": "verra.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2025,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed $5M (2026-11) led by Kearny Jackson; a16z speedrun",
+  "total_raised_usd_m": 5.0,
+  "total_raised_text": "$5M seed (2026-11); a16z speedrun investment amount not included",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 5.0,
+   "date": "2026-11",
+   "leads": [
+    "Kearny Jackson"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Kearny Jackson",
+   "Petra",
+   "a16z speedrun"
+  ],
+  "focus": "Institutional memory for consulting firms: indexes past proposals, models and reports so agents draft cited deliverables in Word, Excel and PowerPoint.",
+  "problem": "Consulting firms can't reuse past proposals, models and reports when producing new work.",
+  "products": [
+   {
+    "name": "Verra institutional memory",
+    "description": "Single-tenant index of a firm's past proposals, financial models and reports with cited search and answers.",
+    "capabilities": [
+     "index past proposals",
+     "index financial models",
+     "index reports",
+     "search firm knowledge",
+     "answer questions with citations"
+    ]
+   },
+   {
+    "name": "Verra drafting agents",
+    "description": "Agents that draft deliverables in Word, Excel and PowerPoint from the firm's past work, with citations.",
+    "capabilities": [
+     "draft word documents",
+     "build excel models",
+     "draft powerpoint decks",
+     "cite source documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "index past proposals",
+   "index financial models",
+   "index reports",
+   "search firm knowledge",
+   "answer questions with citations",
+   "draft word documents",
+   "build excel models",
+   "draft powerpoint decks",
+   "cite source documents"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app",
+   "Microsoft Office add-in"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Retrieval over a single-tenant index of the firm's past work; LLM agents draft Office deliverables grounded in and citing that work.",
+  "integrations": [],
+  "customers_named": [
+   "BRG"
+  ],
+  "differentiators": [
+   "Drafts native Word/Excel/PowerPoint deliverables from past work",
+   "Single-tenant deployment for confidential client work"
+  ],
+  "news": [
+   "2026-11: Raised $5M seed led by Kearny Jackson"
+  ],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "APPLY.draft",
+   "SEARCH.search"
+  ],
+  "model": "vertical",
+  "unique_angle": "Reference company: consulting memory that drafts Office deliverables.",
+  "verra": "direct",
+  "verra_reason": "Reference company itself.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://thenextweb.com/news/verra-5m-seed-institutional-memory-consulting-firms"
+  ],
+  "notes": "Reference company; facts from SCOPE.md and batch notes. Formerly called Meridian. Founded ~Dec 2025. Founders and headcount not given in sources."
+ },
+ {
+  "cid": "K0124",
+  "name": "Perceptis",
+  "website": "perceptis.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Seattle",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed $3.6M (2025-02) led by Streamlined Ventures",
+  "total_raised_usd_m": 3.6,
+  "total_raised_text": "$3.6M seed (2025-02)",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 3.6,
+   "date": "2025-02",
+   "leads": [
+    "Streamlined Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Streamlined Ventures"
+  ],
+  "focus": "Uses small and midsize consulting firms' past work to draft proposals and deliverables and automate routine consulting tasks.",
+  "problem": "Smaller consulting firms lack capacity to write proposals and deliverables quickly enough to win work.",
+  "products": [
+   {
+    "name": "Proposal drafting",
+    "description": "Drafts proposals for consulting firms, drawing on their past proposals and engagements.",
+    "capabilities": [
+     "draft proposals from past work",
+     "tailor proposals to rfps"
+    ]
+   },
+   {
+    "name": "Deliverable drafting",
+    "description": "Drafts consulting deliverables and automates routine consulting tasks.",
+    "capabilities": [
+     "draft consulting deliverables",
+     "automate consulting tasks"
+    ]
+   },
+   {
+    "name": "Firm knowledge library",
+    "description": "Repository of the firm's past work used to ground drafting.",
+    "capabilities": [
+     "index past engagements",
+     "search firm knowledge"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft proposals from past work",
+   "tailor proposals to rfps",
+   "draft consulting deliverables",
+   "automate consulting tasks",
+   "index past engagements",
+   "search firm knowledge"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Consulting & professional services",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM drafting grounded in an index of the firm's past proposals and deliverables (grounding depth unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Targets small and midsize consulting firms",
+   "Ex-McKinsey founder"
+  ],
+  "news": [
+   "2025-02: Raised $3.6M seed led by Streamlined Ventures"
+  ],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "APPLY.draft",
+   "OUT.rfp"
+  ],
+  "model": "vertical",
+  "unique_angle": "Proposal-win focus for small and midsize consulting firms.",
+  "verra": "direct",
+  "verra_reason": "Drafts proposals and deliverables for consulting firms from their own past work (to verify).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://mena.entrepreneur.com/?p=39807"
+  ],
+  "notes": "Funding and HQ from batch notes; founder name unknown (ex-McKinsey). Product module names are descriptive. Grounding in firm's own past work needs verification."
+ },
+ {
+  "cid": "K0077",
+  "name": "Fluency",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Australia",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed ~$9M led by Accel (currency AUD/USD unclear)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$9M seed per Capital Brief headline; currency unclear, not converted",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": null,
+   "date": null,
+   "leads": [
+    "Accel"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Accel"
+  ],
+  "focus": "Positioned as an AI substitute for management consultants; may capture how employees actually work to map processes and find automation opportunities (unverified).",
+  "problem": "Enterprises pay consultants to map processes and find automation and efficiency opportunities.",
+  "products": [
+   {
+    "name": "Fluency platform",
+    "description": "AI platform positioned to replace consulting-led operational analysis; product details unverified.",
+    "capabilities": [
+     "map business processes",
+     "identify automation opportunities"
+    ]
+   }
+  ],
+  "capabilities": [
+   "map business processes",
+   "identify automation opportunities"
+  ],
+  "captures": [
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Operations & process excellence"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "Unknown; possibly activity capture plus LLM analysis of workflows (unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "FLOW.task",
+  "categories": [
+   "FLOW.task"
+  ],
+  "model": "point",
+  "unique_angle": "Pitched as consulting replacement rather than a process-mining tool.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.capitalbrief.com/briefing/management-consultancys-ai-substitute-fluency-raises-9m-in-seed-round-led-by-accel-c67b24b7-2172-48b3-bc68-cbeeaf48e320/"
+  ],
+  "notes": "Product details unverified; categorisation as work-observation/process discovery rests on a weak model recollection. If it is generic consulting-style analysis on external data, it may be out of scope. HQ city, founders, round date unknown."
+ },
+ {
+  "cid": "K0140",
+  "name": "Restack",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Agent working inside live Word, Excel and PowerPoint files for consulting and PE teams, applying firm templates and citing source figures.",
+  "problem": "Consulting and PE teams spend hours formatting and updating Office deliverables by hand.",
+  "products": [
+   {
+    "name": "Restack Office agent",
+    "description": "Agent operating inside live Office files to build and edit slides, models and documents using firm templates with cited figures.",
+    "capabilities": [
+     "edit live office files",
+     "apply firm templates",
+     "cite source figures",
+     "draft slides",
+     "build excel models"
+    ]
+   }
+  ],
+  "capabilities": [
+   "edit live office files",
+   "apply firm templates",
+   "cite source figures",
+   "draft slides",
+   "build excel models"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Consulting & professional services",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Microsoft Office add-in"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM agent operating on live Office documents, grounded in firm templates and source data (details unverified).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Works inside live Office files rather than generating new ones"
+  ],
+  "news": [],
+  "primary": "APPLY.draft",
+  "categories": [
+   "APPLY.draft",
+   "VERT.ps",
+   "VERT.finance"
+  ],
+  "model": "point",
+  "unique_angle": "In-file Office agent honoring firm templates and sourcing.",
+  "verra": "partial",
+  "verra_reason": "Drafts consulting/PE deliverables in Office with firm templates; past-work memory unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://marketplace.microsoft.com/en-us/product/saas/wa200010426"
+  ],
+  "notes": "From batch (Microsoft Marketplace listing). Grounding in firm knowledge unverified. May be the same company as restack.io (AI agent framework) after a pivot - unverified. HQ, founders, funding unknown."
+ },
+ {
+  "cid": "K0933",
+  "name": "Balto",
+  "website": "balto.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "St. Louis",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Marc Bernstein",
+   "Chris Kontes"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (~$37.5M, 2021, led by Stripes; model knowledge)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$50M total recalled; unverified",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 37.5,
+   "date": "2021",
+   "leads": [
+    "Stripes"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Stripes"
+  ],
+  "focus": "Listens to live contact-center calls to give agents real-time guidance, notes and QA scoring, turning conversation patterns and playbooks into in-call prompts.",
+  "problem": "Contact-center agents miss scripts and compliance steps; managers can review only a fraction of calls.",
+  "products": [
+   {
+    "name": "Real-Time Guidance",
+    "description": "Live prompts and playbook guidance to agents during calls.",
+    "capabilities": [
+     "guide agents in real time",
+     "surface knowledge during calls"
+    ]
+   },
+   {
+    "name": "Real-Time QA and Coaching",
+    "description": "Automatic scoring of calls and coaching alerts for supervisors.",
+    "capabilities": [
+     "score calls automatically",
+     "coach agents"
+    ]
+   },
+   {
+    "name": "Real-Time Notes",
+    "description": "AI call summaries and after-call notes.",
+    "capabilities": [
+     "summarize calls"
+    ]
+   },
+   {
+    "name": "Balto Insights",
+    "description": "Analytics on conversation trends across calls.",
+    "capabilities": [
+     "analyze conversation trends"
+    ]
+   }
+  ],
+  "capabilities": [
+   "guide agents in real time",
+   "surface knowledge during calls",
+   "score calls automatically",
+   "coach agents",
+   "summarize calls",
+   "analyze conversation trends"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Real-time speech recognition and NLP with LLM summarization, matching live conversation to configured playbooks.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Real-time in-call guidance focus"
+  ],
+  "news": [],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "KB.support"
+  ],
+  "model": "point",
+  "unique_angle": "Real-time in-call guidance rather than post-call analytics.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Contact-center QA/guidance with light knowledge capture, so marked adjacent. Funding details and co-founder unverified."
+ }
+]

@@ -807,5 +807,1899 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge only. HQ city, founders, founding year, funding and headcount unknown; product module names approximate."
+ },
+ {
+  "cid": "K0403",
+  "name": "Process.Science",
+  "website": "process.science",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Germany",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Process mining embedded natively in Power BI and Qlik, reconstructing actual process flows from ERP/CRM event data inside existing BI dashboards.",
+  "problem": "BI teams want process mining without a separate, expensive platform.",
+  "products": [
+   {
+    "name": "PROCESS.science for Power BI",
+    "description": "Process mining custom visual and analytics for Microsoft Power BI.",
+    "capabilities": [
+     "discover processes inside power bi",
+     "visualize process variants",
+     "analyze throughput times"
+    ]
+   },
+   {
+    "name": "PROCESS.science for Qlik",
+    "description": "Process mining extension for Qlik Sense.",
+    "capabilities": [
+     "discover processes inside qlik"
+    ]
+   }
+  ],
+  "capabilities": [
+   "discover processes inside power bi",
+   "visualize process variants",
+   "analyze throughput times",
+   "discover processes inside qlik"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Operations & process excellence",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Process discovery algorithms running within BI tools over event logs.",
+  "integrations": [
+   "Microsoft Power BI",
+   "Qlik Sense",
+   "SAP"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "BI-native process mining reusing existing data models"
+  ],
+  "news": [],
+  "primary": "FLOW.mining",
+  "categories": [
+   "FLOW.mining"
+  ],
+  "model": "point",
+  "unique_angle": "Process mining as a Power BI/Qlik plug-in rather than standalone platform.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ city, founders, founding year, size and funding unknown."
+ },
+ {
+  "cid": "K0401",
+  "name": "Puzzle Data (ProDiscovery)",
+  "website": "puzzledata.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Seoul",
+  "hq_country": "South Korea",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "ProDiscovery process mining reconstructs business processes from system logs for Korean and Asian enterprises.",
+  "problem": "Enterprises cannot see how processes actually execute across their systems.",
+  "products": [
+   {
+    "name": "ProDiscovery",
+    "description": "Process mining software discovering processes, variants and conformance issues from event logs.",
+    "capabilities": [
+     "discover processes from event logs",
+     "analyze process variants",
+     "check process conformance"
+    ]
+   }
+  ],
+  "capabilities": [
+   "discover processes from event logs",
+   "analyze process variants",
+   "check process conformance"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Operations & process excellence"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "Process mining algorithms on enterprise event logs.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "FLOW.mining",
+  "categories": [
+   "FLOW.mining"
+  ],
+  "model": "point",
+  "unique_angle": "Korean process mining vendor focused on domestic enterprises.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ city assumed Seoul (unverified); founding year, founders, funding, headcount and any task-mining module unknown."
+ },
+ {
+  "cid": "K0398",
+  "name": "QPR Software (QPR ProcessAnalyzer)",
+  "website": "qpr.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Helsinki",
+  "hq_country": "Finland",
+  "founded": 1991,
+  "founders": [],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "listed on Nasdaq Helsinki (QPR1V)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Process mining (QPR ProcessAnalyzer) plus process and enterprise-architecture modeling that capture how processes execute in ERP data and how they are designed.",
+  "problem": "Enterprises lack fact-based visibility into end-to-end processes in ERP systems.",
+  "products": [
+   {
+    "name": "QPR ProcessAnalyzer",
+    "description": "Process mining platform (including object-centric mining, runs in Snowflake) for ERP and CRM processes.",
+    "capabilities": [
+     "discover processes from event logs",
+     "analyze object-centric processes",
+     "run process mining inside snowflake",
+     "recommend process improvements"
+    ]
+   },
+   {
+    "name": "QPR ProcessDesigner",
+    "description": "Business process modeling and documentation tool.",
+    "capabilities": [
+     "model business processes",
+     "document operating procedures"
+    ]
+   },
+   {
+    "name": "QPR EnterpriseArchitect",
+    "description": "Enterprise architecture modeling.",
+    "capabilities": [
+     "model enterprise architecture"
+    ]
+   },
+   {
+    "name": "QPR Metrics",
+    "description": "Strategy and performance management (KPIs, scorecards).",
+    "capabilities": [
+     "track strategic kpis"
+    ]
+   }
+  ],
+  "capabilities": [
+   "discover processes from event logs",
+   "analyze object-centric processes",
+   "run process mining inside snowflake",
+   "recommend process improvements",
+   "model business processes",
+   "document operating procedures",
+   "model enterprise architecture",
+   "track strategic kpis"
+  ],
+  "captures": [
+   "Structured data",
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Process mining algorithms (including object-centric) over ERP event data, executed in-database on Snowflake.",
+  "integrations": [
+   "SAP",
+   "Snowflake"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Object-centric process mining executed inside Snowflake",
+   "Combined mining, modeling and EA portfolio"
+  ],
+  "news": [],
+  "primary": "FLOW.mining",
+  "categories": [
+   "FLOW.mining",
+   "FLOW.sop"
+  ],
+  "model": "point",
+  "unique_angle": "Small listed Nordic vendor with Snowflake-native object-centric mining.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge only. Founding year 1991 and headcount (~100) unverified; possible divestment of modeling/metrics lines in 2024-2025 unverified."
+ },
+ {
+  "cid": "K0390",
+  "name": "Celonis",
+  "website": "celonis.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Munich",
+  "hq_country": "Germany",
+  "founded": 2011,
+  "founders": [
+   "Alexander Rinke",
+   "Bastian Nominacher",
+   "Martin Klenk"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": 3000,
+  "stage": "Series D+",
+  "stage_raw": "private; Series D and extension (2021-2022)",
+  "total_raised_usd_m": 2400,
+  "total_raised_text": "~$2.4B: sum of reported rounds (A $27.5M, B $50M, C $290M, D $1B, 2022 extension $1B incl. ~$600M credit line); model knowledge",
+  "last_round": {
+   "type": "Series D extension (equity + credit)",
+   "amount_usd_m": 1000,
+   "date": "2022-08",
+   "leads": [
+    "Qatar Investment Authority"
+   ]
+  },
+  "valuation_usd_m": 13000,
+  "investors": [
+   "Accel",
+   "83North",
+   "Arena Holdings",
+   "Qatar Investment Authority",
+   "T. Rowe Price"
+  ],
+  "focus": "Mines ERP, CRM and other system event logs into a Process Intelligence Graph, then feeds that process context to copilots and AI agents (AgentC) so they act on how the business really runs.",
+  "problem": "Companies cannot see or fix how processes really run across fragmented systems, and AI agents lack process context.",
+  "products": [
+   {
+    "name": "Celonis Process Intelligence Platform",
+    "description": "Core platform extracting system data and reconstructing end-to-end processes with object-centric process mining.",
+    "capabilities": [
+     "extract erp event data",
+     "discover processes from event logs",
+     "build object-centric process models",
+     "benchmark process kpis",
+     "identify value opportunities"
+    ]
+   },
+   {
+    "name": "Process Intelligence Graph",
+    "description": "System-agnostic model of business objects, events and relationships providing a common process language.",
+    "capabilities": [
+     "model business objects and events",
+     "provide process context to ai agents"
+    ]
+   },
+   {
+    "name": "AgentC",
+    "description": "Suite for building process-aware AI agents and connecting process intelligence to third-party agent platforms.",
+    "capabilities": [
+     "build process-aware ai agents",
+     "connect process context to third-party agents"
+    ]
+   },
+   {
+    "name": "Celonis Copilot / AI assistants",
+    "description": "Natural-language assistants over process data.",
+    "capabilities": [
+     "answer process questions in natural language"
+    ]
+   },
+   {
+    "name": "Action Flows / Orchestration",
+    "description": "Automation layer triggering actions in source systems and orchestrating cross-system workflows.",
+    "capabilities": [
+     "automate process actions",
+     "orchestrate cross-system workflows"
+    ]
+   },
+   {
+    "name": "Celonis Task Mining",
+    "description": "Desktop activity capture linked to process data.",
+    "capabilities": [
+     "capture desktop activity",
+     "link user actions to process data"
+    ]
+   },
+   {
+    "name": "Celonis Studio and business apps",
+    "description": "Low-code environment and prebuilt apps (e.g., accounts payable, order management).",
+    "capabilities": [
+     "build process apps",
+     "prioritize process improvements"
+    ]
+   }
+  ],
+  "capabilities": [
+   "extract erp event data",
+   "discover processes from event logs",
+   "build object-centric process models",
+   "benchmark process kpis",
+   "identify value opportunities",
+   "model business objects and events",
+   "provide process context to ai agents",
+   "build process-aware ai agents",
+   "connect process context to third-party agents",
+   "answer process questions in natural language",
+   "automate process actions",
+   "orchestrate cross-system workflows",
+   "capture desktop activity",
+   "link user actions to process data",
+   "build process apps",
+   "prioritize process improvements"
+  ],
+  "captures": [
+   "Structured data",
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Operations & process excellence",
+   "Data & analytics teams",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "Desktop / screen capture",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Object-centric process mining builds a process graph from system logs; ML and LLM copilots plus agent integrations consume it as context.",
+  "integrations": [
+   "SAP",
+   "Oracle",
+   "Salesforce",
+   "ServiceNow",
+   "Microsoft Copilot Studio",
+   "Microsoft Fabric",
+   "Amazon Bedrock",
+   "IBM watsonx Orchestrate",
+   "Salesforce Agentforce"
+  ],
+  "customers_named": [
+   "Siemens",
+   "Uber"
+  ],
+  "differentiators": [
+   "Category leader in process mining with large enterprise base",
+   "Process Intelligence Graph positioned as process context layer for AI agents"
+  ],
+  "news": [
+   "2024-10: launched AgentC agent suite and Process Intelligence Graph at Celosphere",
+   "2025-03: filed US antitrust lawsuit against SAP over data access (unverified month)"
+  ],
+  "primary": "FLOW.mining",
+  "categories": [
+   "FLOW.mining",
+   "FLOW.task",
+   "FLOW.decision",
+   "APPLY.workers",
+   "DATA.ontology"
+  ],
+  "model": "platform",
+  "unique_angle": "Largest process-mining vendor reframing event-log mining as context for AI agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge. Co-HQ New York. Funding sum derived from recalled rounds (unverified totals); investor list partial. Customer names from public case studies recalled from memory."
+ },
+ {
+  "cid": "K0280",
+  "name": "Archbee",
+  "website": "archbee.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Romania",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Product documentation and internal knowledge base platform with an AI writer and a Q&A widget that answers questions from the company's docs.",
+  "problem": "Product and engineering teams need easily maintained docs customers and staff can query.",
+  "products": [
+   {
+    "name": "Archbee Docs",
+    "description": "Docs platform for product documentation, developer portals and internal wikis with API reference support.",
+    "capabilities": [
+     "author product documentation",
+     "publish developer portals",
+     "generate api reference from openapi",
+     "host internal wikis"
+    ]
+   },
+   {
+    "name": "Archbee AI",
+    "description": "AI writing assistant and AI search/Q&A widget over published docs.",
+    "capabilities": [
+     "write docs with ai assistant",
+     "answer questions from docs",
+     "embed docs q&a widget"
+    ]
+   }
+  ],
+  "capabilities": [
+   "author product documentation",
+   "publish developer portals",
+   "generate api reference from openapi",
+   "host internal wikis",
+   "write docs with ai assistant",
+   "answer questions from docs",
+   "embed docs q&a widget"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Customer support & service",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM-based writing assistance and RAG answers over the docs corpus.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Combines public product docs and internal KB in one tool"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "KB.wiki"
+  ],
+  "model": "point",
+  "unique_angle": "SMB-friendly docs platform spanning external docs and internal wiki.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. City, founders, founding year, funding and headcount unknown."
+ },
+ {
+  "cid": "K0369",
+  "name": "Fern",
+  "website": "buildwithfern.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "New York",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Danny Sheridan",
+   "Deep Singhvi",
+   "Zach Kirsch"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Y Combinator W23; later venture round not confirmed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Turns API definitions into SDKs and API documentation sites, with AI search (Ask Fern) answering developer questions from the docs and machine-readable docs for agents.",
+  "problem": "API companies spend heavy effort keeping SDKs and docs in sync with their APIs.",
+  "products": [
+   {
+    "name": "Fern SDKs",
+    "description": "Generates idiomatic client SDKs in multiple languages from OpenAPI or Fern definitions.",
+    "capabilities": [
+     "generate sdks from api definitions",
+     "publish sdks to package registries"
+    ]
+   },
+   {
+    "name": "Fern Docs",
+    "description": "Developer documentation sites generated from API definitions plus guides.",
+    "capabilities": [
+     "generate api reference docs",
+     "host developer documentation"
+    ]
+   },
+   {
+    "name": "Ask Fern",
+    "description": "AI search/chat answering developer questions from documentation.",
+    "capabilities": [
+     "answer questions from docs",
+     "serve docs to llms"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate sdks from api definitions",
+   "publish sdks to package registries",
+   "generate api reference docs",
+   "host developer documentation",
+   "answer questions from docs",
+   "serve docs to llms"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Code generation from API specs; RAG-based AI search over docs; llms.txt-style outputs for agents.",
+  "integrations": [
+   "GitHub"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Single API definition drives both SDKs and docs"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "VERT.code"
+  ],
+  "model": "point",
+  "unique_angle": "SDK generation plus docs from one spec, with AI answers on top.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. A ~$9M round (2025, Bain Capital Ventures-led) recalled but unverified so not filled. Headcount bin inferred."
+ },
+ {
+  "cid": "K0367",
+  "name": "GitBook",
+  "website": "gitbook.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "France",
+  "founded": 2014,
+  "founders": [
+   "Samy Pessé",
+   "Aaron O'Mullan"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed (Y Combinator alumnus); rounds not confirmed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "Documentation and knowledge platform with AI search and an assistant that answer from product and internal docs, plus an AI agent that proposes doc updates.",
+  "problem": "Technical docs go stale and users cannot quickly find answers in them.",
+  "products": [
+   {
+    "name": "GitBook Docs",
+    "description": "Collaborative documentation platform for public product docs and internal knowledge with branching and review.",
+    "capabilities": [
+     "author docs collaboratively",
+     "publish public docs sites",
+     "review doc changes"
+    ]
+   },
+   {
+    "name": "Git Sync",
+    "description": "Bi-directional sync between GitBook and GitHub/GitLab repositories.",
+    "capabilities": [
+     "sync docs with git repositories"
+    ]
+   },
+   {
+    "name": "GitBook AI / Assistant",
+    "description": "AI search and assistant answering questions from docs, plus AI writing help.",
+    "capabilities": [
+     "answer questions from docs",
+     "write docs with ai assistant"
+    ]
+   },
+   {
+    "name": "GitBook Agent",
+    "description": "AI agent that suggests documentation updates based on product and support signals.",
+    "capabilities": [
+     "propose doc updates automatically"
+    ]
+   },
+   {
+    "name": "LLM-ready docs (llms.txt / MCP)",
+    "description": "Machine-readable docs outputs so AI tools and agents can consume documentation.",
+    "capabilities": [
+     "serve docs to llms"
+    ]
+   },
+   {
+    "name": "Insights",
+    "description": "Docs analytics on usage and search.",
+    "capabilities": [
+     "analyze docs usage"
+    ]
+   }
+  ],
+  "capabilities": [
+   "author docs collaboratively",
+   "publish public docs sites",
+   "review doc changes",
+   "sync docs with git repositories",
+   "answer questions from docs",
+   "write docs with ai assistant",
+   "propose doc updates automatically",
+   "serve docs to llms",
+   "analyze docs usage"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Customer support & service",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG over docs for search/answers; LLM writing assistance; agentic doc-maintenance suggestions.",
+  "integrations": [
+   "GitHub",
+   "GitLab",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Docs-as-code Git Sync",
+   "Large open-source and developer user base"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "KB.wiki",
+   "KB.quality"
+  ],
+  "model": "point",
+  "unique_angle": "Git-native docs platform with AI assistant and doc-maintenance agent.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. HQ (France vs US entity) and headcount unverified; GitBook Agent naming and timing (2025) unverified; funding totals unknown."
+ },
+ {
+  "cid": "K0364",
+  "name": "Mintlify",
+  "website": "mintlify.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2021,
+  "founders": [
+   "Han Wang",
+   "Hahnbee Lee"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2024, a16z-led)",
+  "total_raised_usd_m": 21.3,
+  "total_raised_text": "seed ~$2.8M + Series A $18.5M (model knowledge, unverified)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 18.5,
+   "date": "2024",
+   "leads": [
+    "Andreessen Horowitz"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Andreessen Horowitz",
+   "Bain Capital Ventures",
+   "Y Combinator"
+  ],
+  "focus": "Developer documentation platform that serves product docs to users and AI agents (AI assistant, llms.txt, MCP) and uses an agent to keep docs current with code.",
+  "problem": "Developer docs are costly to maintain and must now serve both humans and AI agents.",
+  "products": [
+   {
+    "name": "Mintlify Docs",
+    "description": "Docs-as-code developer documentation platform with web editor and analytics.",
+    "capabilities": [
+     "host developer documentation",
+     "edit docs in web editor",
+     "analyze docs usage"
+    ]
+   },
+   {
+    "name": "AI Assistant",
+    "description": "Chat/search assistant answering questions from documentation with citations.",
+    "capabilities": [
+     "answer questions from docs",
+     "cite documentation sources"
+    ]
+   },
+   {
+    "name": "Mintlify Agent / Autopilot",
+    "description": "Agent that drafts documentation updates from code changes.",
+    "capabilities": [
+     "propose doc updates from code changes"
+    ]
+   },
+   {
+    "name": "llms.txt and MCP server generation",
+    "description": "Machine-readable docs and auto-generated MCP servers so AI tools can consume docs and APIs.",
+    "capabilities": [
+     "serve docs to llms",
+     "generate mcp servers from docs"
+    ]
+   }
+  ],
+  "capabilities": [
+   "host developer documentation",
+   "edit docs in web editor",
+   "analyze docs usage",
+   "answer questions from docs",
+   "cite documentation sources",
+   "propose doc updates from code changes",
+   "serve docs to llms",
+   "generate mcp servers from docs"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG answers over docs; LLM agents that monitor code repos and draft doc changes; agent-readable doc formats.",
+  "integrations": [
+   "GitHub",
+   "GitLab"
+  ],
+  "customers_named": [
+   "Anthropic",
+   "Cursor",
+   "Perplexity"
+  ],
+  "differentiators": [
+   "Popular with AI-native developer companies",
+   "Early adopter of llms.txt and MCP for docs"
+  ],
+  "news": [
+   "2025: acquired Trieve (search/RAG startup) (unverified)"
+  ],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "VERT.code"
+  ],
+  "model": "point",
+  "unique_angle": "Docs built for both human developers and AI agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Round sizes and dates unverified; Trieve acquisition and customer names recalled from memory; headcount bin inferred."
+ },
+ {
+  "cid": "K0368",
+  "name": "ReadMe",
+  "website": "readme.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2014,
+  "founders": [
+   "Gregory Koberger"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed; rounds not confirmed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "API documentation hubs generated from OpenAPI specs and guides, with Owlbot AI answering developer questions from the docs and API usage metrics.",
+  "problem": "API companies need interactive docs that developers can self-serve answers from.",
+  "products": [
+   {
+    "name": "ReadMe Developer Hub",
+    "description": "Interactive API reference and guides generated from OpenAPI specs, with try-it API explorer.",
+    "capabilities": [
+     "generate api reference from openapi",
+     "host developer documentation",
+     "run interactive api calls"
+    ]
+   },
+   {
+    "name": "Owlbot AI",
+    "description": "AI assistant answering developer questions from the documentation.",
+    "capabilities": [
+     "answer questions from docs"
+    ]
+   },
+   {
+    "name": "ReadMe AI writing and linting",
+    "description": "AI help to draft and audit documentation quality.",
+    "capabilities": [
+     "write docs with ai assistant",
+     "audit docs quality"
+    ]
+   },
+   {
+    "name": "Developer Dashboard / API Metrics",
+    "description": "API usage logs and metrics tied to docs users.",
+    "capabilities": [
+     "analyze api usage",
+     "personalize docs per developer"
+    ]
+   }
+  ],
+  "capabilities": [
+   "generate api reference from openapi",
+   "host developer documentation",
+   "run interactive api calls",
+   "answer questions from docs",
+   "write docs with ai assistant",
+   "audit docs quality",
+   "analyze api usage",
+   "personalize docs per developer"
+  ],
+  "captures": [
+   "Documents & content",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG answers over API docs; LLM writing and doc-quality checks.",
+  "integrations": [
+   "GitHub"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Combines docs with real API usage metrics"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs"
+  ],
+  "model": "point",
+  "unique_angle": "API docs hub tied to live API usage data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Funding, headcount and current AI feature names unverified."
+ },
+ {
+  "cid": "K0309",
+  "name": "Mavenoid",
+  "website": "mavenoid.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Stockholm",
+  "hq_country": "Sweden",
+  "founded": 2017,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed (Series B reported, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Captures manufacturers' product manuals and experts' diagnostic know-how into AI troubleshooting flows that resolve hardware support issues for customers.",
+  "problem": "Hardware support is costly because diagnosing product issues needs scarce expert knowledge.",
+  "products": [
+   {
+    "name": "Mavenoid self-service assistant",
+    "description": "AI troubleshooting assistant guiding customers through product diagnosis and fixes.",
+    "capabilities": [
+     "diagnose product issues",
+     "guide customers step by step",
+     "recommend spare parts"
+    ]
+   },
+   {
+    "name": "Knowledge / flow builder",
+    "description": "Turns manuals and expert input into diagnostic troubleshooting flows; generative answers from product docs.",
+    "capabilities": [
+     "convert manuals into troubleshooting flows",
+     "capture expert diagnostic knowledge",
+     "answer from product documentation"
+    ]
+   },
+   {
+    "name": "Live support",
+    "description": "Escalation to human agents with video and remote assistance.",
+    "capabilities": [
+     "provide live video support"
+    ]
+   },
+   {
+    "name": "Analytics",
+    "description": "Insights on product issues and deflection.",
+    "capabilities": [
+     "identify product issue trends"
+    ]
+   }
+  ],
+  "capabilities": [
+   "diagnose product issues",
+   "guide customers step by step",
+   "recommend spare parts",
+   "convert manuals into troubleshooting flows",
+   "capture expert diagnostic knowledge",
+   "answer from product documentation",
+   "provide live video support",
+   "identify product issue trends"
+  ],
+  "captures": [
+   "Documents & content",
+   "People / tacit expertise",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Manufacturing & field operations"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Probabilistic diagnostic models built from expert knowledge combined with generative AI over manuals.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Hardware-specific diagnostic troubleshooting rather than generic FAQ bot"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support",
+   "PEOPLE.elicit"
+  ],
+  "model": "vertical",
+  "unique_angle": "Diagnostic reasoning for physical products, built from expert troubleshooting knowledge.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders, funding totals (~$30M Series B 2021 recalled, unverified), headcount unknown."
+ },
+ {
+  "cid": "K0093",
+  "name": "iManage",
+  "website": "imanage.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Chicago",
+  "hq_country": "United States",
+  "founded": 1995,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "private (2015 management buyout from HP); later PE backing reported but unverified",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Document and knowledge management for law, accounting and advisory firms: governs firms' past work product and curates it into searchable knowledge with generative AI answers.",
+  "problem": "Knowledge firms cannot securely find and reuse their best past work across millions of documents.",
+  "products": [
+   {
+    "name": "iManage Work",
+    "description": "Document and email management system for professional services with matter-centric workspaces.",
+    "capabilities": [
+     "manage professional documents and email",
+     "secure matter workspaces",
+     "version and govern documents"
+    ]
+   },
+   {
+    "name": "iManage Insight+ (Knowledge Work)",
+    "description": "Knowledge management layer to curate, tag and search best-practice documents and precedents.",
+    "capabilities": [
+     "curate firm knowledge assets",
+     "search precedents and best practices"
+    ]
+   },
+   {
+    "name": "Ask iManage",
+    "description": "Generative AI assistant answering questions and summarizing documents in iManage.",
+    "capabilities": [
+     "answer questions over documents",
+     "summarize documents",
+     "extract key terms"
+    ]
+   },
+   {
+    "name": "iManage Extract (RAVN heritage)",
+    "description": "AI extraction and classification of document content.",
+    "capabilities": [
+     "extract data from documents",
+     "classify documents"
+    ]
+   },
+   {
+    "name": "iManage Security Policy Manager / Threat Manager",
+    "description": "Need-to-know access, ethical walls and threat detection.",
+    "capabilities": [
+     "enforce ethical walls",
+     "detect data exfiltration"
+    ]
+   },
+   {
+    "name": "iManage Records Manager",
+    "description": "Records retention and lifecycle management.",
+    "capabilities": [
+     "manage records retention"
+    ]
+   },
+   {
+    "name": "iManage Closing Folders",
+    "description": "Transaction closing management.",
+    "capabilities": [
+     "manage transaction closings"
+    ]
+   }
+  ],
+  "capabilities": [
+   "manage professional documents and email",
+   "secure matter workspaces",
+   "version and govern documents",
+   "curate firm knowledge assets",
+   "search precedents and best practices",
+   "answer questions over documents",
+   "summarize documents",
+   "extract key terms",
+   "extract data from documents",
+   "classify documents",
+   "enforce ethical walls",
+   "detect data exfiltration",
+   "manage records retention",
+   "manage transaction closings"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app",
+   "Microsoft Office add-in",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Generative AI and extraction over governed DMS content, respecting matter-level security; knowledge curation layer feeds search and answers.",
+  "integrations": [
+   "Microsoft 365",
+   "Microsoft Outlook",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "System of record for work product at many law and accounting firms",
+   "Security and ethical-wall model built for PS firms"
+  ],
+  "news": [],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "KB.wiki",
+   "SEARCH.search"
+  ],
+  "model": "suite",
+  "unique_angle": "Owns the document system of record where PS firms' past work lives.",
+  "verra": "partial",
+  "verra_reason": "Holds and searches PS firms' past work with AI answers, but DMS-led and legal-heavy; little deliverable drafting.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://imanage.com/media/q0we2yrx/imanage-white-paper_unlocking-collective-intelligence-a-first-mover-advantage-for-your-accounting-firm.pdf"
+  ],
+  "notes": "Model knowledge plus batch white paper (accounting-firm targeting). Founding year 1995 and HQ Chicago from memory; headcount (~1,000) and ownership/investors unverified. Legal-heavy base."
+ },
+ {
+  "cid": "K0052",
+  "name": "DealCloud (Intapp)",
+  "website": "intapp.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Palo Alto",
+  "hq_country": "United States",
+  "founded": 2000,
+  "founders": [],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NASDAQ: INTA (IPO 2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Cloud platform for professional and financial services firms capturing relationships, deals, engagements and experience data, with Intapp Assist and agentic AI over that firm data.",
+  "problem": "PS and finance firms cannot see who knows whom and what the firm has done before.",
+  "products": [
+   {
+    "name": "Intapp DealCloud",
+    "description": "Relationship and deal management CRM for investment banks, PE, consulting, legal and accounting firms.",
+    "capabilities": [
+     "manage relationships and deals",
+     "track firm pipeline",
+     "map relationship strength from email"
+    ]
+   },
+   {
+    "name": "Intapp Assist",
+    "description": "Generative AI embedded across Intapp apps to summarize, research and draft from firm data.",
+    "capabilities": [
+     "answer questions over firm data",
+     "summarize relationship history",
+     "draft client communications"
+    ]
+   },
+   {
+    "name": "Intapp Experience Management",
+    "description": "Captures engagement and matter experience for pitches and expertise search.",
+    "capabilities": [
+     "capture engagement experience",
+     "search firm experience for pitches",
+     "locate internal experts"
+    ]
+   },
+   {
+    "name": "Intapp Celeste",
+    "description": "Agentic AI layer across Intapp's platform (2025).",
+    "capabilities": [
+     "run agentic workflows across firm data"
+    ]
+   },
+   {
+    "name": "Intapp Collaboration",
+    "description": "Governed client workspaces on Microsoft Teams.",
+    "capabilities": [
+     "create governed client workspaces"
+    ]
+   },
+   {
+    "name": "Intapp Intake, Conflicts, Walls and Terms",
+    "description": "Risk and compliance apps for new business intake and information barriers.",
+    "capabilities": [
+     "run conflict checks",
+     "enforce information barriers",
+     "manage engagement terms"
+    ]
+   },
+   {
+    "name": "Intapp Time",
+    "description": "Passive time capture for billable professionals.",
+    "capabilities": [
+     "capture billable time automatically"
+    ]
+   }
+  ],
+  "capabilities": [
+   "manage relationships and deals",
+   "track firm pipeline",
+   "map relationship strength from email",
+   "answer questions over firm data",
+   "summarize relationship history",
+   "draft client communications",
+   "capture engagement experience",
+   "search firm experience for pitches",
+   "locate internal experts",
+   "run agentic workflows across firm data",
+   "create governed client workspaces",
+   "run conflict checks",
+   "enforce information barriers",
+   "manage engagement terms",
+   "capture billable time automatically"
+  ],
+  "captures": [
+   "Structured data",
+   "Conversations & communications",
+   "Documents & content"
+  ],
+  "customers": [
+   "Consulting & professional services",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "Microsoft Office add-in",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Generative AI and agents over vertical firm data models (relationships, deals, matters, experience) on Microsoft Azure.",
+  "integrations": [
+   "Microsoft 365",
+   "Microsoft Teams",
+   "Microsoft Outlook"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Vertical data model for PS and financial firms",
+   "Broad installed base among top accounting, legal and PE firms"
+  ],
+  "news": [
+   "2025: announced Intapp Celeste agentic AI (unverified month)"
+  ],
+  "primary": "VERT.ps",
+  "categories": [
+   "VERT.ps",
+   "VERT.finance",
+   "PEOPLE.experts",
+   "OUT.rfp"
+  ],
+  "model": "suite",
+  "unique_angle": "Vertical suite owning relationship, experience and compliance data for PS firms.",
+  "verra": "partial",
+  "verra_reason": "Firm experience and relationship memory for PS and finance firms; not deliverable drafting from past documents.",
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [
+   "https://www.cbinsights.com/compare/intapp-vs-introhive-1"
+  ],
+  "notes": "Model knowledge. Batch notes conflict on ticker (INTA is correct). Employee bin from ~1,200 recalled headcount; Celeste naming/timing unverified. OUT.rfp included for pitch/experience support (weak)."
+ },
+ {
+  "cid": "K0839",
+  "name": "Dotmatics",
+  "website": "dotmatics.com",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "Siemens",
+  "hq_city": "Boston",
+  "hq_country": "United States",
+  "founded": 2005,
+  "founders": [],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "acquired by Siemens (announced 2025, ~$5.1B); previously Insight Partners-backed",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Insight Partners"
+  ],
+  "focus": "Scientific R&D informatics platform (Luma) and apps like GraphPad Prism and SnapGene that capture and unify lab data and experiments for AI-driven research.",
+  "problem": "R&D lab data is fragmented across instruments and tools, blocking reuse and AI.",
+  "products": [
+   {
+    "name": "Dotmatics Luma",
+    "description": "Lab data automation and scientific intelligence platform unifying instrument and experiment data.",
+    "capabilities": [
+     "unify lab data",
+     "automate instrument data capture",
+     "structure scientific data for ai"
+    ]
+   },
+   {
+    "name": "Dotmatics ELN and Register",
+    "description": "Electronic lab notebook and compound/biologics registration.",
+    "capabilities": [
+     "record experiments",
+     "register compounds and biologics"
+    ]
+   },
+   {
+    "name": "GraphPad Prism",
+    "description": "Scientific statistics and graphing software.",
+    "capabilities": [
+     "analyze and graph scientific data"
+    ]
+   },
+   {
+    "name": "Geneious and SnapGene",
+    "description": "Molecular biology sequence analysis and cloning design tools.",
+    "capabilities": [
+     "analyze sequences",
+     "design molecular cloning"
+    ]
+   }
+  ],
+  "capabilities": [
+   "unify lab data",
+   "automate instrument data capture",
+   "structure scientific data for ai",
+   "record experiments",
+   "register compounds and biologics",
+   "analyze and graph scientific data",
+   "analyze sequences",
+   "design molecular cloning"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Unified scientific data model and lab data pipelines prepared for ML and AI analysis.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Large installed base of scientific desktop apps (Prism, SnapGene)"
+  ],
+  "news": [
+   "2025: Siemens agreed to acquire Dotmatics for ~$5.1B (month unverified)"
+  ],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd"
+  ],
+  "model": "suite",
+  "unique_angle": "Scientific software portfolio unified on a lab data platform.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founded 2005 in UK; HQ Boston. Acquisition close date and headcount unverified."
+ },
+ {
+  "cid": "K0838",
+  "name": "Benchling (Benchling AI)",
+  "website": "benchling.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2012,
+  "founders": [
+   "Sajith Wickramasekara",
+   "Ashu Singhal"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Series F (2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$400M+ reported cumulative (model knowledge, not summed precisely)",
+  "last_round": {
+   "type": "Series F",
+   "amount_usd_m": 100,
+   "date": "2021-10",
+   "leads": [
+    "Franklin Templeton"
+   ]
+  },
+  "valuation_usd_m": 6100,
+  "investors": [
+   "Thrive Capital",
+   "Benchmark",
+   "Altimeter Capital",
+   "Franklin Templeton",
+   "Andreessen Horowitz"
+  ],
+  "focus": "R&D cloud and ELN capturing a biotech's experiments, samples and results as structured data, with Benchling AI that reasons over those records.",
+  "problem": "Biotech R&D knowledge is scattered across notebooks, spreadsheets and instruments.",
+  "products": [
+   {
+    "name": "Benchling R&D Cloud",
+    "description": "Unified platform: Notebook (ELN), Registry, Inventory, Workflows, Insights, Bioprocess.",
+    "capabilities": [
+     "record experiments",
+     "register biological entities",
+     "track samples and inventory",
+     "orchestrate lab workflows",
+     "analyze r&d data"
+    ]
+   },
+   {
+    "name": "Benchling AI",
+    "description": "AI assistants and agents over scientific records (search, data entry, research summaries).",
+    "capabilities": [
+     "answer questions over experimental records",
+     "summarize research data",
+     "automate data entry"
+    ]
+   },
+   {
+    "name": "Benchling Connect",
+    "description": "Instrument and data integrations into the R&D cloud.",
+    "capabilities": [
+     "automate instrument data capture"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record experiments",
+   "register biological entities",
+   "track samples and inventory",
+   "orchestrate lab workflows",
+   "analyze r&d data",
+   "answer questions over experimental records",
+   "summarize research data",
+   "automate data entry",
+   "automate instrument data capture"
+  ],
+  "captures": [
+   "Structured data",
+   "Documents & content"
+  ],
+  "customers": [
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM assistants and agents grounded in Benchling's structured scientific data model.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "System of record for many biotech R&D teams"
+  ],
+  "news": [
+   "2025: expanded Benchling AI assistants/agents (unverified details)"
+  ],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd"
+  ],
+  "model": "suite",
+  "unique_angle": "Biotech ELN incumbent adding AI on structured experimental data.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Valuation $6.1B at 2021 Series F; total raised not precisely known; headcount bin uncertain; Benchling AI feature names unverified."
+ },
+ {
+  "cid": "K0180",
+  "name": "Vectara",
+  "website": "vectara.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Palo Alto",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Amr Awadallah",
+   "Amin Ahmad",
+   "Tallat Shafaat"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2024)",
+  "total_raised_usd_m": 53.5,
+  "total_raised_text": "seed $28.5M (2023) + Series A $25M (2024); model knowledge + batch article",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 25,
+   "date": "2024-07",
+   "leads": [
+    "FPV Ventures",
+    "Race Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Race Capital",
+   "FPV Ventures"
+  ],
+  "focus": "RAG-as-a-service and agent platform that ingests enterprise documents and returns grounded, cited answers, with hallucination detection and correction.",
+  "problem": "Enterprises need trustworthy, hallucination-free AI answers over their own content.",
+  "products": [
+   {
+    "name": "Vectara Platform",
+    "description": "Managed RAG platform: ingestion, hybrid retrieval, reranking and grounded generation via API.",
+    "capabilities": [
+     "ingest enterprise documents",
+     "run hybrid semantic search",
+     "rerank retrieval results",
+     "generate cited answers"
+    ]
+   },
+   {
+    "name": "Vectara Agents / vectara-agentic",
+    "description": "Agentic RAG framework and platform for tool-using agents grounded in enterprise data.",
+    "capabilities": [
+     "build agentic rag applications"
+    ]
+   },
+   {
+    "name": "HHEM (Hughes Hallucination Evaluation Model)",
+    "description": "Open hallucination detection model and public leaderboard.",
+    "capabilities": [
+     "detect hallucinations",
+     "score factual consistency"
+    ]
+   },
+   {
+    "name": "Guardian agents / hallucination corrector",
+    "description": "Components that correct hallucinated answers.",
+    "capabilities": [
+     "correct hallucinated answers"
+    ]
+   },
+   {
+    "name": "Mockingbird",
+    "description": "RAG-tuned generative LLM.",
+    "capabilities": [
+     "generate grounded responses"
+    ]
+   },
+   {
+    "name": "Boomerang",
+    "description": "Embedding model for retrieval.",
+    "capabilities": [
+     "embed documents for retrieval"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest enterprise documents",
+   "run hybrid semantic search",
+   "rerank retrieval results",
+   "generate cited answers",
+   "build agentic rag applications",
+   "detect hallucinations",
+   "score factual consistency",
+   "correct hallucinated answers",
+   "generate grounded responses",
+   "embed documents for retrieval"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "End-to-end managed RAG with proprietary embedding, reranker and generation models plus hallucination evaluation/correction.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Hallucination leaderboard and HHEM credibility",
+   "Fully managed RAG stack with own models"
+  ],
+  "news": [
+   "2024-07: raised $25M Series A and launched Mockingbird LLM",
+   "2025: launched hallucination-correction guardian agents (unverified month)"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "APPLY.builders",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Managed RAG with trust focus (hallucination detection/correction).",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [
+   "https://uk.news.yahoo.com/vectara-lands-28-5m-supercharge-162155609.html"
+  ],
+  "notes": "Batch article covers the $28.5M (2023 seed). Series A details from model knowledge. Leadership changes in 2025 not verified."
+ },
+ {
+  "cid": "K0782",
+  "name": "Patronus AI",
+  "website": "patronus.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Anand Kannappan",
+   "Rebecca Qian"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2024)",
+  "total_raised_usd_m": 20,
+  "total_raised_text": "seed $3M + Series A $17M (model knowledge)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 17,
+   "date": "2024-05",
+   "leads": [
+    "Notable Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Notable Capital",
+   "Lightspeed Venture Partners"
+  ],
+  "focus": "Evaluation platform and judge models (e.g., Lynx) that check LLM and agent answers against enterprise source documents for hallucinations and errors.",
+  "problem": "Enterprises cannot trust RAG and agent outputs without automated, accurate evaluation.",
+  "products": [
+   {
+    "name": "Patronus evaluation platform",
+    "description": "Automated evaluation and experiments for LLM apps with evaluators and datasets.",
+    "capabilities": [
+     "evaluate llm outputs",
+     "run evaluation experiments",
+     "monitor production outputs"
+    ]
+   },
+   {
+    "name": "Lynx",
+    "description": "Open hallucination-detection model checking answers against retrieved context.",
+    "capabilities": [
+     "detect hallucinations against source documents"
+    ]
+   },
+   {
+    "name": "Glider",
+    "description": "Small judge model for custom evaluation criteria.",
+    "capabilities": [
+     "score outputs against custom rubrics"
+    ]
+   },
+   {
+    "name": "Percival",
+    "description": "Agent debugging/evaluation tool for agent traces.",
+    "capabilities": [
+     "debug agent traces"
+    ]
+   },
+   {
+    "name": "FinanceBench",
+    "description": "Benchmark for financial document QA.",
+    "capabilities": [
+     "benchmark document question answering"
+    ]
+   }
+  ],
+  "capabilities": [
+   "evaluate llm outputs",
+   "run evaluation experiments",
+   "monitor production outputs",
+   "detect hallucinations against source documents",
+   "score outputs against custom rubrics",
+   "debug agent traces",
+   "benchmark document question answering"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Trained judge/evaluator models (LLM-as-judge) specialized for hallucination and grounding checks.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Own open evaluator models (Lynx, Glider)",
+   "Research benchmarks like FinanceBench"
+  ],
+  "news": [
+   "2024-05: raised $17M Series A led by Notable Capital"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Research-led evaluator models for grounding and hallucination.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "AI evaluation, hallucination detection and observability for RAG/agents",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Mapped to MEM.rag as nearest category (no evaluation category). Percival naming (2025) unverified; HQ city assumed SF."
  }
 ]

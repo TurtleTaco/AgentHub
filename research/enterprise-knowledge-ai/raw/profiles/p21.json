@@ -2775,5 +2775,896 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge only; founders and funding unverified."
+ },
+ {
+  "cid": "K0908",
+  "name": "Salesloft",
+  "website": "salesloft.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Atlanta",
+  "hq_country": "United States",
+  "founded": 2011,
+  "founders": [
+   "Kyle Porter",
+   "David Bonnette"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Growth/PE",
+  "stage_raw": "Vista Equity Partners majority investment (2021-22); merger with Clari announced 2025",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Vista Equity Partners",
+   "Insight Partners",
+   "Emergence Capital",
+   "Shasta Ventures"
+  ],
+  "focus": "Revenue orchestration platform whose Conversations module captures call insights into deal workflows, plus Rhythm signal engine, Drift chat and AI agents.",
+  "problem": "Sellers need prioritized actions and deal context from scattered buyer signals.",
+  "products": [
+   {
+    "name": "Salesloft Cadence",
+    "description": "Multichannel sales engagement and sequencing.",
+    "capabilities": [
+     "sequence outreach",
+     "draft outreach emails"
+    ]
+   },
+   {
+    "name": "Salesloft Conversations",
+    "description": "Conversation intelligence recording calls with transcripts, summaries and coaching.",
+    "capabilities": [
+     "record sales calls",
+     "transcribe calls",
+     "summarize calls",
+     "coach reps"
+    ]
+   },
+   {
+    "name": "Rhythm",
+    "description": "AI signal-to-action engine prioritizing seller tasks from buyer signals.",
+    "capabilities": [
+     "prioritize seller actions",
+     "generate deal signals"
+    ]
+   },
+   {
+    "name": "Salesloft Deals & Forecast",
+    "description": "Deal inspection and forecasting from captured activity.",
+    "capabilities": [
+     "inspect deal risk",
+     "forecast revenue"
+    ]
+   },
+   {
+    "name": "Drift",
+    "description": "Conversational marketing chat and AI chat agents for website buyers (acquired 2024).",
+    "capabilities": [
+     "chat with website visitors",
+     "qualify inbound leads"
+    ]
+   },
+   {
+    "name": "Salesloft AI agents",
+    "description": "Agents automating research, follow-up and deal tasks (naming unverified).",
+    "capabilities": [
+     "research accounts",
+     "automate sales tasks"
+    ]
+   }
+  ],
+  "capabilities": [
+   "sequence outreach",
+   "draft outreach emails",
+   "record sales calls",
+   "transcribe calls",
+   "summarize calls",
+   "coach reps",
+   "prioritize seller actions",
+   "generate deal signals",
+   "inspect deal risk",
+   "forecast revenue",
+   "chat with website visitors",
+   "qualify inbound leads",
+   "research accounts",
+   "automate sales tasks"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions",
+   "Structured data"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Marketing & brand teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Meeting bot",
+   "Browser extension",
+   "Microsoft Office add-in"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ML signal scoring plus generative AI over call, email and CRM data; conversation intelligence module.",
+  "integrations": [
+   "Salesforce",
+   "Microsoft Dynamics 365",
+   "HubSpot",
+   "Zoom",
+   "Microsoft Teams",
+   "Gmail",
+   "Outlook"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Large engagement installed base",
+   "Rhythm signal-to-action engine",
+   "Drift for inbound conversations"
+  ],
+  "news": [
+   "2024-02: acquired Drift",
+   "2025: merger with Clari announced (unverified date/terms)"
+  ],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "OUT.sales"
+  ],
+  "model": "platform",
+  "unique_angle": "Orchestrates actions from signals; CI is one input",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Marked adjacent: sales engagement platform with CI module. Vista deal date and Clari merger details unverified; investor list partial."
+ },
+ {
+  "cid": "K0913",
+  "name": "Sybill",
+  "website": "sybill.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Gorish Aggarwal",
+   "Nishit Asnani"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A ~$11M led by Greycroft reported (model knowledge, unverified)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 11,
+   "date": null,
+   "leads": [
+    "Greycroft"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Greycroft"
+  ],
+  "focus": "AI sales assistant capturing call and email context into deal summaries, automatic CRM updates, follow-up emails and an Ask-style assistant over deals.",
+  "problem": "Reps spend hours on notes, CRM entry and follow-ups after every call.",
+  "products": [
+   {
+    "name": "Sybill Magic Summaries",
+    "description": "Structured call summaries and CRM field updates after each meeting.",
+    "capabilities": [
+     "record sales calls",
+     "summarize calls",
+     "auto fill crm fields"
+    ]
+   },
+   {
+    "name": "Sybill follow-up emails",
+    "description": "Drafts personalized follow-ups from call context.",
+    "capabilities": [
+     "draft follow up emails"
+    ]
+   },
+   {
+    "name": "Ask Sybill / deal summaries",
+    "description": "Q&A and rolling deal summaries across calls and emails.",
+    "capabilities": [
+     "answer questions about deals",
+     "summarize deals",
+     "prepare meeting briefs"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record sales calls",
+   "summarize calls",
+   "auto fill crm fields",
+   "draft follow up emails",
+   "answer questions about deals",
+   "summarize deals",
+   "prepare meeting briefs"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Web app",
+   "Slack / Teams",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM summarization and extraction over transcripts and emails; earlier multimodal (body-language) cue analysis.",
+  "integrations": [
+   "Salesforce",
+   "HubSpot",
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams",
+   "Gmail",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Rep-first assistant rather than manager analytics",
+   "Deal memory across calls and emails"
+  ],
+  "news": [],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Rep-centric AI assistant focused on post-call admin automation",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founders, Series A amount/lead and HQ unverified."
+ },
+ {
+  "cid": "K0917",
+  "name": "Winn.ai",
+  "website": "winn.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tel Aviv",
+  "hq_country": "Israel",
+  "founded": 2021,
+  "founders": [
+   "Eldad Postan-Koren"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed (rounds unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Real-time AI sales assistant tracking methodology during calls and writing captured call data into CRM fields as the meeting happens.",
+  "problem": "Reps miss qualification steps and must update CRM manually after calls.",
+  "products": [
+   {
+    "name": "Winn.ai real-time assistant",
+    "description": "Live meeting assistant tracking playbook topics (e.g., MEDDIC) and capturing answers into CRM.",
+    "capabilities": [
+     "track playbook in real time",
+     "auto fill crm fields",
+     "summarize calls",
+     "prepare meeting briefs"
+    ]
+   }
+  ],
+  "capabilities": [
+   "track playbook in real time",
+   "auto fill crm fields",
+   "summarize calls",
+   "prepare meeting briefs"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Meeting bot",
+   "Desktop / screen capture",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Real-time transcription and LLM classification of call content against sales playbooks and CRM schemas.",
+  "integrations": [
+   "Salesforce",
+   "HubSpot",
+   "Zoom",
+   "Google Meet",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Real-time CRM capture during calls",
+   "Methodology tracking live"
+  ],
+  "news": [],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue"
+  ],
+  "model": "point",
+  "unique_angle": "Captures CRM data live in-call rather than post-call",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; co-founders beyond CEO and funding (reported ~$18M Series A) unverified."
+ },
+ {
+  "cid": "K0906",
+  "name": "ZoomInfo (Chorus)",
+  "website": "zoominfo.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Vancouver, Washington",
+  "hq_country": "United States",
+  "founded": 2007,
+  "founders": [
+   "Henry Schuck",
+   "Kirk Brown"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (NASDAQ; ticker GTM per 2025 change, verify)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Chorus conversation intelligence records sales calls into searchable customer insights inside ZoomInfo, feeding ZoomInfo Copilot and GTM workflows alongside its external B2B data.",
+  "problem": "Go-to-market teams need customer insight and account context to prioritize and personalize selling.",
+  "products": [
+   {
+    "name": "Chorus by ZoomInfo",
+    "description": "Conversation intelligence recording, transcribing and analyzing sales calls (acquired 2021).",
+    "capabilities": [
+     "record sales calls",
+     "transcribe calls",
+     "track call topics",
+     "coach reps",
+     "search across calls"
+    ]
+   },
+   {
+    "name": "ZoomInfo Copilot",
+    "description": "AI GTM assistant combining ZoomInfo data, CRM and Chorus conversation signals into account briefs and actions.",
+    "capabilities": [
+     "prepare account briefs",
+     "generate deal signals",
+     "draft outreach emails"
+    ]
+   },
+   {
+    "name": "GTM Workspace / GTM Studio",
+    "description": "AI-native GTM workspace and data studio (2025, naming unverified).",
+    "capabilities": [
+     "unify gtm data",
+     "build audience segments"
+    ]
+   }
+  ],
+  "capabilities": [
+   "record sales calls",
+   "transcribe calls",
+   "track call topics",
+   "coach reps",
+   "search across calls",
+   "prepare account briefs",
+   "generate deal signals",
+   "draft outreach emails",
+   "unify gtm data",
+   "build audience segments"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Marketing & brand teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Meeting bot",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Chorus speech/NLP models plus generative AI combining first-party call data with ZoomInfo's third-party B2B dataset.",
+  "integrations": [
+   "Salesforce",
+   "HubSpot",
+   "Microsoft Dynamics 365",
+   "Zoom",
+   "Microsoft Teams",
+   "Outlook",
+   "Gmail"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Joins conversation data with large B2B contact database"
+  ],
+  "news": [
+   "2025: changed ticker to GTM and launched GTM Workspace (unverified)"
+  ],
+  "primary": "CONV.revenue",
+  "categories": [
+   "CONV.revenue",
+   "OUT.sales"
+  ],
+  "model": "suite",
+  "unique_angle": "CI bundled with a third-party B2B data platform",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Incumbent; only Chorus/Copilot profiled. Chorus acquired 2021 (~$575M, model knowledge). Main ZoomInfo data asset is external (out of scope); ticker change and 2025 products unverified."
+ },
+ {
+  "cid": "K0001",
+  "name": "1up",
+  "website": "1up.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed",
+  "total_raised_usd_m": null,
+  "total_raised_text": "$2.5M seed at emergence (2023, VentureBeat); later ~$5.25M total reported (unverified)",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 2.5,
+   "date": "2023",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Captures product, security and sales knowledge from company docs, sites and tools into a knowledge engine that auto-answers RFPs, security questionnaires and rep questions.",
+  "problem": "Sales and solutions teams waste hours answering repetitive RFP, security and product questions.",
+  "products": [
+   {
+    "name": "1up Knowledge Engine",
+    "description": "Ingests docs, websites and tools into a unified sales knowledge base kept fresh automatically.",
+    "capabilities": [
+     "ingest documents",
+     "sync knowledge sources",
+     "maintain answer library"
+    ]
+   },
+   {
+    "name": "1up RFP & Questionnaire Automation",
+    "description": "Bulk-drafts RFP, RFI and security questionnaire responses with citations.",
+    "capabilities": [
+     "draft rfp responses",
+     "answer security questionnaires",
+     "cite source documents"
+    ]
+   },
+   {
+    "name": "1up Sales Assistant",
+    "description": "Answers rep and customer product questions in Slack/Teams and browser.",
+    "capabilities": [
+     "answer product questions",
+     "handle sales objections"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest documents",
+   "sync knowledge sources",
+   "maintain answer library",
+   "draft rfp responses",
+   "answer security questionnaires",
+   "cite source documents",
+   "answer product questions",
+   "handle sales objections"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG over connected company content with LLM drafting and citations.",
+  "integrations": [
+   "Google Drive",
+   "Confluence",
+   "Notion",
+   "Slack",
+   "Microsoft Teams",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Covers RFPs, security questionnaires and live rep Q&A in one engine"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "OUT.security",
+   "OUT.sales"
+  ],
+  "model": "point",
+  "unique_angle": "Knowledge-engine approach without manual answer-library curation",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from the company's past proposals and approved content.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://venturebeat.com/ai/1up-emerges-from-stealth-with-2-5m-for-sales-ai-that-answers-customer-objections-fills-out-rfps"
+  ],
+  "notes": "Seed per batch evidence; founders, HQ city, integrations list from model knowledge (unverified)."
+ },
+ {
+  "cid": "K0011",
+  "name": "Arphie",
+  "website": "arphie.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Dean Shu",
+   "Michael Chen"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed",
+  "total_raised_usd_m": 2.9,
+  "total_raised_text": "$2.9M seed (Nov 2024, Axios); later rounds unverified",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 2.9,
+   "date": "2024-11",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI-native RFP, security questionnaire and DDQ automation that drafts answers from live-connected company knowledge (Drive, SharePoint, Confluence, websites) rather than a static library.",
+  "problem": "Proposal and security teams maintain stale answer libraries and spend days on each RFP.",
+  "products": [
+   {
+    "name": "Arphie RFP & Questionnaire platform",
+    "description": "Imports RFPs/questionnaires and drafts cited answers from connected sources with confidence scores.",
+    "capabilities": [
+     "draft rfp responses",
+     "answer security questionnaires",
+     "answer ddqs",
+     "cite source documents",
+     "score answer confidence"
+    ]
+   },
+   {
+    "name": "Arphie Knowledge (live connections)",
+    "description": "Connects to company repositories and keeps an AI-maintained answer base current, deduplicating stale Q&A.",
+    "capabilities": [
+     "sync knowledge sources",
+     "deduplicate answer library",
+     "flag outdated content"
+    ]
+   },
+   {
+    "name": "Arphie browser extension",
+    "description": "Answers questionnaires inside procurement portals and web forms (model knowledge, verify).",
+    "capabilities": [
+     "fill portal questionnaires"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft rfp responses",
+   "answer security questionnaires",
+   "answer ddqs",
+   "cite source documents",
+   "score answer confidence",
+   "sync knowledge sources",
+   "deduplicate answer library",
+   "flag outdated content",
+   "fill portal questionnaires"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Microsoft Office add-in"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Agentic RAG over live-connected repositories with LLM drafting, citations and confidence scoring.",
+  "integrations": [
+   "Google Drive",
+   "SharePoint",
+   "Confluence",
+   "Notion",
+   "Seismic",
+   "Highspot",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Live connections instead of static Q&A library",
+   "AI-native from founding"
+  ],
+  "news": [
+   "2024-11: raised $2.9M seed"
+  ],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Live-connected sources replace manually curated answer libraries",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from the company's past proposals and approved content.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.axios.com/pro/fintech-deals/2024/11/14/ai-driven-rfp-startup-arphie-seed"
+  ],
+  "notes": "Seed per batch evidence; founders, leads, HQ city and integrations from model knowledge (unverified). A later Series A (2025) is possible but unverified."
+ },
+ {
+  "cid": "K0018",
+  "name": "AutoRFP.ai",
+  "website": "autorfp.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Australia",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Generates RFP and security questionnaire responses from a company's approved content library and past proposals.",
+  "problem": "Bid teams spend too long drafting repetitive RFP and questionnaire answers.",
+  "products": [
+   {
+    "name": "AutoRFP.ai",
+    "description": "AI RFP response platform drafting answers from past proposals and a curated content library, exporting to original formats.",
+    "capabilities": [
+     "draft rfp responses",
+     "answer security questionnaires",
+     "maintain answer library",
+     "import past proposals",
+     "export to original format"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft rfp responses",
+   "answer security questionnaires",
+   "maintain answer library",
+   "import past proposals",
+   "export to original format"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM drafting with retrieval over the customer's approved content library.",
+  "integrations": [
+   "Google Drive",
+   "SharePoint",
+   "Salesforce",
+   "HubSpot"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Simple AI-first RFP tool with unlimited-user pricing (unverified)"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Lightweight AI-first RFP tool from Australia",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from the company's past proposals and approved content.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://slashdot.org/software/p/Loopio/alternatives"
+  ],
+  "notes": "Model knowledge; founder (believed Jasper Cooper), city, funding unverified."
+ },
+ {
+  "cid": "K0019",
+  "name": "Avnio",
+  "website": "avnio.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Salesforce-native platform answering RFPs, RFIs and security/ESG questionnaires from a curated central knowledge library with AI drafting.",
+  "problem": "Salesforce-centric sales teams answer RFx outside CRM with fragmented content.",
+  "products": [
+   {
+    "name": "Avnio RFx",
+    "description": "Salesforce-native RFx and questionnaire response with AI-generated answers from a knowledge library.",
+    "capabilities": [
+     "draft rfp responses",
+     "answer security questionnaires",
+     "maintain answer library",
+     "track rfx in crm"
+    ]
+   },
+   {
+    "name": "Avnio Knowledge Library",
+    "description": "Central approved-answer repository with review workflows (naming unverified).",
+    "capabilities": [
+     "review and approve answers",
+     "flag outdated content"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft rfp responses",
+   "answer security questionnaires",
+   "maintain answer library",
+   "track rfx in crm",
+   "review and approve answers",
+   "flag outdated content"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Generative AI drafting over a curated answer library inside Salesforce.",
+  "integrations": [
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Runs natively inside Salesforce"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Salesforce-native RFx response",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from the company's past proposals and approved content.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.capterra.ca/alternatives/211472/avnio-rfx"
+  ],
+  "notes": "Thin evidence; HQ, founders, funding unknown. Product details mostly inferred from batch one-liners."
  }
 ]

@@ -1657,5 +1657,977 @@
    "https://tech.eu/2025/06/09/altura-raises-eur8m-for-ai-powered-bid-management-platform/"
   ],
   "notes": "Funding and Tendara acquisition from batch evidence; USD amount converted at ~1.14 USD/EUR. Round leads not recorded. HQ city (likely Amsterdam), founders, founding year unverified; knowledge-grounding unverified."
+ },
+ {
+  "cid": "K0017",
+  "name": "AutogenAI",
+  "website": "autogenai.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "UK",
+  "founded": 2022,
+  "founders": [
+   "Sean Williams"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A ($22.3M, 2023, Blossom Capital); later rounds unverified",
+  "total_raised_usd_m": 22.3,
+  "total_raised_text": "$22.3M round led by Blossom Capital (2023) per batch; later rounds, if any, unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 22.3,
+   "date": "2023",
+   "leads": [
+    "Blossom Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Blossom Capital"
+  ],
+  "focus": "Bid and proposal writing AI that drafts tenders, RFP responses and grant applications from an organisation's library of past bids and approved knowledge.",
+  "problem": "Bid teams spend weeks writing proposals and can't reuse winning content efficiently.",
+  "products": [
+   {
+    "name": "AutogenAI platform",
+    "description": "Generative bid-writing workspace: analyses tender questions, drafts and rewrites answers in the company's voice from its knowledge library.",
+    "capabilities": [
+     "analyze tender questions",
+     "draft bid answers from past bids",
+     "rewrite content in company voice",
+     "enforce word limits and compliance",
+     "plan bid responses"
+    ]
+   },
+   {
+    "name": "Knowledge library",
+    "description": "Repository of past bids, case studies and approved content used to ground generated answers.",
+    "capabilities": [
+     "store approved bid content",
+     "retrieve relevant past answers",
+     "cite evidence and case studies"
+    ]
+   }
+  ],
+  "capabilities": [
+   "analyze tender questions",
+   "draft bid answers from past bids",
+   "rewrite content in company voice",
+   "enforce word limits and compliance",
+   "plan bid responses",
+   "store approved bid content",
+   "retrieve relevant past answers",
+   "cite evidence and case studies"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Consulting & professional services",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "Microsoft Office add-in"
+  ],
+  "deployment": [],
+  "ai_approach": "Retrieval over the customer's past bids and content library combined with LLM drafting tuned for bid-writing best practice.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Founded by a professional bid writer",
+   "Large UK public-sector supplier base, expanding to US/AU"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Bid-writing methodology baked into generation for large, scored tenders.",
+  "verra": "partial",
+  "verra_reason": "Drafts proposal deliverables from the organisation's past bids and knowledge library.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://autogenai.com/?p=8222"
+  ],
+  "notes": "Funding per batch evidence. Possible later (2024-2025) larger round not verified. Office add-in surface and 'Public sector' customer tag (suppliers plus some public bodies) from memory. Headcount unknown (likely 100+)."
+ },
+ {
+  "cid": "K0021",
+  "name": "Bidaya",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Microsoft Word add-in generating tailored proposal content from the firm's past winning proposals.",
+  "problem": "Proposal writers rewrite content that already exists in past winning bids.",
+  "products": [
+   {
+    "name": "Bidaya Word add-in",
+    "description": "Word add-in that retrieves and adapts content from past winning proposals into new drafts.",
+    "capabilities": [
+     "draft proposal content in word",
+     "reuse past winning proposals",
+     "tailor content to new bids"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft proposal content in word",
+   "reuse past winning proposals",
+   "tailor content to new bids"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Microsoft Office add-in"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM drafting in Word grounded in the firm's past proposals.",
+  "integrations": [
+   "Microsoft Word"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Lives entirely inside Word"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Word-native drafting from past winning proposals.",
+  "verra": "partial",
+  "verra_reason": "Drafts proposals in Word from the firm's own past winning proposals.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://marketplace.microsoft.com/en-sg/product/WA200002578"
+  ],
+  "notes": "Only evidence is a Microsoft Marketplace listing. Company, HQ, founding, funding all unknown."
+ },
+ {
+  "cid": "K0022",
+  "name": "Bidhive",
+  "website": "bidhive.com",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Responsive",
+  "hq_city": null,
+  "hq_country": "Australia",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Responsive (May 2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Bid management platform for planning, collaboration and compliance where AI drafts responses from approved company content libraries.",
+  "problem": "Bid teams juggle documents, deadlines and reusable content across disconnected tools.",
+  "products": [
+   {
+    "name": "Bidhive platform",
+    "description": "End-to-end bid and proposal management: pipeline, planning, compliance, collaboration and analytics.",
+    "capabilities": [
+     "manage bid pipeline",
+     "plan bid tasks",
+     "track compliance requirements",
+     "report bid analytics"
+    ]
+   },
+   {
+    "name": "Bidhive AI / content library",
+    "description": "AI drafting and review of responses from an approved content library.",
+    "capabilities": [
+     "draft responses from content library",
+     "store approved bid content",
+     "review draft quality"
+    ]
+   }
+  ],
+  "capabilities": [
+   "manage bid pipeline",
+   "plan bid tasks",
+   "track compliance requirements",
+   "report bid analytics",
+   "draft responses from content library",
+   "store approved bid content",
+   "review draft quality"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Consulting & professional services",
+   "AEC & construction"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM drafting grounded in an approved bid content library within a bid-management workflow.",
+  "integrations": [
+   "Microsoft 365",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Bid management workflow plus content library",
+   "Now part of Responsive's RFP suite"
+  ],
+  "news": [
+   "2025-05: acquired by Responsive to expand in Australia and Asia-Pacific"
+  ],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Bid management and pipeline discipline rather than just answer generation.",
+  "verra": "partial",
+  "verra_reason": "Drafts bid responses from approved company content libraries.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://www.businesswire.com/news/home/20250513768176/en/Responsive-Acquires-Bidhive-to-Accelerate-Growth-in-Australia-and-Asia-Pacific"
+  ],
+  "notes": "Acquisition per batch evidence. Founders, founding year, HQ city (likely Melbourne), pre-acquisition funding unverified; integrations and AEC customer tag from memory."
+ },
+ {
+  "cid": "K0023",
+  "name": "BidRight",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI bid writing for UK digital agencies and consultancies bidding on public-sector work.",
+  "problem": "Small agencies lack bid-writing capacity for public-sector frameworks.",
+  "products": [
+   {
+    "name": "BidRight",
+    "description": "AI assistant drafting public-sector bid responses for digital agencies.",
+    "capabilities": [
+     "draft public-sector bid responses",
+     "analyze tender questions"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft public-sector bid responses",
+   "analyze tender questions"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Consulting & professional services",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM drafting of bid answers; use of company content unverified.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Niche: UK digital agencies bidding into public-sector frameworks.",
+  "verra": "partial",
+  "verra_reason": "Bid drafting; grounding in the company's own past content unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.producthunt.com/p/bidright"
+  ],
+  "notes": "Evidence thin (Product Hunt only). Website, founders, funding unknown; company-content grounding unverified."
+ },
+ {
+  "cid": "K0024",
+  "name": "BidScript",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI bid and proposal management software for drafting tender responses.",
+  "problem": "Bid writing is slow and manual for UK suppliers.",
+  "products": [
+   {
+    "name": "BidScript",
+    "description": "AI bid and proposal management and drafting tool.",
+    "capabilities": [
+     "draft bid responses",
+     "manage bid process"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft bid responses",
+   "manage bid process"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM-assisted bid drafting; grounding in company content unverified.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Unknown; thin evidence.",
+  "verra": "partial",
+  "verra_reason": "Bid drafting; grounding in the company's own past content unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://linkedin.com/company/bidscript"
+  ],
+  "notes": "Evidence thin (LinkedIn only). Website, founders, funding unknown; capabilities inferred."
+ },
+ {
+  "cid": "K0025",
+  "name": "bidtogether (Executive Compass)",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "Product of bid-writing consultancy Executive Compass",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI-assisted SME bid writing platform built by bid-writing consultancy Executive Compass.",
+  "problem": "SMEs lack bid-writing expertise to win public-sector tenders.",
+  "products": [
+   {
+    "name": "bidtogether",
+    "description": "AI-assisted bid writing for SMEs, informed by a bid consultancy's methodology.",
+    "capabilities": [
+     "draft bid responses",
+     "guide sme bid writing"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft bid responses",
+   "guide sme bid writing"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "SMBs",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM drafting guided by consultancy bid-writing methodology; company-content grounding unverified.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Built by an established bid-writing consultancy"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Consultancy know-how productised for SMEs.",
+  "verra": "partial",
+  "verra_reason": "Bid drafting; grounding in the company's own past content unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.prolificnorth.co.uk/?p=139688"
+  ],
+  "notes": "Evidence thin. Parent consultancy Executive Compass (UK); website, launch date, ownership details unverified."
+ },
+ {
+  "cid": "K0026",
+  "name": "Bidwel",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Tender discovery plus fine-tuned AI that drafts bids from the company's past bids and staff CVs.",
+  "problem": "Finding relevant tenders and writing bids from scratch is slow.",
+  "products": [
+   {
+    "name": "Bidwel",
+    "description": "Tender discovery and AI drafting of bid responses using the company's past bids and CVs.",
+    "capabilities": [
+     "discover relevant tenders",
+     "draft bids from past bids",
+     "reuse staff cvs in bids",
+     "fine-tune model on company bids"
+    ]
+   }
+  ],
+  "capabilities": [
+   "discover relevant tenders",
+   "draft bids from past bids",
+   "reuse staff cvs in bids",
+   "fine-tune model on company bids"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs",
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Model fine-tuned on the customer's past bids and CVs (per listing) plus tender search.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Fine-tunes on company's own bids and CVs"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft",
+   "MEM.models"
+  ],
+  "model": "point",
+  "unique_angle": "Per-company fine-tuning on past bids and CVs.",
+  "verra": "partial",
+  "verra_reason": "Drafts bids from the company's own past bids and CVs.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.producthunt.com/posts/bidwel"
+  ],
+  "notes": "Evidence thin (Product Hunt). Website, founders, funding unknown; fine-tuning claim per batch one-liner, unverified."
+ },
+ {
+  "cid": "K0027",
+  "name": "Bidwin AI",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Claude plugin that drafts UK public-sector bids for bid managers.",
+  "problem": "Bid managers need faster first drafts of UK tender responses.",
+  "products": [
+   {
+    "name": "Bidwin AI",
+    "description": "Plugin running inside Claude (requires Claude Pro) to draft and review UK bids.",
+    "capabilities": [
+     "draft uk bid responses",
+     "review bid answers"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft uk bid responses",
+   "review bid answers"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [],
+  "deployment": [],
+  "ai_approach": "Packaged prompts/skills on top of Anthropic Claude; company-content grounding unverified.",
+  "integrations": [
+   "Claude"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Delivered as a Claude plugin, not a standalone app"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Bid-writing expertise packaged as a Claude plugin.",
+  "verra": "partial",
+  "verra_reason": "Bid drafting; grounding in the company's own past content unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.capterra.co.uk/software/1111286/Bidwin-AI"
+  ],
+  "notes": "Evidence thin (Capterra listing). Surface (Claude plugin) has no matching ontology value. Website, founders, funding unknown."
+ },
+ {
+  "cid": "K0028",
+  "name": "BidWriter",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI tender writing, framework tracking and bid pipeline management for UK teams.",
+  "problem": "UK suppliers struggle to track frameworks and write tenders efficiently.",
+  "products": [
+   {
+    "name": "BidWriter",
+    "description": "AI tender writing with framework tracking and bid pipeline.",
+    "capabilities": [
+     "draft tender responses",
+     "track public frameworks",
+     "manage bid pipeline"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft tender responses",
+   "track public frameworks",
+   "manage bid pipeline"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM tender drafting; content grounding unverified.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Combines framework tracking with drafting.",
+  "verra": "partial",
+  "verra_reason": "Bid drafting; grounding in the company's own past content unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.capterra.com/p/10048048/BidWriter/"
+  ],
+  "notes": "Evidence thin (Capterra listing). Website, founders, funding unknown."
+ },
+ {
+  "cid": "K0033",
+  "name": "Brainial",
+  "website": "brainial.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Netherlands",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Angel investment (Pieter Schoen, 2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Pieter Schoen"
+  ],
+  "focus": "AI tender assistant that analyses tender documents and drafts bid answers from the company's knowledge base.",
+  "problem": "Bid teams spend days reading tenders and searching for reusable answers.",
+  "products": [
+   {
+    "name": "Brainial AI Tender Assistant",
+    "description": "Analyses tender documents, extracts requirements, supports bid/no-bid and drafts answers from the company's knowledge base.",
+    "capabilities": [
+     "analyze tender documents",
+     "extract requirements",
+     "support bid/no-bid decisions",
+     "draft bid answers from knowledge base",
+     "search company bid knowledge"
+    ]
+   }
+  ],
+  "capabilities": [
+   "analyze tender documents",
+   "extract requirements",
+   "support bid/no-bid decisions",
+   "draft bid answers from knowledge base",
+   "search company bid knowledge"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "AEC & construction",
+   "Consulting & professional services"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM document analysis and retrieval-grounded drafting over the company's bid knowledge base.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Tender analysis plus knowledge-base answer generation"
+  ],
+  "news": [
+   "2025: angel investment from Pieter Schoen"
+  ],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Dutch/European tender analysis with company knowledge base.",
+  "verra": "partial",
+  "verra_reason": "Drafts bid answers from the company's own knowledge base.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://siliconcanals.com/brainial-raises-fresh-funding"
+  ],
+  "notes": "Funding per batch evidence (amount undisclosed). Founders, founding year, HQ city unverified; customer segments inferred."
+ },
+ {
+  "cid": "K0114",
+  "name": "mytender.io",
+  "website": "mytender.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI bid writing for UK contractors and suppliers, drafting tenders from a company's past bids and content library.",
+  "problem": "SME contractors lack time and staff to write competitive tenders.",
+  "products": [
+   {
+    "name": "mytender.io",
+    "description": "AI bid writing platform: tender question analysis, drafting from the company's content library, and compliance checks.",
+    "capabilities": [
+     "analyze tender questions",
+     "draft bids from past bids",
+     "store company bid content",
+     "check bid compliance"
+    ]
+   }
+  ],
+  "capabilities": [
+   "analyze tender questions",
+   "draft bids from past bids",
+   "store company bid content",
+   "check bid compliance"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "AEC & construction",
+   "SMBs",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM drafting grounded in the customer's uploaded past bids and company documents.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Focus on UK contractors and SME suppliers"
+  ],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "SME contractor-focused tender drafting from past bids.",
+  "verra": "partial",
+  "verra_reason": "Drafts tenders from the company's past bids and content.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://g2.com/products/mytender-io/reviews"
+  ],
+  "notes": "Evidence: G2 reviews page. Founders, founding year (~2023?), funding unknown."
+ },
+ {
+  "cid": "K0166",
+  "name": "Tenderforge",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "UK",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI bid management platform drafting UK public-sector tender responses.",
+  "problem": "UK public-sector tenders are time-consuming to answer.",
+  "products": [
+   {
+    "name": "Tenderforge",
+    "description": "AI bid management and drafting of public-sector tender responses.",
+    "capabilities": [
+     "draft tender responses",
+     "manage bid process"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft tender responses",
+   "manage bid process"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "LLM-assisted tender drafting; content grounding unverified.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [],
+  "news": [],
+  "primary": "OUT.rfp",
+  "categories": [
+   "OUT.rfp",
+   "APPLY.draft"
+  ],
+  "model": "point",
+  "unique_angle": "Unknown; thin evidence.",
+  "verra": "partial",
+  "verra_reason": "Bid drafting; grounding in the company's own past content unverified.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://www.capterra.com/p/10050139/Tenderforge/"
+  ],
+  "notes": "Evidence thin (Capterra listing). Website, founders, funding unknown."
  }
 ]

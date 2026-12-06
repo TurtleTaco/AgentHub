@@ -1662,5 +1662,869 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge; founder Ted Blosser confident, others unknown. Series C (~2021) and total raised (~$67M) unverified, not entered."
+ },
+ {
+  "cid": "K0108",
+  "name": "Marble Cognition",
+  "website": null,
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "$3.75M raise (Nov 2026); round type unverified",
+  "total_raised_usd_m": 3.75,
+  "total_raised_text": "Only known round: $3.75M per SiliconANGLE headline (2026-11)",
+  "last_round": {
+   "type": "Seed (assumed)",
+   "amount_usd_m": 3.75,
+   "date": "2026-11",
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI agent workers that watch how employees perform knowledge tasks, learn the workflow, and then automate those tasks.",
+  "problem": "Automating knowledge work requires costly process documentation and bespoke automation builds.",
+  "products": [
+   {
+    "name": "AI agent workers",
+    "description": "Agents that observe employees' on-screen work, learn workflows and execute them autonomously.",
+    "capabilities": [
+     "observe employee workflows",
+     "learn workflows by demonstration",
+     "automate knowledge tasks"
+    ]
+   }
+  ],
+  "capabilities": [
+   "observe employee workflows",
+   "learn workflows by demonstration",
+   "automate knowledge tasks"
+  ],
+  "captures": [
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Desktop / screen capture"
+  ],
+  "deployment": [],
+  "ai_approach": "Learning-by-observation: models watch human task execution and convert it into agent behaviour.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Learns tasks by watching people rather than explicit programming"
+  ],
+  "news": [
+   "2026-11: raised $3.75M for AI agent workers that watch and learn how people work"
+  ],
+  "primary": "FLOW.observe",
+  "categories": [
+   "FLOW.observe",
+   "APPLY.workers"
+  ],
+  "model": "point",
+  "unique_angle": "Very early-stage observe-then-automate agent workers.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [
+   "https://siliconangle.com/2026/11/02/marble-cognition-raises-3-75m-for-its-ai-agent-workers-that-watch-and-learn-how-people-work/"
+  ],
+  "notes": "Only evidence is the SiliconANGLE URL/headline; website, HQ, founders, investors unknown. Round type assumed seed."
+ },
+ {
+  "cid": "K0122",
+  "name": "Orby AI",
+  "website": "orby.ai",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Uniphore",
+  "hq_city": "Mountain View",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Bella Liu",
+   "Will Lu"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Series A (2024), then acquired by Uniphore (2025)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 30,
+   "date": "2024-06",
+   "leads": [
+    "Wing Venture Capital",
+    "WndrCo"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Wing Venture Capital",
+   "WndrCo"
+  ],
+  "focus": "Enterprise agents that observe employees' repetitive cross-application workflows and use a large action model to learn and automate them.",
+  "problem": "Traditional RPA needs manual process mapping and breaks easily; much repetitive work stays manual.",
+  "products": [
+   {
+    "name": "Orby AI platform",
+    "description": "Observes user actions across apps, discovers automation opportunities and generates automations.",
+    "capabilities": [
+     "observe employee workflows",
+     "discover automation opportunities",
+     "generate automations from observation",
+     "automate knowledge tasks"
+    ]
+   },
+   {
+    "name": "ActIO large action model",
+    "description": "Proprietary large action model trained to understand and execute UI actions.",
+    "capabilities": [
+     "execute ui actions with ai",
+     "learn workflows by demonstration"
+    ]
+   }
+  ],
+  "capabilities": [
+   "observe employee workflows",
+   "discover automation opportunities",
+   "generate automations from observation",
+   "automate knowledge tasks",
+   "execute ui actions with ai",
+   "learn workflows by demonstration"
+  ],
+  "captures": [
+   "Workflows & screen activity"
+  ],
+  "customers": [
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Desktop / screen capture",
+   "Browser extension",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Large action model (ActIO) learns from observed user actions and generates and executes cross-app automations ('generative process automation').",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Proprietary large action model for UI automation",
+   "Learns processes by observation, no manual mapping"
+  ],
+  "news": [
+   "2024-06: raised $30M Series A (Wing VC, WndrCo)",
+   "2025: acquired by Uniphore (unverified month)"
+  ],
+  "primary": "FLOW.observe",
+  "categories": [
+   "FLOW.observe",
+   "FLOW.task",
+   "APPLY.workers"
+  ],
+  "model": "point",
+  "unique_angle": "Own large action model rather than wrapping general LLMs.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://techcrunch.com/2024/06/27/orby-is-building-ai-agents-for-the-enterprise"
+  ],
+  "notes": "Series A $30M June 2024 consistent with TechCrunch URL; leads from model knowledge. Uniphore acquisition (2025) from model knowledge, likely correct but verify. HQ city unverified. Total raised (~$34.5M incl. seed) unverified, left null."
+ },
+ {
+  "cid": "K0872",
+  "name": "Mechanical Orchard",
+  "website": "mechanical-orchard.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Rob Mee"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (model knowledge, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "GV",
+   "Emergence Capital"
+  ],
+  "focus": "Captures how legacy mainframe applications actually behave (data flows, logic) and uses AI to regenerate them as modern, tested code.",
+  "problem": "Mainframe systems encode business logic nobody fully understands, making modernization risky.",
+  "products": [
+   {
+    "name": "Imogen",
+    "description": "AI platform that records legacy system data flows and behaviour, then generates and verifies equivalent modern code.",
+    "capabilities": [
+     "capture legacy system behavior",
+     "reverse-engineer legacy business logic",
+     "generate modern code from legacy systems",
+     "verify functional equivalence with tests"
+    ]
+   },
+   {
+    "name": "Modernization delivery",
+    "description": "Engineering teams that incrementally migrate mainframe workloads to the cloud using Imogen.",
+    "capabilities": [
+     "migrate mainframe workloads incrementally",
+     "deliver modernization as a service"
+    ]
+   }
+  ],
+  "capabilities": [
+   "capture legacy system behavior",
+   "reverse-engineer legacy business logic",
+   "generate modern code from legacy systems",
+   "verify functional equivalence with tests",
+   "migrate mainframe workloads incrementally",
+   "deliver modernization as a service"
+  ],
+  "captures": [
+   "Code & technical systems",
+   "Structured data"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "IT & knowledge management"
+  ],
+  "surfaces": [
+   "People-delivered service"
+  ],
+  "deployment": [],
+  "ai_approach": "Observes production data flows of legacy programs, uses LLMs to reproduce behaviour in modern code, validated by behavioural tests.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Behaviour capture of running systems, not just code translation",
+   "Founded by Pivotal founder Rob Mee"
+  ],
+  "news": [],
+  "primary": "VERT.code",
+  "categories": [
+   "VERT.code",
+   "APPLY.services"
+  ],
+  "model": "services",
+  "unique_angle": "Captures runtime behaviour of legacy systems to drive AI rewrites.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Legacy system knowledge extraction and modernization",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Recalled ~$24M Series A (2023) and ~$50M Series B (2024, GV) — unverified, amounts not entered. Investor list partial/unverified. HQ city unverified."
+ },
+ {
+  "cid": "K0829",
+  "name": "SciBite (Elsevier)",
+  "website": "scibite.com",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "Elsevier (RELX)",
+  "hq_city": "Cambridge",
+  "hq_country": "United Kingdom",
+  "founded": 2011,
+  "founders": [
+   "Lee Harland"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "Acquired by Elsevier (2020)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Life-sciences ontologies, entity recognition and semantic tooling that structure pharma companies' internal documents and data into FAIR, AI-ready knowledge.",
+  "problem": "Pharma internal data is unstructured and inconsistently described, blocking search, analytics and AI.",
+  "products": [
+   {
+    "name": "TERMite",
+    "description": "Fast named-entity recognition and semantic annotation of scientific text against curated vocabularies.",
+    "capabilities": [
+     "extract scientific entities from text",
+     "annotate documents semantically"
+    ]
+   },
+   {
+    "name": "VOCabs",
+    "description": "Curated life-science ontologies and vocabularies (genes, drugs, diseases, etc.).",
+    "capabilities": [
+     "provide curated life-science ontologies"
+    ]
+   },
+   {
+    "name": "CENtree",
+    "description": "Ontology management platform for editing, versioning and governing enterprise ontologies.",
+    "capabilities": [
+     "manage enterprise ontologies",
+     "govern vocabularies"
+    ]
+   },
+   {
+    "name": "SciBite Search",
+    "description": "Semantic search across internal and public scientific content.",
+    "capabilities": [
+     "semantic search over scientific documents"
+    ]
+   },
+   {
+    "name": "Workbench",
+    "description": "Harmonizes and standardizes spreadsheet and tabular data against ontologies.",
+    "capabilities": [
+     "harmonize data to ontologies",
+     "make data fair"
+    ]
+   }
+  ],
+  "capabilities": [
+   "extract scientific entities from text",
+   "annotate documents semantically",
+   "provide curated life-science ontologies",
+   "manage enterprise ontologies",
+   "govern vocabularies",
+   "semantic search over scientific documents",
+   "harmonize data to ontologies",
+   "make data fair"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Ontology-driven NER and semantic enrichment, increasingly combined with LLMs for grounded scientific search and Q&A.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Deep curated life-science ontologies",
+   "Backed by Elsevier content and scale"
+  ],
+  "news": [],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd",
+   "DATA.ontology",
+   "MEM.ingest",
+   "DATA.catalog"
+  ],
+  "model": "vertical",
+  "unique_angle": "Ontology-first semantic enrichment specialized for pharma R&D.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; founder and 2020 Elsevier acquisition recalled with good confidence. Headcount unknown (subsidiary). Deployment options assumed from enterprise pharma practice, unverified. LLM features unverified."
+ },
+ {
+  "cid": "K0832",
+  "name": "Veeva Systems (Veeva AI)",
+  "website": "veeva.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Pleasanton",
+  "hq_country": "United States",
+  "founded": 2007,
+  "founders": [
+   "Peter Gassner",
+   "Matt Wallach"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Public (NYSE: VEEV)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Life-sciences cloud adding AI agents and shortcuts over companies' Vault regulatory, quality, clinical, safety and commercial content and CRM data.",
+  "problem": "Life-sciences teams spend heavy effort on regulated content and processes locked in their systems.",
+  "products": [
+   {
+    "name": "Veeva AI Agents",
+    "description": "Application-specific AI agents across Vault apps (clinical, regulatory, quality, safety, PromoMats) acting on customers' content and data.",
+    "capabilities": [
+     "automate regulated content tasks",
+     "answer questions over vault content",
+     "review promotional content"
+    ]
+   },
+   {
+    "name": "Veeva AI Shortcuts",
+    "description": "User-defined AI prompts/automations embedded in Vault applications.",
+    "capabilities": [
+     "create custom ai shortcuts"
+    ]
+   },
+   {
+    "name": "Vault CRM AI (CRM Bot, Voice Control)",
+    "description": "AI assistant in Vault CRM for field reps: pre-call planning, questions over CRM data, voice entry.",
+    "capabilities": [
+     "prepare sales calls from crm data",
+     "voice data entry"
+    ]
+   },
+   {
+    "name": "Vault Platform",
+    "description": "Regulated content and data management cloud underlying Veeva applications.",
+    "capabilities": [
+     "manage regulated content",
+     "manage clinical and quality data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "automate regulated content tasks",
+   "answer questions over vault content",
+   "review promotional content",
+   "create custom ai shortcuts",
+   "prepare sales calls from crm data",
+   "voice data entry",
+   "manage regulated content",
+   "manage clinical and quality data"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Engineering & R&D",
+   "Sales & revenue teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM agents embedded in Vault apps with direct access to application content, data and context; customer-configurable shortcuts.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Agents run inside the system of record for life-sciences content",
+   "Installed base across most large pharma"
+  ],
+  "news": [
+   "2025-04: announced Veeva AI (agents and shortcuts across Vault Platform and Vault CRM), rollout from Dec 2025 (unverified)"
+  ],
+  "primary": "VERT.rnd",
+  "categories": [
+   "VERT.rnd",
+   "APPLY.workers"
+  ],
+  "model": "suite",
+  "unique_angle": "Industry system-of-record vendor embedding agents over regulated content.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Incumbent; only Veeva AI products profiled; employees = company (~7,000+). Veeva Link/OpenData (external data) out of scope. Product details from model knowledge."
+ },
+ {
+  "cid": "K0644",
+  "name": "Solidatus",
+  "website": "solidatus.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": 2017,
+  "founders": [
+   "Philip Dutton"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (model knowledge, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Metadata and lineage graph that models how data flows through the business, providing governed context for compliance, governance and AI.",
+  "problem": "Firms can't see how data moves and transforms, undermining governance, regulation and AI trust.",
+  "products": [
+   {
+    "name": "Solidatus platform",
+    "description": "Visual data lineage and metadata modelling of systems, flows, controls and business terms.",
+    "capabilities": [
+     "model data lineage",
+     "map data flows across systems",
+     "link business terms to data",
+     "track regulatory controls"
+    ]
+   },
+   {
+    "name": "Active metadata / AI features",
+    "description": "Automated metadata ingestion and AI assistance for building and querying lineage models.",
+    "capabilities": [
+     "ingest metadata automatically",
+     "query lineage with ai"
+    ]
+   }
+  ],
+  "capabilities": [
+   "model data lineage",
+   "map data flows across systems",
+   "link business terms to data",
+   "track regulatory controls",
+   "ingest metadata automatically",
+   "query lineage with ai"
+  ],
+  "captures": [
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Security & compliance teams",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Graph-based lineage and metadata model used as governed context; AI assists model creation and querying.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Lineage modelling strong in regulated financial services"
+  ],
+  "news": [],
+  "primary": "DATA.catalog",
+  "categories": [
+   "DATA.catalog",
+   "DATA.graph"
+  ],
+  "model": "point",
+  "unique_angle": "Lineage-graph modelling rather than inventory-style catalog.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; co-founder/CEO Philip Dutton moderately confident; possible £14M Series A (2021, AlbionVC) unverified, not entered. AI feature names generic."
+ },
+ {
+  "cid": "K0707",
+  "name": "Pathway",
+  "website": "pathway.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Zuzanna Stamirowska",
+   "Adrian Kosowski",
+   "Jan Chorowski"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed (model knowledge, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Real-time data processing framework that keeps LLM and RAG pipelines continuously in sync with live, changing enterprise data sources.",
+  "problem": "RAG indexes go stale as enterprise data changes; batch pipelines can't keep AI current.",
+  "products": [
+   {
+    "name": "Pathway framework",
+    "description": "Open-source Python stream and batch processing framework with a Rust engine for incremental computation.",
+    "capabilities": [
+     "process streaming data incrementally",
+     "build etl pipelines in python",
+     "unify batch and streaming"
+    ]
+   },
+   {
+    "name": "Pathway LLM xpack / AI pipelines",
+    "description": "Templates and components for live document indexing, real-time RAG and adaptive retrieval.",
+    "capabilities": [
+     "index documents in real time",
+     "build live rag pipelines",
+     "parse and chunk documents",
+     "serve vector and hybrid retrieval"
+    ]
+   },
+   {
+    "name": "Connectors",
+    "description": "Connectors to Kafka, databases, cloud storage and document repositories such as SharePoint and Google Drive.",
+    "capabilities": [
+     "sync live enterprise data sources"
+    ]
+   },
+   {
+    "name": "BDH (Baby Dragon Hatchling) research",
+    "description": "Post-transformer model architecture research aimed at continual learning.",
+    "capabilities": [
+     "research continual-learning model architectures"
+    ]
+   }
+  ],
+  "capabilities": [
+   "process streaming data incrementally",
+   "build etl pipelines in python",
+   "unify batch and streaming",
+   "index documents in real time",
+   "build live rag pipelines",
+   "parse and chunk documents",
+   "serve vector and hybrid retrieval",
+   "sync live enterprise data sources",
+   "research continual-learning model architectures"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Incremental dataflow engine updates embeddings/indexes as source data changes, feeding always-current context to LLMs.",
+  "integrations": [
+   "Kafka",
+   "SharePoint",
+   "Google Drive",
+   "PostgreSQL",
+   "S3"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Incremental streaming engine for always-fresh RAG",
+   "Open-source Python API with Rust performance"
+  ],
+  "news": [
+   "2025: introduced BDH post-transformer architecture research (unverified month)"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "MEM.connect",
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Streaming-first RAG infrastructure keeping indexes live.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. HQ country ambiguous (US/France/Poland teams); US entered tentatively. Founders partly recalled. Funding (pre-seed ~2020; ~$10M seed 2024 reportedly led by TQ Ventures) unverified, not entered."
+ },
+ {
+  "cid": "K0056",
+  "name": "Dify",
+  "website": "dify.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": 2023,
+  "founders": [
+   "Luyu Zhang"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Open-source, self-hostable LLM app platform with knowledge-base RAG pipelines and agent workflows, widely used to build chatbots and agents over company documents.",
+  "problem": "Teams need a fast, controllable way to build AI apps and agents over their own documents.",
+  "products": [
+   {
+    "name": "Dify Community (open source)",
+    "description": "Self-hostable platform for building LLM apps, workflows and agents.",
+    "capabilities": [
+     "build llm apps visually",
+     "self-host ai app platform",
+     "orchestrate agent workflows"
+    ]
+   },
+   {
+    "name": "Knowledge base / Knowledge Pipeline",
+    "description": "Document ingestion, chunking, embedding and retrieval pipelines for RAG over company content.",
+    "capabilities": [
+     "ingest and chunk documents",
+     "build rag knowledge bases",
+     "configure hybrid retrieval and reranking"
+    ]
+   },
+   {
+    "name": "Workflow & Chatflow",
+    "description": "Visual builder for multi-step LLM workflows and conversational apps.",
+    "capabilities": [
+     "build multi-step llm workflows",
+     "build chatbots over company data"
+    ]
+   },
+   {
+    "name": "Agents and plugins marketplace",
+    "description": "Agent framework with tools, plugins and MCP support.",
+    "capabilities": [
+     "build tool-using agents",
+     "extend with plugins and mcp tools"
+    ]
+   },
+   {
+    "name": "Dify Cloud / Dify Enterprise",
+    "description": "Hosted SaaS and enterprise editions with SSO, governance and private deployment.",
+    "capabilities": [
+     "deploy ai apps privately",
+     "govern ai app access"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build llm apps visually",
+   "self-host ai app platform",
+   "orchestrate agent workflows",
+   "ingest and chunk documents",
+   "build rag knowledge bases",
+   "configure hybrid retrieval and reranking",
+   "build multi-step llm workflows",
+   "build chatbots over company data",
+   "build tool-using agents",
+   "extend with plugins and mcp tools",
+   "deploy ai apps privately",
+   "govern ai app access"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "IT & knowledge management",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Model-agnostic LLM orchestration with built-in RAG pipelines, agents and workflow engine; open source.",
+  "integrations": [
+   "OpenAI",
+   "Anthropic",
+   "Ollama",
+   "Notion",
+   "web crawlers"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "One of the most-starred open-source LLM app platforms",
+   "Self-hostable with any model",
+   "Strong APAC enterprise adoption"
+  ],
+  "news": [],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "MEM.rag",
+   "MEM.ingest"
+  ],
+  "model": "platform",
+  "unique_angle": "Open-source, self-hosted builder with integrated knowledge pipelines.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://openalternative.co/alternatives/dust"
+  ],
+  "notes": "By LangGenius Inc.; HQ ambiguous (US entity, large China-based team) so left null. Founder Luyu Zhang recalled, unverified. Funding unknown. Integrations examples from model knowledge."
  }
 ]

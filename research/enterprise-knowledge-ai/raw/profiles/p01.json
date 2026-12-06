@@ -3678,5 +3678,941 @@
   "confidence": "low",
   "sources": [],
   "notes": "Model knowledge; Reston VA per batch; founder and founding year recalled, unverified. Funding amounts unknown, left null."
+ },
+ {
+  "cid": "K0659",
+  "name": "Unsupervised",
+  "website": "unsupervised.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Boulder, CO",
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Noah Horton"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI analysts that find patterns across enterprise data and answer business questions, combining pattern-discovery AI with LLM interfaces.",
+  "problem": "Important drivers hidden in complex data go unnoticed by human analysts.",
+  "products": [
+   {
+    "name": "AI Analyst",
+    "description": "AI analysts that answer business questions and proactively surface patterns and drivers.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "discover data patterns",
+     "explain metric changes"
+    ]
+   },
+   {
+    "name": "Pattern discovery engine",
+    "description": "Unsupervised learning that finds segments and drivers across many variables.",
+    "capabilities": [
+     "discover segments and drivers"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer data questions in natural language",
+   "discover data patterns",
+   "explain metric changes",
+   "discover segments and drivers"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Unsupervised pattern-finding ML combined with LLM-based AI analyst interface over warehouse data.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Pattern discovery beyond queried metrics"
+  ],
+  "news": [],
+  "primary": "DATA.decision",
+  "categories": [
+   "DATA.decision"
+  ],
+  "model": "platform",
+  "unique_angle": "Unsupervised pattern discovery feeding AI analysts.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; Boulder per batch; founder recalled, unverified. Founding year and funding unknown."
+ },
+ {
+  "cid": "K0104",
+  "name": "Lightdash",
+  "website": "lightdash.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "London",
+  "hq_country": "United Kingdom",
+  "founded": null,
+  "founders": [
+   "Hamzah Chaudhary",
+   "Oliver Laslett"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2024-10)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 11,
+   "date": "2024-10",
+   "leads": [
+    "Accel"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Accel",
+   "Y Combinator"
+  ],
+  "focus": "Open-source BI built on dbt semantic definitions, with AI analyst agents that answer self-serve questions using governed metrics and business context.",
+  "problem": "Self-serve analytics and AI answers are untrustworthy without governed metric definitions.",
+  "products": [
+   {
+    "name": "Lightdash BI",
+    "description": "Open-source BI that reads metrics and dimensions defined in dbt projects.",
+    "capabilities": [
+     "build dashboards",
+     "explore governed metrics",
+     "define metrics in dbt"
+    ]
+   },
+   {
+    "name": "AI Analyst / AI agents",
+    "description": "Agents answering data questions and building charts grounded in the semantic layer.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate charts",
+     "use semantic layer context"
+    ]
+   },
+   {
+    "name": "Lightdash Cloud",
+    "description": "Managed hosting with governance and scheduling.",
+    "capabilities": [
+     "schedule reports",
+     "govern data access"
+    ]
+   }
+  ],
+  "capabilities": [
+   "build dashboards",
+   "explore governed metrics",
+   "define metrics in dbt",
+   "answer data questions in natural language",
+   "generate charts",
+   "use semantic layer context",
+   "schedule reports",
+   "govern data access"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "LLM agents constrained to the dbt-defined semantic layer of metrics, dimensions and descriptions.",
+  "integrations": [
+   "dbt",
+   "Snowflake",
+   "Google BigQuery",
+   "Databricks",
+   "Slack",
+   "PostgreSQL"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source, dbt-native semantic BI",
+   "AI answers bounded by governed metrics"
+  ],
+  "news": [
+   "2024-10: raised $11M Series A led by Accel"
+  ],
+  "primary": "DATA.semantic",
+  "categories": [
+   "DATA.semantic",
+   "DATA.context"
+  ],
+  "model": "platform",
+  "unique_angle": "dbt-native semantic layer as the AI's business context.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://techcrunch.com/2024/10/08/open-source-bi-platform-lightdash-gets-accels-backing-to-bring-ai-to-business-intelligence"
+  ],
+  "notes": "Series A from batch evidence. Founders and YC (S20) from model knowledge; founding year uncertain. Employee bin estimated."
+ },
+ {
+  "cid": "K0181",
+  "name": "Veezoo",
+  "website": "veezoo.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Zurich",
+  "hq_country": "Switzerland",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (~EUR 5.1M)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A ~EUR 5.1M (~$6M) led by ACE Ventures per batch; earlier rounds unknown",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 6,
+   "date": null,
+   "leads": [
+    "ACE Ventures"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "ACE Ventures"
+  ],
+  "focus": "Conversational analytics built on a knowledge graph mapping business concepts to company data, so business users query data in natural language.",
+  "problem": "Business users can't self-serve data answers without understanding schemas.",
+  "products": [
+   {
+    "name": "Veezoo",
+    "description": "Natural-language analytics interface answering questions with charts.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "generate charts"
+    ]
+   },
+   {
+    "name": "Veezoo Knowledge Graph",
+    "description": "Semantic model of business concepts, synonyms and relationships mapped to databases.",
+    "capabilities": [
+     "model business concepts",
+     "map concepts to data",
+     "define business synonyms"
+    ]
+   },
+   {
+    "name": "Veezoo Studio",
+    "description": "Admin tooling to build and maintain the knowledge graph.",
+    "capabilities": [
+     "maintain semantic model"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer data questions in natural language",
+   "generate charts",
+   "model business concepts",
+   "map concepts to data",
+   "define business synonyms",
+   "maintain semantic model"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Knowledge-graph semantic layer guiding NL-to-query translation, increasingly combined with LLMs.",
+  "integrations": [
+   "Snowflake",
+   "Microsoft SQL Server",
+   "Google BigQuery",
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Knowledge graph of business concepts grounds queries"
+  ],
+  "news": [],
+  "primary": "DATA.context",
+  "categories": [
+   "DATA.context",
+   "DATA.semantic",
+   "DATA.graph"
+  ],
+  "model": "platform",
+  "unique_angle": "Knowledge-graph-based semantic grounding for conversational BI.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://siliconcanals.com/veezoo-raises-e5-1m/"
+  ],
+  "notes": "Funding per batch evidence (date not given). Founders, founding year not recalled confidently. Employee bin estimated; integrations partly inferred."
+ },
+ {
+  "cid": "K0192",
+  "name": "Zenlytic",
+  "website": "zenlytic.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": null,
+  "founders": [
+   "Ryan Janssen",
+   "Paul Blankley"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "$9M round (2024-09)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": 9,
+   "date": "2024-09",
+   "leads": [
+    "M13"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "M13"
+  ],
+  "focus": "AI-native BI whose data analyst agent (Zoe) answers questions using a company's semantic layer capturing business metrics and definitions.",
+  "problem": "Dashboards and generic text-to-SQL fail to give trustworthy self-serve answers.",
+  "products": [
+   {
+    "name": "Zoe (AI data analyst)",
+    "description": "Agent answering business questions, building analyses and explaining results.",
+    "capabilities": [
+     "answer data questions in natural language",
+     "run agentic analysis",
+     "generate charts"
+    ]
+   },
+   {
+    "name": "Semantic layer",
+    "description": "Governed metrics, dimensions and business definitions grounding the agent.",
+    "capabilities": [
+     "define business metrics",
+     "use semantic layer context"
+    ]
+   },
+   {
+    "name": "Dashboards / BI",
+    "description": "Self-serve BI and dashboards.",
+    "capabilities": [
+     "build dashboards"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer data questions in natural language",
+   "run agentic analysis",
+   "generate charts",
+   "define business metrics",
+   "use semantic layer context",
+   "build dashboards"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM agent operating over a governed semantic layer instead of raw SQL generation.",
+  "integrations": [
+   "Snowflake",
+   "Google BigQuery",
+   "Databricks",
+   "dbt"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Semantic-layer-grounded AI analyst"
+  ],
+  "news": [
+   "2024-09: raised $9M led by M13"
+  ],
+  "primary": "DATA.context",
+  "categories": [
+   "DATA.context",
+   "DATA.semantic"
+  ],
+  "model": "platform",
+  "unique_angle": "AI analyst agent built natively on its own semantic layer.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://siliconangle.com/2024/09/26/zenlytic-raises-9m-enable-self-serve-business-intelligence-ai-powered-data-analyst/"
+  ],
+  "notes": "Funding from batch evidence; round type not stated (stage set Seed tentatively). Founders from model knowledge; HQ city unknown."
+ },
+ {
+  "cid": "K0625",
+  "name": "Hex",
+  "website": "hex.tech",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Barry McCardel",
+   "Caitlin Colgrove",
+   "Glen Takahashi"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C (2025, unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Redpoint Ventures",
+   "Amplify Partners",
+   "Snowflake Ventures",
+   "Databricks Ventures"
+  ],
+  "focus": "Collaborative analytics notebooks and data apps with semantic models and AI agents that ground answers in curated data context.",
+  "problem": "Data teams and business users need trusted, fast analysis without siloed tools.",
+  "products": [
+   {
+    "name": "Hex notebooks",
+    "description": "Collaborative SQL/Python notebooks and data apps.",
+    "capabilities": [
+     "run sql and python analysis",
+     "publish data apps"
+    ]
+   },
+   {
+    "name": "Hex Magic / Notebook Agent",
+    "description": "AI agent that writes queries and code and builds analyses in notebooks.",
+    "capabilities": [
+     "generate sql",
+     "generate python",
+     "build analyses with ai"
+    ]
+   },
+   {
+    "name": "Threads",
+    "description": "Conversational self-serve analytics for business users.",
+    "capabilities": [
+     "answer data questions in natural language"
+    ]
+   },
+   {
+    "name": "Semantic models & endorsed data",
+    "description": "Semantic modeling and data curation that provide context to AI.",
+    "capabilities": [
+     "define semantic models",
+     "curate trusted data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "run sql and python analysis",
+   "publish data apps",
+   "generate sql",
+   "generate python",
+   "build analyses with ai",
+   "answer data questions in natural language",
+   "define semantic models",
+   "curate trusted data"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "Data & analytics teams",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "LLM agents with context from semantic models, endorsed tables and workspace rules.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Google BigQuery",
+   "dbt",
+   "Cube",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Notebook-native analytics with AI agents",
+   "Semantic model integration (dbt, Cube)"
+  ],
+  "news": [],
+  "primary": "DATA.context",
+  "categories": [
+   "DATA.context",
+   "DATA.semantic"
+  ],
+  "model": "platform",
+  "unique_angle": "Data-team notebook platform extending to business self-serve via agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; Series C (~$70M, 2025) and investor list recalled but unverified, amounts left null. Employee count unknown. General analytics workspace -> adjacent."
+ },
+ {
+  "cid": "K0125",
+  "name": "Perplexity",
+  "website": "perplexity.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Aravind Srinivas",
+   "Denis Yarats",
+   "Johnny Ho",
+   "Andy Konwinski"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series D+",
+  "stage_raw": "Late-stage venture",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Reported >$1B across rounds (model knowledge, unverified); left null",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "IVP",
+   "NEA",
+   "NVIDIA",
+   "Jeff Bezos",
+   "SoftBank Vision Fund 2"
+  ],
+  "focus": "AI answer engine whose Enterprise Pro/Max tiers search internal files and connected work apps alongside the web with cited answers.",
+  "problem": "Knowledge workers need one place to get cited answers from both web and internal files.",
+  "products": [
+   {
+    "name": "Perplexity Enterprise Pro / Max",
+    "description": "Enterprise answer engine with security controls, model choice and internal knowledge search.",
+    "capabilities": [
+     "answer questions with citations",
+     "search web and internal files",
+     "choose llm models"
+    ]
+   },
+   {
+    "name": "Internal Knowledge Search & connectors",
+    "description": "Searches uploaded files and connected apps (Google Drive, SharePoint, OneDrive, Box, Dropbox, Notion).",
+    "capabilities": [
+     "search connected work apps",
+     "index uploaded files"
+    ]
+   },
+   {
+    "name": "Spaces",
+    "description": "Shared research spaces with custom instructions and files.",
+    "capabilities": [
+     "share research spaces"
+    ]
+   },
+   {
+    "name": "Comet browser",
+    "description": "Agentic AI browser.",
+    "capabilities": [
+     "browse with ai agent"
+    ]
+   },
+   {
+    "name": "Sonar API",
+    "description": "Grounded-search API for developers.",
+    "capabilities": [
+     "provide grounded search api"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions with citations",
+   "search web and internal files",
+   "choose llm models",
+   "search connected work apps",
+   "index uploaded files",
+   "share research spaces",
+   "browse with ai agent",
+   "provide grounded search api"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Consulting & professional services",
+   "Investment & financial firms"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Mobile / wearable",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Multi-model retrieval-augmented answer engine combining web index with connector-based internal file search.",
+  "integrations": [
+   "Google Drive",
+   "Microsoft SharePoint",
+   "OneDrive",
+   "Box",
+   "Dropbox",
+   "Notion",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Strong consumer brand and web answer quality",
+   "Blends web and internal knowledge"
+  ],
+  "news": [
+   "2024-12: reportedly acquired Carbon (RAG connectors) - verify"
+  ],
+  "primary": "SEARCH.search",
+  "categories": [
+   "SEARCH.search",
+   "SEARCH.brain"
+  ],
+  "model": "platform",
+  "unique_angle": "Web-first answer engine extending into internal knowledge.",
+  "verra": "partial",
+  "verra_reason": "Enterprise search over internal files with a consulting use case; not institutional memory focused.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [
+   "https://perplexity.ai/enterprise/use-cases/consulting"
+  ],
+  "notes": "Funding/valuation (e.g. ~$20B 2025) known only from model knowledge, left null pending search. Carbon acquisition per batch, unverified. Main asset is web answers -> adjacent."
+ },
+ {
+  "cid": "K0372",
+  "name": "DocsBot AI",
+  "website": "docsbot.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Aaron Edwards"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Bootstrapped",
+  "stage_raw": "Bootstrapped (unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Builds chatbots trained on a company's documentation, websites and files to answer customers and staff, with support-desk integrations.",
+  "problem": "Support teams repeat answers already written in documentation.",
+  "products": [
+   {
+    "name": "DocsBot chatbots",
+    "description": "Custom GPT chatbots trained on docs, URLs, files and help centers.",
+    "capabilities": [
+     "ingest documentation",
+     "answer from knowledge base",
+     "crawl websites"
+    ]
+   },
+   {
+    "name": "Embeddable widget & API",
+    "description": "Website chat widget and API for custom integrations.",
+    "capabilities": [
+     "embed chat widget",
+     "provide chatbot api"
+    ]
+   },
+   {
+    "name": "Help desk integrations",
+    "description": "Draft replies and answers inside help desks.",
+    "capabilities": [
+     "draft support replies"
+    ]
+   },
+   {
+    "name": "Internal knowledge bot",
+    "description": "Slack/Discord bot for staff questions over internal docs.",
+    "capabilities": [
+     "answer in slack"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest documentation",
+   "answer from knowledge base",
+   "crawl websites",
+   "embed chat widget",
+   "provide chatbot api",
+   "draft support replies",
+   "answer in slack"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Customer support & service",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG over ingested documentation using third-party LLMs.",
+  "integrations": [
+   "Zendesk",
+   "Help Scout",
+   "Freshdesk",
+   "Slack",
+   "Discord",
+   "WordPress",
+   "Notion"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Simple self-serve setup for SMBs"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "OUT.support"
+  ],
+  "model": "point",
+  "unique_angle": "Low-cost self-serve docs chatbot for SMBs.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge; founder and bootstrapped status recalled, unverified. Integration list partly inferred."
+ },
+ {
+  "cid": "K0366",
+  "name": "Inkeep",
+  "website": "inkeep.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Nick Gomez",
+   "Robert Tran"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed (YC W23)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Y Combinator"
+  ],
+  "focus": "AI search, assistants and support agents grounded in a company's docs, help center, community and tickets, plus an agent builder for customer-facing and internal agents.",
+  "problem": "Developers and customers can't find answers spread across docs, forums and tickets.",
+  "products": [
+   {
+    "name": "Inkeep AI search & chat for docs",
+    "description": "Embedded search and chat answering from product documentation and knowledge sources.",
+    "capabilities": [
+     "answer from documentation",
+     "search documentation",
+     "cite sources"
+    ]
+   },
+   {
+    "name": "Support copilot",
+    "description": "Agent-assist drafting answers for support teams in help desks.",
+    "capabilities": [
+     "draft support replies",
+     "assist support agents"
+    ]
+   },
+   {
+    "name": "Content gap analytics",
+    "description": "Reports on unanswered questions and documentation gaps.",
+    "capabilities": [
+     "identify documentation gaps"
+    ]
+   },
+   {
+    "name": "Inkeep Agents (builder)",
+    "description": "No-code and TypeScript SDK agent builder for support and internal agents.",
+    "capabilities": [
+     "build agents without code",
+     "build agents with sdk"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer from documentation",
+   "search documentation",
+   "cite sources",
+   "draft support replies",
+   "assist support agents",
+   "identify documentation gaps",
+   "build agents without code",
+   "build agents with sdk"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Engineering & R&D",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "RAG over docs, help centers, GitHub, forums and tickets with LLM answers and agent orchestration.",
+  "integrations": [
+   "Zendesk",
+   "Slack",
+   "Discord",
+   "GitHub",
+   "Salesforce",
+   "Intercom"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Developer-docs focus with content-gap analytics"
+  ],
+  "news": [],
+  "primary": "KB.docs",
+  "categories": [
+   "KB.docs",
+   "OUT.support",
+   "KB.support",
+   "APPLY.builders"
+  ],
+  "model": "point",
+  "unique_angle": "Technical-docs answer engine expanding into agent building.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; YC W23 per batch. Founders recalled, unverified; funding amounts unknown. Agent builder launch (2025) unverified."
  }
 ]

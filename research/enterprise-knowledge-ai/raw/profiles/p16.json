@@ -1849,5 +1849,872 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Model knowledge. Formerly Expert System; founded 1989 in Modena; listed in Milan. Headcount bin estimated (~250-300). Product naming approximate; recent financials/restructuring not verified."
+ },
+ {
+  "cid": "K0603",
+  "name": "Oxford Semantic Technologies (RDFox)",
+  "website": "oxfordsemantic.tech",
+  "scope": "adjacent",
+  "status": "acquired",
+  "parent": "Samsung Electronics",
+  "hq_city": "Oxford",
+  "hq_country": "United Kingdom",
+  "founded": 2017,
+  "founders": [
+   "Ian Horrocks",
+   "Boris Motik",
+   "Bernardo Cuenca Grau"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "acquired by Samsung Electronics (2024)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": "Acquisition",
+   "amount_usd_m": null,
+   "date": "2024",
+   "leads": [
+    "Samsung Electronics"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "RDFox in-memory knowledge graph and Datalog rule-reasoning engine that encodes domain knowledge as rules to infer new facts in real time.",
+  "problem": "Applications need fast, explainable reasoning over connected data and business rules.",
+  "products": [
+   {
+    "name": "RDFox",
+    "description": "High-performance in-memory RDF knowledge graph database with incremental Datalog reasoning.",
+    "capabilities": [
+     "store rdf knowledge graphs",
+     "reason with datalog rules",
+     "update inferences incrementally",
+     "query with sparql",
+     "explain inferred facts"
+    ]
+   },
+   {
+    "name": "RDFox on-device / edge",
+    "description": "Lightweight deployment of RDFox for mobile and embedded devices (used in Samsung personal data engine).",
+    "capabilities": [
+     "run knowledge graph on device"
+    ]
+   }
+  ],
+  "capabilities": [
+   "store rdf knowledge graphs",
+   "reason with datalog rules",
+   "update inferences incrementally",
+   "query with sparql",
+   "explain inferred facts",
+   "run knowledge graph on device"
+  ],
+  "captures": [
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Symbolic AI: semantic web standards (RDF/OWL/SPARQL) with Datalog rule reasoning, in-memory.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Academic-grade reasoning performance from Oxford researchers",
+   "Runs from servers down to devices"
+  ],
+  "news": [
+   "2024-07: acquired by Samsung Electronics (month approx.)"
+  ],
+  "primary": "DATA.graph",
+  "categories": [
+   "DATA.graph",
+   "DATA.ontology"
+  ],
+  "model": "infra",
+  "unique_angle": "Rule-based reasoning engine, not just graph storage.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Spun out of University of Oxford; acquisition by Samsung Electronics in 2024 per batch notes (month unverified). Post-acquisition commercial availability to third parties unclear; headcount estimated. Generic graph infra, hence adjacent."
+ },
+ {
+  "cid": "K1047",
+  "name": "Mem",
+  "website": "mem.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2019,
+  "founders": [
+   "Kevin Moody",
+   "Dennis Xu"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2022)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "~$29M recalled (seed ~$5.6M 2021 + $23.5M Series A 2022), unverified",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 23.5,
+   "date": "2022-11",
+   "leads": [
+    "OpenAI Startup Fund"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "OpenAI Startup Fund",
+   "Andreessen Horowitz"
+  ],
+  "focus": "AI notes workspace that captures notes, meetings and voice memos, self-organises them and answers questions from an individual's or team's accumulated notes.",
+  "problem": "Notes pile up unorganised, so people cannot recall or reuse what they captured.",
+  "products": [
+   {
+    "name": "Mem (AI notes)",
+    "description": "Notes app with automatic organisation, related-note surfacing and AI chat over notes.",
+    "capabilities": [
+     "capture notes",
+     "auto-organize notes",
+     "surface related notes",
+     "answer questions from notes"
+    ]
+   },
+   {
+    "name": "Voice / meeting capture",
+    "description": "Records voice memos or meetings and turns them into structured notes.",
+    "capabilities": [
+     "transcribe voice notes",
+     "summarize meetings"
+    ]
+   }
+  ],
+  "capabilities": [
+   "capture notes",
+   "auto-organize notes",
+   "surface related notes",
+   "answer questions from notes",
+   "transcribe voice notes",
+   "summarize meetings"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "SMBs",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM-powered organisation and retrieval over a personal/team notes corpus (embeddings plus chat).",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Early OpenAI Startup Fund backing",
+   "Zero-organisation note capture"
+  ],
+  "news": [
+   "2025: relaunched as Mem 2.0 'AI thought partner' (unverified)"
+  ],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "CONV.meetings"
+  ],
+  "model": "point",
+  "unique_angle": "Self-organising notes memory, mostly personal rather than enterprise.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders and 2019 founding fairly confident. $23.5M Series A led by OpenAI Startup Fund (Nov 2022, reported ~$110M valuation - not entered as unverified) and a16z-led seed recalled. Primarily personal knowledge tool, hence adjacent. Mem 2.0 timing unverified."
+ },
+ {
+  "cid": "K0270",
+  "name": "PKSHA Technology",
+  "website": "pkshatech.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tokyo",
+  "hq_country": "Japan",
+  "founded": 2012,
+  "founders": [
+   "Katsuya Uenoyama"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Tokyo Stock Exchange listed (since 2017)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Japanese AI company whose FAQ, chatbot and AI Helpdesk products turn company knowledge into answers for employees (IT/HR helpdesk in Teams) and customers.",
+  "problem": "Helpdesks and contact centres are swamped by repetitive questions already answered in company knowledge.",
+  "products": [
+   {
+    "name": "PKSHA AI Helpdesk",
+    "description": "Microsoft Teams-based internal helpdesk that answers employee IT/HR questions and hands off to staff.",
+    "capabilities": [
+     "answer employee questions",
+     "answer in teams",
+     "escalate to human staff",
+     "accumulate qa knowledge"
+    ]
+   },
+   {
+    "name": "PKSHA FAQ",
+    "description": "AI-powered FAQ search system for websites and internal portals.",
+    "capabilities": [
+     "search faqs",
+     "analyze search logs for gaps"
+    ]
+   },
+   {
+    "name": "PKSHA Chatbot",
+    "description": "Customer and employee chatbot answering from registered knowledge.",
+    "capabilities": [
+     "answer customer questions",
+     "deflect inquiries"
+    ]
+   },
+   {
+    "name": "PKSHA Voicebot / Speech Insight",
+    "description": "Voice automation and call analytics for contact centres.",
+    "capabilities": [
+     "automate voice inquiries",
+     "analyze call transcripts"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer employee questions",
+   "answer in teams",
+   "escalate to human staff",
+   "accumulate qa knowledge",
+   "search faqs",
+   "analyze search logs for gaps",
+   "answer customer questions",
+   "deflect inquiries",
+   "automate voice inquiries",
+   "analyze call transcripts"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Customer support & service",
+   "IT & knowledge management",
+   "HR & L&D",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "In-house NLP/LLM algorithms for Japanese language Q&A, search and dialogue, learning from inquiry logs.",
+  "integrations": [
+   "Microsoft Teams"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Japanese-language NLP expertise and large domestic install base",
+   "Public AI company with algorithm licensing roots"
+  ],
+  "news": [],
+  "primary": "SEARCH.selfserve",
+  "categories": [
+   "SEARCH.selfserve",
+   "OUT.support",
+   "KB.support",
+   "CONV.revenue"
+  ],
+  "model": "point",
+  "unique_angle": "Japan-focused helpdesk/FAQ AI with strong Japanese NLP.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Tokyo, founded 2012, CEO/founder Katsuya Uenoyama, TSE-listed (code 3993) fairly confident. Consolidated headcount bin estimated. Product lineup as recalled; group also has other AI businesses outside scope. CONV.revenue tag based on Speech Insight call analytics (verify)."
+ },
+ {
+  "cid": "K0239",
+  "name": "Question Base",
+  "website": "questionbase.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Slack-native AI answer agent that answers team questions from connected company knowledge and captures experts' answers from conversations into verified knowledge.",
+  "problem": "Experts get interrupted with repeat questions in Slack and their answers are lost in threads.",
+  "products": [
+   {
+    "name": "Question Base answer agent",
+    "description": "AI agent in Slack that answers questions from connected docs and escalates to experts when unsure.",
+    "capabilities": [
+     "answer questions in slack",
+     "search connected docs",
+     "escalate to experts"
+    ]
+   },
+   {
+    "name": "Knowledge capture & verification",
+    "description": "Saves expert answers from Slack threads as verified, reusable knowledge with owners.",
+    "capabilities": [
+     "capture answers from slack threads",
+     "verify answers with experts",
+     "track knowledge gaps"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions in slack",
+   "search connected docs",
+   "escalate to experts",
+   "capture answers from slack threads",
+   "verify answers with experts",
+   "track knowledge gaps"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "People / tacit expertise",
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Customer support & service",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM retrieval over connected sources plus human-verified answer capture from chat.",
+  "integrations": [
+   "Slack",
+   "Notion",
+   "Confluence",
+   "Google Drive",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Learns from expert answers in Slack",
+   "Verification layer on chat-sourced knowledge"
+  ],
+  "news": [],
+  "primary": "PEOPLE.community",
+  "categories": [
+   "PEOPLE.community",
+   "SEARCH.selfserve",
+   "CONV.comms",
+   "KB.wiki"
+  ],
+  "model": "point",
+  "unique_angle": "Turns Slack expert replies into verified knowledge automatically.",
+  "verra": "partial",
+  "verra_reason": "Captures and reuses internal expert knowledge as company memory.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; HQ (possibly Netherlands), founders, founding year, funding unverified. Integrations inferred. Verify company details."
+ },
+ {
+  "cid": "K0152",
+  "name": "Shelf",
+  "website": "shelf.io",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2021, recalled)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "unverified; recalled $50M Series B (2021)",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 50,
+   "date": "2021",
+   "leads": [
+    "Tiger Global"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Tiger Global",
+   "Insight Partners"
+  ],
+  "focus": "Unstructured-data management that finds and fixes inaccurate, duplicate, outdated or risky company content before it feeds GenAI/RAG, plus knowledge management for contact centres.",
+  "problem": "GenAI and RAG give wrong answers because the underlying company content is low quality.",
+  "products": [
+   {
+    "name": "Shelf Unstructured Data Management",
+    "description": "Scans document repositories to detect quality, duplication, contradiction and sensitive-data risks and remediates them for GenAI.",
+    "capabilities": [
+     "detect inaccurate content",
+     "detect duplicate and conflicting content",
+     "detect sensitive data",
+     "enrich metadata",
+     "filter content for rag"
+    ]
+   },
+   {
+    "name": "Shelf KMS / Agent Assist",
+    "description": "Knowledge management and real-time answer recommendations for contact-centre agents.",
+    "capabilities": [
+     "recommend answers to agents",
+     "manage support knowledge",
+     "author knowledge articles"
+    ]
+   },
+   {
+    "name": "Shelf Insights / answer monitoring",
+    "description": "Monitors GenAI answer accuracy and traces errors back to source content.",
+    "capabilities": [
+     "monitor genai answer quality",
+     "trace errors to source content"
+    ]
+   }
+  ],
+  "capabilities": [
+   "detect inaccurate content",
+   "detect duplicate and conflicting content",
+   "detect sensitive data",
+   "enrich metadata",
+   "filter content for rag",
+   "recommend answers to agents",
+   "manage support knowledge",
+   "author knowledge articles",
+   "monitor genai answer quality",
+   "trace errors to source content"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "IT & knowledge management",
+   "Data & analytics teams",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "ML/LLM content analysis that scores and repairs unstructured data quality upstream of RAG; feedback from answer monitoring.",
+  "integrations": [
+   "SharePoint",
+   "Confluence",
+   "Salesforce",
+   "ServiceNow",
+   "Zendesk",
+   "Microsoft Copilot"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Content quality layer for GenAI rather than another chatbot",
+   "Contact-centre KM heritage"
+  ],
+  "news": [],
+  "primary": "KB.quality",
+  "categories": [
+   "KB.quality",
+   "KB.support",
+   "MEM.ingest"
+  ],
+  "model": "point",
+  "unique_angle": "Fixes the knowledge feeding RAG instead of building the RAG itself.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founding year 2017 and $50M Series B led by Tiger Global (2021) recalled, unverified; HQ city uncertain (possibly Jacksonville, FL). Headcount bin estimated. Product names approximate; integrations inferred."
+ },
+ {
+  "cid": "K1011",
+  "name": "Raffle",
+  "website": "raffle.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Copenhagen",
+  "hq_country": "Denmark",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI search and answer engine over a company's customer-service and internal knowledge, deployed on websites for customers and internally for employees.",
+  "problem": "Customers and employees can't find answers in company content, driving tickets and internal interruptions.",
+  "products": [
+   {
+    "name": "Raffle Customer Service / Web Search",
+    "description": "AI search and answer widget on websites answering customers from company content.",
+    "capabilities": [
+     "answer customer questions",
+     "search website content",
+     "deflect support inquiries"
+    ]
+   },
+   {
+    "name": "Raffle Employee Search",
+    "description": "Internal AI search across company documents and systems for employees and support agents.",
+    "capabilities": [
+     "search internal knowledge",
+     "answer employee questions"
+    ]
+   },
+   {
+    "name": "Insights",
+    "description": "Analytics on what users search for and unanswered questions.",
+    "capabilities": [
+     "analyze search queries",
+     "identify content gaps"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customer questions",
+   "search website content",
+   "deflect support inquiries",
+   "search internal knowledge",
+   "answer employee questions",
+   "analyze search queries",
+   "identify content gaps"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Semantic search and generative answers over indexed company content.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Nordic/European focus with GDPR-friendly positioning",
+   "Same engine for customer and employee search"
+  ],
+  "news": [],
+  "primary": "SEARCH.search",
+  "categories": [
+   "SEARCH.search",
+   "OUT.support",
+   "SEARCH.selfserve"
+  ],
+  "model": "point",
+  "unique_angle": "Single AI search engine serving both customer and employee knowledge.",
+  "verra": "partial",
+  "verra_reason": "Internal enterprise knowledge search for employees.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Copenhagen per batch; founders, founding year (~2018?), funding and headcount unverified. Product naming approximate."
+ },
+ {
+  "cid": "K1010",
+  "name": "Tana",
+  "website": "tana.inc",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "Norway",
+  "founded": 2020,
+  "founders": [
+   "Tarjei Vassbotn"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": "VC-backed (round unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "unverified; reported ~$25M raise in 2025 (model knowledge)",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Structured knowledge workspace where notes, meetings and voice memos become typed objects (supertags) that AI agents organise, query and act on.",
+  "problem": "Knowledge workers' notes and meeting outcomes stay unstructured and unusable for follow-up.",
+  "products": [
+   {
+    "name": "Tana workspace",
+    "description": "Outliner-style knowledge graph with supertags, fields, live queries and team workspaces.",
+    "capabilities": [
+     "structure notes as objects",
+     "build live queries",
+     "link knowledge graph nodes"
+    ]
+   },
+   {
+    "name": "Tana AI meeting notetaker",
+    "description": "Built-in meeting capture that transcribes calls and extracts tasks and entities into the graph.",
+    "capabilities": [
+     "transcribe meetings",
+     "extract action items",
+     "summarize meetings"
+    ]
+   },
+   {
+    "name": "AI agents / commands & voice memos",
+    "description": "AI commands and agents that auto-tag, fill fields and process captured voice notes.",
+    "capabilities": [
+     "auto-tag content",
+     "process voice memos",
+     "run ai commands on notes"
+    ]
+   }
+  ],
+  "capabilities": [
+   "structure notes as objects",
+   "build live queries",
+   "link knowledge graph nodes",
+   "transcribe meetings",
+   "extract action items",
+   "summarize meetings",
+   "auto-tag content",
+   "process voice memos",
+   "run ai commands on notes"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "SMBs",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "Desktop / screen capture"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Graph-structured notes (supertags) give LLMs typed context for extraction, querying and agents.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Typed knowledge graph under a notes UI",
+   "Native meeting capture into structured objects"
+  ],
+  "news": [
+   "2025: raised a reported ~$25M and opened broadly (unverified)"
+  ],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "CONV.meetings",
+   "DATA.graph"
+  ],
+  "model": "point",
+  "unique_angle": "Personal/team knowledge graph with AI, not a classic wiki.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge. Norway/US per batch (Oslo and Palo Alto, unverified); CEO Tarjei Vassbotn fairly confident, other co-founders not entered; founding year ~2020 approx. Funding unverified. Mostly individual/team PKM, hence adjacent. Surfaces 'Desktop' refers to desktop app, not screen capture."
+ },
+ {
+  "cid": "K0606",
+  "name": "Cognee",
+  "website": "cognee.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Berlin",
+  "hq_country": "Germany",
+  "founded": null,
+  "founders": [
+   "Vasilije Markovic"
+  ],
+  "employees_bin": "1-10",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "seed-stage (amount unverified)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Open-source AI memory engine that turns documents and data into a knowledge graph plus vectors so agents can retrieve connected, persistent context.",
+  "problem": "Plain vector RAG loses relationships and context, so agents give shallow or inconsistent answers.",
+  "products": [
+   {
+    "name": "cognee (open source)",
+    "description": "Python library with extract-cognify-load pipelines building graph and vector memory from data.",
+    "capabilities": [
+     "ingest documents and data",
+     "build knowledge graphs from text",
+     "store vector embeddings",
+     "retrieve graph context for agents",
+     "define custom ontologies"
+    ]
+   },
+   {
+    "name": "cognee platform / cloud",
+    "description": "Hosted and enterprise deployment of the memory engine with UI and management.",
+    "capabilities": [
+     "host agent memory",
+     "visualize knowledge graph"
+    ]
+   },
+   {
+    "name": "cognee MCP server",
+    "description": "Exposes cognee memory to MCP-compatible agents and coding assistants.",
+    "capabilities": [
+     "serve memory to agents via mcp"
+    ]
+   }
+  ],
+  "capabilities": [
+   "ingest documents and data",
+   "build knowledge graphs from text",
+   "store vector embeddings",
+   "retrieve graph context for agents",
+   "define custom ontologies",
+   "host agent memory",
+   "visualize knowledge graph",
+   "serve memory to agents via mcp"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "LLM-based entity/relation extraction into graph databases combined with vector stores; pluggable graph/vector backends.",
+  "integrations": [
+   "Neo4j",
+   "LanceDB",
+   "Qdrant",
+   "Weaviate"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Open-source graph-plus-vector memory",
+   "Pluggable storage backends and ontologies"
+  ],
+  "news": [
+   "2025: raised seed round (amount and investors unverified)"
+  ],
+  "primary": "MEM.memory",
+  "categories": [
+   "MEM.memory",
+   "DATA.graph",
+   "MEM.rag"
+  ],
+  "model": "infra",
+  "unique_angle": "Open-source knowledge-graph memory layer for agents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Berlin and founder Vasilije Markovic per batch; founding year (2023-2024) uncertain so null. Funding details unverified. Backend integrations recalled, verify."
  }
 ]

@@ -1575,7 +1575,7 @@
   "last_round": {
    "type": "Series C",
    "amount_usd_m": 75,
-   "date": "2022",
+   "date": null,
    "leads": [
     "General Catalyst",
     "Mayfield"
@@ -1688,7 +1688,7 @@
   "ontology_gap": "AI data security & governance (permission-aware pipelines, AI firewalls)",
   "confidence": "medium",
   "sources": [],
-  "notes": "Model knowledge. Veeam deal announced Oct 2025; closing assumed but unverified. Funding totals uncertain; Series C date month unknown (date field given as year only). Headcount unknown."
+  "notes": "Model knowledge. Veeam deal announced Oct 2025; closing assumed but unverified. Funding totals uncertain; Series C date month unknown (2022; month unknown). Headcount unknown."
  },
  {
   "cid": "K0209",
@@ -1947,5 +1947,943 @@
   "confidence": "medium",
   "sources": [],
   "notes": "Model knowledge plus batch note. Seed amount/date unverified (stated as ~EUR 8M, 2025); a later Series A (~EUR 30M) may exist but is unverified, so totals null. Headcount unknown. Grounding over company data is a secondary feature; main job is governed AI access."
+ },
+ {
+  "cid": "K0272",
+  "name": "Fluid AI",
+  "website": "fluid.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Mumbai",
+  "hq_country": "India",
+  "founded": 2012,
+  "founders": [
+   "Abhinav Aggarwal",
+   "Raghav Aggarwal"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Enterprise GenAI copilots and agentic AI for banks, financial institutions and large enterprises, grounded in internal documents, policies and core systems, deployable on-premise.",
+  "problem": "Regulated enterprises need GenAI on internal knowledge without sending data to public clouds.",
+  "products": [
+   {
+    "name": "Fluid AI GPT / Agentic AI platform",
+    "description": "Platform to build knowledge copilots and agents over enterprise documents and systems with private/on-prem LLM deployment.",
+    "capabilities": [
+     "answer questions over company documents",
+     "build custom agents",
+     "connect enterprise systems",
+     "deploy llms on-premise"
+    ]
+   },
+   {
+    "name": "Customer-facing banking agents (chat/voice)",
+    "description": "Customer service agents for banks answering from product and policy knowledge and executing transactions (naming unverified).",
+    "capabilities": [
+     "answer customer questions from knowledge base",
+     "handle voice conversations",
+     "execute service workflows"
+    ]
+   },
+   {
+    "name": "Employee copilots",
+    "description": "Internal assistants for operations, HR and branch staff grounded in SOPs and policy documents.",
+    "capabilities": [
+     "answer policy and sop questions",
+     "summarize documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions over company documents",
+   "build custom agents",
+   "connect enterprise systems",
+   "deploy llms on-premise",
+   "answer customer questions from knowledge base",
+   "handle voice conversations",
+   "execute service workflows",
+   "answer policy and sop questions",
+   "summarize documents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Investment & financial firms",
+   "Customer support & service",
+   "Enterprise-wide (all employees)",
+   "Operations & process excellence"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "Mobile / wearable"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "RAG and agent orchestration over enterprise documents/systems using private or open LLMs hosted on-prem.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Banking focus in India with on-prem/private LLM deployment"
+  ],
+  "news": [],
+  "primary": "SEARCH.private",
+  "categories": [
+   "SEARCH.private",
+   "OUT.support",
+   "APPLY.builders",
+   "VERT.finance"
+  ],
+  "model": "platform",
+  "unique_angle": "On-prem GenAI agents for Indian banks and enterprises.",
+  "verra": "partial",
+  "verra_reason": "Enterprise knowledge copilots over internal documents for financial institutions.",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founding year (2012) and founders (Aggarwal brothers) moderately confident; funding, headcount and named customers unknown. Surfaces partly assumed."
+ },
+ {
+  "cid": "K0220",
+  "name": "Ask Sage",
+  "website": "asksage.ai",
+  "scope": "core",
+  "status": "acquired",
+  "parent": "BigBear.ai",
+  "hq_city": null,
+  "hq_country": "United States",
+  "founded": 2023,
+  "founders": [
+   "Nicolas Chaillan"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Subsidiary/Acquired",
+  "stage_raw": "BigBear.ai announced acquisition (~$250M, 2025-11; verify close)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Secure, model-agnostic GenAI platform for government and defense that ingests agency documents and data as grounded knowledge for chat, drafting and agents at high classification levels.",
+  "problem": "Government agencies need GenAI over sensitive documents within strict security accreditations.",
+  "products": [
+   {
+    "name": "Ask Sage platform",
+    "description": "Multi-model GenAI workspace (many commercial and open LLMs) accredited for government use (e.g. FedRAMP High, DoD IL levels).",
+    "capabilities": [
+     "chat with multiple llms",
+     "draft documents",
+     "summarize documents",
+     "generate code"
+    ]
+   },
+   {
+    "name": "Datasets / RAG ingestion",
+    "description": "Ingests agency documents and data into private datasets used to ground answers with citations.",
+    "capabilities": [
+     "ingest and chunk documents",
+     "answer questions over company documents",
+     "cite sources",
+     "enforce document permissions"
+    ]
+   },
+   {
+    "name": "Plugins & agents",
+    "description": "Prebuilt plugins/agents for government workflows (acquisition docs, code, data analysis) and API access.",
+    "capabilities": [
+     "run task agents",
+     "automate document workflows",
+     "expose platform via api"
+    ]
+   }
+  ],
+  "capabilities": [
+   "chat with multiple llms",
+   "draft documents",
+   "summarize documents",
+   "generate code",
+   "ingest and chunk documents",
+   "answer questions over company documents",
+   "cite sources",
+   "enforce document permissions",
+   "run task agents",
+   "automate document workflows",
+   "expose platform via api"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data",
+   "Code & technical systems"
+  ],
+  "customers": [
+   "Public sector",
+   "Engineering & R&D",
+   "Security & compliance teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "Model-agnostic orchestration with RAG over agency datasets, plugins/agents, in accredited government clouds and classified enclaves.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Founded by former USAF/Space Force Chief Software Officer",
+   "High government accreditation levels across many models"
+  ],
+  "news": [
+   "2025-11: BigBear.ai announced agreement to acquire Ask Sage (~$250M)"
+  ],
+  "primary": "VERT.public",
+  "categories": [
+   "VERT.public",
+   "SEARCH.private",
+   "MEM.rag",
+   "APPLY.builders"
+  ],
+  "model": "vertical",
+  "unique_angle": "Accredited multi-model GenAI with RAG for classified government use.",
+  "verra": "partial",
+  "verra_reason": "Grounded memory/search and drafting over an agency's own documents (government vertical).",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founder Nicolas Chaillan confident. BigBear.ai acquisition (~$250M) announced late 2025 recalled with moderate confidence; closing unverified. HQ city (Virginia area?) and headcount unknown. Accreditation specifics unverified."
+ },
+ {
+  "cid": "K0206",
+  "name": "Yurts",
+  "website": "yurts.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2022,
+  "founders": [
+   "Ben Van Roo",
+   "Jason Schnitzer",
+   "Guruprasad Raghavan"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A reported (verify; later rounds possible)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A (~$16M?) reported; totals unverified",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Secure GenAI platform for government, defense and regulated enterprises: permission-aware RAG assistants and workflows over internal documents, deployable air-gapped.",
+  "problem": "Defense and regulated organizations can't use public GenAI on sensitive internal documents.",
+  "products": [
+   {
+    "name": "Yurts Enterprise AI",
+    "description": "Chat and search assistant over internal documents with permissions, citations and model choice; runs on-prem, in GovCloud or air-gapped.",
+    "capabilities": [
+     "answer questions over company documents",
+     "cite sources",
+     "enforce document permissions",
+     "deploy llms on-premise",
+     "connect enterprise data sources"
+    ]
+   },
+   {
+    "name": "Yurts workflows / agents",
+    "description": "Build automated document workflows and agents (e.g. report drafting, summarization) on internal knowledge (naming unverified).",
+    "capabilities": [
+     "automate document workflows",
+     "draft documents",
+     "summarize documents",
+     "build custom agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions over company documents",
+   "cite sources",
+   "enforce document permissions",
+   "deploy llms on-premise",
+   "connect enterprise data sources",
+   "automate document workflows",
+   "draft documents",
+   "summarize documents",
+   "build custom agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Public sector",
+   "Enterprise-wide (all employees)",
+   "Manufacturing & field operations"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud",
+   "Bring your own model"
+  ],
+  "ai_approach": "Permission-aware RAG with model-agnostic, hardware-efficient LLM serving designed for disconnected/air-gapped environments.",
+  "integrations": [
+   "SharePoint",
+   "Google Drive",
+   "Confluence"
+  ],
+  "customers_named": [
+   "US Air Force",
+   "US Army"
+  ],
+  "differentiators": [
+   "Air-gapped/edge-deployable RAG platform",
+   "Defense contracts plus commercial regulated customers"
+  ],
+  "news": [],
+  "primary": "VERT.public",
+  "categories": [
+   "VERT.public",
+   "SEARCH.private",
+   "MEM.rag",
+   "APPLY.builders"
+  ],
+  "model": "vertical",
+  "unique_angle": "Air-gapped, permission-aware RAG built for defense first.",
+  "verra": "partial",
+  "verra_reason": "Single-tenant memory/search over an organization's own documents (government vertical).",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders recalled with moderate confidence. Funding amounts/leads unverified (Series A ~$16M possibly 2024), totals null. Named defense customers from memory, verify. Headcount unknown."
+ },
+ {
+  "cid": "K0713",
+  "name": "Tonic.ai",
+  "website": "tonic.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2018,
+  "founders": [
+   "Ian Coe",
+   "Andrew Colombi",
+   "Adam Kamor",
+   "Karl Hanson"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A ~$8M (GGV) + Series B $35M (Insight Partners, 2021) reported; total ~$45M (unverified)",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 35,
+   "date": "2021-09",
+   "leads": [
+    "Insight Partners"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Insight Partners",
+   "GGV Capital",
+   "Heavybit"
+  ],
+  "focus": "Tonic Textual detects, redacts or synthesizes sensitive data in unstructured documents so enterprises can safely feed private content into RAG and model training.",
+  "problem": "Sensitive data in documents blocks their use in AI training and retrieval.",
+  "products": [
+   {
+    "name": "Tonic Textual",
+    "description": "NER-based detection and redaction/synthesis of PII/PHI in unstructured text and files, outputting AI-ready chunks for RAG pipelines.",
+    "capabilities": [
+     "detect sensitive entities",
+     "redact sensitive data",
+     "synthesize replacement data",
+     "parse documents for rag",
+     "chunk and embed documents"
+    ]
+   },
+   {
+    "name": "Tonic Structural",
+    "description": "De-identifies and subsets production databases into realistic test data.",
+    "capabilities": [
+     "de-identify structured data",
+     "subset databases",
+     "generate test data"
+    ]
+   },
+   {
+    "name": "Tonic Validate",
+    "description": "Open-source RAG evaluation metrics and monitoring.",
+    "capabilities": [
+     "evaluate rag quality"
+    ]
+   },
+   {
+    "name": "Tonic Fabricate / Ephemeral",
+    "description": "Synthetic data generation from scratch and ephemeral test databases (Fabricate via acquisition, verify).",
+    "capabilities": [
+     "generate synthetic data",
+     "provision test databases"
+    ]
+   }
+  ],
+  "capabilities": [
+   "detect sensitive entities",
+   "redact sensitive data",
+   "synthesize replacement data",
+   "parse documents for rag",
+   "chunk and embed documents",
+   "de-identify structured data",
+   "subset databases",
+   "generate test data",
+   "evaluate rag quality",
+   "generate synthetic data",
+   "provision test databases"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Data & analytics teams",
+   "Security & compliance teams",
+   "Engineering & R&D"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "Proprietary NER models detect sensitive entities; deterministic redaction or synthetic substitution preserves semantics for downstream LLM use.",
+  "integrations": [
+   "Snowflake",
+   "Databricks",
+   "Amazon S3",
+   "LangChain",
+   "LlamaIndex"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Privacy-preserving synthesis keeps documents useful for AI",
+   "Data de-identification heritage across structured and unstructured data"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "KB.quality"
+  ],
+  "model": "infra",
+  "unique_angle": "Sensitive-data redaction/synthesis layer before RAG ingestion.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Sensitive-data redaction and de-identification for AI-ready data",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders and Series B (Insight, 2021) fairly confident; earlier round amounts and total unverified (total null). Headcount bin estimate. Fabricate acquisition (2025?) unverified."
+ },
+ {
+  "cid": "K0350",
+  "name": "Drata",
+  "website": "drata.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Diego",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Adam Markowitz",
+   "Troy Markowitz",
+   "Daniel Marashlian"
+  ],
+  "employees_bin": "501-1000",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C (2022)",
+  "total_raised_usd_m": 328,
+  "total_raised_text": "~$328M total incl. $200M Series C (model knowledge)",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 200,
+   "date": "2022-12",
+   "leads": [
+    "GGV Capital",
+    "ICONIQ Growth"
+   ]
+  },
+  "valuation_usd_m": 2000,
+  "investors": [
+   "GGV Capital",
+   "ICONIQ Growth",
+   "Alkeon",
+   "Salesforce Ventures",
+   "Okta Ventures",
+   "Cowboy Ventures",
+   "Leaders Fund"
+  ],
+  "focus": "Compliance automation platform whose SafeBase trust center and AI questionnaire assistance answer buyers' security reviews from the company's own security documentation and controls.",
+  "problem": "Security reviews and questionnaires slow deals and drain security teams.",
+  "products": [
+   {
+    "name": "Drata compliance automation",
+    "description": "Continuous control monitoring and evidence collection for SOC 2, ISO 27001, HIPAA, GDPR and other frameworks.",
+    "capabilities": [
+     "monitor compliance controls",
+     "collect audit evidence",
+     "manage policies"
+    ]
+   },
+   {
+    "name": "SafeBase Trust Center",
+    "description": "Trust center sharing security posture and documents with buyers, with NDA and access workflows.",
+    "capabilities": [
+     "publish trust center",
+     "share security documents securely",
+     "gate documents behind nda"
+    ]
+   },
+   {
+    "name": "Questionnaire Assistance (AI)",
+    "description": "AI drafts answers to security questionnaires from knowledge base, policies and past answers.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "maintain answer library",
+     "answer from security documentation"
+    ]
+   },
+   {
+    "name": "Drata AI agents / VRM",
+    "description": "AI agents for vendor risk management and compliance tasks (details unverified).",
+    "capabilities": [
+     "assess vendor security documents",
+     "automate compliance tasks"
+    ]
+   }
+  ],
+  "capabilities": [
+   "monitor compliance controls",
+   "collect audit evidence",
+   "manage policies",
+   "publish trust center",
+   "share security documents securely",
+   "gate documents behind nda",
+   "draft security questionnaire answers",
+   "maintain answer library",
+   "answer from security documentation",
+   "assess vendor security documents",
+   "automate compliance tasks"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Browser extension",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM retrieval over policies, controls evidence and prior answers to draft questionnaire responses with human review.",
+  "integrations": [
+   "Salesforce",
+   "Slack",
+   "Jira",
+   "AWS",
+   "Okta",
+   "GitHub"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Trust center (SafeBase) plus live control evidence in one platform"
+  ],
+  "news": [
+   "2025-02: acquired SafeBase (trust center) to add AI questionnaire/trust capabilities"
+  ],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "suite",
+  "unique_angle": "Compliance-automation leader with SafeBase trust center for buyer answers.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Core business is GRC compliance automation (knowledge-AI is a module), hence adjacent/suite. SafeBase deal ~Feb 2025 (~$250M reported, unverified). Headcount bin approximate. Browser extension surface unverified."
+ },
+ {
+  "cid": "K0353",
+  "name": "HyperComply",
+  "website": "hypercomply.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": null,
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Security questionnaire automation and trust portal that answers customer security reviews from a company's security knowledge base and documentation.",
+  "problem": "Answering repetitive security questionnaires delays sales and consumes security teams.",
+  "products": [
+   {
+    "name": "HyperComply questionnaire automation",
+    "description": "AI completes inbound security questionnaires (spreadsheets, portals) from a maintained knowledge base and past answers.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "maintain answer library",
+     "import questionnaire files"
+    ]
+   },
+   {
+    "name": "HyperComply Trust Page",
+    "description": "Self-serve trust portal sharing security documentation with prospects.",
+    "capabilities": [
+     "publish trust center",
+     "share security documents securely"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft security questionnaire answers",
+   "maintain answer library",
+   "import questionnaire files",
+   "publish trust center",
+   "share security documents securely"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Retrieval over approved answer library and security docs with LLM drafting and human review (some service-assisted completion reported).",
+  "integrations": [
+   "Salesforce",
+   "Slack"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Combines AI automation with fast turnaround on questionnaires (unverified)"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "point",
+  "unique_angle": "Questionnaire-first automation with trust page for mid-market vendors.",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from a library of the company's own past answers (narrow document type).",
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. Founders, HQ, founding year, funding, headcount unknown. Integrations assumed typical for category (unverified)."
+ },
+ {
+  "cid": "K0351",
+  "name": "Secureframe",
+  "website": "secureframe.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Shrav Mehta",
+   "Natasja Nielsen"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (2022)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A ~$18M (Accomplice) + Series B $56M (Accel, 2022) reported; total ~$79M (unverified)",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 56,
+   "date": "2022-02",
+   "leads": [
+    "Accel"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Accel",
+   "Accomplice",
+   "Gradient Ventures",
+   "Base10 Partners"
+  ],
+  "focus": "Compliance automation with AI that answers security questionnaires and powers a trust center from the company's policies, controls and past responses.",
+  "problem": "Security reviews and compliance audits consume time and slow revenue.",
+  "products": [
+   {
+    "name": "Secureframe compliance automation",
+    "description": "Automated SOC 2, ISO 27001, HIPAA, PCI and other compliance with continuous monitoring and evidence collection.",
+    "capabilities": [
+     "monitor compliance controls",
+     "collect audit evidence",
+     "manage policies"
+    ]
+   },
+   {
+    "name": "Questionnaire Automation",
+    "description": "AI auto-fills security questionnaires and RFPs from knowledge base and prior answers.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "maintain answer library",
+     "answer from security documentation"
+    ]
+   },
+   {
+    "name": "Secureframe Trust",
+    "description": "Trust center to share posture and documents with prospects.",
+    "capabilities": [
+     "publish trust center",
+     "share security documents securely"
+    ]
+   },
+   {
+    "name": "Comply AI",
+    "description": "AI for remediation guidance, policy generation and risk assessment.",
+    "capabilities": [
+     "generate policies",
+     "suggest control remediation",
+     "assess risks"
+    ]
+   }
+  ],
+  "capabilities": [
+   "monitor compliance controls",
+   "collect audit evidence",
+   "manage policies",
+   "draft security questionnaire answers",
+   "maintain answer library",
+   "answer from security documentation",
+   "publish trust center",
+   "share security documents securely",
+   "generate policies",
+   "suggest control remediation",
+   "assess risks"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "LLM retrieval over policies, controls and prior answers to draft questionnaire responses and policies.",
+  "integrations": [
+   "AWS",
+   "Google Cloud",
+   "Azure",
+   "Okta",
+   "GitHub",
+   "Jira"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Bundles questionnaire AI with compliance automation and trust center"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security"
+  ],
+  "model": "suite",
+  "unique_angle": "Compliance platform with AI questionnaire and policy generation.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founders and Series B (Accel, 2022) fairly confident; other investors and totals unverified (total null). Headcount bin estimate."
+ },
+ {
+  "cid": "K0354",
+  "name": "SecurityPal",
+  "website": "securitypalhq.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2020,
+  "founders": [
+   "Pukar Hamal"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "AI plus analyst service that completes security questionnaires and runs trust centers from a customer's continuously maintained knowledge library.",
+  "problem": "Security questionnaires overwhelm security teams and delay deals.",
+  "products": [
+   {
+    "name": "Questionnaire completion service",
+    "description": "Analyst team (Kathmandu-based) augmented by AI completes questionnaires with guaranteed accuracy and turnaround.",
+    "capabilities": [
+     "draft security questionnaire answers",
+     "complete questionnaires as a service",
+     "review answers by analysts"
+    ]
+   },
+   {
+    "name": "Knowledge Library",
+    "description": "Curated, maintained library of the customer's approved security answers and evidence.",
+    "capabilities": [
+     "maintain answer library",
+     "keep answers up to date"
+    ]
+   },
+   {
+    "name": "Trust Center / Customer Assurance Platform",
+    "description": "Trust portal and customer assurance tooling for sharing security posture (naming unverified).",
+    "capabilities": [
+     "publish trust center",
+     "share security documents securely"
+    ]
+   }
+  ],
+  "capabilities": [
+   "draft security questionnaire answers",
+   "complete questionnaires as a service",
+   "review answers by analysts",
+   "maintain answer library",
+   "keep answers up to date",
+   "publish trust center",
+   "share security documents securely"
+  ],
+  "captures": [
+   "Documents & content",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "Security & compliance teams",
+   "Sales & revenue teams"
+  ],
+  "surfaces": [
+   "People-delivered service",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Human-in-the-loop: AI retrieves and drafts from the knowledge library; trained analysts verify and finalize.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Analyst-backed accuracy rather than pure software",
+   "Large delivery team in Nepal"
+  ],
+  "news": [],
+  "primary": "OUT.security",
+  "categories": [
+   "OUT.security",
+   "APPLY.services"
+  ],
+  "model": "services",
+  "unique_angle": "Managed, analyst-verified questionnaire completion.",
+  "verra": "partial",
+  "verra_reason": "Drafts responses from a maintained library of the client's own past answers (narrow document type).",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge. Founder Pukar Hamal (CEO) confident; co-founders unknown. Funding (Series A ~$21M?) unverified, left null. Headcount likely 201-500 given analyst team but unverified."
  }
 ]

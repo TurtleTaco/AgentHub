@@ -1,0 +1,1932 @@
+[
+ {
+  "cid": "K0208",
+  "name": "LightOn",
+  "website": "lighton.ai",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Paris",
+  "hq_country": "France",
+  "founded": 2016,
+  "founders": [
+   "Igor Carron",
+   "Laurent Daudet",
+   "Sylvain Gigan",
+   "Florent Krzakala"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Listed on Euronext Growth Paris (2024-11)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Public company; pre-IPO VC and IPO proceeds not verified this round",
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Sovereign GenAI platform (Paradigm) that indexes an enterprise's internal documents for secure RAG search, chat and agents, deployed on-premise or in private cloud.",
+  "problem": "Regulated organisations cannot send internal documents to US public-cloud GenAI tools.",
+  "products": [
+   {
+    "name": "Paradigm",
+    "description": "Sovereign enterprise GenAI platform: chat assistant, RAG over internal documents and agent workflows, deployable on-prem, private cloud or SaaS.",
+    "capabilities": [
+     "search internal documents",
+     "answer questions with citations",
+     "chat with documents",
+     "summarize documents",
+     "build custom agents",
+     "choose llm models",
+     "manage user permissions",
+     "deploy on-premise"
+    ]
+   },
+   {
+    "name": "Open retrieval models (ModernBERT, PyLate/ColBERT models)",
+    "description": "Open encoder and late-interaction retrieval models co-developed or released by LightOn that underpin Paradigm's search quality.",
+    "capabilities": [
+     "embed documents",
+     "rerank search results",
+     "train retrieval models"
+    ]
+   }
+  ],
+  "capabilities": [
+   "search internal documents",
+   "answer questions with citations",
+   "chat with documents",
+   "summarize documents",
+   "build custom agents",
+   "choose llm models",
+   "manage user permissions",
+   "deploy on-premise",
+   "embed documents",
+   "rerank search results",
+   "train retrieval models"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "RAG stack with in-house retrieval research (ModernBERT, ColBERT late interaction) and choice of open LLMs, run inside customer infrastructure; agentic workflows over documents.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "European sovereign deployment on customer infrastructure",
+   "In-house state-of-the-art retrieval models (ModernBERT, ColBERT)",
+   "Publicly listed on Euronext Growth"
+  ],
+  "news": [
+   "2024-11: IPO on Euronext Growth Paris",
+   "2024-12: Released ModernBERT encoder with Answer.AI"
+  ],
+  "primary": "SEARCH.private",
+  "categories": [
+   "SEARCH.private",
+   "MEM.rag",
+   "APPLY.builders"
+  ],
+  "model": "platform",
+  "unique_angle": "Listed French vendor pairing sovereign deployment with own retrieval-model research.",
+  "verra": "partial",
+  "verra_reason": "Sovereign search and assistants over an organisation's own internal documents.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "All from model knowledge (no evidence URLs in batch). Pivoted from optical computing (OPU) to enterprise GenAI ~2022-2023; earlier Alfred-40B LLM. Headcount bin and customer names not verified."
+ },
+ {
+  "cid": "K0227",
+  "name": "Aleph Alpha",
+  "website": "aleph-alpha.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Heidelberg",
+  "hq_country": "Germany",
+  "founded": 2019,
+  "founders": [
+   "Jonas Andrulis",
+   "Samuel Weinbach"
+  ],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B (Nov 2023), reported >$500M incl. non-equity commitments",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series B headline >$500M (2023-11, reportedly incl. grants/commitments; equity portion reported ~EUR110M, unverified) plus Series A ~EUR23M (2021); total left null",
+  "last_round": {
+   "type": "Series B",
+   "amount_usd_m": 500,
+   "date": "2023-11",
+   "leads": [
+    "Innovation Park Artificial Intelligence (Ipai)",
+    "Schwarz Group"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Innovation Park Artificial Intelligence (Ipai)",
+   "Schwarz Group",
+   "Bosch Ventures",
+   "SAP",
+   "Hewlett Packard Enterprise",
+   "Burda Principal Investments",
+   "Christ&Company Consulting",
+   "Lakestar",
+   "Earlybird",
+   "468 Capital"
+  ],
+  "focus": "PhariaAI sovereign GenAI stack letting governments and enterprises build explainable assistants and custom models over their own documents and domain language, on own infrastructure.",
+  "problem": "Public bodies and regulated firms need GenAI on their own data without foreign-cloud dependence.",
+  "products": [
+   {
+    "name": "PhariaAI",
+    "description": "End-to-end sovereign GenAI operating stack (models, studio, OS, assistant) for enterprises and public sector.",
+    "capabilities": [
+     "deploy on-premise",
+     "build genai applications",
+     "explain model outputs",
+     "govern model access"
+    ]
+   },
+   {
+    "name": "PhariaAssistant",
+    "description": "Out-of-the-box assistant for chat, Q&A over internal documents, summarising, drafting and translation.",
+    "capabilities": [
+     "answer questions over documents",
+     "summarize documents",
+     "draft text",
+     "translate text"
+    ]
+   },
+   {
+    "name": "PhariaStudio",
+    "description": "Developer environment to build, evaluate and trace custom GenAI use cases.",
+    "capabilities": [
+     "build custom assistants",
+     "evaluate model outputs",
+     "trace application runs"
+    ]
+   },
+   {
+    "name": "PhariaOS",
+    "description": "Runtime to deploy, scale and govern models and applications on customer infrastructure.",
+    "capabilities": [
+     "serve models",
+     "scale inference",
+     "manage model access"
+    ]
+   },
+   {
+    "name": "Pharia models / T-Free architecture",
+    "description": "Open-weights Pharia LLMs and tokenizer-free architecture for adapting models to company and domain language.",
+    "capabilities": [
+     "fine-tune models on domain language",
+     "generate multilingual text"
+    ]
+   }
+  ],
+  "capabilities": [
+   "deploy on-premise",
+   "build genai applications",
+   "explain model outputs",
+   "govern model access",
+   "answer questions over documents",
+   "summarize documents",
+   "draft text",
+   "translate text",
+   "build custom assistants",
+   "evaluate model outputs",
+   "trace application runs",
+   "serve models",
+   "scale inference",
+   "manage model access",
+   "fine-tune models on domain language",
+   "generate multilingual text"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Public sector",
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Own and open LLMs with explainability, tokenizer-free training for domain adaptation, and RAG assistants, all deployable in sovereign infrastructure.",
+  "integrations": [
+   "STACKIT (Schwarz Digits)"
+  ],
+  "customers_named": [
+   "State of Baden-Wuerttemberg (F13 assistant)"
+  ],
+  "differentiators": [
+   "German sovereign stack for public sector",
+   "Explainability and tokenizer-free (T-Free) domain adaptation",
+   "Backed by Schwarz Group and Bosch"
+  ],
+  "news": [
+   "2024-08: Launched PhariaAI enterprise and government GenAI stack"
+  ],
+  "primary": "SEARCH.private",
+  "categories": [
+   "SEARCH.private",
+   "APPLY.builders",
+   "MEM.models",
+   "VERT.public"
+  ],
+  "model": "platform",
+  "unique_angle": "Shifted from frontier LLM race to sovereign GenAI OS for German public sector.",
+  "verra": "partial",
+  "verra_reason": "Assistants grounded in governments' and enterprises' own documents and knowledge.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge only. Series B composition disputed in press. Reports of a 2025 leadership change and closer integration with Schwarz Digits not verified; STACKIT integration inferred. F13 customer from memory, verify."
+ },
+ {
+  "cid": "K0896",
+  "name": "AssemblyAI",
+  "website": "assemblyai.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2017,
+  "founders": [
+   "Dylan Fox"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series C",
+  "stage_raw": "Series C (Dec 2023)",
+  "total_raised_usd_m": 115,
+  "total_raised_text": "~$115M total reported at Series C (model knowledge, unverified)",
+  "last_round": {
+   "type": "Series C",
+   "amount_usd_m": 50,
+   "date": "2023-12",
+   "leads": [
+    "Accel"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Accel",
+   "Insight Partners",
+   "Smith Point Capital",
+   "Y Combinator",
+   "Nat Friedman",
+   "Daniel Gross"
+  ],
+  "focus": "Speech AI models and APIs that turn calls, meetings and audio into accurate transcripts and structured insights that downstream knowledge apps index.",
+  "problem": "Builders need accurate, affordable speech-to-text and audio understanding to capture conversations.",
+  "products": [
+   {
+    "name": "Universal speech-to-text models",
+    "description": "Pre-recorded speech recognition models (Universal family) with multilingual support and speaker diarization.",
+    "capabilities": [
+     "transcribe audio",
+     "transcribe many languages",
+     "diarize speakers"
+    ]
+   },
+   {
+    "name": "Streaming Speech-to-Text",
+    "description": "Real-time transcription API for voice agents and live calls.",
+    "capabilities": [
+     "transcribe in real time",
+     "detect end of turn"
+    ]
+   },
+   {
+    "name": "Speech Understanding / Audio Intelligence",
+    "description": "Models layered on transcripts for summaries, sentiment, entities, topics and PII redaction.",
+    "capabilities": [
+     "summarize conversations",
+     "detect sentiment",
+     "detect entities",
+     "detect topics",
+     "redact pii"
+    ]
+   },
+   {
+    "name": "LeMUR",
+    "description": "Framework applying LLMs to transcripts for Q&A, summaries and action items.",
+    "capabilities": [
+     "query transcripts with llms",
+     "extract action items",
+     "answer questions over audio"
+    ]
+   }
+  ],
+  "capabilities": [
+   "transcribe audio",
+   "transcribe many languages",
+   "diarize speakers",
+   "transcribe in real time",
+   "detect end of turn",
+   "summarize conversations",
+   "detect sentiment",
+   "detect entities",
+   "detect topics",
+   "redact pii",
+   "query transcripts with llms",
+   "extract action items",
+   "answer questions over audio"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Proprietary large-scale speech recognition and speech-understanding models trained on massive audio corpora, plus LLM layer over transcripts.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "High-accuracy proprietary speech models",
+   "Developer-first API with audio intelligence features"
+  ],
+  "news": [
+   "2024-04: Released Universal-1 speech recognition model"
+  ],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Converts audio rather than documents into AI-ready text and structure.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Speech-to-text and audio intelligence APIs as conversation-capture infrastructure",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge only. Funding total approximate; 2025-2026 rounds and newer model names (e.g. Universal-2, Slam-1, LLM Gateway replacing LeMUR) not verified. Placed in MEM.ingest for lack of a speech-infra category."
+ },
+ {
+  "cid": "K0897",
+  "name": "Deepgram",
+  "website": "deepgram.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2015,
+  "founders": [
+   "Scott Stephenson",
+   "Noah Shutty"
+  ],
+  "employees_bin": "51-200",
+  "employees_approx": null,
+  "stage": "Series B",
+  "stage_raw": "Series B extension (Nov 2022); later rounds unverified",
+  "total_raised_usd_m": 86,
+  "total_raised_text": "~$86M through Series B extension (2021 $25M + 2022 $47M + earlier), model knowledge",
+  "last_round": {
+   "type": "Series B extension",
+   "amount_usd_m": 47,
+   "date": "2022-11",
+   "leads": [
+    "Madrona"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Tiger Global",
+   "Madrona",
+   "Wing VC",
+   "Y Combinator",
+   "In-Q-Tel",
+   "Citi Ventures"
+  ],
+  "focus": "Speech-to-text, text-to-speech and voice-agent APIs used to capture and analyse enterprise conversations (calls, meetings) at scale.",
+  "problem": "Enterprises need fast, accurate, low-cost transcription and voice AI for conversation data.",
+  "products": [
+   {
+    "name": "Nova speech-to-text (Nova-3)",
+    "description": "End-to-end deep learning speech recognition for batch and streaming audio, incl. custom vocabulary.",
+    "capabilities": [
+     "transcribe audio",
+     "transcribe in real time",
+     "adapt to custom vocabulary",
+     "diarize speakers"
+    ]
+   },
+   {
+    "name": "Flux",
+    "description": "Conversational speech recognition with built-in turn detection for voice agents.",
+    "capabilities": [
+     "detect end of turn"
+    ]
+   },
+   {
+    "name": "Aura text-to-speech",
+    "description": "Low-latency TTS voices for voice agents.",
+    "capabilities": [
+     "synthesize speech"
+    ]
+   },
+   {
+    "name": "Voice Agent API",
+    "description": "Unified API combining STT, LLM orchestration and TTS for real-time voice agents.",
+    "capabilities": [
+     "build voice agents"
+    ]
+   },
+   {
+    "name": "Audio Intelligence",
+    "description": "Summaries, topic, intent and sentiment detection over audio.",
+    "capabilities": [
+     "summarize conversations",
+     "detect topics",
+     "detect intent",
+     "detect sentiment"
+    ]
+   }
+  ],
+  "capabilities": [
+   "transcribe audio",
+   "transcribe in real time",
+   "adapt to custom vocabulary",
+   "diarize speakers",
+   "detect end of turn",
+   "synthesize speech",
+   "build voice agents",
+   "summarize conversations",
+   "detect topics",
+   "detect intent",
+   "detect sentiment"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise"
+  ],
+  "ai_approach": "End-to-end deep learning speech models trained in-house; self-hostable for on-prem or VPC deployments.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Self-hosted deployment option",
+   "Low-latency, low-cost STT at scale"
+  ],
+  "news": [
+   "2025-02: Launched Nova-3 speech-to-text model"
+  ],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest"
+  ],
+  "model": "infra",
+  "unique_angle": "Speech infrastructure with on-prem option for high-volume conversation capture.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Speech-to-text and voice AI APIs as conversation-capture infrastructure",
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge only. Possible 2025-2026 funding round not verified; headcount bin uncertain. Flux and Aura product names from memory."
+ },
+ {
+  "cid": "K0898",
+  "name": "Symbl.ai",
+  "website": "symbl.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Seattle",
+  "hq_country": "United States",
+  "founded": 2018,
+  "founders": [
+   "Surbhi Rathore",
+   "Toshish Jawale"
+  ],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Series A",
+  "stage_raw": "Series A (2021)",
+  "total_raised_usd_m": null,
+  "total_raised_text": "Series A $17M (2021) plus seed; total ~$23M reported (unverified)",
+  "last_round": {
+   "type": "Series A",
+   "amount_usd_m": 17,
+   "date": "2021",
+   "leads": [
+    "Drive Capital"
+   ]
+  },
+  "valuation_usd_m": null,
+  "investors": [
+   "Drive Capital"
+  ],
+  "focus": "Conversation intelligence APIs and a conversation-tuned LLM (Nebula) extracting topics, questions, action items and insights from calls and meetings.",
+  "problem": "Developers lack ready-made understanding of multi-party human conversations.",
+  "products": [
+   {
+    "name": "Conversation Intelligence APIs",
+    "description": "Async, streaming and telephony APIs that transcribe and analyse conversations.",
+    "capabilities": [
+     "transcribe conversations",
+     "extract topics",
+     "extract questions",
+     "extract action items",
+     "summarize conversations",
+     "track custom phrases"
+    ]
+   },
+   {
+    "name": "Nebula",
+    "description": "LLM specialised for human conversations, for Q&A and generation over calls and meetings.",
+    "capabilities": [
+     "query conversations with llm",
+     "generate call insights"
+    ]
+   }
+  ],
+  "capabilities": [
+   "transcribe conversations",
+   "extract topics",
+   "extract questions",
+   "extract action items",
+   "summarize conversations",
+   "track custom phrases",
+   "query conversations with llm",
+   "generate call insights"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Customer interactions"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "Sales & revenue teams",
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Speech recognition plus proprietary conversation-understanding models and a domain LLM (Nebula) trained on conversational data.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Conversation-specific LLM (Nebula)",
+   "Real-time multi-party conversation analysis"
+  ],
+  "news": [],
+  "primary": "MEM.ingest",
+  "categories": [
+   "MEM.ingest",
+   "CONV.revenue"
+  ],
+  "model": "infra",
+  "unique_angle": "Focuses on understanding conversations, not just transcribing them.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": "Conversation-understanding APIs as capture infrastructure",
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only. HQ Seattle area (possibly Bellevue). Current activity level, headcount and recent funding unverified."
+ },
+ {
+  "cid": "K0726",
+  "name": "Letta",
+  "website": "letta.com",
+  "scope": "core",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2024,
+  "founders": [
+   "Charles Packer",
+   "Sarah Wooders"
+  ],
+  "employees_bin": "11-50",
+  "employees_approx": null,
+  "stage": "Pre-seed/Seed",
+  "stage_raw": "Seed (Sep 2024)",
+  "total_raised_usd_m": 10,
+  "total_raised_text": "$10M seed (2024-09)",
+  "last_round": {
+   "type": "Seed",
+   "amount_usd_m": 10,
+   "date": "2024-09",
+   "leads": [
+    "Felicis"
+   ]
+  },
+  "valuation_usd_m": 70,
+  "investors": [
+   "Felicis",
+   "Sunflower Capital",
+   "Essence VC",
+   "Jeff Dean",
+   "Clem Delangue",
+   "Ion Stoica"
+  ],
+  "focus": "Stateful agent platform from the MemGPT creators that gives agents persistent, self-editing long-term memory over conversations, documents and user context.",
+  "problem": "LLM agents forget across sessions and cannot manage long-term context.",
+  "products": [
+   {
+    "name": "Letta open-source framework (formerly MemGPT)",
+    "description": "Model-agnostic framework for stateful agents with memory blocks, archival memory and context-window management.",
+    "capabilities": [
+     "persist agent memory",
+     "self-edit memory blocks",
+     "manage context window",
+     "search archival memory"
+    ]
+   },
+   {
+    "name": "Letta Cloud / Platform",
+    "description": "Hosted service to deploy and run stateful agents via API.",
+    "capabilities": [
+     "host stateful agents",
+     "expose agents via api",
+     "manage agent state"
+    ]
+   },
+   {
+    "name": "Agent Development Environment (ADE)",
+    "description": "Visual environment to build, inspect and debug agent memory and context.",
+    "capabilities": [
+     "visualize agent memory",
+     "debug agent context"
+    ]
+   },
+   {
+    "name": "Letta Filesystem and sleep-time agents",
+    "description": "Attach documents to agents and run background memory consolidation.",
+    "capabilities": [
+     "attach files to agents",
+     "consolidate memory asynchronously"
+    ]
+   }
+  ],
+  "capabilities": [
+   "persist agent memory",
+   "self-edit memory blocks",
+   "manage context window",
+   "search archival memory",
+   "host stateful agents",
+   "expose agents via api",
+   "manage agent state",
+   "visualize agent memory",
+   "debug agent context",
+   "attach files to agents",
+   "consolidate memory asynchronously"
+  ],
+  "captures": [
+   "Conversations & communications",
+   "Documents & content"
+  ],
+  "customers": [
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "Web app"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "On-premise",
+   "Bring your own model"
+  ],
+  "ai_approach": "LLM-as-operating-system design: agents manage tiered memory (core, recall, archival) via tool calls; model-agnostic; sleep-time compute for memory refinement.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Origin of MemGPT research (UC Berkeley)",
+   "Open-source, model-agnostic stateful agents",
+   "Agent memory editable and inspectable"
+  ],
+  "news": [
+   "2024-09: Emerged from stealth with $10M seed led by Felicis"
+  ],
+  "primary": "MEM.memory",
+  "categories": [
+   "MEM.memory"
+  ],
+  "model": "infra",
+  "unique_angle": "Agents self-manage memory (OS-style), not just a memory store bolted on.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Model knowledge. Angels list partial. Later products (e.g. Letta Code, 2025) and any 2025-2026 funding not verified."
+ },
+ {
+  "cid": "K1038",
+  "name": "Baidu (Qianfan / AppBuilder)",
+  "website": "baidu.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Beijing",
+  "hq_country": "China",
+  "founded": 2000,
+  "founders": [
+   "Robin Li",
+   "Eric Xu"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NASDAQ: BIDU; HKEX: 9888",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Qianfan model platform and AppBuilder let enterprises build knowledge-base RAG assistants and agents over company documents on ERNIE and other models.",
+  "problem": "Chinese enterprises need domestic LLMs and tooling to build assistants on internal knowledge.",
+  "products": [
+   {
+    "name": "Qianfan (large model platform)",
+    "description": "Enterprise MaaS platform to access, fine-tune, evaluate and deploy ERNIE and third-party models.",
+    "capabilities": [
+     "fine-tune models on company data",
+     "deploy models",
+     "evaluate models"
+    ]
+   },
+   {
+    "name": "Qianfan AppBuilder",
+    "description": "Low-code builder for RAG knowledge-base assistants, agents and workflows.",
+    "capabilities": [
+     "build knowledge-base assistants",
+     "ingest enterprise documents",
+     "build agents with tools",
+     "orchestrate workflows"
+    ]
+   },
+   {
+    "name": "ERNIE models",
+    "description": "Baidu's foundation model family (e.g. ERNIE 4.5, X1) underpinning Qianfan applications.",
+    "capabilities": [
+     "generate text",
+     "reason over documents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "fine-tune models on company data",
+   "deploy models",
+   "evaluate models",
+   "build knowledge-base assistants",
+   "ingest enterprise documents",
+   "build agents with tools",
+   "orchestrate workflows",
+   "generate text",
+   "reason over documents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "AI/ML developers",
+   "IT & knowledge management",
+   "Enterprise-wide (all employees)"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Own ERNIE foundation models plus RAG knowledge bases, fine-tuning and agent orchestration delivered via Baidu AI Cloud.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Domestic Chinese LLM stack (ERNIE)",
+   "Integrated MaaS plus app builder"
+  ],
+  "news": [
+   "2025-03: Released ERNIE 4.5 and reasoning model ERNIE X1",
+   "2025-06: Open-sourced ERNIE 4.5 model family"
+  ],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "MEM.rag",
+   "MEM.models"
+  ],
+  "model": "suite",
+  "unique_angle": "Chinese cloud incumbent offering own LLMs plus RAG app builder.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Profiled only Qianfan/AppBuilder knowledge-AI products. Employee count (~35k+) from model knowledge; private-deployment option inferred from Baidu AI Cloud offerings."
+ },
+ {
+  "cid": "K1033",
+  "name": "Fujitsu",
+  "website": "fujitsu.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tokyo",
+  "hq_country": "Japan",
+  "founded": 1935,
+  "founders": [],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "TSE: 6702",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Kozuchi AI platform with knowledge-graph-enhanced RAG and the Takane enterprise LLM to ground AI in large volumes of enterprise documents and data.",
+  "problem": "Standard RAG fails on huge, complex enterprise document sets and Japanese business data.",
+  "products": [
+   {
+    "name": "Fujitsu Kozuchi",
+    "description": "AI platform/service bundling Fujitsu AI technologies and models for enterprise use.",
+    "capabilities": [
+     "access ai models and tools",
+     "build ai applications"
+    ]
+   },
+   {
+    "name": "Knowledge Graph enhanced RAG",
+    "description": "Kozuchi component that builds knowledge graphs from documents and data to answer questions over very large corpora.",
+    "capabilities": [
+     "build knowledge graphs from documents",
+     "answer questions over large document sets",
+     "trace answer reasoning"
+    ]
+   },
+   {
+    "name": "Takane",
+    "description": "Enterprise LLM developed with Cohere for Japanese business use, deployable in private environments.",
+    "capabilities": [
+     "fine-tune models on company data",
+     "deploy private llm",
+     "process japanese business text"
+    ]
+   },
+   {
+    "name": "Kozuchi AI Agent",
+    "description": "Agents that carry out business tasks using enterprise knowledge.",
+    "capabilities": [
+     "automate business tasks with agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "access ai models and tools",
+   "build ai applications",
+   "build knowledge graphs from documents",
+   "answer questions over large document sets",
+   "trace answer reasoning",
+   "fine-tune models on company data",
+   "deploy private llm",
+   "process japanese business text",
+   "automate business tasks with agents"
+  ],
+  "captures": [
+   "Documents & content",
+   "Structured data"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management",
+   "Manufacturing & field operations",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Single-tenant / private cloud",
+   "On-premise"
+  ],
+  "ai_approach": "Combines knowledge graphs with RAG (GraphRAG-style) and a customised Cohere-based LLM, delivered with Fujitsu integration services.",
+  "integrations": [
+   "Cohere"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Knowledge-graph enhanced RAG for very large documents",
+   "Japanese enterprise LLM with Cohere"
+  ],
+  "news": [
+   "2024-07: Strategic partnership with Cohere to build Takane Japanese enterprise LLM"
+  ],
+  "primary": "MEM.rag",
+  "categories": [
+   "MEM.rag",
+   "DATA.graph",
+   "MEM.models",
+   "SEARCH.private",
+   "APPLY.builders"
+  ],
+  "model": "suite",
+  "unique_angle": "IT services incumbent pairing knowledge-graph RAG with private Japanese LLM.",
+  "verra": "partial",
+  "verra_reason": "Enterprise memory/search over large internal document sets via KG-RAG.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Profiled only knowledge-AI products. Employee count (~110k+) and product names from model knowledge; dates of KG-RAG launch not verified."
+ },
+ {
+  "cid": "K1050",
+  "name": "HubSpot",
+  "website": "hubspot.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Cambridge, MA",
+  "hq_country": "United States",
+  "founded": 2006,
+  "founders": [
+   "Brian Halligan",
+   "Dharmesh Shah"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NYSE: HUBS",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Breeze AI assistant and agents grounded in HubSpot CRM records, knowledge-base articles, conversations and connected apps to answer customers and help sales, marketing and service teams.",
+  "problem": "SMB go-to-market teams need AI that knows their customers, content and support knowledge.",
+  "products": [
+   {
+    "name": "Breeze Assistant (formerly Breeze Copilot)",
+    "description": "AI assistant grounded in CRM data, documents and connected apps across HubSpot and external chat tools.",
+    "capabilities": [
+     "answer questions over crm data",
+     "summarize records",
+     "draft emails",
+     "research accounts",
+     "search connected apps"
+    ]
+   },
+   {
+    "name": "Breeze Customer Agent",
+    "description": "Support agent resolving customer questions from the knowledge base, website and documents.",
+    "capabilities": [
+     "answer customers from knowledge base",
+     "resolve support tickets",
+     "hand off to humans"
+    ]
+   },
+   {
+    "name": "Breeze Knowledge Base Agent",
+    "description": "Generates and updates help-center articles from support conversations and tickets.",
+    "capabilities": [
+     "generate kb articles from tickets",
+     "identify knowledge gaps"
+    ]
+   },
+   {
+    "name": "Breeze Prospecting and Content Agents",
+    "description": "Agents researching prospects and generating on-brand marketing content.",
+    "capabilities": [
+     "research prospects",
+     "personalize outreach",
+     "generate on-brand content",
+     "repurpose content"
+    ]
+   },
+   {
+    "name": "Knowledge Base (Service Hub)",
+    "description": "Help-center knowledge base for customer self-service.",
+    "capabilities": [
+     "publish help articles",
+     "track article performance"
+    ]
+   },
+   {
+    "name": "Breeze Intelligence and Data Hub",
+    "description": "Data enrichment, buyer intent and syncing of external data into the CRM for AI.",
+    "capabilities": [
+     "enrich company data",
+     "identify buyer intent",
+     "connect external data sources"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer questions over crm data",
+   "summarize records",
+   "draft emails",
+   "research accounts",
+   "search connected apps",
+   "answer customers from knowledge base",
+   "resolve support tickets",
+   "hand off to humans",
+   "generate kb articles from tickets",
+   "identify knowledge gaps",
+   "research prospects",
+   "personalize outreach",
+   "generate on-brand content",
+   "repurpose content",
+   "publish help articles",
+   "track article performance",
+   "enrich company data",
+   "identify buyer intent",
+   "connect external data sources"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Structured data",
+   "Documents & content",
+   "Conversations & communications"
+  ],
+  "customers": [
+   "Sales & revenue teams",
+   "Marketing & brand teams",
+   "Customer support & service",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Slack / Teams",
+   "Mobile / wearable",
+   "Browser extension"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs grounded in unified CRM data model, knowledge base and connected-app search (from Dashworks acquisition); agents configurable in Breeze Studio.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Google Drive",
+   "ChatGPT"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "AI grounded in a unified CRM installed base",
+   "Support agent plus KB auto-authoring"
+  ],
+  "news": [
+   "2024-09: Launched Breeze AI (Copilot, Agents, Intelligence) at INBOUND",
+   "2025-03: Acquired Dashworks (AI enterprise knowledge search)",
+   "2025-09: Launched Data Hub and expanded Breeze agents at INBOUND"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "SEARCH.brain",
+   "KB.support",
+   "OUT.sales",
+   "OUT.brand",
+   "APPLY.builders"
+  ],
+  "model": "suite",
+  "unique_angle": "CRM incumbent grounding agents in customer records plus knowledge base.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Profiled only Breeze/knowledge AI. Employees ~8k (model knowledge). Dashworks acquisition per batch note; 2025-09 INBOUND details from memory."
+ },
+ {
+  "cid": "K1034",
+  "name": "NEC",
+  "website": "nec.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tokyo",
+  "hq_country": "Japan",
+  "founded": 1899,
+  "founders": [],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "TSE: 6701",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "cotomi in-house Japanese LLM and NEC Generative AI Service for building secure on-prem or private assistants and RAG over enterprise documents and knowledge.",
+  "problem": "Japanese enterprises need secure, Japanese-proficient GenAI over internal documents.",
+  "products": [
+   {
+    "name": "cotomi",
+    "description": "NEC's proprietary Japanese-strong LLM family (e.g. cotomi Pro/Light) with long-context support, deployable on-prem.",
+    "capabilities": [
+     "process japanese business text",
+     "summarize long documents",
+     "deploy on-premise"
+    ]
+   },
+   {
+    "name": "NEC Generative AI Service",
+    "description": "Services, platforms and consulting to build RAG and assistants over company documents.",
+    "capabilities": [
+     "build rag over company documents",
+     "deploy private llm environment",
+     "consult on genai adoption"
+    ]
+   },
+   {
+    "name": "NEC agentic AI (cotomi-based agents)",
+    "description": "Agents that decompose and execute business tasks using cotomi.",
+    "capabilities": [
+     "automate business tasks with agents"
+    ]
+   }
+  ],
+  "capabilities": [
+   "process japanese business text",
+   "summarize long documents",
+   "deploy on-premise",
+   "build rag over company documents",
+   "deploy private llm environment",
+   "consult on genai adoption",
+   "automate business tasks with agents"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management",
+   "Public sector"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK",
+   "People-delivered service"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Proprietary lightweight Japanese LLM with customisation and RAG, delivered with NEC system integration.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "In-house Japanese LLM deployable on-prem",
+   "Bundled SI and consulting"
+  ],
+  "news": [],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "SEARCH.private",
+   "APPLY.builders",
+   "APPLY.services"
+  ],
+  "model": "suite",
+  "unique_angle": "Japanese IT incumbent selling own LLM plus SI for private knowledge AI.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Profiled only GenAI/knowledge offerings. Product details and agent naming (e.g. cotomi Act) from model knowledge, not verified."
+ },
+ {
+  "cid": "K1035",
+  "name": "NTT",
+  "website": "ntt.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tokyo",
+  "hq_country": "Japan",
+  "founded": 1985,
+  "founders": [],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "TSE: 9432 (NTT, Inc.)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "tsuzumi lightweight Japanese/English LLM, customisable and deployable on-prem, plus group services (NTT DATA, NTT Docomo Business) building enterprise knowledge applications.",
+  "problem": "Enterprises want low-cost, customisable LLMs that run on-prem on sensitive knowledge.",
+  "products": [
+   {
+    "name": "tsuzumi / tsuzumi 2",
+    "description": "Lightweight LLM strong in Japanese, tunable with adapters to industry and company data; runs on a single GPU on-prem.",
+    "capabilities": [
+     "fine-tune models on company data",
+     "deploy on-premise",
+     "process japanese business text",
+     "read documents with charts and layouts"
+    ]
+   },
+   {
+    "name": "NTT group GenAI services (NTT DATA, NTT Docomo Business)",
+    "description": "System integration and managed services building RAG assistants and agents on enterprise knowledge.",
+    "capabilities": [
+     "build rag over company documents",
+     "integrate llms into business systems"
+    ]
+   }
+  ],
+  "capabilities": [
+   "fine-tune models on company data",
+   "deploy on-premise",
+   "process japanese business text",
+   "read documents with charts and layouts",
+   "build rag over company documents",
+   "integrate llms into business systems"
+  ],
+  "captures": [
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management",
+   "Public sector"
+  ],
+  "surfaces": [
+   "API / SDK",
+   "People-delivered service"
+  ],
+  "deployment": [
+   "On-premise",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Small in-house LLM with adapter-based customisation for company/industry knowledge; deployed via group SI.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Lightweight LLM runnable on-prem on modest hardware",
+   "Group-wide SI reach in Japan"
+  ],
+  "news": [
+   "2024-03: Commercial launch of tsuzumi LLM",
+   "2025-10: Released tsuzumi 2"
+  ],
+  "primary": "MEM.models",
+  "categories": [
+   "MEM.models",
+   "SEARCH.private",
+   "APPLY.services"
+  ],
+  "model": "suite",
+  "unique_angle": "Telecom incumbent offering a tiny customisable LLM for on-prem knowledge use.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Founded 1985 = privatisation of NTT (public corporation dates to 1952). Renamed NTT, Inc. in 2025 (model knowledge). tsuzumi 2 date and document-reading capability from memory, verify. Employees ~330k."
+ },
+ {
+  "cid": "K1037",
+  "name": "Tencent (Lexiang / ima)",
+  "website": "tencent.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Shenzhen",
+  "hq_country": "China",
+  "founded": 1998,
+  "founders": [
+   "Ma Huateng (Pony Ma)",
+   "Zhang Zhidong",
+   "Xu Chenye",
+   "Chen Yidan",
+   "Zeng Liqing"
+  ],
+  "employees_bin": "5001+",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "HKEX: 0700",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Tencent Lexiang enterprise knowledge community and ima knowledge-base assistant turn company and team documents into searchable, AI-answerable knowledge bases; Tencent Cloud adds RAG and agent tooling.",
+  "problem": "Chinese enterprises need managed knowledge bases with AI Q&A inside WeCom/Tencent ecosystem.",
+  "products": [
+   {
+    "name": "Tencent Lexiang",
+    "description": "Enterprise knowledge community for KM, internal Q&A, training and AI assistant answers.",
+    "capabilities": [
+     "manage enterprise knowledge base",
+     "answer questions from knowledge base",
+     "run internal q&a community",
+     "deliver employee training"
+    ]
+   },
+   {
+    "name": "ima (ima.copilot)",
+    "description": "AI knowledge-base assistant for personal and team knowledge bases, powered by Hunyuan and DeepSeek.",
+    "capabilities": [
+     "build personal and team knowledge bases",
+     "answer questions over saved documents",
+     "search web and knowledge base",
+     "share knowledge bases"
+    ]
+   },
+   {
+    "name": "Tencent Cloud agent development / knowledge engine (formerly LKE)",
+    "description": "Cloud platform to build RAG applications and agents over enterprise documents.",
+    "capabilities": [
+     "build rag applications",
+     "parse documents",
+     "build agents with workflows"
+    ]
+   },
+   {
+    "name": "Hunyuan models",
+    "description": "Tencent's foundation models powering its knowledge products.",
+    "capabilities": [
+     "generate text"
+    ]
+   }
+  ],
+  "capabilities": [
+   "manage enterprise knowledge base",
+   "answer questions from knowledge base",
+   "run internal q&a community",
+   "deliver employee training",
+   "build personal and team knowledge bases",
+   "answer questions over saved documents",
+   "search web and knowledge base",
+   "share knowledge bases",
+   "build rag applications",
+   "parse documents",
+   "build agents with workflows",
+   "generate text"
+  ],
+  "captures": [
+   "Documents & content",
+   "People / tacit expertise"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "IT & knowledge management",
+   "HR & L&D",
+   "AI/ML developers"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS",
+   "Single-tenant / private cloud"
+  ],
+  "ai_approach": "Hunyuan plus DeepSeek models over curated knowledge bases with RAG; cloud tooling for document parsing and agent workflows.",
+  "integrations": [
+   "WeCom",
+   "Tencent Docs"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Distribution via WeChat/WeCom ecosystem",
+   "Consumer-to-team knowledge base assistant (ima)"
+  ],
+  "news": [
+   "2025-02: ima and Yuanbao integrated DeepSeek R1 alongside Hunyuan"
+  ],
+  "primary": "KB.wiki",
+  "categories": [
+   "KB.wiki",
+   "PEOPLE.community",
+   "SEARCH.brain",
+   "MEM.rag",
+   "APPLY.builders",
+   "PEOPLE.learning"
+  ],
+  "model": "suite",
+  "unique_angle": "Chinese super-app owner bundling KM community with AI knowledge-base assistant.",
+  "verra": "partial",
+  "verra_reason": "Enterprise knowledge base and AI search over internal documents.",
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Profiled only knowledge products. LKE renaming to agent development platform (2025) from memory; WeCom/Tencent Docs integrations inferred. Private deployment for Lexiang inferred."
+ },
+ {
+  "cid": "K1049",
+  "name": "Asana",
+  "website": "asana.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "San Francisco",
+  "hq_country": "United States",
+  "founded": 2008,
+  "founders": [
+   "Dustin Moskovitz",
+   "Justin Rosenstein"
+  ],
+  "employees_bin": "1001-5000",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "NYSE: ASAN (direct listing 2020)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Asana AI, AI Studio and AI Teammates reason over the Work Graph (projects, tasks, goals, owners) to answer questions, summarise work and run workflows the way teams work.",
+  "problem": "Teams lose context on who is doing what and why; manual coordination wastes time.",
+  "products": [
+   {
+    "name": "Asana AI (smart features)",
+    "description": "AI summaries, status updates, answers and project drafting over Work Graph data.",
+    "capabilities": [
+     "summarize work",
+     "answer questions about projects",
+     "generate status updates",
+     "draft project plans"
+    ]
+   },
+   {
+    "name": "AI Studio",
+    "description": "No-code builder to embed AI steps into Asana workflows.",
+    "capabilities": [
+     "build ai workflows",
+     "route and triage work",
+     "extract data from requests"
+    ]
+   },
+   {
+    "name": "AI Teammates",
+    "description": "Agents with Work Graph context that take on tasks alongside human teammates.",
+    "capabilities": [
+     "execute tasks as ai teammates",
+     "learn team workflows"
+    ]
+   },
+   {
+    "name": "Work Graph",
+    "description": "Data model linking goals, projects, tasks, people and decisions.",
+    "capabilities": [
+     "map work relationships"
+    ]
+   }
+  ],
+  "capabilities": [
+   "summarize work",
+   "answer questions about projects",
+   "generate status updates",
+   "draft project plans",
+   "build ai workflows",
+   "route and triage work",
+   "extract data from requests",
+   "execute tasks as ai teammates",
+   "learn team workflows",
+   "map work relationships"
+  ],
+  "captures": [
+   "Structured data",
+   "Workflows & screen activity",
+   "Documents & content"
+  ],
+  "customers": [
+   "Enterprise-wide (all employees)",
+   "Operations & process excellence",
+   "Marketing & brand teams"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "Slack / Teams"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs grounded in the Work Graph's structured context of goals, tasks, owners and history.",
+  "integrations": [
+   "Slack",
+   "Microsoft Teams",
+   "Google Drive",
+   "Salesforce"
+  ],
+  "customers_named": [],
+  "differentiators": [
+   "Structured Work Graph as agent context",
+   "AI agents embedded in work management"
+  ],
+  "news": [
+   "2024-10: AI Studio generally available",
+   "2025-03: Dustin Moskovitz announced plan to step down as CEO",
+   "2025-07: Dan Rogers named CEO"
+  ],
+  "primary": "APPLY.builders",
+  "categories": [
+   "APPLY.builders",
+   "SEARCH.brain"
+  ],
+  "model": "suite",
+  "unique_angle": "Agents grounded in structured work-management graph, not documents.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "high",
+  "sources": [],
+  "notes": "Profiled only AI products. AI Teammates launch date (2025) not verified; employee count approx 1,800 (model knowledge)."
+ },
+ {
+  "cid": "K1055",
+  "name": "Dydu",
+  "website": "dydu.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": null,
+  "hq_country": "France",
+  "founded": null,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Chatbot, callbot and knowledge-base platform answering customers and employees from a company's curated FAQ and knowledge content, with GenAI.",
+  "problem": "Support and HR teams are overloaded with repetitive questions.",
+  "products": [
+   {
+    "name": "dydu chatbot / callbot",
+    "description": "Conversational agents for customer and employee self-service on web, messaging and phone.",
+    "capabilities": [
+     "answer customers from knowledge base",
+     "answer employees from internal knowledge",
+     "hand off to live agents",
+     "analyze conversations"
+    ]
+   },
+   {
+    "name": "dydu knowledge base",
+    "description": "Curated FAQ/knowledge base that feeds the bots and agents.",
+    "capabilities": [
+     "manage faq knowledge base"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customers from knowledge base",
+   "answer employees from internal knowledge",
+   "hand off to live agents",
+   "analyze conversations",
+   "manage faq knowledge base"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "HR & L&D"
+  ],
+  "surfaces": [
+   "Web app"
+  ],
+  "deployment": [],
+  "ai_approach": "Knowledge-base-driven NLP chatbots augmented with generative AI (LLM) answers.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "French vendor of knowledge-base chatbots"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "SEARCH.selfserve",
+   "KB.support"
+  ],
+  "model": "point",
+  "unique_angle": "French knowledge-base chatbot vendor serving both customer and employee self-service.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; batch flagged verify. HQ city, founding year (possibly ~2009), headcount, funding and current product names unverified."
+ },
+ {
+  "cid": "K1057",
+  "name": "Karakuri",
+  "website": "karakuri.ai",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Tokyo",
+  "hq_country": "Japan",
+  "founded": 2016,
+  "founders": [],
+  "employees_bin": "Unknown",
+  "employees_approx": null,
+  "stage": "Unknown",
+  "stage_raw": null,
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Customer-support AI (chatbots, FAQ, operator assist) and open Japanese LLMs (KARAKURI LM) answering from company FAQs and support knowledge.",
+  "problem": "Japanese contact centres need accurate automated answers from company FAQs.",
+  "products": [
+   {
+    "name": "KARAKURI chatbot",
+    "description": "Support chatbot answering customers from company FAQs and knowledge.",
+    "capabilities": [
+     "answer customers from faqs",
+     "learn from support logs"
+    ]
+   },
+   {
+    "name": "KARAKURI smartFAQ",
+    "description": "AI FAQ/help-center search for customer self-service.",
+    "capabilities": [
+     "search faq content",
+     "surface related questions"
+    ]
+   },
+   {
+    "name": "KARAKURI assist",
+    "description": "Assistant suggesting answers to human support operators.",
+    "capabilities": [
+     "suggest answers to agents",
+     "summarize customer inquiries"
+    ]
+   },
+   {
+    "name": "KARAKURI LM",
+    "description": "Open-weights Japanese LLMs tuned for customer-support use.",
+    "capabilities": [
+     "generate japanese responses",
+     "fine-tune models on support data"
+    ]
+   }
+  ],
+  "capabilities": [
+   "answer customers from faqs",
+   "learn from support logs",
+   "search faq content",
+   "surface related questions",
+   "suggest answers to agents",
+   "summarize customer inquiries",
+   "generate japanese responses",
+   "fine-tune models on support data"
+  ],
+  "captures": [
+   "Customer interactions",
+   "Documents & content"
+  ],
+  "customers": [
+   "Customer support & service"
+  ],
+  "surfaces": [
+   "Web app",
+   "API / SDK"
+  ],
+  "deployment": [],
+  "ai_approach": "Own Japanese LLMs (built on open base models) plus support-log learning and FAQ retrieval.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Own Japanese support-tuned LLMs",
+   "Contact-centre focus in Japan"
+  ],
+  "news": [
+   "2024-01: Released KARAKURI LM 70B open Japanese LLM"
+  ],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support",
+   "MEM.models"
+  ],
+  "model": "point",
+  "unique_angle": "Japanese support AI vendor that also trains its own LLMs.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "low",
+  "sources": [],
+  "notes": "Model knowledge only; batch flagged verify. Founders, funding, headcount unverified; product names from memory."
+ },
+ {
+  "cid": "K1026",
+  "name": "Text (LiveChat Software)",
+  "website": "text.com",
+  "scope": "adjacent",
+  "status": "active",
+  "parent": null,
+  "hq_city": "Wroclaw",
+  "hq_country": "Poland",
+  "founded": 2002,
+  "founders": [],
+  "employees_bin": "201-500",
+  "employees_approx": null,
+  "stage": "Public",
+  "stage_raw": "Warsaw Stock Exchange (Text S.A., formerly LiveChat Software S.A.)",
+  "total_raised_usd_m": null,
+  "total_raised_text": null,
+  "last_round": {
+   "type": null,
+   "amount_usd_m": null,
+   "date": null,
+   "leads": []
+  },
+  "valuation_usd_m": null,
+  "investors": [],
+  "focus": "Customer-service suite (LiveChat, ChatBot, HelpDesk, KnowledgeBase) whose AI answers customers and assists agents from a company's help articles and website content.",
+  "problem": "SMB support teams need instant, accurate answers across chat without growing headcount.",
+  "products": [
+   {
+    "name": "LiveChat",
+    "description": "Live chat platform with AI copilot for support and sales agents.",
+    "capabilities": [
+     "suggest replies to agents",
+     "summarize chats"
+    ]
+   },
+   {
+    "name": "ChatBot",
+    "description": "AI chatbot builder trained on website and knowledge-base content.",
+    "capabilities": [
+     "train bot on website content",
+     "answer customers from knowledge base",
+     "automate support conversations"
+    ]
+   },
+   {
+    "name": "KnowledgeBase",
+    "description": "Help-center knowledge base with AI-assisted authoring and answers.",
+    "capabilities": [
+     "publish help articles",
+     "draft articles with ai",
+     "answer questions from articles"
+    ]
+   },
+   {
+    "name": "HelpDesk",
+    "description": "Ticketing system with AI assistance.",
+    "capabilities": [
+     "manage support tickets"
+    ]
+   }
+  ],
+  "capabilities": [
+   "suggest replies to agents",
+   "summarize chats",
+   "train bot on website content",
+   "answer customers from knowledge base",
+   "automate support conversations",
+   "publish help articles",
+   "draft articles with ai",
+   "answer questions from articles",
+   "manage support tickets"
+  ],
+  "captures": [
+   "Documents & content",
+   "Customer interactions"
+  ],
+  "customers": [
+   "Customer support & service",
+   "Sales & revenue teams",
+   "SMBs"
+  ],
+  "surfaces": [
+   "Web app",
+   "Mobile / wearable",
+   "API / SDK"
+  ],
+  "deployment": [
+   "Multi-tenant SaaS"
+  ],
+  "ai_approach": "Third-party LLMs grounded in customer's help articles, website and chat history.",
+  "integrations": [],
+  "customers_named": [],
+  "differentiators": [
+   "Large SMB install base across chat, bot, KB and helpdesk"
+  ],
+  "news": [],
+  "primary": "OUT.support",
+  "categories": [
+   "OUT.support",
+   "KB.support"
+  ],
+  "model": "suite",
+  "unique_angle": "Profitable public SMB chat suite adding knowledge-grounded bots.",
+  "verra": "none",
+  "verra_reason": null,
+  "ontology_gap": null,
+  "confidence": "medium",
+  "sources": [],
+  "notes": "Model knowledge; batch flagged verify domain. Rename to Text S.A. (~2023-2024) and employee bin not verified. Founder (Mariusz Ciepla) recalled but not listed."
+ }
+]
