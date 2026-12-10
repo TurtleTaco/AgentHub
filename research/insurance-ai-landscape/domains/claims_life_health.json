@@ -1,0 +1,692 @@
+{
+ "id": "claims_life_health",
+ "name": "Life, disability & benefits claims",
+ "summary": "This is the part of insurance that pays people when something happens to them: a death, a disability, medical leave, or an injury at work. Insurers and TPAs (third-party administrators, firms paid to run claims for others) check that the person is covered and eligible, collect medical and employment evidence, decide the claim, and then pay a lump sum, a series of payments, or the medical bills. It matters economically because the money is large and some claims run for years. US life insurers paid about $89B in death benefits in 2024, about three-quarters on individual policies and one-quarter on group policies; the record was about $100B in COVID-hit 2021 (ACLI Life Insurers Fact Book 2025). US workers' comp paid $64.1B in benefits in 2023 (NASI, Aug 2026), roughly half of it medical care and half wage replacement.",
+ "roles": [
+  "Life/death claims examiner: checks the policy, the beneficiaries and the proof of death, then pays the claim",
+  "Annuity payout / benefit payments specialist: sets up and maintains recurring payments, tax withholding and proof-of-life checks",
+  "Disability claims specialist: handles STD/LTD (short-term/long-term disability) claims, i.e. income replacement while someone cannot work",
+  "Absence/leave specialist: administers FMLA (US Family and Medical Leave Act, job-protected unpaid leave) and state paid-leave programs, often for employers",
+  "Workers' comp adjuster/claims examiner at a carrier or TPA (e.g., Sedgwick, Gallagher Bassett, CorVel, Broadspire (Crawford))",
+  "Nurse case manager / clinical consultant (RN): reviews medical restrictions, coordinates care, pushes return to work",
+  "Utilization review (UR) nurse and physician advisor: approves or denies proposed treatments against guidelines",
+  "Vocational rehabilitation counselor: matches a claimant's abilities to jobs",
+  "Medical bill reviewer/coder: checks provider bills against fee schedules and coding rules",
+  "SIU (special investigations unit) fraud investigator",
+  "Appeals and compliance specialist: handles ERISA appeals and state regulatory and unclaimed-property rules"
+ ],
+ "kpis": [
+  "Cycle time: days from notice to decision and to payment (death claims; STD decisions are often expected within days)",
+  "Regulatory timeliness: ERISA requires an initial disability decision within 45 days, plus up to two 30-day extensions (group life and other non-disability ERISA claims: 90 days plus one 90-day extension); prompt-pay interest is owed on late death claims",
+  "Return-to-work (RTW) rate, and disability duration compared with guideline durations",
+  "LTD claim resolution/recovery rate and open caseload per examiner",
+  "Medical savings in bill review: % cut from billed to allowed amounts, and PPO network penetration",
+  "Benefit/loss ratio and reserve accuracy (reserves = money set aside for future payments)",
+  "Leakage and overpayments, e.g. missed SSDI offsets (SSDI = Social Security Disability Insurance, which reduces the private benefit)",
+  "Appeal overturn rate and litigation rate",
+  "Claimant/beneficiary satisfaction (NPS) and first-contact resolution",
+  "Death-data matching compliance: how often and how completely in-force policies are matched against death records"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Notice of claim and intake",
+   "what_happens": "A beneficiary, employee, employer or doctor reports the event by phone, portal, employer feed or mail. Life insurers also run their own policyholder lists against death databases. Intake collects the death certificate, claimant statement, employer statement and APS (attending physician statement, the treating doctor's report). For workers' comp, the employer reports the injury to its carrier or TPA. The carrier or TPA then files the FROI (first report of injury) with the state by EDI where the state requires it.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Contact center platforms",
+     "example_vendors": [
+      "Genesys",
+      "NICE",
+      "Five9",
+      "Amazon Connect"
+     ]
+    },
+    {
+     "tool_type": "Claim/leave intake portals and CRM",
+     "example_vendors": [
+      "FINEOS",
+      "Salesforce Financial Services Cloud",
+      "Pega",
+      "Microsoft Dynamics 365",
+      "Benekiva (life & annuity death claims and beneficiary management)"
+     ]
+    },
+    {
+     "tool_type": "Beneficiary bereavement-support platforms offered through life insurers",
+     "example_vendors": [
+      "Empathy"
+     ]
+    },
+    {
+     "tool_type": "Document capture and content management",
+     "example_vendors": [
+      "Hyland OnBase",
+      "OpenText",
+      "IBM FileNet"
+     ]
+    },
+    {
+     "tool_type": "Death-record matching services (rule-based database matching)",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "TransUnion",
+      "NTIS Limited Access Death Master File (SSA data)",
+      "NAPHSIS EVVE Fact of Death (state vital-records queries)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Intelligent document processing (IDP): OCR plus ML that pulls data out of death certificates and claim forms",
+     "example_vendors": [
+      "ABBYY",
+      "Hyperscience",
+      "Tungsten Automation (formerly Kofax)",
+      "Indico Data",
+      "Instabase",
+      "Roots Automation (InsurGPT)"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Conversational AI/chatbots for intake and leave requests",
+     "example_vendors": [
+      "Google Cloud Customer Engagement Suite (formerly Contact Center AI)",
+      "Amazon Lex/Connect",
+      "Microsoft (Nuance)",
+      "Kore.ai"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Grieving beneficiaries face many forms and repeat requests",
+    "Paper and fax still common from doctors and employers",
+    "SSA's Death Master File misses most deaths, so insurers must buy and merge other death data",
+    "Employer notice often arrives late or incomplete"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Coverage, eligibility and triage",
+   "what_happens": "Confirm the policy or group certificate was in force and identify the beneficiaries. Check whether a death falls in the contestability period (usually the first 2 years, when the insurer may investigate misstatements on the application) or the suicide exclusion (usually the first 2 years, 1 year in a few states). For contestable deaths, examiners pull MIB (industry underwriting-information exchange) and prescription-history records to look for undisclosed conditions. For disability and leave, check employer enrollment data, earnings, the elimination period (the waiting period before benefits start) and leave entitlement. For workers' comp, the adjuster makes 'three-point contact' (employee, employer, treating provider) and investigates compensability: did the injury arise out of and in the course of employment? The adjuster must accept or deny within state deadlines, so the WC accept/deny decision usually comes here, before most medical management. Then route each claim to a fast track or to a complex-claim examiner.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Core life/annuity/group claims and policy admin systems",
+     "example_vendors": [
+      "FINEOS",
+      "Sapiens",
+      "EIS",
+      "Oracle OIPA",
+      "Equisoft"
+     ]
+    },
+    {
+     "tool_type": "Absence/leave rules engines (FMLA + state paid leave)",
+     "example_vendors": [
+      "FINEOS Absence",
+      "AbsenceSoft",
+      "Tilt"
+     ]
+    },
+    {
+     "tool_type": "Employer benefits eligibility data exchange",
+     "example_vendors": [
+      "Noyo",
+      "Ideon",
+      "Employee Navigator",
+      "Benefitfocus (Voya)"
+     ]
+    },
+    {
+     "tool_type": "Contestable-claim investigation data (medical-information and prescription-history checks)",
+     "example_vendors": [
+      "MIB",
+      "Milliman IntelliScript",
+      "ExamOne ScriptCheck (Quest)"
+     ]
+    },
+    {
+     "tool_type": "Industry claims-history and fraud databases (rule-based matching, WC and disability)",
+     "example_vendors": [
+      "Verisk ISO ClaimSearch"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML claim triage/complexity scoring",
+     "example_vendors": [
+      "EvolutionIQ (CCC)",
+      "FINEOS (AI request scoring)",
+      "Gradient AI",
+      "CLARA Analytics"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Fraud and misrepresentation analytics for contestable claims",
+     "example_vendors": [
+      "Shift Technology",
+      "SAS",
+      "LexisNexis Risk Solutions",
+      "Owl.co (life and disability claims intelligence)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Eligibility data split between the carrier, the employer and benefits platforms",
+    "Old policies sit on legacy mainframe admin systems",
+    "Patchwork of state paid-leave laws changes yearly"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Evidence and medical records gathering",
+   "what_happens": "Order the APS and hospital records, job descriptions, payroll records, and police or toxicology reports when needed. Records often run to hundreds or thousands of pages that an examiner or nurse has to read.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Medical record retrieval services",
+     "example_vendors": [
+      "Datavant (Ciox)",
+      "ExamOne (Quest)",
+      "APPS",
+      "MRO"
+     ]
+    },
+    {
+     "tool_type": "Electronic health record (EHR) data networks (built mainly for life underwriting; also used on contestable and disability claims)",
+     "example_vendors": [
+      "Human API (LexisNexis Risk Solutions)",
+      "Clareto (MIB)",
+      "Datavant"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI medical record summarization and chronology",
+     "example_vendors": [
+      "EvolutionIQ (CCC) medical summarization",
+      "DigitalOwl",
+      "Wisedocs",
+      "Sedgwick Sidekick (in-house)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Weeks of waiting on doctors' offices, the biggest driver of cycle time",
+    "Huge unstructured, handwritten or duplicated record sets",
+    "Privacy rules (HIPAA authorizations) slow down requests"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Clinical, vocational and medical management",
+   "what_happens": "For disability, nurses and doctors compare medical restrictions with job demands and expected recovery time before the claim is decided. They may order an IME (independent medical exam) or a functional capacity evaluation. For workers' comp, this runs alongside the claim once compensability is accepted: nurse case managers coordinate care, UR approves or denies treatments against guidelines, and a work-comp PBM (pharmacy benefit manager) controls drug costs.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Disability duration and treatment guidelines",
+     "example_vendors": [
+      "MDGuidelines",
+      "ODG by MCG",
+      "ACOEM Practice Guidelines"
+     ]
+    },
+    {
+     "tool_type": "Case management/UR service providers",
+     "example_vendors": [
+      "Enlyte (Genex)",
+      "CorVel",
+      "Paradigm",
+      "One Call"
+     ]
+    },
+    {
+     "tool_type": "IME and peer review vendors",
+     "example_vendors": [
+      "ExamWorks",
+      "Dane Street",
+      "MES Solutions"
+     ]
+    },
+    {
+     "tool_type": "Workers' comp PBMs",
+     "example_vendors": [
+      "Healthesystems",
+      "myMatrixx (Evernorth)",
+      "Enlyte (Mitchell Pharmacy Solutions)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Predictive models that flag claims needing early clinical intervention",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Gradient AI",
+      "Sedgwick care guidance (in-house)",
+      "EvolutionIQ (CCC)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Automated UR / drug-review recommendations",
+     "example_vendors": [
+      "Enlyte",
+      "Healthesystems",
+      "CorVel"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Shortage of nurses and physician reviewers",
+    "Disputes over subjective conditions (pain, mental health)",
+    "Regulators and courts insist on individualized review, which limits automation"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Decision, benefit calculation and communication",
+   "what_happens": "Approve or deny the claim. Calculate the benefit: face amount plus interest split among beneficiaries; a % of pre-disability earnings minus offsets (SSDI, pensions, workers' comp); or workers' comp payments under state schedules. For workers' comp, this step covers the ongoing benefit decisions made after compensability: temporary disability rates, permanent impairment ratings and settlements. Send decision letters with ERISA- or state-required language. When beneficiaries dispute a claim, the insurer may pay the money into court (interpleader). Handle appeals: ERISA disability claimants get at least 180 days to appeal a denial, and the plan generally must decide within 45 days (one 45-day extension allowed). After that the claimant can sue in federal court.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Claims systems with rules engines (L&A and group)",
+     "example_vendors": [
+      "FINEOS",
+      "Sapiens",
+      "Majesco",
+      "Oracle OIPA"
+     ]
+    },
+    {
+     "tool_type": "Workers' comp claims systems",
+     "example_vendors": [
+      "Guidewire ClaimCenter",
+      "Origami Risk",
+      "Duck Creek Claims",
+      "Sedgwick viaOne"
+     ]
+    },
+    {
+     "tool_type": "Customer communications management (letters)",
+     "example_vendors": [
+      "Smart Communications",
+      "OpenText Exstream",
+      "Quadient"
+     ]
+    },
+    {
+     "tool_type": "Workflow/BPM",
+     "example_vendors": [
+      "Pega",
+      "Appian"
+     ]
+    },
+    {
+     "tool_type": "Rules-based straight-through processing (auto-adjudication) of simple claims, e.g. small group life and STD",
+     "example_vendors": [
+      "FINEOS",
+      "Pega",
+      "Appian"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI examiner copilots (next-best action, letter drafting, Q&A on files)",
+     "example_vendors": [
+      "Sedgwick Sidekick Agent (on Azure OpenAI)",
+      "EvolutionIQ (CCC)",
+      "Microsoft Azure OpenAI/Copilot",
+      "Pega GenAI",
+      "Salesforce Agentforce"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Complex offset math leads to overpayments",
+    "ERISA lawsuits and bad-faith exposure from denials",
+    "AI governance rules: the NAIC Model Bulletin on insurers' use of AI (Dec 2023), adopted by about half the states by mid-2026, requires a written AI governance, risk-management and vendor-oversight program. ERISA's 'full and fair review' and state claims and UR laws also demand individualized decisions, so AI-driven denials need human review."
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Payment and disbursement (lump sums, annuity and disability payouts)",
+   "what_happens": "Pay the death benefit (check, ACH or retained-asset account) and set up recurring annuity or LTD payments. Handle tax withholding and reporting: 1099-R for annuities, 1099-INT for interest on death benefits, and W-2/FICA rules for STD/LTD benefits, which count as 'third-party sick pay'. Pay workers' comp wage benefits. Unclaimed money must eventually be escheated (turned over) to the state.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Annuity payout and recurring-benefit admin",
+     "example_vendors": [
+      "Oracle OIPA",
+      "DXC",
+      "Equisoft",
+      "Sapiens"
+     ]
+    },
+    {
+     "tool_type": "Claims payment and provider payment platforms",
+     "example_vendors": [
+      "J.P. Morgan Payments",
+      "ECHO Health",
+      "VPay",
+      "One Inc"
+     ]
+    },
+    {
+     "tool_type": "Tax reporting and unclaimed-property (escheat) compliance",
+     "example_vendors": [
+      "Sovos",
+      "Keane (Computershare)"
+     ]
+    },
+    {
+     "tool_type": "Beneficiary and lost-payee locator services (people-search databases)",
+     "example_vendors": [
+      "LexisNexis Accurint",
+      "TransUnion TLOxp"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Beneficiary identity verification",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Socure",
+      "Jumio"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Payment fraud/anomaly detection",
+     "example_vendors": [
+      "SAS",
+      "Shift Technology"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Locating lost beneficiaries",
+    "Paying annuities after the annuitant has died (continued payments)",
+    "Multi-state escheat audits"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Medical bill review and provider payment (workers' comp, auto no-fault)",
+   "what_happens": "This is not a late step. It runs in parallel with steps 4-8 from the first doctor visit for as long as treatment continues. Provider bills (standard CMS-1500 and UB-04 forms, plus pharmacy) arrive as e-bills or paper. They are checked against state fee schedules and coding edits (e.g., NCCI, rules on which billing codes can be combined), repriced to PPO network rates, screened for duplicates, and then paid. Complex bills go to professional (nurse/coder) review.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Bill review software/services",
+     "example_vendors": [
+      "Enlyte (Mitchell)",
+      "CorVel",
+      "Medata",
+      "Rising Medical Solutions"
+     ]
+    },
+    {
+     "tool_type": "PPO networks for repricing",
+     "example_vendors": [
+      "Enlyte (Coventry)",
+      "CorVel",
+      "Prime Health Services",
+      "First Health"
+     ]
+    },
+    {
+     "tool_type": "Workers' comp e-billing clearinghouses",
+     "example_vendors": [
+      "Jopari",
+      "WorkCompEDI"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML layered on rules-based bill review: auto-adjudicates clean bills and routes outliers to expert review",
+     "example_vendors": [
+      "Enlyte",
+      "CorVel",
+      "Medata"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "IDP for paper medical bills",
+     "example_vendors": [
+      "Hyperscience",
+      "ABBYY",
+      "Tungsten Automation"
+     ],
+     "maturity": "widely adopted"
+    }
+   ],
+   "pain_points": [
+    "50+ state fee schedules that change often",
+    "Provider disputes and reconsideration requests",
+    "Savings figures mostly self-reported by vendors"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Ongoing management, return to work, recovery and closure",
+   "what_happens": "Re-check LTD medical status periodically, including the 'own occupation' to 'any occupation' change (typically after 24 months). Support SSDI applications so the benefit offset applies, plus vocational rehab and workplace accommodations. Settle workers' comp claims. Where the claimant is a Medicare beneficiary, report the claim to CMS under Section 111 (MMSEA mandatory insurer reporting), resolve Medicare conditional payments, and where needed fund an MSA (Medicare Set-Aside, money reserved for future injury care). Recover overpayments, subrogation and reinsurance amounts. For annuities, keep verifying the payee is alive.",
+   "non_ai_tools": [
+    {
+     "tool_type": "SSDI advocacy services",
+     "example_vendors": [
+      "Allsup",
+      "Enlyte (Genex)"
+     ]
+    },
+    {
+     "tool_type": "Medicare Secondary Payer compliance: Section 111 reporting, conditional payments and MSA allocation",
+     "example_vendors": [
+      "Enlyte (Franco Signor)",
+      "ISO Claims Partners (Verisk)",
+      "Tower MSA Partners"
+     ]
+    },
+    {
+     "tool_type": "MSA professional administration",
+     "example_vendors": [
+      "Ametros",
+      "Medivest"
+     ]
+    },
+    {
+     "tool_type": "Continuous death monitoring for proof of life",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "TransUnion"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI monitoring of all open claims with next-best-action prompts",
+     "example_vendors": [
+      "EvolutionIQ (CCC)",
+      "CLARA Analytics",
+      "Gradient AI"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Litigation/attorney-involvement propensity models (workers' comp)",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Gradient AI"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Long-tail LTD claims sit unreviewed in large caseloads",
+    "Examiner turnover loses claim history",
+    "Employers increasingly outsource absence and STD, which adds handoffs"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Core L&A/group claims and policy admin systems (FINEOS AdminSuite, Sapiens, EIS, Majesco L&A, Oracle OIPA, Equisoft, DXC; many legacy in-house mainframes)",
+  "Workers' comp claims systems (Guidewire ClaimCenter, Origami Risk, Duck Creek; TPA platforms such as Sedgwick viaOne and CorVel CareMC)",
+  "Absence management systems (FINEOS Absence, AbsenceSoft)",
+  "Enterprise content/document management (Hyland OnBase, OpenText, IBM FileNet)",
+  "Bill review and PBM platforms (Enlyte/Mitchell, CorVel, Medata)",
+  "Payments, general ledger and tax-reporting (1099-R, 1099-INT, third-party sick pay W-2) systems"
+ ],
+ "data_inputs": [
+  "Death certificates, claimant statements, beneficiary designations",
+  "Death data: SSA Limited Access Death Master File, NAPHSIS EVVE Fact of Death (state vital records), plus commercial death indexes",
+  "APS reports, hospital/EHR records, IME and functional capacity reports",
+  "MIB records and prescription-history reports (contestable life claims)",
+  "Industry claims-history data (Verisk ISO ClaimSearch) for fraud and prior-injury checks",
+  "Employer statements, payroll/earnings, job descriptions (O*NET-style occupational data)",
+  "Employer enrollment/eligibility files (EDI 834 or APIs)",
+  "Workers' comp FROI/SROI EDI filings to states (IAIABC standards)",
+  "Medical bills (CMS-1500, UB-04) and pharmacy claims (NCPDP)",
+  "State fee schedules, coding edits, treatment/duration guidelines (ODG, ACOEM, MDGuidelines)",
+  "SSDI award letters and other offset income",
+  "CMS Section 111 query/response files (Medicare beneficiary status for WC and no-fault claims)"
+ ],
+ "adoption_facts": [
+  "Dec 2024 to Jan 2025: CCC Intelligent Solutions agreed to buy EvolutionIQ (AI guidance for disability and injury claims) for $730M and closed the deal in Jan 2025. EvolutionIQ's tools were in use at 7 of the top 15 US disability carriers and a growing list of workers' comp carriers. (BusinessWire / Insurance Innovation Reporter / Reinsurance News)",
+  "Apr 2025: Sedgwick, the largest claims TPA, launched 'Sidekick Agent', agentic AI built on Azure OpenAI that gives desk-level guidance to examiners. It grew out of Sidekick, launched Apr 2023 on GPT-4 to summarize workers' comp medical documents. (Sedgwick press releases)",
+  "Aug 2024: Voya selected the FINEOS Platform for integrated disability and absence management (IDAM) claims, with go-live planned for 2025. (InsuranceNewsNet)",
+  "Q3 2025: an Insurance Times survey of 250 (UK) insurance professionals found 38% already use AI in claims and another 38% are testing or piloting it. This covers claims generally, not only life or disability. (Insurance Times)",
+  "2025: the Roots 'State of AI Adoption in Insurance' survey of 240+ executives found the top AI use cases were document processing (64%) and process automation (60%). (via InsuranceNewsNet)",
+  "Death claims compliance: multistate regulatory settlements over insurers' failure to use the Death Master File to find unpaid policies have led to more than $9.7B paid to beneficiaries (California Dept. of Insurance). Consumer advocates told the NAIC that 38 states now require DMF searches and that SSA's limited DMF captures only about 16% of US deaths. New York requires searches every 3 months. (CDI; InsuranceNewsNet; BenefitNews)",
+  "Workers' comp: experts urge caution about automated drug and treatment reviews because individualized review is legally required. (Business Insurance)",
+  "2024: US life insurers paid about $89B in death benefits: $66B (75%) on individual policies and $22B (25%) on group policies. The record was about $100B in 2021. US workers' comp benefits totaled $64.1B in 2023. (ACLI Life Insurers Fact Book 2025; NASI, Aug 2026)",
+  "Health-data consolidation: LexisNexis Risk Solutions acquired Human API (consumer-permissioned health-data platform) in Apr 2023. In May 2025 MIB announced it would acquire Clareto (EHR data for life insurers), alongside a partnership with Munich Re Life US. (LexisNexis press release; Coverager; MIB announcement via search summary)",
+  "AI regulation: the NAIC Model Bulletin on the Use of AI Systems by Insurers (Dec 2023) had been adopted by 23-24 states plus DC on NAIC's tracker as of May 2026, and by about 25 states by mid-2026 per secondary sources. It requires a written AI governance and risk-management program, including oversight of third-party AI vendors. (NAIC adoption map; Mayer Brown)"
+ ],
+ "lines_of_business_notes": "Life & annuity: individual death claims are low-volume but high-value lump sums, focused on contestability, beneficiary disputes and death-data compliance. Annuity payouts are long-running payment streams that need proof-of-life checks. Group benefits (employer-sponsored life, STD/LTD, absence, accident/critical illness) is high-volume. It falls under ERISA (the US federal law governing employer benefit plans, with strict claim deadlines) and is tied to employer data and state paid-leave laws. Carriers such as MetLife, Unum, Lincoln, The Hartford, New York Life Group Benefit Solutions (formerly Cigna's group business), Guardian and Sun Life run it in-house, on FINEOS or their own platforms. Workers' comp is legally a P&C commercial line but works like health plus disability (medical bills plus wage replacement). It is run by P&C carriers, state funds (monopolistic in ND, OH, WA and WY) and TPAs (Sedgwick, Gallagher Bassett, CorVel, Broadspire), and it is the heaviest user of bill review and nurse case management. P&C personal: auto no-fault/PIP medical bills use the same bill-review vendors. Health: major-medical claims are a separate payer domain; this domain only borrows its coding and repricing tools. Reinsurance: reinsurers (e.g., RGA, Swiss Re, Munich Re) see large or disputed life and disability claims and provide claims audit and analytics support.",
+ "sources": [
+  "https://iireporter.com/ccc-to-acquire-evolutioniq-for-730-million/",
+  "https://www.businesswire.com/news/home/20241220225656/en",
+  "https://www.businesswire.com/news/home/20250106409424/en",
+  "https://www.reinsurancene.ws/ccc-to-acquire-evolutioniq-to-enhance-ai-powered-claims-management/",
+  "https://www.sedgwick.com/press-release/sedgwick-optimizes-claim-workflows-with-ai-application-sidekick-and-microsoft-integration",
+  "https://www.sedgwick.com/press-release/sedgwick-enters-next-phase-of-ai-technology-development-to-transform-the-claims-industry/",
+  "https://www.fineos.com/resources/fineos-idam-datasheet/",
+  "https://www.fineos.com/resources/fineos-claims-for-disability-brochure/",
+  "https://insurancenewsnet.com/oarticle/voya-financial-selects-fineos-platform-to-enhance-integrated-disability-and-absence-management",
+  "https://www.limra.com/globalassets/limra-loma/events-learning-and-networking/conferences/2026/2026-workplace-benefits-conference/presentations/2.2-absence-management-unlocked-tech-expectations-and-integration-fineos-edits-small.pdf",
+  "https://www.enlyte.com/solutions/casualty/cost-containment-services/bill-review-workers-comp",
+  "https://www.corvel.com/insights/integrating-medical-bill-review-for-unified-outcomes/",
+  "https://www.businessinsurance.com/automated-drug-reviews-promise-comp-savings-industry-cautious-of-ai/",
+  "https://iwcc.illinois.gov/content/dam/soi/en/web/iwcc/documents/billreviewcompanies.pdf",
+  "https://www.insurance.ca.gov/0400-news/0100-press-releases/archives/release031-15.cfm",
+  "https://insurancenewsnet.com/innarticle/advocates-life-insurers-potentially-missing-millions-of-deaths-annually",
+  "https://www.benefitnews.com/advisers/news/new-york-requires-life-insurers-to-search-death-master-file-every-3-months",
+  "https://risk.lexisnexis.com/insights-resources/blog-post/unclaimed-property-promises-to-keep",
+  "https://www.insurancetimes.co.uk/analysis/claims-handling-the-number-one-target-for-human-led-ai-integration/1455292.article",
+  "https://insurancenewsnet.com/oarticle/insurance-leaders-say-ai-a-top-imperative-but-struggle-to-deploy-it",
+  "https://datos-insights.com/reports/market-navigator-life-annuity-benefits-claims-systems/",
+  "https://www.everestgrp.com/report/egr-2025-41-r-7220",
+  "https://www.acli.com/about-the-industry/life-insurers-fact-book/2025-life-insurers-fact-book",
+  "https://www.acli.com/-/media/public/pdf/news-and-analysis/publications-and-research/2025fb/5_expenditures_acli_fact_book_2025.pdf",
+  "https://www.nasi.org/2026/08/11/workers-compensation-benefits-costs-and-coverage-2023-data/",
+  "https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf",
+  "https://www.mayerbrown.com/en/insights/publications/2026/04/us-naic-spring-2026-national-meeting-highlights-innovation-cybersecurity-and-technology-h-committee-update",
+  "https://risk.lexisnexis.com/about-us/press-room/press-release/20230425-humanapi-acquisition",
+  "https://coverager.com/lexisnexis-risk-solutions-to-acquire-human-api/",
+  "NOTE: WebFetch could not reach datos-insights.com, ey.com, abi.org.uk, insurance.ca.gov or insurancenewsnet.com (blocked by the session's network allowlist), so those pages were not read in full. Facts from them come from search-result summaries, including the CDI $9.7B figure, the '38 states / 16% of deaths' DMF figures, and the MIB-Clareto deal (May 2, 2025).",
+  "UNSOURCED (own domain knowledge, not web-verified): most vendor lists for steps 1-8 (e.g., IDP, contact center, record retrieval, IME, PBM, payments, MSA and SSDI vendors), plus the vendors added in review (NAPHSIS EVVE, Benekiva, Empathy, Roots Automation, MIB/Milliman IntelliScript/ExamOne ScriptCheck, Verisk ISO ClaimSearch, Owl.co, Franco Signor, ISO Claims Partners, Tower MSA Partners, Accurint, TLOxp, Broadspire); the split of WC benefits into roughly half medical; ERISA claim and appeal deadlines (29 CFR 2560.503-1); the 2-year contestability and suicide-exclusion periods; the 24-month own-occupation/any-occupation convention; third-party sick pay tax rules; Section 111 (MMSEA) reporting; and the Google Customer Engagement Suite rename (2024)"
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "summary",
+    "problem": "The ~$100B a year in US death benefits is out of date and too high. ACLI's 2025 Fact Book puts 2024 death benefits at about $89B ($66B individual, $22B group). $100B was the 2021 COVID-year record. The workers' comp figure can now be sourced: NASI (Aug 2026) reports $64.1B in 2023. The 'not web-verified' meta-note does not belong in an outsider-facing summary.",
+    "fix": "Restated as about $89B in 2024 (2021 record about $100B) and $64.1B in WC benefits in 2023, with ACLI and NASI cited. Removed the meta-note and added both sources."
+   },
+   {
+    "where": "steps[4].ai_tools (straight-through processing)",
+    "problem": "Mislabelled as AI. Auto-adjudication of simple group life and STD claims in FINEOS, Pega and Appian is mainly rules-engine straight-through processing. ML at most scores which claims qualify.",
+    "fix": "Moved it to non_ai_tools as rules-based STP."
+   },
+   {
+    "where": "steps[4].pain_points (NAIC AI bulletin)",
+    "problem": "This mischaracterises the NAIC Model Bulletin (Dec 2023). It is a model that states adopt one by one: 23-24 states plus DC on NAIC's May 2026 tracker, about 25 by mid-2026. It requires a written AI governance, risk-management and vendor-oversight program. It does not impose a blanket 'explainability and human review' rule. Individualised review comes from ERISA's 'full and fair review' and state UR/claims law.",
+    "fix": "Rewrote the pain point. Added an adoption fact and sources."
+   },
+   {
+    "where": "steps[2].non_ai_tools (EHR data networks)",
+    "problem": "Vendor ownership is stale. LexisNexis Risk Solutions acquired Human API in April 2023. MIB announced in May 2025 that it would acquire Clareto. These feeds also serve mainly underwriting, and contestable claims only secondarily.",
+    "fix": "Relabelled them 'Human API (LexisNexis Risk Solutions)' and 'Clareto (MIB)', noted the use case, and added an adoption fact."
+   },
+   {
+    "where": "steps[1] (coverage/eligibility)",
+    "problem": "Important parts are missing. (a) For contestable life claims, MIB and prescription-history checks are the standard tool for finding misrepresentation. (b) The suicide exclusion is not mentioned. (c) Verisk ISO ClaimSearch, the industry claims-history and fraud database used on WC and disability claims, is absent. (d) WC compensability investigation, three-point contact and state accept/deny deadlines are missing. As written, the WC accept/deny decision appears to come only after medical management in step 5, which is the wrong order for WC.",
+    "fix": "Added the suicide exclusion, MIB/Rx checks, WC compensability, three-point contact and the state accept/deny timing to what_happens. Added non-AI tools for contestable-claim data (MIB, Milliman IntelliScript, ExamOne ScriptCheck) and claims-history databases (Verisk ISO ClaimSearch). Added Owl.co, a newer AI entrant, to fraud analytics."
+   },
+   {
+    "where": "steps[6] (medical bill review) sequencing",
+    "problem": "Placing bill review after payment implies it comes late. In fact it runs in parallel from the first doctor visit and continues for as long as treatment does. The AI item also overstates ML: fee-schedule and NCCI logic is rules-based.",
+    "fix": "Added a parallel-timing note to what_happens and reworded the AI tool as ML layered on rules-based bill review."
+   },
+   {
+    "where": "steps[7] (ongoing management/closure)",
+    "problem": "Medicare Secondary Payer compliance is missing: Section 111 (MMSEA) mandatory insurer reporting to CMS, conditional-payment resolution and MSA allocation. This is a core, penalty-backed step for WC and no-fault settlements. The MSA line also mixes allocation vendors with professional administrators.",
+    "fix": "Added MSP/Section 111 to what_happens and a new non-AI tool line (Enlyte/Franco Signor, ISO Claims Partners (Verisk), Tower MSA Partners). Relabelled Ametros and Medivest as professional administration. Added Section 111 to data_inputs."
+   },
+   {
+    "where": "steps[0].non_ai_tools (death-record matching)",
+    "problem": "NAPHSIS EVVE Fact of Death is missing. It queries state vital records directly and is widely used because the SSA public DMF now misses most deaths.",
+    "fix": "Added NAPHSIS EVVE Fact of Death."
+   },
+   {
+    "where": "steps[0].ai_tools (conversational AI)",
+    "problem": "Google rebranded Contact Center AI as Customer Engagement Suite with Google AI in 2024. The IDP list also leaves out insurance-specific GenAI document entrants.",
+    "fix": "Renamed the Google entry. Added Roots Automation (InsurGPT) to IDP."
+   },
+   {
+    "where": "steps[0].non_ai_tools (intake portals)",
+    "problem": "Life-specific death-claim and beneficiary-experience platforms are missing.",
+    "fix": "Added Benekiva (L&A claims and beneficiary management) and Empathy (bereavement support offered through life insurers)."
+   },
+   {
+    "where": "steps[4].what_happens",
+    "problem": "The appeals mechanics, WC post-compensability decisions and beneficiary disputes are thin or missing: ERISA's 180-day claimant appeal window, the 45-day plan decision, interpleader, and WC TTD/PPD ratings and settlements.",
+    "fix": "Added them to what_happens."
+   },
+   {
+    "where": "steps[5].what_happens and non_ai_tools",
+    "problem": "Tax handling is incomplete. STD/LTD benefits are third-party sick pay, which brings W-2 and FICA rules, and death-benefit interest is reported on 1099-INT. Beneficiary locator services are missing even though 'locating lost beneficiaries' is listed as a pain point.",
+    "fix": "Added the tax detail. Added a locator-service tool line (LexisNexis Accurint, TransUnion TLOxp)."
+   },
+   {
+    "where": "kpis (ERISA)",
+    "problem": "Only the disability deadline is given. Group life and other non-disability ERISA claims run on 90 days plus a 90-day extension.",
+    "fix": "Added the non-disability deadline."
+   },
+   {
+    "where": "roles / lines_of_business_notes",
+    "problem": "The TPA list omits Broadspire (Crawford). The group carrier list omits New York Life Group Benefit Solutions (formerly Cigna's group business), Guardian and Sun Life. 'Often with FINEOS' is stated too categorically. Monopolistic state WC funds are not mentioned.",
+    "fix": "Added these and softened the FINEOS claim."
+   },
+   {
+    "where": "steps[1].non_ai_tools (eligibility exchange)",
+    "problem": "Benefitfocus has been owned by Voya since Jan 2023.",
+    "fix": "Relabelled it 'Benefitfocus (Voya)'."
+   },
+   {
+    "where": "sources",
+    "problem": "The new facts need citations. The unsourced note still lists the economic figures as unverified. During this review WebFetch also failed for insurance.ca.gov and insurancenewsnet.com, so the CDI $9.7B and the '38 states / 16%' DMF figures could not be re-checked; they are kept as sourced.",
+    "fix": "Added the ACLI, NASI, NAIC, Mayer Brown, LexisNexis and Coverager URLs. Updated the NOTE and UNSOURCED entries, including the domain-knowledge additions made in this review."
+   }
+  ]
+ }
+}

@@ -1,0 +1,697 @@
+{
+ "id": "underwriting_life",
+ "name": "Life, annuity & group underwriting",
+ "summary": "Underwriting decides whether a life insurer will cover a person, and at what price. It does this by estimating mortality risk (the chance the person dies during the policy) from health, lifestyle and financial data. For annuities (contracts that pay income for retirement) the main check is whether the sale suits the buyer, not their health. Group underwriting prices life and disability cover for a whole employer's staff. A pricing mistake here can last 20-40 years and adds to the claims the insurer has to pay, so speed (fewer lost sales) and accuracy (avoiding \"mortality slippage\") both matter a lot financially.",
+ "roles": [
+  "Life underwriter (lay or medical): reviews cases and assigns a risk class",
+  "Chief underwriter / underwriting VP: owns the rules, the risk appetite and audit results",
+  "Medical director (insurer physician): reads complex medical files and advises on underwriting rules",
+  "New business case manager / requirements coordinator: chases missing forms, exams and doctor records",
+  "Paramedical examiner: nurse or phlebotomist who takes measurements and blood/urine at the applicant's home",
+  "Annuity suitability analyst / principal reviewer: approves or rejects annuity sales on best-interest grounds",
+  "Licensing & contracting specialist: confirms the agent is licensed and appointed to sell the product",
+  "Reinsurance facultative underwriter: works at a reinsurer and bids on large or complex cases one at a time",
+  "Group underwriter / group pricing actuary: rates employer cases from census and claims data",
+  "Underwriting data scientist / actuary: builds triage models and runs mortality studies",
+  "Agent, advisor, broker or BGA (brokerage general agency): submits the business and is the applicant's main contact"
+ ],
+ "kpis": [
+  "Cycle time: days from application to issue (full underwriting often takes 3-6+ weeks; accelerated takes minutes to days; own knowledge)",
+  "AU eligibility rate: % of applications that qualify for an accelerated underwriting path (Gen Re 2025 average: 59%)",
+  "Acceleration / straight-through rate: % of applications actually approved without fluids or a human touch (lower than eligibility, because many eligible cases are referred or sent to full underwriting; own knowledge)",
+  "Placement rate: % of applications that become paid, in-force policies",
+  "NIGO rate (not in good order: % of applications missing items or signatures)",
+  "Mortality slippage / A/E ratio (actual vs expected deaths) on AU business compared with fully underwritten business",
+  "Risk class accuracy: % agreement in post-issue audits",
+  "Underwriter throughput: cases decided per underwriter per day",
+  "Evidence cost per issued policy, and APS order rate",
+  "Group: quote turnaround time, close ratio, renewal retention, EOI completion rate"
+ ],
+ "data_inputs": [
+  "Application Part I (personal/financial details) and Part II (medical questions), including reflexive follow-up questions that change based on earlier answers",
+  "MIB (Medical Information Bureau: an industry database of coded findings from earlier insurance applications), plus the MIB Life Index of recent applications at other insurers (to spot over-insurance)",
+  "Rx history (pharmacy fill records) and medical claims data",
+  "MVR (motor vehicle record), credit-based mortality scores, identity/OFAC sanctions checks",
+  "Clinical lab history and new paramed results (blood, urine, blood pressure, height and weight)",
+  "APS (attending physician statement: the applicant's doctor's chart notes) and EHR (electronic health record) extracts",
+  "Financial evidence for large cases (tax returns, net worth, business valuations)",
+  "Annuity suitability profile: age, income, liquid assets, risk tolerance, existing annuities, replacement/1035-exchange forms",
+  "Group census (one row per employee with age, gender, salary, location, occupation), prior carrier claims experience, plan design",
+  "EOI (evidence of insurability) health questionnaires for group coverage above guaranteed-issue limits"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Pre-application quoting, field underwriting & informal inquiries",
+   "what_happens": "Before a formal application, the agent or BGA runs quotes and illustrations and asks pre-qualification questions (height/weight, medications, conditions, hobbies, finances) to estimate the likely risk class. For impaired or large cases, the BGA often sends an 'informal inquiry' (a trial application with medical records attached) to several carriers to find the best offer before formally applying. The class quoted here sets the client's price expectation (own knowledge).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Term quoting & illustration software",
+     "example_vendors": [
+      "iPipeline (LifePipe, iGO illustrations)",
+      "Compulife",
+      "Carrier illustration systems"
+     ]
+    },
+    {
+     "tool_type": "Producer licensing / appointment checks before writing business",
+     "example_vendors": [
+      "AgentSync",
+      "Vertafore (Sircon)",
+      "DTCC (Producer Authorization)",
+      "NIPR"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI assistants for agents and BGAs (underwriting-guideline Q&A, likely-class pre-screening)",
+     "example_vendors": [
+      "Microsoft (Azure OpenAI custom builds)",
+      "Salesforce (Agentforce)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "The class quoted in the field often differs from the final offer, which leads to counteroffers and policies not taken",
+    "Informal inquiries to several carriers duplicate underwriter work, and many never become applications",
+    "The quality of agents' field underwriting varies widely"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Application intake & new-business setup",
+   "what_happens": "The agent or consumer submits an e-application, or a 'drop ticket' (a short form; the insurer's call center then finishes it by tele-interview). A case manager checks for NIGO items (missing signatures, HIPAA authorization, replacement forms), the system confirms the producer is licensed and appointed (the 'can-sell' check), and the case is opened in the new-business/underwriting workbench.",
+   "non_ai_tools": [
+    {
+     "tool_type": "E-application & e-signature platforms",
+     "example_vendors": [
+      "iPipeline (iGO)",
+      "Hexure (FireLight)",
+      "Zinnia",
+      "DocuSign"
+     ]
+    },
+    {
+     "tool_type": "New-business & underwriting workbench / case management",
+     "example_vendors": [
+      "Sapiens",
+      "Equisoft",
+      "Majesco",
+      "DXC Technology",
+      "Pega",
+      "Appian"
+     ]
+    },
+    {
+     "tool_type": "Tele-interview services",
+     "example_vendors": [
+      "ExamOne (Quest Diagnostics)",
+      "APPS (American Para Professional Systems)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Intelligent document processing (IDP) for paper/PDF apps and NIGO detection",
+     "example_vendors": [
+      "Hyperscience",
+      "ABBYY",
+      "Indico Data",
+      "Instabase"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI assistants for agents and case managers (status questions, form help)",
+     "example_vendors": [
+      "Salesforce (Agentforce)",
+      "Microsoft (Copilot / Azure OpenAI)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "NIGO applications stall cases and hurt placement",
+    "Paper and fax are still common in some annuity and BGA channels",
+    "The same data is re-keyed across the e-app, workbench and admin systems"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Annuity suitability / best-interest review (annuity track)",
+   "what_happens": "Annuities usually have no medical underwriting, so for annuity sales this review replaces the medical steps that follow. A reviewer at the insurer (and, for securities products, a broker-dealer principal) checks that the sale meets the 'best interest' standard. That standard is the NAIC Suitability in Annuity Transactions Model Regulation #275, revised in 2020 and adopted by nearly all states; New York applies its own Regulation 187. Variable annuities are securities, so the SEC's Regulation Best Interest (Reg BI) and FINRA Rule 2330 also apply when broker-dealers sell them. The checks cover liquidity, surrender charges, replacements (1035 exchanges, which move money from one annuity to another) and whether the producer is licensed, appointed and has completed the required annuity training (a 'can-sell' check).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Suitability workflow & order management",
+     "example_vendors": [
+      "iPipeline (AFFIRM)",
+      "Hexure (FireLight suitability review queues)",
+      "Zinnia"
+     ]
+    },
+    {
+     "tool_type": "Producer licensing / appointment / can-sell checks",
+     "example_vendors": [
+      "DTCC (Producer Authorization)",
+      "AgentSync",
+      "Vertafore (Sircon)",
+      "NIPR"
+     ]
+    },
+    {
+     "tool_type": "Product comparison & illustration",
+     "example_vendors": [
+      "CANNEX",
+      "Beacon Annuity",
+      "Luma Financial Technologies"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Suitability risk scoring that ranks the review queue",
+     "example_vendors": [
+      "Hexure",
+      "iPipeline"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI meeting notes / best-interest documentation drafting for advisors",
+     "example_vendors": [
+      "Jump",
+      "Zocks",
+      "Salesforce",
+      "Microsoft"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Principals review a high volume of cases by hand",
+    "Rules differ by state and by channel (insurance vs securities)",
+    "1035 transfers between carriers are slow"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Instant third-party data pulls & triage",
+   "what_happens": "Within seconds of submission, the system automatically pulls MIB, Rx history, medical claims, MVR, credit-based mortality scores and identity/fraud checks. These results decide whether the case can go down the accelerated path.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Health & insurance data bureaus",
+     "example_vendors": [
+      "MIB",
+      "Milliman IntelliScript",
+      "ExamOne (ScriptCheck)",
+      "LexisNexis Risk Solutions"
+     ]
+    },
+    {
+     "tool_type": "Identity verification / KYC / OFAC screening",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Socure",
+      "Experian",
+      "TransUnion"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML mortality risk scores built from public-record/credit and Rx data",
+     "example_vendors": [
+      "LexisNexis (Risk Classifier)",
+      "TransUnion (TrueRisk Life)",
+      "Milliman (Irix Risk Score)"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Fraud / misrepresentation analytics",
+     "example_vendors": [
+      "MIB",
+      "LexisNexis Risk Solutions",
+      "Verisk"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Thin data files for young or healthy applicants",
+    "FCRA adverse-action notices are required when data drives a decline",
+    "Regulators scrutinize external data for unfair discrimination (e.g., Colorado's 2023 life rules; own knowledge)"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Accelerated / automated underwriting (AU) decision",
+   "what_happens": "A rules engine (usually encoding a reinsurer's manual) plus predictive models makes one of three calls. It can approve at a risk class with no exam (STP, straight-through processing), refer the case to a human underwriter, or route it to full 'fluid' underwriting with blood and urine tests. AU is usually capped by age and face amount (often up to age 60-65 and $1-3M, with some carriers at $5M; own knowledge).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Reinsurer-built underwriting rules engines",
+     "example_vendors": [
+      "Swiss Re (Magnum: 30,000+ rules)",
+      "Munich Re (alitheia)",
+      "RGA (AURA Next)",
+      "SCOR (Velogica)",
+      "Hannover Re (hr | ReFlex)"
+     ]
+    },
+    {
+     "tool_type": "Carrier-configurable business rules management",
+     "example_vendors": [
+      "Sapiens",
+      "Equisoft",
+      "FICO (Blaze Advisor)",
+      "IBM (Operational Decision Manager)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AU triage programs that combine rules with model scores",
+     "example_vendors": [
+      "Swiss Re",
+      "Munich Re",
+      "RGA",
+      "SCOR"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Custom ML mortality / triage models trained on the carrier's own data",
+     "example_vendors": [
+      "Milliman",
+      "Munich Re",
+      "RGA",
+      "DataRobot"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Mortality slippage: AU can miss impairments that labs would have caught",
+    "Age and face-amount limits push big cases back to the slow path",
+    "Models must be explained to regulators and reinsurers"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Traditional evidence ordering (fluids, APS, EHR)",
+   "what_happens": "Cases that fail AU or exceed its limits get more evidence. This can include a paramed exam at home, lab panels, an APS requested from the doctor's office, a digital EHR pull, historical clinical lab results, and financial documents for large policies.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Paramedical exam & insurance lab services",
+     "example_vendors": [
+      "ExamOne (Quest Diagnostics)",
+      "APPS",
+      "Clinical Reference Laboratory (CRL)"
+     ]
+    },
+    {
+     "tool_type": "APS / medical record retrieval services",
+     "example_vendors": [
+      "APPS",
+      "ExamOne",
+      "Datavant (formerly Ciox Health)",
+      "MRO"
+     ]
+    },
+    {
+     "tool_type": "EHR & clinical lab data networks",
+     "example_vendors": [
+      "MIB (EHR)",
+      "Clareto (a Munich Re company)",
+      "Human API (LexisNexis Risk Solutions, acquired 2023)",
+      "ExamOne (LabPiQture)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI-assisted EHR retrieval and normalization (FHIR/NLP)",
+     "example_vendors": [
+      "Clareto (Munich Re)",
+      "LexisNexis (Health Intelligence / Human API)",
+      "Verisk (EHR Triage Engine Plus)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Evidence optimization: predicting which requirements will change the decision (e.g., skipping an APS)",
+     "example_vendors": [
+      "Munich Re",
+      "Swiss Re",
+      "RGA"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "APS turnaround often takes weeks (own knowledge)",
+    "Exam no-shows and applicant drop-off lower placement",
+    "Evidence costs add up on cases that never get placed"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Medical record review & summarization",
+   "what_happens": "An underwriter or medical director reads tens to hundreds of pages of APS/EHR records. They look for impairments (diabetes control, cancer history, cardiac events) and trends in lab results, then apply the manual's debits and credits.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Document management / imaging",
+     "example_vendors": [
+      "Hyland (OnBase)",
+      "OpenText",
+      "IBM (FileNet)"
+     ]
+    },
+    {
+     "tool_type": "Underwriting workbench with document viewer",
+     "example_vendors": [
+      "Sapiens",
+      "Equisoft",
+      "Zinnia"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "NLP/GenAI medical record summarizers that index and flag impairments",
+     "example_vendors": [
+      "DigitalOwl (with ExamOne)",
+      "Munich Re + Clareto (Automated EHR Summarizer, Apr 2024)",
+      "LexisNexis (Medical Insights, Nov 2025)",
+      "Verisk (EHR Triage Engine Plus)",
+      "Sixfold (Narrative for life & health, May 2026)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Underwriter copilots (Q&A over the case file and the manual)",
+     "example_vendors": [
+      "Swiss Re (Underwriting Companion)",
+      "DigitalOwl (in-depth analysis chat)",
+      "Microsoft (Azure OpenAI custom builds)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Long, scanned and handwritten records",
+    "Risk of GenAI hallucinations or missed findings",
+    "Experienced underwriters are scarce and retiring"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Risk classification, reinsurer manuals & facultative referral",
+   "what_happens": "The underwriter assigns a risk class: Preferred Plus/Preferred/Standard, a 'table rating' (substandard with extra premium), a flat extra charge, or a decline. The part of a case above the carrier's retention (how much risk it keeps) is ceded automatically under the reinsurance treaty, as long as the case is within the treaty's automatic binding limits. Cases above those auto-bind (jumbo) limits or outside treaty terms, and impaired cases where the carrier wants a better offer, go to reinsurers as 'facultative' (case-by-case) submissions. These are often sent to several reinsurers at once, and each quotes its own offer.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Reinsurer underwriting manuals (debit/credit tables by impairment)",
+     "example_vendors": [
+      "Swiss Re (Life Guide)",
+      "Munich Re (MIRA)",
+      "RGA (Global Underwriting Manual)",
+      "Gen Re",
+      "Hannover Re (hr | Ascent)"
+     ]
+    },
+    {
+     "tool_type": "Reinsurance administration & retention management",
+     "example_vendors": [
+      "Sapiens (ReinsurancePro)",
+      "SAP (FS-RI)"
+     ]
+    },
+    {
+     "tool_type": "Facultative submission portals",
+     "example_vendors": [
+      "RGA",
+      "Munich Re",
+      "Swiss Re",
+      "SCOR"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Decision-support copilots for manual lookups and rating suggestions",
+     "example_vendors": [
+      "Swiss Re",
+      "Munich Re",
+      "RGA"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Different underwriters rate the same case differently",
+    "Shopping a case to several reinsurers adds days",
+    "Keeping manual updates in sync with rules engines"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Offer, issue, delivery & post-issue audit",
+   "what_happens": "The insurer makes an offer, which may be a 'counteroffer' at a worse class than the agent quoted. The policy is issued in the policy administration system (PAS), delivered (often electronically) and the first premium is collected. Random post-issue audits re-underwrite AU cases with full evidence to measure slippage. Actuaries run A/E mortality studies.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Policy administration systems",
+     "example_vendors": [
+      "Sapiens",
+      "Oracle (OIPA)",
+      "DXC (Ingenium / CyberLife)",
+      "Majesco",
+      "Infosys McCamish",
+      "Zinnia",
+      "Equisoft"
+     ]
+    },
+    {
+     "tool_type": "E-delivery & e-signature",
+     "example_vendors": [
+      "DocuSign",
+      "iPipeline",
+      "Hexure"
+     ]
+    },
+    {
+     "tool_type": "Experience-study / actuarial analytics",
+     "example_vendors": [
+      "Milliman",
+      "SAS"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML-driven post-issue audit sampling and slippage monitoring",
+     "example_vendors": [
+      "Milliman",
+      "LexisNexis Risk Solutions",
+      "Munich Re",
+      "RGA"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI drafting of offer, decline and adverse-action letters",
+     "example_vendors": [
+      "Microsoft",
+      "Salesforce",
+      "Smart Communications"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Counteroffers lead to policies not taken",
+    "True mortality results only show up years later"
+   ]
+  },
+  {
+   "n": 10,
+   "name": "Group benefits quoting & underwriting",
+   "what_happens": "An employer, through a broker, sends an RFP (request for proposal) with a census and prior claims. The group underwriter rates life, disability, dental, accident and critical illness cover. Large groups are experience-rated (priced on their own claims history); small groups are manual-rated (priced from standard rate tables); mid-size groups get a credibility-weighted blend of the two. Coverage is guaranteed up to a limit; above it, and for late entrants, employees submit EOI. Cases renew every year.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Group quoting / rating / sales workbench (CPQ: configure-price-quote)",
+     "example_vendors": [
+      "Global IQX",
+      "Majesco",
+      "Zywave",
+      "Salesforce (Group Benefits)",
+      "FINEOS"
+     ]
+    },
+    {
+     "tool_type": "Benefits administration & enrollment data exchange",
+     "example_vendors": [
+      "Employee Navigator",
+      "Ease",
+      "Noyo",
+      "Voya (Benefitfocus)",
+      "PlanSource"
+     ]
+    },
+    {
+     "tool_type": "Group policy admin & EOI processing",
+     "example_vendors": [
+      "FINEOS",
+      "Sapiens",
+      "EIS"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI census cleanup and RFP/plan document ingestion",
+     "example_vendors": [
+      "Global IQX",
+      "Simplify Healthcare (Benefits1 Group)",
+      "Zywave (RateFactory AI agent)",
+      "Majesco"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Predictive group risk / pricing models",
+     "example_vendors": [
+      "Gradient AI",
+      "Milliman"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Messy census spreadsheets in every format",
+    "Pressure to cut quote turnaround from days to hours",
+    "Low close ratios: many quotes, few wins",
+    "Employees drop out of EOI before finishing"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS): the master record of in-force policies (e.g., Sapiens, Oracle OIPA, DXC Ingenium/CyberLife, Majesco, Infosys McCamish, Zinnia, Equisoft)",
+  "New-business / underwriting workbench: case file, requirements, decisions and audit trail",
+  "MIB: the industry-shared record of coded application findings",
+  "Reinsurance administration system: cessions, retention, facultative offers",
+  "Group benefits administration system (e.g., FINEOS, EIS): employer contracts, enrolled lives, EOI status",
+  "Document management / imaging repository holding the APS, EHR and signed forms",
+  "Distribution CRM and licensing/appointment records (e.g., Salesforce, DTCC, Sircon)"
+ ],
+ "sources": [
+  "https://www.munichre.com/us-life/en/insights/industry-surveys-and-reports/future-of-underwriting-integrating-digital-evidence-artificial-intelligence-and-human-judgement.html",
+  "https://www.munichre.com/us-life/en/insights/industry-surveys-and-reports/accelerated-underwriting-trends-eligibility-limits-digital-data-automation.en.html",
+  "https://www.genre.com/us/knowledge/publications/2025/july/from-au-to-next-gen-understanding-the-latest-underwriting-trends-en",
+  "https://www.businesswire.com/news/home/20251217204891/en/Gen-Re-Releases-2025-U.S.-Individual-Life-Next-Gen-Underwriting-Survey-Results",
+  "https://content.naic.org/sites/default/files/inline-files/life-ai-survey-report-final.pdf",
+  "https://insurancenewsnet.com/innarticle/58-of-life-insurers-use-artificial-intelligence-or-are-interested-naic-survey",
+  "https://www.munichre.com/us-life/en/solutions/integrated-analytics/automated-ehr-summarizer.html",
+  "https://businesswire.com/news/home/20240419005789/en/Munich-Re-Life-US-and-Clareto-Usher-in-Next-Level-Efficiency-in-Life-Insurance-Underwriting-with-Automated-EHR-Summarizer",
+  "https://risk.lexisnexis.com/about-us/press-room/press-release/20251111-medical-insights-health-intelligence",
+  "https://risk.lexisnexis.com/about-us/press-room/press-release/20230425-humanapi-acquisition",
+  "https://www.verisk.com/company/newsroom/life-insurers-can-now-distill-insights-from-unstructured-data-in-electronic-health-records-as-authorized-by-consumers-with-new-verisk-solution/",
+  "https://investor.verisk.com/News--Events-/Press-Releases--Market-Info/news-details/2020/Verisk-Launches-EHR-Triage-Engine-to-Help-Speed-Approval-of-Life-Insurance-Applications-08-10-2020/default.aspx",
+  "https://www.mobihealthnews.com/news/digitalowl-examone-partner-medical-record-retrieval-analysis",
+  "https://fintech.global/2026/05/13/sixfold-unveils-ai-narrative-for-faster-underwriting-decisions/",
+  "https://www.swissre.com/reinsurance/life-and-health/solutions/magnum.html",
+  "https://www.swissre.com/reinsurance/life-and-health/solutions/magnumxp/underwriting-companion.html",
+  "https://www.scor.com/en/life-underwriting-and-claims-management",
+  "https://www.hannover-re.com/en/life-and-health/inspire/underwriting-case-studies/transforming-clinical-lab-data-into-digital-underwriting-insight/",
+  "https://sapiens.com/wp-content/uploads/2024/12/CELENT-New-Business-and-Underwriting-Systems-North-America-Life-Insurance-Edition-Report_Nov-2024-1.pdf",
+  "https://www.celent.com/en/directory/companies/global-iqx/solutions/307447739",
+  "https://majesco.com/core-software-insurance-solutions/intelligent-sales-underwriting-workbench",
+  "https://www.zywave.com/ratefactory/",
+  "https://simplifyhealthcare.com/?p=53077",
+  "https://www.salesforce.com/in/financial-services/group-benefits-administration-software/",
+  "https://insurancenewsnet.com/oarticle/hexure-integrates-with-dtccs-producer-authorization-providing-real-time-can-sell-check-within-firelight",
+  "https://www.investmentnews.com/retirement-planning/ipipeline-partnerships-expand-its-annuities-reach-among-advisors/266256",
+  "https://www.accenture.com/us-en/insights/insurance/underwriting-rewritten",
+  "https://www.celent.com/insights/what-the-evolution-of-gen-ai-in-underwriting-says-about-the-future-of-gen-ai-in-insurance",
+  "https://www.deloitte.com/content/websites/us/en/insights/industry/financial-services/scaling-gen-ai-insurance.html",
+  "https://www.insurancebusinessmag.com/us/news/life-insurance/ai-adoption-accelerates-in-life-insurance-underwriting-570071.aspx",
+  "NOTE: WebFetch could not reach munichre.com, businesswire.com, swissre.com or verisk.com from the drafting or the review session (the hosts would not resolve), so no full pages were fetched. Facts come from web-search result summaries; items marked 'own knowledge' are unsourced background."
+ ],
+ "adoption_facts": [
+  "Gen Re 2025 U.S. Individual Life Next Gen Underwriting Survey (released Dec 2025): on average 59% of individual life applications qualify for an accelerated underwriting path (eligibility, not the share actually approved without fluids).",
+  "Gen Re (2024-era survey): 82% of carriers reported a fully or partially implemented AU workflow.",
+  "Munich Re Life US 2026 U.S. Underwriting Survey (30 insurers, data as of Jan 2026): AU is now a standard operating model; AI use is growing unevenly, mostly as a productivity and decision-support tool.",
+  "NAIC Life AI/ML Survey (reported Dec 2023): 58% of responding life insurers use, plan to use, or plan to explore AI/ML; 34% of implemented AI/ML models are in underwriting; more than half of models in marketing, pricing and underwriting were built by third parties.",
+  "Swiss Re Magnum (vendor-stated): the rule base covers 2,322 risk factors and 30,000+ rules built on its Life Guide manual.",
+  "Vendor launches show that AI record summarization is going mainstream: Munich Re Life US + Clareto (a Munich Re company) Automated EHR Summarizer (Apr 2024), LexisNexis Medical Insights (Nov 2025), Sixfold Narrative for life & health underwriting (May 2026). Reinsurers and data bureaus are also buying in: LexisNexis Risk Solutions acquired the EHR network Human API in 2023.",
+  "Accenture 'Underwriting rewritten' (Aug 2025, 430 underwriting execs across life and P&C): insurers expect AI use in underwriting to rise from 14% today to 70% within three years.",
+  "Celent (May 2025, 55 P&C and life insurers): 44% have active GenAI deployments; Deloitte (2024, 200 US execs incl. 100 life and annuity): 76% have implemented GenAI in at least one function."
+ ],
+ "lines_of_business_notes": "Life and annuity: underwriting is mainly medical and mortality risk, decided once at issue for a policy lasting decades. Term and smaller cases go through AU; large or permanent cases get full fluids, APS and financial underwriting. Annuities mostly skip health underwriting and focus on suitability/best interest (impaired-risk income annuities are the exception). Individual disability income and long-term care are also medically underwritten, usually by the same teams, with added occupational and financial checks for DI. Group life/disability: priced from the census and experience, with guaranteed issue up to limits and EOI above them. Reinsurance: reinsurers write the manuals and rules engines that carriers use, and they underwrite large cases facultatively, so they shape the whole domain. P&C personal: underwriting uses property, vehicle and driver data and is largely automated in rating engines, with no medical evidence. P&C commercial/specialty: driven by broker submissions, a document-heavy line where AI submission intake is the hot area. Health: individual ACA plans are guaranteed issue, with no medical underwriting; medical risk is assessed mainly for group stop-loss and large-group experience rating, and Medicare supplement outside open enrollment and short-term medical plans can still be medically underwritten. (Cross-line comparison is own knowledge.)",
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[Annuity suitability].what_happens",
+    "problem": "It says 'FINRA Reg BI'. Regulation Best Interest is an SEC rule. FINRA enforces it for broker-dealers and adds its own Rule 2330 for deferred variable annuities. The text also leaves out that New York uses its own Regulation 187 instead of NAIC Model #275, and it does not say that this step is a separate annuity track rather than a step every case passes through.",
+    "fix": "Changed to 'SEC Regulation Best Interest (Reg BI) and FINRA Rule 2330'. Changed the Model #275 adoption to 'nearly all states' and added New York's Reg 187. The step is now described as the annuity track that replaces medical underwriting."
+   },
+   {
+    "where": "steps[Risk classification & facultative].what_happens",
+    "problem": "Wrong reinsurance mechanics. A case does not go facultative just because it exceeds the carrier's retention. The excess is ceded automatically under the treaty, as long as the case is within the treaty's automatic binding limits. Facultative is for cases above the auto-bind or jumbo limits, cases outside treaty terms, or impaired cases where the carrier is looking for a better offer.",
+    "fix": "Rewrote the sentence to separate automatic cession from facultative submission."
+   },
+   {
+    "where": "kpis[1]",
+    "problem": "It merges AU eligibility with the straight-through rate. Gen Re's 59% is the share of applications that qualify for an accelerated path. The share actually approved without fluids or a human is a different and lower number.",
+    "fix": "Split it into two KPIs: AU eligibility rate (with the Gen Re 59%) and acceleration/STP rate."
+   },
+   {
+    "where": "steps[Medical record review].ai_tools[Underwriter copilots]",
+    "problem": "Munich Re's alitheia is listed as an underwriter copilot. Munich Re describes alitheia as its risk assessment and instant decisioning platform, which is a rules and decision engine. It is already listed correctly under AU rules engines.",
+    "fix": "Removed alitheia from the copilots. Added DigitalOwl's in-depth analysis chat, which is a real Q&A-over-records feature."
+   },
+   {
+    "where": "steps[Traditional evidence ordering] vendors",
+    "problem": "Two vendors are listed as if independent. Human API was bought by LexisNexis Risk Solutions in 2023, and Clareto is a Munich Re company. Verisk's EHR Triage Engine came out in 2020; the NLP version that reads unstructured notes is EHR Triage Engine Plus (May 2021).",
+    "fix": "Relabelled them 'Human API (LexisNexis Risk Solutions)', 'Clareto (a Munich Re company)' and 'Verisk (EHR Triage Engine Plus)'. Added Datavant (formerly Ciox Health), the largest release-of-information provider, to APS retrieval."
+   },
+   {
+    "where": "steps (missing step before intake)",
+    "problem": "A step is missing: pre-application quoting, field underwriting and informal (trial) inquiries. In brokerage and BGA channels, impaired or large cases are routinely pre-screened and shopped to several carriers before a formal application is filed. This is where the quoted class is set, and that drives counteroffers later.",
+    "fix": "Inserted a new step 1 with its tools and pain points, and renumbered the other steps."
+   },
+   {
+    "where": "steps[Application intake].non_ai_tools[workbench]; steps[Offer & issue].non_ai_tools[PAS]; systems_of_record",
+    "problem": "EIS is mainly a P&C and group-benefits platform and is rarely a US individual life new-business workbench or policy admin system. Widely used options are missing: Pega and Appian for underwriting case management, and Infosys McCamish, Zinnia and Equisoft for policy admin.",
+    "fix": "Took EIS out of the individual-life workbench and PAS lists and kept it for group. Added Pega and Appian to the workbench list, and Infosys McCamish, Zinnia and Equisoft to the PAS lists."
+   },
+   {
+    "where": "steps[Medical record review].ai_tools[summarizers]",
+    "problem": "A recent AI entrant is missing. Sixfold launched Narrative for life and health underwriting case summaries in May 2026.",
+    "fix": "Added Sixfold, and updated the adoption fact on summarization launches."
+   },
+   {
+    "where": "steps[Risk classification].non_ai_tools[manuals]",
+    "problem": "Hannover Re is listed without the name of its manual.",
+    "fix": "Labelled it 'Hannover Re (hr | Ascent)' (own knowledge)."
+   },
+   {
+    "where": "steps[Application intake].what_happens",
+    "problem": "The producer licensing and appointment ('can-sell') check is mentioned only for annuities. It applies to every life sale too.",
+    "fix": "Added it to the intake description."
+   },
+   {
+    "where": "steps[AU decision].what_happens",
+    "problem": "The AU limits are a bit low compared with recent survey trends. Several carriers now accelerate up to age 65 and up to $3-5M.",
+    "fix": "Changed to 'often up to age 60-65 and $1-3M, with some carriers at $5M' (own knowledge)."
+   },
+   {
+    "where": "steps[Group].what_happens; lines_of_business_notes; data_inputs[MIB]",
+    "problem": "Small gaps: mid-size groups use a blend of experience and manual rates weighted by credibility; individual disability income and LTC are also medically underwritten; the MIB Life Index (recent applications at other insurers) is not mentioned.",
+    "fix": "Added a short phrase for each."
+   }
+  ]
+ }
+}

@@ -1,0 +1,805 @@
+{
+ "id": "claims_pc",
+ "name": "P&C claims: from FNOL to settlement",
+ "summary": "P&C (property and casualty) claims is the process of handling a customer's report of a car crash, house fire, injury or liability suit: checking coverage, working out who is at fault and what the damage costs, then paying, recovering money from others, and defending lawsuits. Claims payments plus the cost of handling them (LAE, loss adjustment expense) typically eat roughly 70-80 cents of every premium dollar (author's estimate from industry knowledge). That makes claims accuracy, speed and handling cost the biggest lever on insurer profit and customer loyalty.",
+ "roles": [
+  "FNOL / claims intake rep: takes the first report of loss by phone, app or web",
+  "Desk (inside) adjuster: handles simpler claims remotely; investigates, values and settles",
+  "Field adjuster: inspects damage in person, mostly for property and complex auto",
+  "Auto damage appraiser: writes vehicle repair estimates, often from photos",
+  "Independent adjuster (IA): contract adjuster from firms like Crawford or Sedgwick, used heavily in catastrophes",
+  "Public adjuster: hired by the policyholder (not the insurer) to argue for a bigger payout",
+  "Claims examiner / complex claims specialist: handles bodily injury, commercial and large losses",
+  "Nurse / medical case manager: coordinates treatment and return-to-work on injury and workers' comp claims",
+  "SIU investigator (special investigations unit): investigates suspected fraud",
+  "Subrogation and salvage specialist: recovers money from at-fault parties and sells wrecked property",
+  "Litigation manager and panel defense counsel: manage lawsuits and outside law firms",
+  "Reserving actuary: sets and checks money held back for future claim payments",
+  "Claims manager / VP Claims: owns staffing, authority limits, leakage and cost KPIs",
+  "TPA (third-party administrator): outsourced claims handler for self-insured companies and some insurers (e.g., Sedgwick, Gallagher Bassett, Crawford Broadspire; AI-native entrants such as Reserv)"
+ ],
+ "kpis": [
+  "Cycle time: days from FNOL to settlement or closure",
+  "Loss ratio: incurred losses (paid plus change in reserves) divided by earned premium; often quoted including LAE",
+  "LAE ratio: cost of handling claims (staff, vendors, lawyers) divided by premium",
+  "Claims leakage: money overpaid versus what a perfect process would pay (often estimated in single-digit to low-double-digit percent; author's knowledge)",
+  "Average severity (cost per claim) and frequency (claims per policy)",
+  "Touchless / STP rate: share of claims settled with no human handling (STP = straight-through processing)",
+  "Litigation rate and defense cost per litigated claim",
+  "Subrogation recovery rate: dollars recovered vs. recoverable",
+  "Reserve adequacy / reserve development: how far initial reserves turn out wrong",
+  "Customer satisfaction / NPS (e.g., J.D. Power claims studies)",
+  "Re-open rate and supplement rate (extra repair costs found after the first auto estimate)",
+  "Adjuster caseload (open files per adjuster)"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "FNOL and intake",
+   "what_happens": "FNOL (first notice of loss, the first report of a claim) arrives by phone, app, web, text, broker email or a telematics crash alert. The intake team captures who, what, when, where, opens a claim number in the claims system, and links it to the policy.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Claims core system (FNOL module; system of record for the claim file)",
+     "example_vendors": [
+      "Guidewire ClaimCenter",
+      "Duck Creek Claims",
+      "Sapiens ClaimsPro",
+      "Majesco Claims",
+      "Origami Risk",
+      "Five Sigma",
+      "Snapsheet"
+     ]
+    },
+    {
+     "tool_type": "Contact center / telephony platforms",
+     "example_vendors": [
+      "Genesys",
+      "NICE",
+      "Amazon Connect",
+      "Five9"
+     ]
+    },
+    {
+     "tool_type": "Digital FNOL portals and claims texting platforms",
+     "example_vendors": [
+      "Hi Marley",
+      "Snapsheet",
+      "Salesforce Financial Services Cloud",
+      "Pega"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Conversational / agentic AI intake (voice and chat bots that take the report and fill the claim file)",
+     "example_vendors": [
+      "Duck Creek Agentic FNOL (early access, 2026)",
+      "OutSystems Agentic FNOL",
+      "Five Sigma (Clive)",
+      "Liberate",
+      "Inbenta"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Telematics crash detection that auto-starts a claim",
+     "example_vendors": [
+      "Cambridge Mobile Telematics",
+      "Arity (Allstate)",
+      "Octo Telematics"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Intelligent document processing (IDP: AI that reads emails, PDFs, loss notices and extracts fields)",
+     "example_vendors": [
+      "Hyperscience",
+      "ABBYY",
+      "Indico Data",
+      "Sprout.ai",
+      "Roots Automation"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Incomplete or messy first reports cause rework later",
+    "Phone queues spike during storms",
+    "Commercial claims arrive via brokers as unstructured emails and attachments"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Triage, fraud screening and assignment",
+   "what_happens": "The claim is scored for complexity, severity, injury, likely litigation and fraud risk, then routed: fast-track/self-service, desk adjuster, field adjuster, specialist unit or SIU. Prior-claim databases are checked.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Business rules and workflow engines (assignment rules)",
+     "example_vendors": [
+      "Guidewire ClaimCenter rules",
+      "Pega",
+      "Appian",
+      "Duck Creek"
+     ]
+    },
+    {
+     "tool_type": "Industry prior-claim and loss-history databases",
+     "example_vendors": [
+      "Verisk ISO ClaimSearch",
+      "LexisNexis C.L.U.E.",
+      "NICB (nonprofit; member theft/fraud data and referrals)"
+     ]
+    },
+    {
+     "tool_type": "Vendor and independent adjuster assignment (platforms and IA firms)",
+     "example_vendors": [
+      "Verisk XactAnalysis",
+      "Cotality Symbility",
+      "Crawford & Company",
+      "Sedgwick"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Fraud detection scoring (predictive models, red-flag and network analytics)",
+     "example_vendors": [
+      "Shift Technology",
+      "FRISS",
+      "SAS Detection and Investigation",
+      "Verisk ClaimSearch analytics",
+      "LexisNexis Risk Solutions"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Predictive triage: severity, complexity and litigation-risk scoring to route claims",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Gradient AI",
+      "Sprout.ai",
+      "Five Sigma"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Wrong routing puts complex claims with junior staff, causing leakage",
+    "Rules engines grow into thousands of brittle rules",
+    "High fraud false-positive rates waste SIU time"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Coverage verification and initial reserve",
+   "what_happens": "Adjuster confirms the policy was in force and the loss is covered: checks declarations, deductibles, limits, exclusions and endorsements (add-on clauses). If coverage is doubtful, a reservation-of-rights letter is sent (or a denial letter if clearly not covered). An initial reserve (money set aside for expected payment) is posted and updated throughout the claim's life.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Policy administration system lookups (policy terms, endorsements)",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Sapiens",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Standard policy form libraries",
+     "example_vendors": [
+      "Verisk ISO forms",
+      "AAIS"
+     ]
+    },
+    {
+     "tool_type": "Actuarial reserving software (aggregate reserve analysis)",
+     "example_vendors": [
+      "WTW ResQ",
+      "Milliman Arius",
+      "SAS"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI policy/coverage Q&A and document summarization for adjusters",
+     "example_vendors": [
+      "Sprout.ai",
+      "Five Sigma (Clive)",
+      "Roots Automation",
+      "Microsoft Azure OpenAI (in-house builds)"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "ML-recommended case reserves (predicts ultimate claim cost)",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Gradient AI"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Commercial policies are long, manuscript (custom-written) and hard to interpret",
+    "Coverage mistakes create bad-faith lawsuit exposure",
+    "Under-reserving surprises finance later (adverse reserve development)",
+    "State unfair claims settlement practices rules impose deadlines to acknowledge, accept/deny and pay, plus documentation duties; misses trigger fines and bad-faith exposure"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Investigation (liability, cause of loss and fraud)",
+   "what_happens": "Adjuster gathers facts: recorded statements, police and fire reports, photos, telematics or EDR (event data recorder) data, medical records, witness accounts. For liability and auto claims, determines liability (who is at fault, and by what percentage); for first-party property, determines cause and origin (e.g., fire cause, wind vs. flood, source of water), often with forensic engineers. Suspicious claims go to SIU.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Record retrieval (police reports, vehicle history, prior claims)",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Verisk ISO ClaimSearch",
+      "CARFAX",
+      "NICB (nonprofit; member theft/fraud data and referrals)"
+     ]
+    },
+    {
+     "tool_type": "SIU case management",
+     "example_vendors": [
+      "SAS Visual Investigator",
+      "Clue Software",
+      "Guidewire ClaimCenter (SIU referral flags)",
+      "Pega"
+     ]
+    },
+    {
+     "tool_type": "Vehicle crash data download",
+     "example_vendors": [
+      "Bosch CDR (Crash Data Retrieval)"
+     ]
+    },
+    {
+     "tool_type": "Forensic engineering / cause-and-origin experts (property, fire, structural)",
+     "example_vendors": [
+      "Rimkus",
+      "EFI Global (Sedgwick)",
+      "Envista Forensics",
+      "SEA Limited"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI summarization of medical records, statements and claim files",
+     "example_vendors": [
+      "CLARA Analytics (Claims DocIntel Pro)",
+      "Wisedocs",
+      "EvolutionIQ (CCC)",
+      "Sprout.ai"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Fraud network / link analysis (finds rings of linked claimants, doctors, shops)",
+     "example_vendors": [
+      "Shift Technology",
+      "FRISS",
+      "SAS",
+      "Verisk"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Detection of doctored or AI-generated photos and documents",
+     "example_vendors": [
+      "Attestiv",
+      "Truepic",
+      "Shift Technology"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Hundreds of pages of medical records per injury claim",
+    "GenAI makes fake photos and invoices cheap to produce",
+    "Experienced adjusters are retiring; new staff lack investigative judgment"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Damage inspection and estimating (auto and property)",
+   "what_happens": "Usually starts right after assignment and runs in parallel with steps 3-4. Auto: photos, a staff appraiser or a direct repair program (DRP, insurer-approved body shops) produce a repair estimate, or the car is declared a total loss and valued; rental cars and glass repairs are arranged through vendor networks. Property: emergency mitigation, field or virtual inspection, roof/aerial measurement, and a line-item estimate of repair cost, sometimes with a managed-repair contractor.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Auto estimating platforms (parts, labor-time and paint databases)",
+     "example_vendors": [
+      "CCC ONE / CCC Estimating",
+      "Mitchell (Enlyte)",
+      "Solera Audatex"
+     ]
+    },
+    {
+     "tool_type": "Property estimating software (line-item pricing databases)",
+     "example_vendors": [
+      "Verisk Xactimate",
+      "Cotality (CoreLogic) Symbility"
+     ]
+    },
+    {
+     "tool_type": "Total-loss vehicle valuation",
+     "example_vendors": [
+      "CCC Valuescope",
+      "J.D. Power",
+      "Mitchell WorkCenter Total Loss",
+      "Audatex Autosource"
+     ]
+    },
+    {
+     "tool_type": "Aerial imagery and roof measurement reports",
+     "example_vendors": [
+      "EagleView",
+      "Nearmap",
+      "Vexcel"
+     ]
+    },
+    {
+     "tool_type": "Rental, glass and managed-repair networks",
+     "example_vendors": [
+      "Enterprise (ARMS rental management)",
+      "Safelite Solutions (glass claims administration)",
+      "Crawford Contractor Connection",
+      "Alacrity Solutions"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI photo damage analysis (damaged-part detection, repairable vs total-loss prediction)",
+     "example_vendors": [
+      "CCC Intelligent Solutions",
+      "Tractable",
+      "Solera Qapter",
+      "Mitchell"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Fully automated (touchless) auto estimates from customer photos",
+     "example_vendors": [
+      "CCC Estimate-STP",
+      "Tractable",
+      "Solera Qapter"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI property imagery: roof damage detection, drone and phone-based 3D measurement",
+     "example_vendors": [
+      "Hover",
+      "EagleView Assess",
+      "Nearmap (incl. Betterview)",
+      "Loveland Innovations"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI estimate review / audit (flags overpriced lines)",
+     "example_vendors": [
+      "Mitchell Intelligent Review",
+      "CCC",
+      "Solera Qapter"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Supplements: hidden damage found after the first estimate adds cost and delay",
+    "Parts and labor inflation, complex sensors (ADAS) in modern cars",
+    "Regulators scrutinize imagery-driven decisions (e.g., roof condition scores)"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Negotiation, settlement and payment",
+   "what_happens": "Adjuster agrees a figure with the policyholder, body shop, contractor, public adjuster or (for injury) a claimant's attorney, within their authority limit. Bodily injury claims are valued from medical bills and precedents. Before paying, compliance checks run (in the US: Medicare Secondary Payer / Section 111 reporting and lien checks for injury claims, OFAC sanctions screening, child-support liens in some states). Payment is issued (check, ACH, card, multi-party payment) and the claim closes, with the reserve released.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Bodily injury evaluation systems (rule-based valuation)",
+     "example_vendors": [
+      "DXC Colossus",
+      "Verisk Claims Outcome Advisor",
+      "Mitchell Decision Point"
+     ]
+    },
+    {
+     "tool_type": "Medical bill review (reprices injury bills to fee schedules)",
+     "example_vendors": [
+      "Enlyte (Mitchell / Coventry)",
+      "CorVel",
+      "MedRisk (acquired Conduent's casualty bill review / Strataware, 2024)"
+     ]
+    },
+    {
+     "tool_type": "Digital claims payment platforms",
+     "example_vendors": [
+      "One Inc (ClaimsPay)",
+      "VPay",
+      "Paymentus",
+      "Snapsheet",
+      "Ingo Payments"
+     ]
+    },
+    {
+     "tool_type": "Settlement compliance checks (Medicare Section 111 reporting, OFAC sanctions, child-support liens)",
+     "example_vendors": [
+      "Verisk ISO MSP Navigator",
+      "LexisNexis Bridger Insight XG",
+      "CSLN (Child Support Lien Network)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Settlement value prediction and demand-letter analysis for injury claims",
+     "example_vendors": [
+      "CLARA Analytics",
+      "EvolutionIQ (CCC)",
+      "Gradient AI",
+      "Charlee.ai"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI adjuster copilots (draft letters, file notes, claim summaries)",
+     "example_vendors": [
+      "Five Sigma (Clive)",
+      "Sprout.ai",
+      "Microsoft Copilot",
+      "Hi Marley AI features"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Straight-through auto-adjudication of simple claims",
+     "example_vendors": [
+      "Lemonade (in-house)",
+      "Shift Technology",
+      "Sprout.ai",
+      "Snapsheet"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Attorney involvement raises injury payouts and slows settlement",
+    "Plaintiff firms now use AI demand-letter tools (e.g., EvenUp) to send more, better-documented demands faster",
+    "Paper checks and multi-party payees (lender, contractor) delay payment",
+    "Inconsistent settlements across adjusters (leakage)"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Subrogation and salvage (recovery)",
+   "what_happens": "Subrogation: after paying its customer, the insurer pursues the at-fault party or their insurer to get money back, often via inter-company arbitration. Salvage: the insurer takes title to totaled cars or damaged goods and sells them at auction. Large and catastrophe losses are also reported to reinsurers for recovery under reinsurance treaties.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Inter-company arbitration",
+     "example_vendors": [
+      "Arbitration Forums, Inc. (incl. E-Subro Hub demand exchange)"
+     ]
+    },
+    {
+     "tool_type": "Salvage auction platforms",
+     "example_vendors": [
+      "Copart",
+      "IAA (RB Global)"
+     ]
+    },
+    {
+     "tool_type": "Outsourced recovery / TPA subrogation units",
+     "example_vendors": [
+      "Sedgwick",
+      "Crawford & Company"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Subrogation opportunity detection (NLP reads adjuster notes to spot recoverable claims)",
+     "example_vendors": [
+      "CLARA Analytics (Triage subrogation, 2025)",
+      "Shift Technology"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Salvage value and total-loss prediction",
+     "example_vendors": [
+      "Copart (ML pricing)",
+      "CCC",
+      "Tractable"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Missed subrogation is invisible leakage; vendors cite a 'significant gap' in spotting opportunities",
+    "Recovery is slow and low-priority for busy adjusters",
+    "Long vehicle storage times at tow yards raise salvage costs"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Litigation management",
+   "what_happens": "When a claim becomes a lawsuit (common in liability and injury), the insurer assigns panel defense counsel, sets litigation budgets, reviews law-firm invoices, and decides settle-vs-try. Social inflation (rising jury awards and litigation, independent of economic inflation) and 'nuclear verdicts' (awards over $10M) drive cost.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Legal spend / e-billing management",
+     "example_vendors": [
+      "Wolters Kluwer ELM Solutions (Passport, TyMetrix 360)",
+      "LexisNexis CounselLink",
+      "Mitratech TeamConnect"
+     ]
+    },
+    {
+     "tool_type": "Litigated-claim data and counsel collaboration",
+     "example_vendors": [
+      "ClaimDeck"
+     ]
+    },
+    {
+     "tool_type": "Jury verdict and case-law research",
+     "example_vendors": [
+      "Thomson Reuters Westlaw",
+      "ALM VerdictSearch",
+      "LexisNexis"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Litigation propensity, attorney and venue scoring",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Gradient AI",
+      "Charlee.ai"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI legal-invoice review and legal document analysis",
+     "example_vendors": [
+      "Wolters Kluwer LegalVIEW BillAnalyzer",
+      "LexisNexis CounselLink+",
+      "Thomson Reuters CoCounsel"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Social inflation and nuclear verdicts push liability costs up faster than inflation",
+    "Weak data on which law firms get good outcomes",
+    "Bad-faith claims if the insurer refuses a reasonable settlement within policy limits"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Catastrophe (CAT) response (surge mode across steps 1-7)",
+   "what_happens": "A hurricane, wildfire, hailstorm or flood produces thousands of claims in days. Insurers model the event footprint, code claims to the catastrophe event, pre-position adjusters, hire independent adjusters, use aerial imagery to triage which homes are destroyed, run proactive outreach and fast-track payments (e.g., advance living expenses).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Catastrophe models, event footprints and event designations",
+     "example_vendors": [
+      "Verisk Extreme Event Solutions (formerly AIR Worldwide)",
+      "Verisk PCS (catastrophe event designations)",
+      "Moody's RMS",
+      "Karen Clark & Company",
+      "Cotality (CoreLogic)"
+     ]
+    },
+    {
+     "tool_type": "Independent adjuster firms for surge capacity",
+     "example_vendors": [
+      "Crawford & Company",
+      "Sedgwick",
+      "Pilot Catastrophe Services",
+      "Eberl Claims Service",
+      "Alacrity Solutions"
+     ]
+    },
+    {
+     "tool_type": "Field estimating and assignment at scale",
+     "example_vendors": [
+      "Verisk Xactimate / XactAnalysis",
+      "Cotality Symbility"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Post-event aerial, drone and satellite imagery with AI damage classification",
+     "example_vendors": [
+      "Nearmap",
+      "EagleView",
+      "Vexcel",
+      "ICEYE"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Surge digital FNOL and AI triage / proactive outreach",
+     "example_vendors": [
+      "Hi Marley",
+      "Duck Creek Agentic FNOL (early access, 2026)",
+      "Hippo (in-house AI agent)",
+      "Liberate"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Adjuster shortages and demand surge (contractor price spikes) after big events",
+    "Regulator scrutiny of fast imagery-based denials",
+    "Rising frequency of severe convective storms and wildfire losses"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Claims core system / claim file (Guidewire ClaimCenter, Duck Creek Claims, Sapiens ClaimsPro, Majesco, Origami Risk, Five Sigma, Snapsheet; Celent's core claims report covers 33 such solutions)",
+  "Policy administration system (policy terms, limits, deductibles)",
+  "Estimating platforms as the de facto damage record (CCC ONE, Mitchell, Solera Audatex, Verisk Xactimate)",
+  "Financial / payments ledger and reserve records (feeds statutory financial statements)",
+  "Industry claim-history databases (Verisk ISO ClaimSearch, LexisNexis C.L.U.E.)",
+  "Legal e-billing / matter management system for litigated claims",
+  "Claims data warehouse / lake used by actuarial and analytics teams"
+ ],
+ "data_inputs": [
+  "FNOL details: date, time, location, description, parties involved",
+  "Policy declarations, forms and endorsements",
+  "Photos and video of damage (customer-supplied or adjuster-taken)",
+  "Telematics and vehicle EDR crash data",
+  "Police, fire and incident reports",
+  "Repair estimates and contractor invoices",
+  "Medical records, bills and treatment notes (injury claims)",
+  "Recorded statements and witness accounts",
+  "Weather data and catastrophe event footprints",
+  "Aerial, drone and satellite imagery",
+  "Prior-claim history and fraud watchlists",
+  "Legal documents: demand letters, complaints, law-firm invoices",
+  "Salvage auction results and vehicle valuation data",
+  "Medicare eligibility, sanctions-list and lien data checked before payment"
+ ],
+ "adoption_facts": [
+  "2025 - Bain & Company survey (reported by Insurance Business and Risk & Insurance): 78% of surveyed P&C insurers use generative AI in claims in some capacity, but only 4% have scaled it across claims operations; only 27% are pursuing a comprehensive claims transformation. (The reports give different sample sizes, 81 vs. 160 insurers.)",
+  "2026 - CCC Crash Course (2025 US data): photo-based estimating was 26.4% of repairable auto claim inspections, with direct repair programs at 46.7% (via Repairer Driven News, Apr 2026).",
+  "2022 - Coalition Against Insurance Fraud / SAS State of Insurance Fraud Technology Study (2021 data): 80% of insurers used predictive modeling for fraud detection, up from 55% in 2018; 88% used automated red flags.",
+  "2026 - Celent survey cited by Duck Creek: 22% of participating insurers planned (a stated intention, not current deployment) to have an agentic AI solution in place by end of 2026. Duck Creek launched an agentic AI platform with claims tools in April 2026; its Agentic FNOL (built with Google Cloud on Gemini models; covers intake, coverage verification, triage and early fraud flags) was released to early-access customers, with press coverage in Sept 2026.",
+  "2025 - Gallagher Bassett Claims Insights (Australia): 88% of Australian insurers use generative AI in claims resolution, up 38 percentage points from the prior year; its 2024 international survey found 42% had incorporated AI chatbots/GenAI in claims and 44% were integrating.",
+  "2026 - ACFE/SAS survey: only 7% of anti-fraud professionals said their organization is more than moderately prepared to detect AI-generated (synthetic image) fraud."
+ ],
+ "lines_of_business_notes": "P&C personal (auto, home): high volume, standardized; most automation lives here (photo estimating, DRP, digital FNOL, STP for small claims, CAT surge). P&C commercial/specialty (commercial property, general liability, workers' comp, commercial auto, marine, cyber): fewer, bigger, slower claims; coverage disputes over custom wording; brokers and TPAs in the loop; workers' comp and liability are 'long-tail' (open for years) with heavy medical review, nurse case management and litigation; AI focus is document summarization, litigation and severity prediction. Life and annuity: claims are mostly verifying death and beneficiaries (death certificate, contestability review in the first two years); far simpler workflow, no damage estimating. Health: 'claims' means adjudicating huge volumes of standardized medical bills (EDI, coded procedures) with very high auto-adjudication, a separate tool ecosystem from P&C. Reinsurance: the reinsurer does not adjust individual claims; it receives loss notices and bordereaux (periodic claim listings) from the ceding insurer, audits large losses and CAT event claims, and manages disputes and commutations (lump-sum settlements of future obligations). Note: line-of-business contrasts are drawn from the author's domain knowledge (unsourced).",
+ "sources": [
+  "https://riskandinsurance.com/generative-ai-in-insurance-claims-faces-a-scale-problem/",
+  "https://www.insurancebusinessmag.com/us/news/technology/most-pandc-insurers-still-dabbling-in-gen-ai-bain-and-company-560260.aspx",
+  "https://www.insurancebusinessmag.com/au/news/technology/nearly-nine-in-10-insurers-in-australia-use-genai-in-claims--gb-531797.aspx",
+  "https://www.claimsjournal.com/news/national/2024/06/21/324608.htm",
+  "https://www.repairerdrivennews.com/2026/04/10/ccc-report-shows-shift-to-drp-and-ai-appraisals/",
+  "https://cccis.com/news-and-insights/posts/inside-cccs-new-white-paper-how-ai-is-transforming-auto-claims-and-repair",
+  "https://sas.com/en_ae/news/press-releases/2022/january/coalition-insurance-fraud-tech-study-2021.html",
+  "https://www.sas.com/en_us/news/press-releases/2026/may/synthetic-images-ai-insurance-fraud.html",
+  "https://www.duckcreek.com/resource/press-releases/duck-creek-launches-agentic-fnol-to-transform-claims-intake-with-intelligent-real-time-automation/",
+  "https://www.duckcreek.com/resource/press-releases/launch-agentic-ai-platform-underwriting-claims/",
+  "https://amp.claimsjournal.com/news/national/2026/04/10/336821.htm",
+  "https://www.outsystems.com/blog/posts/introducing-outsystems-agentic-first-notice-of-loss",
+  "https://www.pymnts.com/insurance/2026/insurance-claims-lose-the-paper-chase-as-ai-gets-to-work/",
+  "https://iireporter.com/clara-analytics-launches-ai-tool-to-detect-subrogation-claims/",
+  "https://fintech.global/2025/06/09/clara-analytics-upgrades-claims-docintel-pro-with-ai-tools/",
+  "https://fintechfutures.com/?p=15291273",
+  "https://www.verisk.com/blog/the-new-adjuster-reality-rising-complexity-shrinking-capacity-and-the-need-for-ai-assistance/",
+  "https://www.nearmap.com/blog/modernizing-claims-workflows",
+  "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/insurers-seek-to-strike-balance-between-benefits-risks-of-ai-and-aerial-imagery",
+  "https://www.troutman.com/insights/using-aerial-imagery-in-insurance-and-related-ai-emerging-regulatory-themes.html",
+  "https://www.swissre.com/reinsurance/insights/claims-perspectives-magazine-issue-4/adapting-to-more-volatile-world.html",
+  "https://www.insurancebusinessmag.com/us/news/technology/drones-are-winning-over-regulators-as-claims-chases-fewer-touches-592019.aspx",
+  "https://celent.com/en/insights/916794809",
+  "https://datos-insights.com/reports/property-casualty-claims-management-systems/",
+  "https://www.gartner.com/en/documents/6965066",
+  "https://www.businesswire.com/news/home/20240904679311/en/Conduent-Completes-Sale-of-Its-Casualty-Claims-Solutions-Business-to-MedRisk/",
+  "https://www.sec.gov/Archives/edgar/data/1677703/000167770324000126/cndt-20240901.htm",
+  "Note: WebFetch could not reach www.mckinsey.com or en.wikipedia.org from this session (hosts not in the allowed network), so facts come from search-result summaries; full-page explainers were not read. In the review pass, duckcreek.com, insurancebusinessmag.com, repairerdrivennews.com, sas.com, claimsjournal.com, iireporter.com and reinsurancene.ws were also unreachable; review corrections rely on search-result summaries plus reviewer domain knowledge.",
+  "Author's domain knowledge (unsourced): process step structure, role and KPI definitions, most vendor-to-category mappings, the 70-80% loss+LAE share of premium, leakage ranges, and line-of-business contrasts",
+  "Reviewer's domain knowledge (unsourced): settlement compliance checks (Medicare Section 111, OFAC, child-support liens), rental/glass/managed-repair networks, forensic cause-and-origin firms, Verisk PCS and AIR rebrand, TPA examples, EvenUp plaintiff-side AI"
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[6].non_ai_tools 'Medical bill review' (Conduent)",
+    "problem": "The vendor no longer offers this. Conduent sold its Casualty Claims Solutions business, which did workers' comp and auto casualty bill review (the Strataware products), to MedRisk. The sale closed September 1, 2024 (Conduent SEC 8-K and BusinessWire).",
+    "fix": "Replaced Conduent with 'MedRisk (acquired Conduent's casualty bill review / Strataware, 2024)'."
+   },
+   {
+    "where": "steps[6] (settlement and payment)",
+    "problem": "Important step missing. Before paying injury and workers' comp claims, US insurers must do compliance checks: Medicare Secondary Payer / Section 111 reporting and conditional-payment liens, OFAC sanctions screening, and child-support lien checks. The explainer leaves these out.",
+    "fix": "Added this to what_happens. Added a non-AI tool type for settlement compliance checks with Verisk ISO MSP Navigator, LexisNexis Bridger Insight XG and CSLN (Child Support Lien Network)."
+   },
+   {
+    "where": "steps[5] (damage inspection and estimating)",
+    "problem": "Widely used auto and property repair channels are missing: rental management (Enterprise ARMS), glass claims administration (Safelite Solutions) and managed repair / contractor networks (Crawford Contractor Connection, Alacrity). The step also reads as strictly after investigation, but in practice inspection starts right after assignment and runs alongside coverage and liability work.",
+    "fix": "Added a 'Rental, glass and managed-repair networks' tool type. Added a note to what_happens that steps 3-5 run in parallel and that rental and glass are handled here."
+   },
+   {
+    "where": "steps[4] (investigation)",
+    "problem": "The step is framed only around liability (who is at fault). For first-party property claims, investigation is mainly about cause and origin (fire cause, wind vs. flood, water source), and forensic engineering firms are missing.",
+    "fix": "Added cause-and-origin to what_happens. Added a 'Forensic engineering / cause-and-origin experts' tool type (Rimkus, EFI Global (Sedgwick), Envista Forensics, SEA Limited)."
+   },
+   {
+    "where": "adoption_facts (Bain 2025)",
+    "problem": "Overstated wording. The trade reports say 78% of surveyed insurers use GenAI 'in some capacity'. That is not the same as 'adopted in claims', and 4% is the share that has scaled it across claims operations. The two outlets also give different sample sizes (81 vs. 160 insurers), and I could not confirm the label 'Claims Maturity Assessment'.",
+    "fix": "Reworded to 'use GenAI in claims in some capacity' and noted the sample-size discrepancy."
+   },
+   {
+    "where": "adoption_facts (Duck Creek / Celent) and steps[0]/steps[8] vendor label",
+    "problem": "The timing is unclear. Duck Creek launched an agentic AI platform with claims tools in April 2026, and press coverage of the Agentic FNOL release is dated late September 2026. The product was built with Google Cloud on Gemini models, is limited to early access, and also handles coverage checks, triage and early fraud flags. The Celent 22% figure is a stated plan, not current deployment.",
+    "fix": "Reworded the fact to give both dates and call the Celent figure a plan. Vendor label now reads 'Duck Creek Agentic FNOL (early access, 2026)'."
+   },
+   {
+    "where": "steps[2].ai_tools 'ML-recommended case reserves' (EvolutionIQ (CCC))",
+    "problem": "Doubtful placement. EvolutionIQ (bought by CCC, closed early 2025) is a claims-guidance and medical-summary tool for disability, workers' comp and bodily injury. It is not mainly a reserve-setting tool. It is already listed correctly in steps 4 and 6.",
+    "fix": "Removed EvolutionIQ from the reserving AI row and kept CLARA Analytics and Gradient AI."
+   },
+   {
+    "where": "steps[2] pain_points",
+    "problem": "Regulatory claims-handling deadlines are missing. State unfair claims settlement practices rules set time limits to acknowledge, accept or deny, and pay claims. They drive workflow and bad-faith exposure.",
+    "fix": "Added a pain point about regulatory deadlines and documentation duties."
+   },
+   {
+    "where": "kpis 'Loss ratio'",
+    "problem": "Imprecise definition. Loss ratio is incurred losses (paid plus change in reserves) divided by earned premium, not 'claims paid plus reserves'.",
+    "fix": "Rewrote the definition, with a note that it is often quoted including LAE."
+   },
+   {
+    "where": "steps[1].non_ai_tools 'Vendor and independent adjuster dispatch / management'",
+    "problem": "Category mismatch. Crawford and Sedgwick are adjusting and TPA firms, not dispatch software.",
+    "fix": "Renamed the tool type to 'Vendor and independent adjuster assignment (platforms and IA firms)'. Added Cotality Symbility as a platform."
+   },
+   {
+    "where": "steps[1] / steps[3] NICB",
+    "problem": "NICB is a nonprofit fraud organization funded by member insurers, not a commercial database vendor. Outsiders could misread it as one.",
+    "fix": "Added a clarifier: 'NICB (nonprofit; member theft/fraud data and referrals)'."
+   },
+   {
+    "where": "steps[3].non_ai_tools 'SIU case management' (Guidewire ClaimCenter)",
+    "problem": "ClaimCenter is not a dedicated SIU case management tool. It only flags claims and refers them to SIU.",
+    "fix": "Added the clarifier '(SIU referral flags)'."
+   },
+   {
+    "where": "steps[0].non_ai_tools 'Claims core system'",
+    "problem": "Two cloud-native claims systems that are widely used by insurtechs and MGAs are missing: Five Sigma and Snapsheet.",
+    "fix": "Added Five Sigma and Snapsheet to the core claims vendor list."
+   },
+   {
+    "where": "steps[5].non_ai_tools 'Digital claims payment platforms'",
+    "problem": "Ingo Payments (instant claims payouts) is missing, though it is often used alongside One Inc and VPay.",
+    "fix": "Added Ingo Payments."
+   },
+   {
+    "where": "steps[5] pain_points",
+    "problem": "An important 2023-2026 AI development is missing. Plaintiff firms now use AI demand-letter tools (e.g., EvenUp) to send more, better-documented injury demands faster, which puts pressure on adjusters.",
+    "fix": "Added a pain point naming EvenUp."
+   },
+   {
+    "where": "steps[6] (subrogation and salvage)",
+    "problem": "Reinsurance recoveries on large and CAT losses are left out, as is the Arbitration Forums electronic demand exchange.",
+    "fix": "Added reinsurance recoveries to what_happens. Arbitration vendor now reads 'Arbitration Forums, Inc. (incl. E-Subro Hub demand exchange)'."
+   },
+   {
+    "where": "steps[8].non_ai_tools 'Catastrophe models' (Verisk (AIR))",
+    "problem": "Outdated name. Verisk now brands AIR as Verisk Extreme Event Solutions. The tool claims teams use most, PCS catastrophe serial numbers for coding CAT claims, is also missing.",
+    "fix": "Vendor now reads 'Verisk Extreme Event Solutions (formerly AIR Worldwide)'. Added 'Verisk PCS (catastrophe event designations)'."
+   },
+   {
+    "where": "roles (TPA)",
+    "problem": "No examples of major TPAs, no AI-native TPA entrant, and no nurse case manager role, even though that role is central to injury and workers' comp claims.",
+    "fix": "Added TPA examples (Sedgwick, Gallagher Bassett, Crawford Broadspire, AI-native Reserv) and a nurse case manager role."
+   }
+  ]
+ }
+}

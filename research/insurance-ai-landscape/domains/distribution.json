@@ -1,0 +1,994 @@
+{
+ "id": "distribution",
+ "name": "Distribution: agents, brokers, direct & embedded",
+ "summary": "Distribution is how insurance gets sold. Carriers (the companies that take the risk) reach customers directly (own website, app or call center), through intermediaries, or embedded inside another purchase. Intermediaries include captive agents (sell for one carrier), independent agents and brokers (sell many carriers' products; legally an agent acts for the insurer while a broker acts for the client, though in the US both are licensed as 'producers'), wholesale brokers (place hard-to-place risks for retail agents, mostly in the excess & surplus market), MGAs (managing general agents: intermediaries given delegated authority to quote and bind on a carrier's behalf), and online comparison sites/aggregators. Embedded insurance is cover offered at the point of sale of another product (travel booking, car purchase, mortgage closing, e-commerce checkout) via API. It matters economically because intermediaries control most premium flow (US independent agencies alone placed ~62% of P&C premium in 2025; ~95% of life premium goes through agents/brokers) and acquisition cost is one of the largest expense lines after claims: P&C commissions typically run ~10-20% of premium, while life first-year commissions commonly equal 40-100%+ of first-year premium (annuity commissions are a few percent of the deposit), plus marketing. Outside the US the mix differs: UK personal lines are dominated by price-comparison websites, and bancassurance (selling through banks) is a leading life channel in much of Europe and Asia. The core workflow is: recruit/license producers -> generate leads -> discover needs and quote across carriers (or sell digitally/embedded without an intermediary) -> bind and issue -> pay commissions -> service, renew and cross-sell -> monitor channel performance and delegated partners.",
+ "roles": [
+  "Captive (exclusive) agent",
+  "Independent agent / producer",
+  "Retail broker / account executive",
+  "Wholesale broker (E&S / specialty placement)",
+  "MGA / program manager (delegated underwriting authority)",
+  "Account manager / CSR (customer service rep at agency)",
+  "Agency principal / owner",
+  "Agency network / aggregator member services (pools small agencies' carrier access, e.g., SIAA, Smart Choice)",
+  "Carrier territory or marketing rep (manages agency relationships)",
+  "Carrier distribution / channel strategy manager",
+  "Licensing & contracting specialist (carrier or agency)",
+  "Commissions / producer compensation analyst",
+  "Direct-to-consumer sales rep (carrier or online-agency call center)",
+  "Comparison-site / online-agency operator (aggregator)",
+  "Employee benefits consultant / broker",
+  "Life & annuity advisor; BGA / IMO (brokerage general agency / independent marketing organization; wholesales life and annuity products to advisors); FMO (field marketing organization) for Medicare",
+  "Embedded, affinity & bancassurance partnership manager"
+ ],
+ "kpis": [
+  "New business written premium / premium growth",
+  "Hit ratio (quotes that bind) and close rate",
+  "Retention / renewal rate (policies kept at renewal)",
+  "Policies per customer (cross-sell depth)",
+  "Cost per lead and customer acquisition cost (CAC); customer lifetime value (LTV) vs CAC",
+  "Acquisition expense ratio / commission ratio (commissions + marketing as % of premium)",
+  "Producer productivity (premium or revenue per producer)",
+  "Time to quote; submission-to-quote turnaround",
+  "Digital funnel conversion (quote-start to bind) and embedded attach/take-up rate",
+  "Producer onboarding / appointment cycle time",
+  "Carrier appetite fit (declination rate on submissions)",
+  "Agency Net Promoter Score (NPS)",
+  "Loss ratio of channel-sourced book (quality of business a channel brings in)"
+ ],
+ "systems_of_record": [
+  "Agency management system (AMS) - the agency's book-of-business, client and policy database (Applied Epic, Vertafore AMS360 and Sagitta, EZLynx (owned by Applied), HawkSoft, NowCerts; large and non-US brokers also use Novidea, Acturis, SSP)",
+  "Carrier agent portal / quote-bind platform (sits on the policy administration system, PAS)",
+  "Rating engine / comparative rater (multi-carrier quoting)",
+  "CRM / lead management (Salesforce Financial Services Cloud, AgencyZoom, HubSpot)",
+  "Distribution / producer management system (DMS): licenses, appointments, hierarchies (AgentSync, Vertafore Sircon, SuranceBay/Verisk)",
+  "Incentive compensation management (ICM) / commission system (Varicent, Xactly)",
+  "Marketing automation platform",
+  "Consent and lead-provenance records for TCPA compliance (ActiveProspect TrustedForm, Jornaya)",
+  "Life & annuity e-app and illustration systems (iPipeline iGO, Hexure FireLight)",
+  "Benefits quoting and enrollment platforms (Employee Navigator, Zywave CPQ Benefits); benefits AMS (Vertafore BenefitPoint)",
+  "Partner / embedded API layer connecting carrier rating to partner checkouts",
+  "Delegated-authority / bordereaux management systems for MGA and coverholder oversight (e.g., Lloyd's DCOM)",
+  "NIPR Producer Database (national regulator-run registry of licenses) as external source of truth"
+ ],
+ "lines_of_business_notes": "P&C personal: the most direct- and captive-heavy line. GEICO and Progressive sell heavily direct; State Farm and Allstate sell through exclusive agents, and Allstate and others also use independent agents. Independent agencies hold only ~39.5% of personal lines (2025). Comparative raters and lead marketplaces dominate agent tooling. Growth channels are comparison sites and online agencies (Insurify, The Zebra, Jerry) and embedded auto/home offers (automakers, mortgage closings via e.g. Matic). Since 2026, AI-assistant storefronts such as Insurify's ChatGPT app have joined them. P&C commercial/specialty: ~88% flows through independent agents and brokers. Complex risks go retail broker -> wholesaler/MGA -> carrier, largely by email submissions. Small commercial is increasingly quoted through multi-carrier platforms and APIs (Tarmika, Bold Penguin, Herald). AI submission intake and appetite-matching are hottest here. London/Lloyd's specialty risks are placed by brokers on electronic placing platforms (PPL, Whitespace). Life & annuity: ~95% intermediated via career agents, independent advisors, BGAs/IMOs, broker-dealers and banks. The workflow is illustration -> e-app -> underwriting. Fixed and indexed annuity sales fall under state best-interest/suitability rules based on the NAIC model regulation; FINRA rules and SEC Reg BI apply only to variable (securities) products. Producer licensing/appointment complexity is highest here. Health/benefits: brokers and benefits consultants sell group plans to employers in a seasonal open-enrollment cycle; tooling is benefits CPQ plus benefits-administration/enrollment platforms. Individual ACA health flows through the exchanges, web-brokers (e.g., HealthSherpa) and call centers. Medicare Advantage/Supplement is sold heavily through call centers and FMOs (eHealth, GoHealth, SelectQuote) under CMS marketing and third-party marketing organization (TPMO) rules. Reinsurance: no retail. Reinsurance brokers (Aon, Guy Carpenter, Gallagher Re) place treaties with reinsurers using analytics and placing platforms (e.g., Whitespace) rather than quoting tools. Outside the US: UK personal motor and home are dominated by price-comparison websites (Compare the Market, GoCompare, MoneySuperMarket, Confused.com); bancassurance leads life sales in much of continental Europe and Asia; large tied-agency forces dominate Asian life markets.",
+ "steps": [
+  {
+   "n": 1,
+   "name": "Channel setup: recruit, license, appoint and onboard producers",
+   "what_happens": "Carriers decide which channels to use (captive, independent, wholesale/MGA, direct, embedded) and contract with agencies, MGAs and partners. Every producer (licensed seller, individual or agency entity) must complete pre-licensing education and pass a state exam. They need a resident license plus non-resident licenses in each state where they sell, and in most states must be 'appointed' (formally authorized) by each carrier before selling. Carriers must verify this continuously against NIPR, the NAIC-affiliated national registry of state license data. Producers selling variable annuities or other securities-linked products also need FINRA registrations. Licenses are kept active through continuing education (CE).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Producer licensing & compliance / distribution management system (DMS), incl. rules-based automated license/appointment reconciliation against NIPR feeds",
+     "example_vendors": [
+      "Vertafore Sircon (Producer Central / Producer Manager)",
+      "AgentSync (Manage, ProducerSync API)",
+      "SuranceBay (Verisk) SureLC",
+      "NIPR Gateway / Producer Database (regulator data source)"
+     ]
+    },
+    {
+     "tool_type": "Producer contracting & onboarding / e-signature",
+     "example_vendors": [
+      "DocuSign",
+      "Adobe Acrobat Sign",
+      "SuranceBay SureLC",
+      "Zinnia"
+     ]
+    },
+    {
+     "tool_type": "Pre-licensing education and continuing-education (CE) providers and tracking",
+     "example_vendors": [
+      "Kaplan Financial Education",
+      "WebCE",
+      "ExamFX",
+      "AD Banker",
+      "Vertafore Sircon (CE status tracking)"
+     ]
+    },
+    {
+     "tool_type": "Producer background checks",
+     "example_vendors": [
+      "Vector One",
+      "First Advantage (incl. Sterling)",
+      "FINRA CRD / BrokerCheck (securities-registered producers)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Document extraction for contracting paperwork (W-9s, E&O certificates, licenses)",
+     "example_vendors": [
+      "Roots Automation",
+      "Hyperscience",
+      "Indico Data"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "50 states x many carriers = thousands of license/appointment combinations; manual tracking causes compliance fines",
+    "Onboarding a new producer can take weeks; McKinsey cites 20-40% onboarding-cost cuts from AI-driven redesign",
+    "Hierarchy data (who reports to whom, who gets paid) lives in spreadsheets"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Marketing & lead generation",
+   "what_happens": "Carriers and agencies attract prospects through brand advertising, search/social, referral programs, purchased leads and live call transfers from lead marketplaces, comparison sites, and partners. Leads (web forms, transferred calls, inbound calls) land in a CRM or AMS for follow-up, and speed-to-contact is critical. Consent to be called or texted must be captured and stored to comply with the US Telephone Consumer Protection Act (TCPA). Embedded and direct-digital sales, where the lead converts without an agent, are covered in step 5.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Insurance lead marketplaces / performance marketing",
+     "example_vendors": [
+      "EverQuote",
+      "MediaAlpha",
+      "SmartFinancial",
+      "QuoteWizard (LendingTree)",
+      "The Zebra",
+      "Insurify"
+     ]
+    },
+    {
+     "tool_type": "Lead provenance, TCPA consent capture and call tracking",
+     "example_vendors": [
+      "ActiveProspect TrustedForm",
+      "Jornaya (Verisk)",
+      "Invoca",
+      "Ringba"
+     ]
+    },
+    {
+     "tool_type": "Marketing automation & referral tools (agency)",
+     "example_vendors": [
+      "Agency Revolution (Fuse)",
+      "Levitate",
+      "Rocket Referrals",
+      "Zywave Marketing Automation",
+      "Act-On"
+     ]
+    },
+    {
+     "tool_type": "Websites, reviews and local SEO",
+     "example_vendors": [
+      "Forge3",
+      "Advisor Evolved",
+      "Birdeye",
+      "Podium"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Lead scoring, propensity and bid optimization on lead exchanges",
+     "example_vendors": [
+      "EverQuote",
+      "MediaAlpha",
+      "Jornaya (Verisk)"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Generative-AI content and personalized outreach",
+     "example_vendors": [
+      "Zywave Apex (Producer Agent)",
+      "Levitate",
+      "HubSpot AI (Breeze)",
+      "Salesforce Agentforce"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI voice/SMS agents for inbound lead capture and after-hours answering",
+     "example_vendors": [
+      "Sonant AI",
+      "Liberate",
+      "SuperAgent AI (Platform 2.0)",
+      "Retell AI",
+      "Bland AI",
+      "Synthflow"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Shared leads are sold to several agents at once (exclusive leads cost more); speed-to-contact decides the sale",
+    "Cost per auto/home lead is high and volatile; agents cannot tell which spend pays back",
+    "TCPA class-action risk on calls/texts to purchased leads; the FCC 'one-to-one consent' rule was vacated by the 11th Circuit in January 2025, but documented consent remains essential",
+    "Embedded channels and AI-assistant storefronts bypass agents entirely, pressuring the agency model"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Prospecting, needs discovery and pipeline management",
+   "what_happens": "A producer qualifies the lead, collects exposure information (what is being insured, prior losses, driving records, business operations) and tracks the opportunity in a CRM or the AMS sales module. For commercial accounts this includes ACORD applications (standard industry forms), loss runs (claims history reports) and, for property, statements of values (SOVs, schedules of insured locations). For life and benefits it is a needs analysis (income replacement, retirement goals, employee census).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Insurance CRM / pipeline management",
+     "example_vendors": [
+      "Salesforce Financial Services Cloud",
+      "AgencyZoom (Vertafore)",
+      "HubSpot",
+      "Microsoft Dynamics 365",
+      "Zoho"
+     ]
+    },
+    {
+     "tool_type": "Digital intake forms and client portals (ACORD apps)",
+     "example_vendors": [
+      "Applied Indio",
+      "Broker Buddha",
+      "Feathery",
+      "Jotform"
+     ]
+    },
+    {
+     "tool_type": "Third-party data prefill (MVR, CLUE, property data)",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Verisk",
+      "TransUnion",
+      "CoreLogic (Cotality)"
+     ]
+    },
+    {
+     "tool_type": "Dialers and call tracking",
+     "example_vendors": [
+      "Five9",
+      "RingCentral",
+      "CallRail",
+      "Convoso"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI copilots for agents/brokers (meeting notes, email drafting, prospect intelligence, next-best-action)",
+     "example_vendors": [
+      "Zywave Apex (MCP server + Advisor and Producer Agents, launched July 2026)",
+      "SuperAgent AI",
+      "Cara",
+      "CopyCat AI",
+      "Outmarket",
+      "Microsoft 365 Copilot (horizontal)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Commercial risk prefill and exposure data from public/web sources",
+     "example_vendors": [
+      "Planck (acquired by Applied)",
+      "Cytora (acquired by Applied, Sept 2025)",
+      "Carpe Data",
+      "Convr",
+      "Fenris Digital"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Real-time sales call coaching and agent assist",
+     "example_vendors": [
+      "Balto",
+      "Gong",
+      "Hyperbound"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Re-keying the same client data into CRM, AMS, rater and carrier portals",
+    "Incomplete applications bounce back from underwriters",
+    "Agents spend large share of time on admin rather than selling (McKinsey: AI already delivering 10-20% agent productivity gains where applied)"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Quoting: comparative rating, carrier appetite matching and submission to markets",
+   "what_happens": "Personal lines: the agent runs a comparative rater that returns prices from many carriers in seconds. Commercial lines: the broker checks which carriers have 'appetite' (want this class of risk), packages a submission, and emails or uploads it to carriers, wholesalers or MGAs, who triage and quote. Small commercial is increasingly quoted through multi-carrier platforms and APIs. Complex or hard-to-place risks go to the E&S (excess & surplus, non-admitted) market via wholesalers; London/Lloyd's specialty risks are placed on electronic placing platforms.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Comparative raters (personal lines)",
+     "example_vendors": [
+      "EZLynx Rating (Applied)",
+      "Vertafore PL Rating",
+      "Applied Rater",
+      "ITC TurboRater (Zywave)",
+      "QuoteRUSH"
+     ]
+    },
+    {
+     "tool_type": "Commercial quoting / appetite & market directories",
+     "example_vendors": [
+      "Zywave Market Insights / Tarmika",
+      "Bold Penguin (American Family)",
+      "Vertafore Commercial Submissions",
+      "Semsee",
+      "Talage"
+     ]
+    },
+    {
+     "tool_type": "Carrier agent portals and quote-bind APIs",
+     "example_vendors": [
+      "Guidewire Digital (ProducerEngage)",
+      "Duck Creek (agent portal)",
+      "Majesco Digital1st",
+      "Insurity",
+      "Herald API"
+     ]
+    },
+    {
+     "tool_type": "Wholesale / E&S digital placement and binding platforms",
+     "example_vendors": [
+      "Pathpoint",
+      "Amwins digital binding platforms",
+      "CRC Group REDY",
+      "Ryan Specialty (RT) digital portals"
+     ]
+    },
+    {
+     "tool_type": "London-market electronic placing platforms",
+     "example_vendors": [
+      "PPL",
+      "Whitespace"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI submission intake & triage (extract ACORDs, loss runs, SOVs from email; carrier/MGA/wholesaler side)",
+     "example_vendors": [
+      "FurtherAI",
+      "Kalepa",
+      "Cytora (Applied)",
+      "Vertafore Velocity AI Submission Agent",
+      "Roots Automation",
+      "Sixfold"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Carrier appetite matching and submission routing",
+     "example_vendors": [
+      "Zywave Market Insights",
+      "Herald",
+      "Anzen",
+      "Highwing"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Broker copilots for placement strategy & market intelligence",
+     "example_vendors": [
+      "Aon Broker Copilot",
+      "Marsh (LenAI / Blue[i])",
+      "Gallagher (Gallagher Drive analytics)",
+      "Outmarket"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "AI quoting agents that fill carrier portals / raters",
+     "example_vendors": [
+      "SuperAgent AI (Quoting AI Agent, Feb 2026)",
+      "Gaya AI",
+      "CopyCat AI",
+      "Pace"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Commercial submissions still travel by email (49% of commercial agencies rely on email vs 7% dedicated software, 2026)",
+    "Underwriters quote only a fraction of submissions; brokers get slow 'no' or no response",
+    "Rater quotes are indicative and can differ from final carrier price",
+    "Carrier appetite changes constantly and is poorly communicated"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Direct, aggregator and embedded sales (digital self-service and partner channels)",
+   "what_happens": "This path runs in parallel to the agent/broker path (steps 3-4) and rejoins it at bind and issue. Consumers and small businesses buy without a human intermediary in three ways. (1) On a carrier's own website, app or call center (e.g., GEICO, Progressive Direct). (2) Through comparison sites and online agencies that show multiple carriers' quotes (Insurify, The Zebra, Jerry, Policygenius; in the UK, price-comparison websites dominate personal motor). (3) Embedded at the point of sale of another product: travel booking, car purchase, mortgage closing, rental, device or e-commerce checkout. An embedded program needs a carrier or MGA product, an API integration with the partner's checkout, a licensed entity of record (the partner, the platform's agency, or a limited-lines license), and a commission or revenue-share agreement. Since early 2026, AI assistants have become a new storefront, with comparison apps running inside ChatGPT.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Direct-channel digital quote-and-bind platforms and portals (carrier-built or on core-system digital layers)",
+     "example_vendors": [
+      "Guidewire (Jutro digital)",
+      "Duck Creek",
+      "Socotra",
+      "EIS",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Comparison sites / online agencies (aggregators)",
+     "example_vendors": [
+      "Insurify",
+      "The Zebra",
+      "Jerry",
+      "Policygenius (Zinnia)",
+      "NerdWallet",
+      "Compare the Market / GoCompare / MoneySuperMarket / Confused.com (UK)"
+     ]
+    },
+    {
+     "tool_type": "Embedded insurance / insurance-as-a-service infrastructure",
+     "example_vendors": [
+      "Cover Genius (XCover)",
+      "bolttech",
+      "Sure",
+      "Boost Insurance",
+      "Qover",
+      "Extend",
+      "Matic (mortgage-embedded home insurance agency)"
+     ]
+    },
+    {
+     "tool_type": "Health / Medicare direct-to-consumer web-brokers and call centers",
+     "example_vendors": [
+      "eHealth",
+      "GoHealth",
+      "SelectQuote",
+      "HealthSherpa"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Conversational AI quote-and-bind and in-chat shopping (incl. insurance apps inside ChatGPT)",
+     "example_vendors": [
+      "Insurify (ChatGPT app, Feb 2026)",
+      "Tuio",
+      "Experian Insurance",
+      "Lemonade (Maya bot)",
+      "Jerry"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "ML offer optimization and personalization in digital/embedded funnels (which cover, price and placement to show at checkout)",
+     "example_vendors": [
+      "Cover Genius",
+      "bolttech",
+      "Insurify"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Aggregators and embedded partners own the customer relationship and data; carriers compete mainly on price and margins thin",
+    "Embedded take-up varies widely, and poorly designed point-of-sale add-ons create conduct risk (the UK FCA has intervened on poor-value add-ons such as GAP insurance)",
+    "AI-assistant storefronts raise unresolved questions on producer of record, licensing, suitability and disclosure",
+    "Plugging carrier rating into a partner's checkout needs real-time APIs that many legacy policy systems lack"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Proposal, bind and issue",
+   "what_happens": "The producer (or the digital journey) presents options, the customer picks, and the policy is 'bound' (coverage legally in force) in the carrier portal or via API. Applications are e-signed, the first premium is collected or premium-financed, and documents (policy, ID cards, certificates of insurance) are delivered. Life products add an illustration (projected values) at the proposal stage and an electronic application before underwriting.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Proposal generation (AMS/CRM modules)",
+     "example_vendors": [
+      "Applied Epic Proposals",
+      "Vertafore AMS360",
+      "Zywave CPQ",
+      "Applied Indio"
+     ]
+    },
+    {
+     "tool_type": "E-signature and e-delivery",
+     "example_vendors": [
+      "DocuSign",
+      "Adobe Acrobat Sign",
+      "OneSpan",
+      "Dropbox Sign"
+     ]
+    },
+    {
+     "tool_type": "Premium payments / billing at point of sale",
+     "example_vendors": [
+      "One Inc",
+      "Input 1",
+      "Imperial PFS (premium finance)",
+      "Ascend",
+      "ePayPolicy"
+     ]
+    },
+    {
+     "tool_type": "Life & annuity illustration and e-app",
+     "example_vendors": [
+      "iPipeline (iGO e-App, WELiS)",
+      "Hexure FireLight",
+      "Ebix WinFlex (Ebix restructured via Chapter 11, 2023-24)",
+      "Sapiens IllustrationPro",
+      "Equisoft"
+     ]
+    },
+    {
+     "tool_type": "Benefits quoting & enrollment (group health)",
+     "example_vendors": [
+      "Employee Navigator (incl. Ease)",
+      "Zywave CPQ Benefits",
+      "Ideon (carrier quoting/enrollment connectivity)",
+      "Selerix",
+      "bswift"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Policy checking, comparison and coverage-gap analysis (AI reads quotes, binders and policies)",
+     "example_vendors": [
+      "Applied (Indio AI)",
+      "Zywave",
+      "Exdion",
+      "Patra"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Document generation for proposals and client summaries (gen-AI)",
+     "example_vendors": [
+      "Zywave Apex agents",
+      "Applied Epic AI",
+      "Salesforce Agentforce"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Policy forms are long and hard to compare; coverage gaps surface only at claim time",
+    "Carrier portals differ; agents must learn dozens of interfaces",
+    "Life e-app abandonment is high when underwriting requirements are unclear"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Commissions and producer compensation",
+   "what_happens": "Carriers calculate and pay commissions, overrides (payments to the hierarchy above the producer) and contingent bonuses (profit-share based on book growth and loss ratio) to agencies, MGAs and partners. Agencies then split pay to individual producers. Commission statements are reconciled against the AMS to catch underpayments. For embedded and aggregator channels, the equivalent is per-sale commissions, lead fees or revenue share.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Incentive compensation management (ICM) / distribution & compensation management (DCM) for carriers",
+     "example_vendors": [
+      "Varicent",
+      "Xactly",
+      "VUE Software",
+      "SuranceBay (Verisk)",
+      "Sapiens Distribution Management"
+     ]
+    },
+    {
+     "tool_type": "Agency commission tracking & reconciliation",
+     "example_vendors": [
+      "Applied Epic (commission download via IVANS)",
+      "Vertafore AMS360",
+      "NowCerts",
+      "Commission Tracker"
+     ]
+    },
+    {
+     "tool_type": "Carrier-agency data exchange (download of policy and commission data)",
+     "example_vendors": [
+      "IVANS (Applied)",
+      "Vertafore TransactNOW"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Commission statement extraction and automated reconciliation",
+     "example_vendors": [
+      "Comulate",
+      "Ascend"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Compensation plan simulation / anomaly detection",
+     "example_vendors": [
+      "Varicent",
+      "Xactly (Incent / AI insights)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Commission statements arrive as PDFs/spreadsheets in hundreds of formats",
+    "Hierarchy and split rules change with every M&A deal (agency roll-ups are frequent)",
+    "Insurers rank DCM system replacement low vs other core systems (Datos, 2025), so legacy persists"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Servicing, renewal, cross-sell and retention",
+   "what_happens": "Account managers handle policy changes (endorsements), certificates of insurance, billing questions and claims hand-offs. Before each renewal the agency re-markets the account if the price rose, and uses book-of-business data to cross-sell (e.g., add an umbrella policy for an auto+home client). Retention is the main driver of agency value; agencies are typically valued on recurring commission revenue.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Agency management system (AMS) - servicing and renewal workflows",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "EZLynx",
+      "HawkSoft",
+      "AgencyBloc (benefits/life)",
+      "Vertafore BenefitPoint (benefits)"
+     ]
+    },
+    {
+     "tool_type": "Client self-service portals and mobile apps",
+     "example_vendors": [
+      "Applied CSR24",
+      "Vertafore InsurLink",
+      "EZLynx Client Center",
+      "Glovebox"
+     ]
+    },
+    {
+     "tool_type": "COI issuance (AMS) and third-party COI tracking",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "myCOI",
+      "Certificial",
+      "Jones",
+      "TrustLayer"
+     ]
+    },
+    {
+     "tool_type": "Carrier download / policy data sync",
+     "example_vendors": [
+      "IVANS Exchange",
+      "Vertafore TransactNOW"
+     ]
+    },
+    {
+     "tool_type": "Automated renewal remarketing / batch re-rating across carriers (rules-based)",
+     "example_vendors": [
+      "EZLynx Automation Center",
+      "Vertafore PL Rating",
+      "Semsee"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Renewal churn prediction and cross-sell propensity models",
+     "example_vendors": [
+      "Vertafore (AMS360 insights)",
+      "Applied Epic Analytics",
+      "Salesforce Einstein",
+      "Zywave"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI servicing assistants (email triage, endorsement requests, COI issuance, inbound service calls)",
+     "example_vendors": [
+      "Zywave Apex agents",
+      "Applied Epic AI",
+      "Sonant AI",
+      "Cara",
+      "Liberate",
+      "Pace"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI renewal-marketing support for commercial accounts (loss-run summarization, remarketing submissions, quote comparison)",
+     "example_vendors": [
+      "Outmarket",
+      "Zywave Apex (Loss Data connector, fall 2026)",
+      "FurtherAI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Account managers drown in repetitive emails and certificate requests",
+    "Hard-market price increases force remarketing of entire books",
+    "Small agencies lack data skills to use churn models"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Channel performance management and oversight",
+   "what_happens": "Carriers monitor each agency's growth, hit ratio and loss ratio, adjust appointments and commission tiers, and run contests. They also oversee MGAs and other delegated-authority partners through audits and bordereaux (periodic premium and claims reports). Agencies track producer scorecards. Both sides manage regulatory and market-conduct obligations: licensing, suitability/best-interest rules, compensation disclosure, TCPA and CMS marketing rules. For AI used in sales, insurers fall under the NAIC Model Bulletin on the Use of AI Systems by Insurers (December 2023). It requires a written AI governance program, including oversight of third-party AI vendors, and roughly half the states have adopted it.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Business intelligence / agency scorecards",
+     "example_vendors": [
+      "Power BI",
+      "Tableau",
+      "Applied Epic Analytics",
+      "Vertafore RiskMatch"
+     ]
+    },
+    {
+     "tool_type": "Carrier agency-relationship management (agency CRM)",
+     "example_vendors": [
+      "Salesforce FSC",
+      "Microsoft Dynamics 365",
+      "Vertafore AgencyIQ"
+     ]
+    },
+    {
+     "tool_type": "Delegated-authority / bordereaux management (MGA and coverholder oversight)",
+     "example_vendors": [
+      "Lloyd's DCOM",
+      "Intrali",
+      "Quantemplate"
+     ]
+    },
+    {
+     "tool_type": "Industry data, benchmarking and agency consulting",
+     "example_vendors": [
+      "Big 'I' Market Share Report",
+      "AM Best",
+      "S&P Global Market Intelligence",
+      "Reagan Consulting",
+      "LIMRA (life/annuity)",
+      "Agency Performance Partners"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Predictive agency segmentation and growth targeting",
+     "example_vendors": [
+      "Vertafore RiskMatch",
+      "Zywave",
+      "Salesforce Einstein",
+      "Majesco"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Market-conduct and compliance monitoring of sales interactions (calls, email, social)",
+     "example_vendors": [
+      "Smarsh",
+      "Theta Lake",
+      "Behavox",
+      "Hearsay Systems"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Carrier and agency data definitions do not match; reconciling growth and loss-ratio figures is manual",
+    "Few agencies (8%) have AI embedded in daily workflows; most are experimenting",
+    "Regulatory expectations for AI use in sales (including AI-assistant storefronts) are still forming, and NAIC bulletin adoption is uneven across states"
+   ]
+  }
+ ],
+ "data_inputs": [
+  "Prospect / lead data (contact, demographics, intent signals from marketplaces)",
+  "Consent and lead-provenance records (TCPA compliance)",
+  "Exposure data: vehicles, drivers, property characteristics, business operations, payroll/revenue, locations (SOVs)",
+  "Third-party reports: MVR (motor vehicle record), CLUE (claims history), credit-based insurance score, property imagery",
+  "ACORD application forms and loss runs (prior claims history)",
+  "Carrier appetite guides, rate tables and underwriting rules",
+  "Partner / merchant transaction data that triggers embedded offers (booking, vehicle, mortgage, cart details)",
+  "Policy and commission download from carriers (IVANS/TransactNOW)",
+  "Producer licenses, appointments and CE status from NIPR",
+  "Commission statements and hierarchy / split agreements",
+  "Bordereaux (premium and claims reports) from MGAs and coverholders",
+  "Book-of-business data in the AMS (policies, premiums, renewal dates, claims)",
+  "Customer interactions: emails, calls, portal and chat activity"
+ ],
+ "adoption_facts": [
+  "Independent agencies wrote 62% of all US P&C premium in 2025 (87.7% of commercial lines, 39.5% of personal lines) - Big 'I' 2026 Market Share Report, published June 2026",
+  "About 85% of US P&C premiums and 95% of life premiums flow through agents, brokers and MGAs - McKinsey, cited by Risk & Insurance, 2026",
+  "More than one-third of independent agency employees already use AI for work tasks; 57% are interested; 67% of principals vs 49% of staff - Liberty Mutual Independent Agents at Work Study, 2025 (~1,200 respondents)",
+  "Agency AI adoption: 33% experimenting, 22% limited use, 8% embedded in daily workflows, 31% not using; two-thirds plan to increase AI use in next 12 months - Big 'I' ACT Tech Trends Report, 2026",
+  "65% of independent agents used AI for work in the past year, but only 14% said their agency had formally implemented an AI tool - Liberty Mutual Independent Agency Growth Study, 2026",
+  "AI use among independent agencies rose from 15% to 46% in two years - Future One Agency Universe Study, 2026",
+  "Commercial-focused agencies rely on email for submissions far more than dedicated submission software (49% vs 7%) - Insurance Business, 2026",
+  "Global insurtech funding reached $5.08B in 2025, with 66% going to AI-centered firms; AI share hit 95.2% in Q1 2026 - Gallagher Re Global InsurTech Report, 2026",
+  "Insurify launched what it called the industry's first insurance comparison app inside ChatGPT on Feb 9, 2026 (Tuio and Experian Insurance apps were also listed). Trade-press reports said listed broker stocks sold off sharply that day on disintermediation fears. Insurify later added real-time quotes in selected states and reported ChatGPT-referred traffic up 151% and related revenue up 212% within six months (company-reported) - Insurance Journal / Carrier Management, Feb 2026; Insurify, 2026",
+  "Applied Systems (owner of Epic, EZLynx and IVANS) acquired AI risk-digitization platform Cytora on Sept 9, 2025, consolidating AI submission intake into the largest agency-software vendor - GlobeNewswire, 2025",
+  "Zywave launched Zywave Apex in July 2026: an AI platform for insurance distribution built around an MCP server that brings agency data, content and workflows into Claude, ChatGPT and Microsoft Copilot, plus Advisor and Producer agents (vendor-reported) - Business Wire, July 2026",
+  "SuperAgent AI launched a 'Quoting AI Agent' that navigates carrier rating engines to produce bindable quotes (Feb 2026), followed by a Platform 2.0 adding voice, SMS and email agents (Apr 2026) (vendor-reported) - Coverager / Business Wire, 2026",
+  "Vertafore Sircon claims it processes ~50% of industry producer-compliance licensing transactions and serves 96 of the top 100 carriers (vendor-reported, 2023)",
+  "Global embedded insurance market estimated at ~$145B in 2025 (Grand View Research); other analysts estimate as low as $13.9B due to definitional differences (Mordor Intelligence), 2025"
+ ],
+ "sources": [
+  "https://www.insurancejournal.com/perspectives/agentsync/insurance-101-the-insurance-distribution-channel-overview.htm",
+  "https://www.insurancejournal.com/perspectives/agentsync/insurance-distribution-channels-a-top-down-look-at-the-insurance-distribution-chain.htm",
+  "https://umbrex.com/resources/industry-primers/financial-services-industry-primers/insurance-brokers-and-mgas-industry-primer/",
+  "https://www.deloitte.com/us/en/industries/financial-services/articles/pc-insurance-distribution-channels.html",
+  "https://www.independentagent.com/news/big-i-releases-2026-market-share-report/",
+  "https://www.insurancejournal.com/news/national/2026/06/23/874961.htm",
+  "https://riskandinsurance.com/ai-could-break-insurances-two-decade-growth-stalemate-mckinsey-says/",
+  "https://www.mckinsey.com/industries/financial-services/our-insights/how-ai-will-reshape-the-economics-of-insurance-a-ceos-guide-to-strategy",
+  "https://www.bcg.com/publications/2026/ai-boosts-insurance-advisor-productivity",
+  "https://www.insurancebusinessmag.com/us/news/technology/insurance-agents-warm-to-ai-but-uptake-remains-uneven-liberty-mutual-547648.aspx",
+  "https://www.insurancejournal.com/magazines/mag-features/2026/03/09/860642.htm",
+  "https://www.independentagent.com/tech-trends-report-key-insights/",
+  "https://www.insurancebusinessmag.com/us/news/technology/agents-are-using-ai--their-agencies-mostly-arent--why-593372.aspx",
+  "https://www.insurancebusinessmag.com/us/news/technology/independent-agency-revenue-rose-at-three-in-four-firms-as-ai-adoption-tripled-big-i-study-finds-590958.aspx",
+  "https://www.insurancebusinessmag.com/us/news/technology/submission-intake-is-insurance-transformations-biggest-headache-598845.aspx",
+  "https://www.insurancejournal.com/magazines/mag-features/2026/03/09/860638.htm",
+  "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/ai-startups-capture-record-952-of-insurtech-funding--gallagher-re-574376.aspx",
+  "https://www1.appliedsystems.com/en-us/news/press-releases/2025/applied-remains-the-industrys-leading-provider-of-agency-management-systems-according-to-multiple-industry-lists",
+  "https://www.g2.com/categories/insurance-agency-management",
+  "https://www.insurancejournal.com/perspectives/ezlynx/what-is-a-comparative-rater.htm",
+  "https://www.capterra.com/compare/6816-102928/TurboRater-vs-EZLynx",
+  "https://www.insurancejournal.com/news/national/2025/06/23/828787.htm",
+  "https://www.insurancejournal.com/magazines/mag-features/2025/10/20/843957.htm",
+  "https://www.ycombinator.com/companies/copycat-ai",
+  "https://www.zywave.com/blog/the-difference-between-ai-that-assists-and-ai-that-acts/",
+  "https://www.insurancejournal.com/perspectives/agentsync/a-buyers-guide-to-producer-management-software.htm",
+  "https://www.vertafore.com/sites/default/files/documents/Producer-Central-Datasheet-2023.pdf",
+  "https://nipr.com/sites/default/files/2025-01/NIPR%20Resellers%201.2025.pdf",
+  "https://www.varicent.com/solutions-by-industry/insurance",
+  "https://datos-insights.com/reports/market-navigator-distribution-compensation-management-systems/",
+  "https://www.verisk.com/blog/surancebay-recognized-as-dominant-provider-in-distribution-and-compensation-management/",
+  "https://celent.com/insights/298540754",
+  "https://www.leadgen-economy.com/blog/insurance-lead-exchanges-mediaalpha-everquote/",
+  "https://mediaalpha.com/agents-faq",
+  "https://grandviewresearch.com/industry-analysis/embedded-insurance-market-report",
+  "https://www.mordorintelligence.com/industry-reports/embedded-insurance-market/market-size",
+  "https://www.furtherai.com/blog/platforms-national-brokers-automate-submission-intake",
+  "https://www.axios.com/pro/fintech-deals/2025/11/13/anzen-16m-ai-commercial-insurance",
+  "https://www.carriermanagement.com/brand-spotlight/vertafore/mgas-leveling-up-with-new-velocity-ai-submission-processing-agent/",
+  "https://datos-insights.com/reports/illustrations-systems/",
+  "https://ipipeline.com/products/welis/",
+  "https://www.zywave.com/products/cpq-benefits/",
+  "https://www.ease.com/resources/grow-business/benefits-administration-enrollment-platform",
+  "https://agencyrevolution.com/insurance-marketing-automation/",
+  "https://www.insurancejournal.com/blogs/ezlynx/2026/03/31/863408.htm",
+  "https://www.sonant.ai/blog/ai-voice-agents-for-insurance",
+  "https://www.salesforce.com/financial-services/insurance-agency-management-software/",
+  "https://www.capgemini.com/wp-content/uploads/2025/12/Capgemini_Top-Trends-2026_Insurance.pdf",
+  "https://www.deloitte.com/us/en/insights/industry/financial-services/financial-services-industry-outlooks/insurance-industry-outlook/2026.html",
+  "https://www.globenewswire.com/news-release/2025/09/09/3147130/27604/en/Applied-Systems-Acquires-Cytora.html",
+  "https://insurancejournal.com/news/national/2025/09/09/838445.htm",
+  "https://www.businesswire.com/news/home/20260707109973/en/Zywave-Launches-Zywave-Apex-the-First-Growth-Focused-AI-Platform-Purpose-Built-for-Insurance-Distribution",
+  "https://coverager.com/zywave-2026-fall-launch-connects-producers-agencies-and-carriers-for-stronger-insurance-distribution/",
+  "https://www.insurancejournal.com/news/national/2026/02/10/857535.htm",
+  "https://www.carriermanagement.com/news/2026/02/10/284411.htm",
+  "https://insurify.com/press/news/insurify-chatgpt-plugin-upgrade/",
+  "https://www.brownejacobson.com/insights/the-word-february-2026/ai-powered-insurance-comparison",
+  "https://coverager.com/superagent-ai-launches-quoting-ai-agent/",
+  "https://www.businesswire.com/news/home/20260429006611/en/SUPERAGENT-AI-Launches-Platform-2.0-Integrating-Telephony-SMS-Email-and-AI-Agents"
+ ],
+ "review": {
+  "verdict": "major_issues",
+  "issues": [
+   {
+    "where": "name",
+    "problem": "Draft is named 'Distribution, sales & marketing'. The assigned domain is 'Distribution: agents, brokers, direct & embedded'.",
+    "fix": "Renamed. Kept id 'distribution'."
+   },
+   {
+    "where": "steps (missing step)",
+    "problem": "The domain title promises direct and embedded channels, but every step follows the agent/broker path. Embedded shows up only as one tool row under marketing. Missing entirely: carrier-direct sales, comparison sites and online agencies (Insurify, The Zebra, Jerry, Policygenius), embedded point-of-sale programs (partner API, licensed entity of record, revenue share), and the 2026 arrival of AI-assistant storefronts.",
+    "fix": "Inserted a new step 5, 'Direct, aggregator and embedded sales', as a parallel path that rejoins at bind/issue. Moved the embedded-platform row and the conversational direct-bind row into it. Added Insurify's ChatGPT app (Feb 2026), Tuio and Experian Insurance, Jerry, Matic, Qover and Extend. Renumbered later steps 6-9."
+   },
+   {
+    "where": "step 2 ai_tools: lead scoring / bid optimization",
+    "problem": "Smart Communications is a customer-communications (document/letter generation) vendor. It does not do lead scoring or lead-exchange bidding.",
+    "fix": "Replaced it with Jornaya (Verisk), a lead-intent and lead-provenance scoring tool."
+   },
+   {
+    "where": "step 1 ai_tools: automated license/appointment reconciliation",
+    "problem": "Labelled as AI, but AgentSync and Sircon reconcile licenses against NIPR feeds with rules-based automation, not ML.",
+    "fix": "Folded it into the non-AI DMS row and marked it rules-based. The only AI item left in step 1 is document extraction, where FurtherAI (a submission-intake specialist) is swapped for Indico Data."
+   },
+   {
+    "where": "step 1 non_ai_tools: background checks & CE",
+    "problem": "Kaplan Financial Education and WebCE sell pre-licensing and continuing-education courses. They do not run background checks.",
+    "fix": "Split into two rows. Pre-licensing/CE: Kaplan, WebCE, ExamFX, AD Banker. Background checks: Vector One, First Advantage (incl. Sterling), FINRA CRD/BrokerCheck."
+   },
+   {
+    "where": "step 4 non_ai_tools: carrier agent portals and quote-bind APIs",
+    "problem": "Ascend is a premium payments and accounting platform, not an agent portal or quote-bind API. Duck Creek Distribution Management is producer/commission management, not an agent portal.",
+    "fix": "Removed Ascend (it stays under payments and commissions). Relabelled Duck Creek as its agent portal and added Insurity."
+   },
+   {
+    "where": "step 4 non_ai_tools: wholesale / E&S digital platforms",
+    "problem": "RT Specialty is a wholesale broker, not a digital placement platform. London-market electronic placing (PPL, Whitespace) is missing; the draft mentions it only under reinsurance.",
+    "fix": "Reworded to the wholesalers' digital binding portals (Amwins, CRC REDY, Ryan Specialty/RT). Added a London-market placing-platform row (PPL, Whitespace)."
+   },
+   {
+    "where": "steps 3 & 4: Cytora",
+    "problem": "Ownership out of date: Applied Systems acquired Cytora on 9 Sept 2025.",
+    "fix": "Listed as 'Cytora (acquired by Applied, Sept 2025)' and added it as an adoption/market-structure fact."
+   },
+   {
+    "where": "step 4 ai_tools: broker copilots",
+    "problem": "Sixfold is a carrier/MGA-side AI underwriting tool, not a broker placement copilot. 'Gallagher' was too vague to be useful.",
+    "fix": "Moved Sixfold to submission intake/triage. Gallagher now reads 'Gallagher (Gallagher Drive analytics)', and Outmarket was added."
+   },
+   {
+    "where": "step 4 ai_tools: AI quoting agents",
+    "problem": "Missing a widely cited 2025-26 entrant (Gaya AI, a browser extension that fills carrier portals) and SuperAgent AI's dated launch.",
+    "fix": "Added Gaya AI and 'SuperAgent AI (Quoting AI Agent, Feb 2026)'."
+   },
+   {
+    "where": "step 3 ai_tools: real-time sales call coaching",
+    "problem": "SuperAgent AI sells voice, email and quoting agents, not call coaching.",
+    "fix": "Removed it here and added Balto (real-time agent assist widely used in insurance call centers). SuperAgent AI moved to the voice-agent row in step 2."
+   },
+   {
+    "where": "old step 5 ai_tools: conversational/digital self-service quote-and-bind",
+    "problem": "Boost is B2B insurance-as-a-service infrastructure, not a consumer direct-bind brand. Hippo now sells mostly through agents and homebuilders. The 'widely adopted' rating mixes plain digital quote-bind (widely adopted, not AI) with conversational AI bots (early).",
+    "fix": "Moved to the new step 5. Plain digital quote-bind is now a non-AI row. The AI row is 'Conversational AI quote-and-bind incl. apps inside ChatGPT' (Insurify, Tuio, Experian Insurance, Lemonade Maya, Jerry), rated pilot/emerging."
+   },
+   {
+    "where": "proposal/bind step ai_tools: policy comparison & coverage-gap checking",
+    "problem": "StackAI is a general no-code AI agent builder and Expert.ai is a general NLP vendor. Neither is a recognized insurance policy-checking tool.",
+    "fix": "Replaced them with Exdion and Patra, the established policy-checking providers, both now AI-enabled."
+   },
+   {
+    "where": "proposal/bind step non_ai_tools: benefits quoting & enrollment",
+    "problem": "Vertafore BenefitPoint is an agency management system for benefits brokers, not a quoting/enrollment tool.",
+    "fix": "Moved BenefitPoint to the servicing AMS row and added Ideon (carrier quoting/enrollment connectivity)."
+   },
+   {
+    "where": "proposal/bind step non_ai_tools: life illustration & e-app",
+    "problem": "Ebix went through Chapter 11 in 2023-24, and the bare 'Ebix WinFlex' label hides that.",
+    "fix": "Labelled as 'Ebix WinFlex (Ebix restructured via Chapter 11, 2023-24)'."
+   },
+   {
+    "where": "commissions step ai_tools: commission statement extraction & reconciliation",
+    "problem": "AgentSync Hierarchies is rules-based hierarchy data management, not AI statement extraction. No Zywave commission-reconciliation product is known.",
+    "fix": "Removed both and kept Comulate and Ascend."
+   },
+   {
+    "where": "commissions step ai_tools: compensation plan simulation",
+    "problem": "Xactly Forecasting is sales-revenue forecasting, not compensation plan simulation or anomaly detection.",
+    "fix": "Relabelled as 'Xactly (Incent / AI insights)'."
+   },
+   {
+    "where": "servicing step ai_tools: automated renewal remarketing",
+    "problem": "Batch re-rating at renewal (EZLynx, Vertafore, Semsee) is rules-based automation labelled as AI.",
+    "fix": "Moved to non_ai_tools. Added a genuine AI row: commercial renewal support such as loss-run summarization and remarketing submissions (Outmarket, Zywave Apex Loss Data connector, FurtherAI)."
+   },
+   {
+    "where": "servicing step non_ai_tools: COI management",
+    "problem": "Agencies issue certificates of insurance from the AMS, while myCOI and Jones are certificate-holder tracking tools. The draft treated them as one category.",
+    "fix": "Retitled to 'COI issuance (AMS) and third-party COI tracking' and added TrustLayer."
+   },
+   {
+    "where": "oversight step non_ai_tools: BI / agency scorecards",
+    "problem": "Agency Performance Partners is a consulting firm, not BI software.",
+    "fix": "Moved it to the benchmarking/consulting row and added LIMRA for life."
+   },
+   {
+    "where": "oversight step (missing tool row)",
+    "problem": "Carrier oversight of MGAs and delegated authority (bordereaux reporting, audits) is a core distribution control and was missing, even though MGAs are central to the domain.",
+    "fix": "Added a delegated-authority/bordereaux management row (Lloyd's DCOM, Intrali, Quantemplate) and added bordereaux to data_inputs."
+   },
+   {
+    "where": "oversight step what_happens",
+    "problem": "'AI-use disclosures emerging under NAIC guidance' misstates the NAIC Model Bulletin (Dec 2023). It requires insurers to run a written AI governance program, including oversight of third-party AI vendors; it is not mainly a disclosure rule.",
+    "fix": "Reworded to describe the governance program, note that roughly half the states have adopted it, and add TCPA and CMS marketing rules as conduct obligations."
+   },
+   {
+    "where": "summary",
+    "problem": "'Commissions typically 10-20% of premium' holds only for P&C; life first-year commissions are far higher. The summary also never defines wholesalers or embedded, skips the legal agent-vs-broker distinction, and gives no sign that the picture is US-only (UK aggregators, bancassurance).",
+    "fix": "Added the P&C vs life commission ranges, the definitions, the agent-vs-broker note, a non-US channel sentence, and a workflow line that includes the direct/embedded path and oversight."
+   },
+   {
+    "where": "lines_of_business_notes",
+    "problem": "'FINRA suitability rules for annuities' is wrong for most annuities: FINRA covers only variable (securities) annuities, while fixed and indexed annuities fall under state best-interest rules based on the NAIC model. Also missing: Medicare distribution through call centers and FMOs under CMS rules, and non-US channels. PPL is mainly a London insurance (specialty) placing platform, not a reinsurance one.",
+    "fix": "Corrected the annuity regulation (NAIC best-interest model; FINRA/Reg BI for variable products). Added Medicare FMOs and call centers (eHealth, GoHealth, SelectQuote), London specialty placing, and UK price-comparison sites and bancassurance."
+   },
+   {
+    "where": "step 2 (TCPA/consent omission) and pain_points",
+    "problem": "Lead-provenance and consent tooling, the biggest legal risk in insurance lead buying, is missing. 'Sold to up to 4 agents' has no source.",
+    "fix": "Added a TrustedForm/Jornaya/Invoca/Ringba row and a pain point on TCPA (the FCC one-to-one consent rule was vacated by the 11th Circuit in Jan 2025, but litigation risk remains). Rephrased the shared-leads point without a number."
+   },
+   {
+    "where": "step 3/2/8 ai_tools: Zywave entries",
+    "problem": "Product names were loose ('Zywave AI Producer Agent', 'Zywave AI Service Agent'). The confirmed product is Zywave Apex (July 2026): an MCP server plus an Advisor Agent and a Producer Agent.",
+    "fix": "Standardized to Zywave Apex naming and added an adoption fact."
+   },
+   {
+    "where": "roles / kpis / systems_of_record / data_inputs",
+    "problem": "Several things were missing. Roles: aggregator/online-agency operator, agency networks (SIAA, Smart Choice), Medicare FMOs, bancassurance/affinity managers. KPIs: digital funnel and embedded attach-rate metrics. Systems: broker systems used by large and non-US brokers (Sagitta, Novidea, Acturis, SSP), consent records, bordereaux systems.",
+    "fix": "Inserted all of these. Also corrected 'Zebra' to 'The Zebra' and noted that Applied owns EZLynx and IVANS."
+   }
+  ]
+ }
+}

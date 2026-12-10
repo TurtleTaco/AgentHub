@@ -1,0 +1,869 @@
+{
+ "id": "policy_admin",
+ "name": "Policy administration & servicing",
+ "summary": "Policy administration is the back office that turns a sold insurance contract into a live record and keeps it correct for its whole life. That covers issuing the policy, processing mid-term changes (\"endorsements\"), renewals, cancellations and (in commercial lines) end-of-term premium audits, and producing the legal documents. The policy administration system (PAS) is the insurer's core system of record. Because every policy is a legal contract that must be priced, documented and noticed exactly as state law requires, this function is a large part of insurers' IT spend and operating expense. Many insurers still run decades-old mainframe code here, which is why core-system replacement is a big, multi-year market.",
+ "roles": [
+  "Policy services representative / policy processor: keys and checks issuance, endorsements, cancellations and reinstatements",
+  "Customer service representative (CSR), at the carrier or at an agency: answers billing and coverage questions, issues ID cards and certificates",
+  "Underwriting assistant / technician: prepares renewals and refers changes that exceed authority to the underwriter",
+  "Underwriter: approves risky mid-term changes, renewals and non-renewals",
+  "Agency/broker account manager: services commercial clients' policies on the distribution side",
+  "Product manager / product analyst: defines coverages, rules and forms in the PAS",
+  "Rate & forms filing analyst: files rates and policy wording with state regulators",
+  "Billing specialist: premium invoicing, installments, non-payment handling",
+  "Premium auditor (commercial lines, often outsourced): verifies payroll, sales and class codes after the term to set the final premium",
+  "PAS configuration developer / business analyst (e.g., a Guidewire Gosu developer)",
+  "Core-modernization program lead / enterprise architect (in the CIO's organization)",
+  "Life & annuity policy owner services (POS) specialist: beneficiary changes, loans, withdrawals",
+  "TPA (third-party administrator) / BPO operations staff who run outsourced servicing"
+ ],
+ "kpis": [
+  "Straight-through processing (STP) rate: % of transactions completed with no human touch",
+  "Bind-to-issue cycle time: days from binding (coverage agreed) to the policy being issued",
+  "Endorsement turnaround time and backlog aging",
+  "Error / rework rate, including discrepancies found by policy checking (drives E&O, i.e. errors-and-omissions liability)",
+  "Retention / renewal rate and premium retention; policies in force (PIF) growth",
+  "Cost per policy in force; operations and IT share of the expense ratio",
+  "Speed to market for new products and rate changes (days from idea to live)",
+  "Digital self-service adoption; first-contact resolution; NPS / CSAT",
+  "Regulatory compliance: late or defective notices, market-conduct exam findings",
+  "Commercial: premium audit completion rate, audit cycle time and additional premium recovered",
+  "Life: persistency / lapse rate",
+  "Modernization: % of book on the new PAS, number of legacy systems retired"
+ ],
+ "data_inputs": [
+  "Applications and quotes, often in ACORD formats (ACORD is the industry data-standards body; e.g., ACORD 125/126 commercial application forms)",
+  "Underwriting decision / binder (a temporary proof of coverage) and the rating factors used",
+  "Product definitions: rate tables, rules and forms libraries (bureau content from ISO/Verisk, AAIS, NCCI)",
+  "Third-party data: MVRs (motor vehicle reports, i.e. driving records), CLUE claims history, credit-based insurance scores, property characteristics, VIN data",
+  "Change requests: portal entries, agent downloads, calls, and unstructured emails and PDFs",
+  "Billing and payment history",
+  "Loss runs (a policy's claims-history report)",
+  "Premium audit evidence (commercial): payroll and tax records, sales/receipts, subcontractor certificates of insurance",
+  "State regulatory rules: filed rates and forms, cancellation reasons and notice periods",
+  "Legacy policy and transaction history for conversions"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Configure products, rates & forms",
+   "what_happens": "Product and actuarial teams define each product in the PAS: coverages, limits, deductibles, rating algorithms, eligibility rules and legal form wording. In the US, admitted carriers file rates and forms with each state's insurance department, mostly through NAIC's SERFF portal. Depending on the state and line, a filing may need approval before use ('prior approval'), may be used once filed ('file and use') or may be filed after use ('use and file'). Surplus-lines (E&S) carriers are largely exempt from rate and form filing. Many carriers start from standard bureau content (ISO forms and loss costs) and add their own changes. The output is a versioned, state-by-state product definition that the PAS uses to quote, issue and change policies.",
+   "non_ai_tools": [
+    {
+     "tool_type": "PAS product configurators",
+     "example_vendors": [
+      "Guidewire PolicyCenter (Advanced Product Designer)",
+      "Duck Creek Policy (Author)",
+      "Majesco",
+      "Sapiens",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Standalone rating engines and pricing platforms",
+     "example_vendors": [
+      "Earnix",
+      "Guidewire Rating Management",
+      "Duck Creek Rating",
+      "Oracle Insbridge",
+      "hyperexponential (specialty/commercial pricing)"
+     ]
+    },
+    {
+     "tool_type": "Bureau content (standard forms, loss costs, rules)",
+     "example_vendors": [
+      "Verisk ISO",
+      "AAIS",
+      "NCCI (workers' comp)"
+     ]
+    },
+    {
+     "tool_type": "Regulatory filing and competitor filing research",
+     "example_vendors": [
+      "NAIC SERFF",
+      "S&P Global (RateFilings)",
+      "Perr&Knight",
+      "Quadrant Information Services"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML pricing / rate-model building",
+     "example_vendors": [
+      "Akur8",
+      "Earnix",
+      "WTW Radar"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI form comparison, filing research and PAS-configuration coding assistants",
+     "example_vendors": [
+      "Verisk (Mozart Form Composer)",
+      "GitHub Copilot",
+      "Amazon Q Developer"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Speed to market: one rate change can mean dozens of state filings plus IT configuration work, taking months",
+    "Product logic is hard-coded in legacy systems and only a few people understand it",
+    "Configured rates and forms drift from what was filed, which is a compliance risk"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Issue the policy (bind to issue)",
+   "what_happens": "Once underwriting approves and the customer accepts, coverage is 'bound', meaning legally in force, sometimes first through a temporary binder. The PAS creates the policy record (number, term, insureds, coverages, premium, taxes and fees) and sets up billing. It then pushes data downstream: to agency systems, to reinsurance, to state reporting (e.g., auto coverage to DMVs) and to statistical reporting. Personal lines are mostly automated. Commercial and specialty lines often still involve re-keying broker submissions and checking them by hand. Life policies are issued after underwriting, which is increasingly accelerated with no medical exam for many applicants. They are delivered with a 'free look' cancellation window, typically 10-30 days depending on the state.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Core P&C policy administration systems",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Majesco",
+      "Sapiens",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Core life & annuity policy administration systems",
+     "example_vendors": [
+      "Oracle OIPA",
+      "FAST",
+      "Sapiens CoreSuite",
+      "Equisoft/manage",
+      "EXL LifePRO",
+      "DXC (Cyberlife / Vantage-One)",
+      "Accenture ALIP"
+     ]
+    },
+    {
+     "tool_type": "Agency management systems and carrier-to-agency data download",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "Ivans",
+      "EZLynx"
+     ]
+    },
+    {
+     "tool_type": "Billing system setup",
+     "example_vendors": [
+      "Guidewire BillingCenter",
+      "Duck Creek Billing",
+      "Majesco Billing"
+     ]
+    },
+    {
+     "tool_type": "Workflow / RPA (robotic process automation) for re-keying into legacy screens",
+     "example_vendors": [
+      "UiPath",
+      "Automation Anywhere",
+      "Microsoft Power Automate",
+      "Pega"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Intelligent document processing (IDP) for applications, binders and ACORD forms",
+     "example_vendors": [
+      "Hyperscience",
+      "Indico Data",
+      "Roots",
+      "ABBYY",
+      "Microsoft Azure AI Document Intelligence"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI policy checking (compares the issued policy with the quote/binder)",
+     "example_vendors": [
+      "Vertafore (Policy Check Agent)",
+      "Exdion",
+      "Patra"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "The same data is entered twice across broker, agency and carrier systems",
+    "Commercial issuance backlogs: policies are issued weeks after binding",
+    "Errors in issued policies create E&O liability for agents and brokers"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Produce & deliver policy documents",
+   "what_happens": "The PAS triggers a document package. It includes the declarations page ('dec page': a summary of who and what is covered, the limits and the premium), the policy forms and endorsement forms, state-required notices and auto ID cards. For life it includes the contract and, later, annual statements. A customer communications management (CCM) system builds these from templates. They are then e-delivered or e-signed, or printed and mailed, and archived to meet regulatory retention rules.",
+   "non_ai_tools": [
+    {
+     "tool_type": "CCM / document composition",
+     "example_vendors": [
+      "OpenText Exstream (OpenText Communications)",
+      "Smart Communications",
+      "Quadient Inspire",
+      "Messagepoint",
+      "Precisely EngageOne"
+     ]
+    },
+    {
+     "tool_type": "Forms libraries and forms management",
+     "example_vendors": [
+      "Verisk (ISO forms, Mozart Form Composer)",
+      "AAIS"
+     ]
+    },
+    {
+     "tool_type": "E-signature / e-delivery",
+     "example_vendors": [
+      "DocuSign",
+      "Adobe Acrobat Sign",
+      "OneSpan"
+     ]
+    },
+    {
+     "tool_type": "Print & mail outsourcing",
+     "example_vendors": [
+      "Broadridge",
+      "Conduent",
+      "RRD"
+     ]
+    },
+    {
+     "tool_type": "Enterprise content management (ECM) archive",
+     "example_vendors": [
+      "Hyland OnBase",
+      "OpenText Content",
+      "IBM FileNet"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI template authoring and plain-language rewriting inside CCM",
+     "example_vendors": [
+      "OpenText (Communications Aviator)",
+      "Messagepoint",
+      "Smart Communications",
+      "Quadient"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI policy summarization / coverage Q&A for customers and agents",
+     "example_vendors": [
+      "Microsoft Azure OpenAI",
+      "Google Vertex AI (Gemini)",
+      "AWS Bedrock",
+      "Salesforce Agentforce"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Thousands of templates with state-by-state variations; small wording changes still need IT",
+    "Attaching the wrong form leads to coverage disputes or regulatory findings",
+    "Policies are hard to read, which drives 'what am I covered for?' calls"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Process mid-term changes (endorsements)",
+   "what_happens": "An endorsement is a change to an active policy: adding a car or driver, a new address, a new location or an 'additional insured', or higher limits. Requests come in through portals, agent systems and calls, and often as unstructured emails and PDFs. Staff validate the request and apply underwriting rules, referring it to an underwriter if it is outside their authority. The PAS then re-rates the policy, calculates the pro-rata extra or return premium, issues an endorsement document and adjusts billing.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Core PAS endorsement transactions",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Majesco",
+      "Sapiens",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Agent and customer self-service portals",
+     "example_vendors": [
+      "Salesforce Experience Cloud",
+      "Guidewire (Jutro digital)",
+      "Duck Creek Digital Engagement",
+      "Applied CSR24"
+     ]
+    },
+    {
+     "tool_type": "Workflow / BPM and RPA",
+     "example_vendors": [
+      "Pega",
+      "Appian",
+      "ServiceNow",
+      "UiPath"
+     ]
+    },
+    {
+     "tool_type": "Operations outsourcing (BPO)",
+     "example_vendors": [
+      "Cognizant",
+      "Genpact",
+      "EXL",
+      "WNS (Capgemini)",
+      "Accenture"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Email/document triage and data extraction for change requests",
+     "example_vendors": [
+      "Indico Data",
+      "Hyperscience",
+      "Roots",
+      "Fisent"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Agentic AI that drafts and processes endorsements end to end, with human review",
+     "example_vendors": [
+      "Liberate",
+      "Fisent",
+      "Cognizant",
+      "Pace"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "AI agents built into core PAS suites",
+     "example_vendors": [
+      "Majesco (Intelligent Core Suite AI agents, Fall 2025)",
+      "Guidewire (Agentic Framework on Guidewire Cloud Platform, 2026)",
+      "Duck Creek (agentic AI platform, 2026)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Commercial endorsement queues run to days or weeks",
+    "Out-of-sequence endorsements (a back-dated change slotted before a later one) break rating in legacy systems",
+    "Emailed requests are re-keyed by hand, so error and rework rates are high"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Service the in-force book",
+   "what_happens": "This is day-to-day work on active policies. It covers billing and coverage questions, ID cards, and certificates of insurance (COIs: proof of coverage that landlords and clients demand). It also covers loss runs, which customers need to shop a renewal, and updates to mortgagees and lienholders. In life and annuity, servicing is the main event for decades: beneficiary changes, policy loans, withdrawals, fund transfers and annual statements. The work is done by carrier contact centers, agency CSRs, self-service portals and often outsourced TPAs.",
+   "non_ai_tools": [
+    {
+     "tool_type": "CRM and contact center platforms",
+     "example_vendors": [
+      "Salesforce Financial Services Cloud",
+      "Microsoft Dynamics 365",
+      "Genesys Cloud",
+      "NICE CXone",
+      "Amazon Connect"
+     ]
+    },
+    {
+     "tool_type": "Billing and payments",
+     "example_vendors": [
+      "Guidewire BillingCenter",
+      "Duck Creek Billing",
+      "One Inc",
+      "InvoiceCloud",
+      "Paymentus"
+     ]
+    },
+    {
+     "tool_type": "COI issuance (agency management systems) and COI tracking (used by certificate holders)",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "Certificial",
+      "myCOI",
+      "TrustLayer"
+     ]
+    },
+    {
+     "tool_type": "Life & annuity servicing TPAs / platforms",
+     "example_vendors": [
+      "Zinnia",
+      "Infosys McCamish",
+      "DXC",
+      "EXL",
+      "NTT DATA"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Rules/NLU chatbots and IVR self-service for routine requests (ID cards, payments)",
+     "example_vendors": [
+      "Kore.ai",
+      "Cognigy (NICE)",
+      "Google Customer Engagement Suite",
+      "Nuance (Microsoft)"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI service agents and agent-assist copilots (call summaries, answers grounded in the policy)",
+     "example_vendors": [
+      "Salesforce Agentforce",
+      "Microsoft Dynamics 365 Contact Center / Copilot",
+      "Genesys",
+      "NICE",
+      "Uniphore"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Autonomous voice and back-office AI agents for policyholder service, sold as a replacement for BPO",
+     "example_vendors": [
+      "Liberate",
+      "Pace",
+      "StitchStudio"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Answers depend on the specific policy, and reps juggle many screens across legacy systems",
+    "Commercial lines generate very high COI volume",
+    "Life carriers keep old products on separate PAS, so servicing a 30-year-old policy is slow and costly"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Renew (or non-renew)",
+   "what_happens": "Most P&C policies run 6 or 12 months. Typically 30-120 days before expiry, the PAS runs renewal batches. It re-rates on current rates, refreshes data (driving records, claims history, property data) and routes exceptions to underwriters. Commercial renewals often need a fresh broker submission. The carrier then issues a renewal offer, a conditional renewal, or a non-renewal notice within the state-mandated notice period. Life term policies have anniversaries, premium notices and conversion options instead.",
+   "non_ai_tools": [
+    {
+     "tool_type": "PAS renewal batch and workflow",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Majesco",
+      "Insurity",
+      "Sapiens"
+     ]
+    },
+    {
+     "tool_type": "Third-party data refresh",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Verisk",
+      "TransUnion",
+      "Cotality (formerly CoreLogic)"
+     ]
+    },
+    {
+     "tool_type": "Agency remarketing / comparative raters",
+     "example_vendors": [
+      "EZLynx (Applied)",
+      "Vertafore PL Rating",
+      "ITC TurboRater"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Retention/churn prediction and renewal pricing models (mostly large personal-lines carriers; 'price optimization' is restricted in many US states, and the UK banned renewal 'price walking' in 2022)",
+     "example_vendors": [
+      "Earnix",
+      "Akur8",
+      "WTW Radar",
+      "SAS"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Aerial-imagery property AI for homeowners renewal re-underwriting (e.g., roof condition); non-renewals based on imagery draw regulatory scrutiny",
+     "example_vendors": [
+      "Cape Analytics (Moody's)",
+      "Nearmap",
+      "ZestyAI",
+      "EagleView"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI underwriting workbenches that summarize commercial renewal files",
+     "example_vendors": [
+      "Sixfold",
+      "Kalepa",
+      "Federato",
+      "Cytora"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Rate shocks push policyholders to shop, and retention is the main growth lever",
+    "A missed notice deadline forces the carrier to renew a risk it wanted to drop",
+    "Commercial renewal prep (gathering exposures and loss runs) is manual and often late"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Cancel & reinstate",
+   "what_happens": "Policies end mid-term for non-payment, at the insured's request, for underwriting reasons such as misrepresentation, or when they are rewritten. State laws limit when an insurer may cancel (often only for listed reasons after the first ~60 days) and set the notice periods and proof of delivery. The PAS calculates the return premium. When the insurer cancels, the refund is pro-rata. When the insured asks to cancel, some states and lines allow a 'short-rate' refund that keeps a penalty. The PAS sends notices to the insured, to mortgagees and lienholders, and sometimes to the DMV, and it reinstates the policy if payment arrives within the grace window. The life equivalents are lapse after a grace period (typically 31 days for term and whole life, commonly 61 days for universal life), surrender, and reinstatement with new evidence of insurability.",
+   "non_ai_tools": [
+    {
+     "tool_type": "PAS and billing cancel/reinstate engines",
+     "example_vendors": [
+      "Guidewire",
+      "Duck Creek",
+      "Majesco",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "State rules and compliance content",
+     "example_vendors": [
+      "Wolters Kluwer",
+      "Verisk ISO",
+      "NAIC model laws (reference)"
+     ]
+    },
+    {
+     "tool_type": "Notice printing and proof of mailing",
+     "example_vendors": [
+      "Broadridge",
+      "Conduent",
+      "Lob"
+     ]
+    },
+    {
+     "tool_type": "Premium finance companies (they can cancel financed policies for non-payment)",
+     "example_vendors": [
+      "IPFS",
+      "AFCO",
+      "First Insurance Funding"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Lapse / non-payment prediction and payment nudges",
+     "example_vendors": [
+      "Atidot (life)",
+      "Earnix",
+      "SAS",
+      "DataRobot"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI retention ('save desk') assist in contact centers",
+     "example_vendors": [
+      "Salesforce Agentforce",
+      "NICE",
+      "Genesys"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "About 50 different sets of state rules on reasons, timing and delivery; violations surface in market-conduct exams",
+    "Return-premium and out-of-sequence cancel/reinstate calculations are error-prone",
+    "Lienholder and DMV notifications often still go as batch files or paper"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Audit & finalize premium (commercial lines)",
+   "what_happens": "Many commercial policies are priced on exposures that are only estimated at the start of the term: payroll for workers' comp, sales or payroll for general liability, receipts, or vehicle counts. After the policy expires or is cancelled, the carrier finds the actual exposures. It sends a voluntary (mail-in) audit form, or a premium auditor does a phone, virtual or on-site audit of the insured's books. The auditor checks payroll by classification code and whether subcontractors carried their own insurance (if not, their cost can be added to payroll). The PAS re-rates the policy on the audited exposures and bills extra premium or issues a refund. The audited figures also feed the next renewal and, for workers' comp, statistical reporting to NCCI or state bureaus. Large accounts may have interim audits or periodic premium reports. Many carriers outsource field audits.",
+   "non_ai_tools": [
+    {
+     "tool_type": "PAS premium-audit modules and standalone audit software",
+     "example_vendors": [
+      "Guidewire PolicyCenter (premium audit)",
+      "Insurity (Sure Premium Audit)",
+      "Majesco",
+      "PremiumWare",
+      "InsuraTek"
+     ]
+    },
+    {
+     "tool_type": "Premium audit advisory content and virtual-audit platforms",
+     "example_vendors": [
+      "Verisk PAAS (Premium Audit Advisory Service)",
+      "Verisk PAASvirtual"
+     ]
+    },
+    {
+     "tool_type": "Outsourced premium audit firms",
+     "example_vendors": [
+      "Davies",
+      "ReSource Pro (Premium Audit Complete, with Lowry)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI research assistants for auditors, and detection of misclassification and anomalies",
+     "example_vendors": [
+      "Verisk (PAAS AI)",
+      "Insurity (Sure Premium Audit analytics)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Large extra premiums at audit (when estimates were too low) cause disputes, non-payment and lost renewals",
+    "Insureds often ignore voluntary audit requests, forcing costly phone or field follow-up",
+    "Misclassified employees and uninsured subcontractors leak premium if audits are skipped or done badly"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Migrate legacy books & modernize the core",
+   "what_happens": "Many carriers still run decades-old mainframe/COBOL PAS, often several per line of business. They can replace these with a packaged or SaaS PAS, 'wrap' the legacy system with APIs and new front ends, refactor the code, or outsource closed blocks (old life products no longer sold) to a TPA. Policies move either in a 'big-bang' conversion or one at a time at each policy's next renewal (rollover). Each converted policy must reconcile premium and coverage exactly before the old system can be retired.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Modern / SaaS core platforms",
+     "example_vendors": [
+      "Guidewire Cloud",
+      "Duck Creek OnDemand",
+      "Majesco Intelligent Core Suite",
+      "EIS",
+      "Socotra"
+     ]
+    },
+    {
+     "tool_type": "Systems integrators",
+     "example_vendors": [
+      "Accenture",
+      "Cognizant",
+      "Capgemini",
+      "Deloitte",
+      "Infosys",
+      "ValueMomentum"
+     ]
+    },
+    {
+     "tool_type": "Data migration / ETL and test automation",
+     "example_vendors": [
+      "Informatica (Salesforce)",
+      "Qlik (Talend)",
+      "Precisely",
+      "Tricentis"
+     ]
+    },
+    {
+     "tool_type": "Mainframe rehost / refactor",
+     "example_vendors": [
+      "AWS Mainframe Modernization",
+      "Rocket Software Enterprise Server (formerly Micro Focus)",
+      "Kyndryl",
+      "Heirloom Computing"
+     ]
+    },
+    {
+     "tool_type": "Closed-block TPAs / conversion platforms (life)",
+     "example_vendors": [
+      "Zinnia",
+      "Infosys McCamish",
+      "DXC",
+      "NTT DATA",
+      "Equisoft"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI code comprehension and COBOL-to-Java translation",
+     "example_vendors": [
+      "IBM watsonx Code Assistant for Z",
+      "AWS Transform for mainframe",
+      "GitHub Copilot",
+      "Mechanical Orchard"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI-assisted data mapping, test generation and reconciliation accelerators",
+     "example_vendors": [
+      "Informatica (CLAIRE)",
+      "Cognizant",
+      "Accenture",
+      "WNS (Capgemini)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Programs take years, often overrun budget, and some fail outright",
+    "Business rules are undocumented and buried in COBOL, and the experts who know them are retiring",
+    "Running old and new systems in parallel roughly doubles run costs during the transition"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS): the legal system of record for each contract. Examples: Guidewire PolicyCenter, Duck Creek Policy, Majesco, Sapiens, Insurity, EIS, Socotra; life: Oracle OIPA, FAST, Sapiens CoreSuite, Equisoft, DXC Cyberlife / Vantage-One, Accenture ALIP",
+  "Billing system: Guidewire BillingCenter, Duck Creek Billing, Majesco Billing",
+  "Rating engine / product repository (often embedded in the PAS; standalone examples: Oracle Insbridge, Earnix, Duck Creek Rating)",
+  "Document archive (ECM): Hyland OnBase, OpenText, IBM FileNet",
+  "CRM / contact-center record: Salesforce, Microsoft Dynamics 365",
+  "Agency management system (the broker's copy of the policy): Applied Epic, Vertafore AMS360 / Sagitta",
+  "Health: core admin / eligibility platforms such as HealthEdge HealthRules Payer and Cognizant TriZetto Facets / QNXT",
+  "Reinsurance: treaty administration such as Sapiens ReinsurancePro and SAP Fioneer Reinsurance Management",
+  "Data warehouse feeding statistical reporting to bureaus (ISO, NCCI) and regulators"
+ ],
+ "lines_of_business_notes": "P&C personal (auto, home): high volume, 6-12 month terms, mostly automated; customers self-serve many endorsements; renewals and state cancellation rules dominate. P&C commercial/specialty: broker-driven, complex and much more manual; frequent endorsements (locations, vehicles, additional insureds), heavy COI volume, end-of-term premium audits (workers' comp, general liability); surplus-lines (E&S) business is largely free of rate/form filing; the London/Lloyd's market also runs central bureau processing (now operated by Velonetic, formerly DXC/Xchanging). Life & annuity: contracts last decades, so servicing (beneficiaries, loans, withdrawals) matters more than renewal; carriers run multiple legacy PAS and often outsource closed blocks to TPAs. Health: 'policy admin' means enrollment and eligibility on core admin platforms, driven by annual group open enrollment and standard eligibility files (EDI 834). Reinsurance: administers treaties, not individual policies; amendments replace endorsements, renewals cluster on fixed dates (1/1, 4/1, 6/1, 7/1), and bordereaux (periodic risk/premium reports from cedents) are a key data feed. (LOB characterizations are from general industry knowledge, not sourced.)",
+ "adoption_facts": [
+  "2025, Gartner CIO survey: 30% of insurance respondents had already deployed GenAI and another 38% planned to by end of 2025. Gartner cites policy summarization for servicing as an example use case (Gartner newsletter)",
+  "FY2025 (to Jul 31, 2025), Guidewire: 'double cloud' ARR (cloud products plus contracted migrations) reached 74% of ~$1.03B total ARR. Liberty Mutual made a 10-year commitment to run PolicyCenter on Guidewire Cloud (Guidewire FY2025 results; not re-verified in review)",
+  "Apr 2025, Adacta survey: ~65% of UK and Irish insurers have started core-system modernization and the rest plan to start within a year. 95% of UK/Irish respondents called policy administration a priority. Small sample: ~110 European respondents (Insurance Times)",
+  "2025, Datos Insights: large and midsize P&C carriers have largely completed core replacements, and smaller and specialty carriers are now the active PAS buyers. Its P&C PAS report profiles 40 standalone systems, and Celent's 2025 APAC P&C PAS report profiles 31, a crowded vendor market",
+  "Deloitte L&A core-systems survey (publication year not verified): two-thirds of life & annuity insurers use more than one PAS, and 23% use more than four",
+  "2025-26, Majesco commentary in Carrier Management: 71-79% of insurers still run legacy on-premise core systems (vendor-sponsored figure)",
+  "Oct 2025, ZestyAI State of Property Insurance: 83% of insurers say they are equipped to use AI, but only 40% have integrated it into core workflows",
+  "2025, Vertafore made a Policy Check Agent generally available to independent agencies. It compares issued policies with agency data and source documents (Insurance Innovation Reporter)",
+  "c. 2025, AEGIS London (a Lloyd's syndicate) automated endorsement processing with Fisent's GenAI process automation (Insurance Innovation Reporter). A secondary source reports Encova cut commercial endorsement processing time by 95% with AI (unverified)",
+  "Oct 2025, Liberate, which builds AI agents for insurance sales, servicing (including endorsement updates) and claims, raised a $50M Series B led by Battery Ventures and reports 60+ carrier and agency customers (Built In)",
+  "2025, Pace raised $10M led by Sequoia for AI agents that take over BPO-style back-office work; Prudential uses it for policy service and quality assurance in its Individual Life business (Coverager)",
+  "Fall 2025, Majesco released 13 AI agents embedded in its P&C and L&AH Intelligent Core Suites. Guidewire (an Agentic Framework on Guidewire Cloud Platform, covered Oct 2026) and Duck Creek (an agentic AI platform, 2026 product sheet) followed with agentic offerings of their own (vendor materials, trade press)",
+  "Oct 17, 2025, Capgemini completed its ~$3.3B acquisition of WNS, a major insurance BPO, which it now markets as 'agentic AI-powered intelligent operations' (Capgemini)",
+  "c. 2024-25, Verisk added an AI chat assistant to its PAAS premium-audit service and says it speeds research on complex queries by 98% (vendor claim). Insurity markets AI analytics in Sure Premium Audit to cut misclassification (Carrier Management, Datos Insights)"
+ ],
+ "sources": [
+  "https://www.celent.com/insights/policy-administration-systems-p-and-c-insurance-emea-edition",
+  "https://www.sapfioneer.com/wp-content/uploads/2025/05/sap-fioneer-celent-pc-pas-apac-report-2025-en.pdf",
+  "https://datos-insights.com/?p=18741",
+  "https://datos-insights.com/?p=18209",
+  "https://www.gartner.com/en/documents/6976166",
+  "https://www.gartner.com/technology/media-products/newsletters/InsurantsAI/2K42GY1E/gartner.html",
+  "https://www.insurancetimes.co.uk/news/nearly-two-thirds-of-insurers-currently-modernising-core-systems/1455066.article",
+  "https://www.deloitte.com/us/en/insights/industry/financial-services/modernizing-l-and-a-systems.html",
+  "https://www.carriermanagement.com/perspectives/majesco/the-hidden-cost-of-standing-still-legacy-platforms-slow-growth-and-halt-the-shift-to-ai-enabled-insurance-business.htm",
+  "https://www.pwc.ch/en/insights/fs/insurance-core-systems-in-transition.html",
+  "https://www.mckinsey.com/industries/financial-services/our-insights/it-modernization-in-insurance-three-paths-to-transformation",
+  "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-genai-in-insurance-spring-2025-survey-summary-and-findings.pdf",
+  "https://riskandinsurance.com/insurers-abandon-non-renewals-as-climate-risk-strategy-yet-ai-integration-lags/",
+  "https://ir.guidewire.com/node/24861",
+  "https://www.fool.com/data-news/2025/09/05/guidewire-cloud-arr-tops-1-billion",
+  "https://iireporter.com/vertafore-adds-two-ai-agents-for-policy-processing/",
+  "https://iireporter.com/aegis-london-automates-endorsement-processing-with-genai/",
+  "https://www.cognizant.com/uk/en/insights/blog/articles/agentic-ai-transforming-insurance-endorsements-for-a-digital-future",
+  "https://www.scnsoft.com/insurance/artificial-intelligence/policy-administration",
+  "https://sapiens.com/resources/blog/closed-block-life-insurance-conversion-software/",
+  "https://www.wns.com/perspectives/articles/modernizing-closed-blocks-unlocking-value-with-ai-and-strategic-partnerships",
+  "https://blogs.opentext.com/whats-new-in-opentext-exstream",
+  "https://builtin.com/articles/liberate-raises-50m-series-b-20251016",
+  "https://coverager.com/pace-raises-10-million/",
+  "https://thenextweb.com/news/stitchstudio-8m-insurance-ai-agents-voyager-capital",
+  "https://www.majesco.com/product-release-fall-25/",
+  "https://itbrief.com.au/story/guidewire-launches-agentic-ai-platform-for-insurers",
+  "https://iireporter.com/guidewire-extends-core-platform-for-agentic-insurance/",
+  "https://www.duckcreek.com/wp-content/uploads/2026/04/DC_Product-Sheet_AgenticAI.pdf",
+  "https://www.capgemini.com/us-en/news/press-releases/capgemini-completes-the-acquisition-of-wns-and-creates-a-global-leader-in-agentic-ai-powered-intelligent-operations/",
+  "https://www.carriermanagement.com/perspectives/verisk/paas-reimagined-ai-and-enhanced-capabilities-elevate-premium-audit.htm",
+  "https://datos-insights.com/reports/premium-audit-solutions-overview-and-prominent-providers/",
+  "https://insurancebusinessmag.com/us/news/breaking-news/resource-pro-unveils-premium-audit-solution-for-insurers-and-mgas-523523.aspx",
+  "NOTE: In the original pass, WebFetch could not reach any host (deloitte.com, insurancetimes.co.uk, globenewswire.com and gartner.com did not resolve; those hosts would need to be allowed in the session's network settings), so figures came from search-result snippets (7 searches). Review pass: WebFetch was still blocked (iireporter.com, ir.guidewire.com and blogs.opentext.com did not resolve), so the Vertafore, AEGIS/Fisent, Guidewire ARR and OpenText Aviator items were kept as found but not re-verified. The review used 4 more searches, covering agentic AI entrants, AI agents in core suites, premium audit vendors and Capgemini/WNS. These ownership and rename corrections come from reviewer knowledge, not fetched pages: Rocket Software's purchase of OpenText's Micro Focus Enterprise Server business (2024), Salesforce's purchase of Informatica (2025), NICE's purchase of Cognigy (2025) and the Velonetic rebrand. Process steps, vendor lists, regulatory examples (filing regimes, notice periods, life grace periods, short-rate rules) and LOB notes are general industry knowledge and are unsourced."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[8] (Migrate) > Mainframe rehost / refactor",
+    "problem": "The vendor name is out of date. OpenText sold its Application Modernization & Connectivity business, which includes Micro Focus Enterprise Server and COBOL tooling, to Rocket Software in 2024. OpenText no longer sells Enterprise Server.",
+    "fix": "Replace with 'Rocket Software Enterprise Server (formerly Micro Focus)'."
+   },
+   {
+    "where": "steps[8] (Migrate) > Modern / SaaS core platforms",
+    "problem": "'Majesco CloudInsurer' is an old brand. Majesco now sells its P&C and L&AH 'Intelligent Core Suites' (Fall 2025 release).",
+    "fix": "Rename to 'Majesco Intelligent Core Suite'."
+   },
+   {
+    "where": "steps[3] (Endorsements) > Agent and customer self-service portals",
+    "problem": "Duck Creek Producer handles producer licensing, appointments and commissions. It is not a self-service portal for endorsements. Also, CSR24 is a separate Applied product, not part of Epic.",
+    "fix": "Replace with 'Duck Creek Digital Engagement' and 'Applied CSR24'."
+   },
+   {
+    "where": "steps[1] (Issue) > Billing system setup",
+    "problem": "One Inc is a payments network for premium collection and claim payouts. It is not a billing system that gets set up at issuance.",
+    "fix": "Replace with Majesco Billing. One Inc stays under billing and payments in step 5."
+   },
+   {
+    "where": "steps[0] (Configure) > rating engines / ML pricing",
+    "problem": "Socotra is a core platform with built-in rating, not a standalone rating engine. hyperexponential is a pricing platform where actuaries code their own models, mainly for specialty lines. It is not an ML model-building tool. Oracle Insbridge, a widely used standalone rating engine, is missing.",
+    "fix": "Remove Socotra from rating engines and add Oracle Insbridge. Move hyperexponential from ML pricing to rating/pricing platforms."
+   },
+   {
+    "where": "steps[0].what_happens",
+    "problem": "'Rates and forms are first filed' overstates the rule. Depending on the state and line, filings may need prior approval, may be used once filed ('file and use') or may be filed after use ('use and file'). Surplus lines (E&S) carriers are largely exempt.",
+    "fix": "Add the filing regimes and the E&S exemption."
+   },
+   {
+    "where": "steps[1].what_happens",
+    "problem": "Life policies are no longer always issued after medical underwriting. Accelerated underwriting with no exam is now common.",
+    "fix": "Reword, and give the usual 10-30 day free-look period."
+   },
+   {
+    "where": "steps[1] > Core life & annuity PAS",
+    "problem": "Two widely installed L&A platforms are missing: DXC (Cyberlife / Vantage-One) and Accenture ALIP.",
+    "fix": "Add both."
+   },
+   {
+    "where": "steps[6].what_happens (Cancel & reinstate)",
+    "problem": "The text suggests short-rate is a general alternative to pro-rata. Short-rate applies only when the insured asks to cancel, and only where the state and line allow it. When the insurer cancels, the refund is always pro-rata. The life grace period is also oversimplified, since universal life commonly has 61 days.",
+    "fix": "Clarify when short-rate applies and add the 61-day universal life grace period."
+   },
+   {
+    "where": "kpis (bind-to-issue)",
+    "problem": "Bind-to-issue is defined as starting when coverage starts. Binding and the effective date are often different days.",
+    "fix": "Measure from the binding date to the policy being issued."
+   },
+   {
+    "where": "steps (missing step)",
+    "problem": "A core servicing step is missing: the end-of-term premium audit for commercial lines (workers' comp, GL). Payroll and sales estimated at inception are checked against actuals, and the final premium is then billed or refunded. A premium-auditor role and audit KPIs are missing too.",
+    "fix": "Insert a new step 'Audit & finalize premium (commercial lines)' after cancel & reinstate. Tools: Verisk PAAS / PAASvirtual, Insurity Sure Premium Audit, Guidewire PolicyCenter premium audit, PremiumWare, InsuraTek, Davies, and ReSource Pro's Premium Audit Complete (with Lowry). AI: Verisk PAAS AI and Insurity analytics. Also add the role, a KPI and audit data inputs. Migration becomes step 9."
+   },
+   {
+    "where": "steps[3] > Agentic AI that processes endorsements",
+    "problem": "The vendor list is weak. Stack AI and Lyzr are generic agent builders, and Nomad Data does document and data search for claims and underwriting. Insurance-specific entrants from 2025-26 are missing: Liberate ($50M Series B, Oct 2025, with agents that update endorsements) and Pace (Sequoia-led round; used by Prudential for policy service). AI agents built into core suites are missing too: Majesco's 13 agents (Fall 2025), Guidewire's Agentic Framework (2026) and Duck Creek's agentic AI platform (2026).",
+    "fix": "Replace the generic vendors with Liberate and Pace, and add a row for AI agents built into core PAS suites."
+   },
+   {
+    "where": "steps[4] (Service) > AI tools",
+    "problem": "A 2024-26 category is missing: autonomous voice and back-office AI agents sold as a replacement for outsourced service operations.",
+    "fix": "Add a row with Liberate, Pace and StitchStudio (pilot/emerging)."
+   },
+   {
+    "where": "steps[4] > COI issuance and tracking",
+    "problem": "The row mixes two jobs. Agencies issue certificates from their management systems. Tracking tools such as myCOI and TrustLayer are used by certificate holders. Vertafore is also missing.",
+    "fix": "Relabel the tool type to separate the two jobs and add Vertafore AMS360."
+   },
+   {
+    "where": "steps[3] and steps[8] > WNS; steps[8] > Informatica",
+    "problem": "Ownership is out of date. Capgemini completed its purchase of WNS on 17 Oct 2025. Salesforce completed its purchase of Informatica in Nov 2025.",
+    "fix": "Label as 'WNS (Capgemini)' and 'Informatica (Salesforce)'."
+   },
+   {
+    "where": "steps[5] (Renew) > aerial-imagery AI",
+    "problem": "'Early adoption' understates this. Large homeowners carriers widely use roof-condition AI at renewal, and regulators are scrutinising non-renewals based on imagery. The price-optimization caveat also leaves out the UK's 2022 ban on renewal 'price walking'. 'Notices typically 45-120 days' is narrower than practice.",
+    "fix": "Change maturity to widely adopted (homeowners), add the scrutiny and the UK point, and change the window to 30-120 days."
+   },
+   {
+    "where": "steps[8] > Systems integrators",
+    "problem": "ValueMomentum, a major P&C core-implementation partner, is missing.",
+    "fix": "Add ValueMomentum."
+   },
+   {
+    "where": "lines_of_business_notes",
+    "problem": "London market central processing is now run by Velonetic, formerly DXC/Xchanging.",
+    "fix": "Name Velonetic."
+   },
+   {
+    "where": "adoption_facts / sources",
+    "problem": "There are no facts on the 2025-26 wave of AI agents or on premium audit AI.",
+    "fix": "Add sourced facts on Liberate, Pace, the Majesco, Guidewire and Duck Creek agents, Capgemini/WNS and Verisk PAAS AI, and update the sourcing note. iireporter.com, ir.guidewire.com and blogs.opentext.com could not be fetched, so the Vertafore, AEGIS/Fisent, Guidewire ARR and OpenText Aviator claims are kept as found and not re-verified."
+   }
+  ]
+ }
+}

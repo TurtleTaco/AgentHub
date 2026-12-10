@@ -1,0 +1,816 @@
+{
+ "id": "customer_service",
+ "name": "Customer engagement, service & communications",
+ "summary": "This domain covers every contact an insurer has with its policyholders (the people or firms who own its policies) outside the underwriting and claims decisions themselves: marketing, the welcome pack and bills, phone and chat support, apps and portals, and the push to keep customers at renewal. Insurance is bought rarely and judged mostly at stressful moments, so service quality decides whether customers renew. In US auto, a record 57% of customers shopped for a new policy in 2025. Service and print costs are also a large, controllable slice of an insurer's expense ratio (operating costs as a share of premium).",
+ "roles": [
+  "Customer service representative (CSR): answers calls, chats and emails; in the US often must hold a licence to discuss coverage",
+  "Contact-centre team leader / supervisor: coaches CSRs and handles escalations",
+  "Workforce management (WFM) analyst: forecasts contact volumes and builds staff schedules",
+  "Quality assurance (QA) analyst: scores recorded interactions for accuracy, required disclosures and empathy",
+  "Conversational AI designer / bot product owner: builds and tunes chatbots and voicebots",
+  "CCM developer (document composition specialist): builds the templates for policy documents, bills and letters",
+  "Digital product manager: owns the customer portal and mobile app",
+  "CRM administrator / architect: configures the customer-360 and case system (often Salesforce or Dynamics)",
+  "Marketing and retention analyst: runs campaigns, churn models and renewal outreach",
+  "Complaints handler / customer relations specialist: resolves formal complaints within regulator deadlines",
+  "Agency/broker account manager or agency CSR: does the same servicing inside independent agencies",
+  "Chief customer / experience officer (CCO/CXO) and VP of customer operations: own NPS, cost-to-serve and retention"
+ ],
+ "kpis": [
+  "First contact resolution (FCR): share of issues solved in a single contact",
+  "Average handle time (AHT), and after-call work time (time spent writing notes after the call)",
+  "Service level / average speed of answer, e.g. 80% of calls answered within 20 seconds",
+  "Abandonment rate: callers who hang up before reaching anyone",
+  "Containment / self-service resolution rate: contacts finished by a bot or portal with no human",
+  "Cost per contact and cost-to-serve per policy",
+  "NPS (Net Promoter Score), CSAT (satisfaction score), CES (customer effort score)",
+  "Retention / renewal rate (P&C); persistency or lapse rate (life): share of policies still in force",
+  "Policies per household, a cross-sell measure (bundled customers churn less)",
+  "Digital adoption and paperless (e-delivery) rate; print and postage spend",
+  "Complaint ratio (e.g. the US NAIC complaint index; UK Financial Ombudsman Service referrals)",
+  "QA / compliance score; CSR attrition rate"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Marketing, acquisition and quote journeys",
+   "what_happens": "Reach prospects through search ads, price-comparison sites and agents. Run online quote-and-buy journeys and nurture emails. Independent agents quote several carriers at once using comparative raters. Data prefill (pulling driver and property data from third parties) shortens the forms.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Marketing automation and customer data platforms (CDP)",
+     "example_vendors": [
+      "Salesforce Marketing Cloud",
+      "Adobe Experience Cloud",
+      "Braze",
+      "HubSpot"
+     ]
+    },
+    {
+     "tool_type": "Lead marketplaces and price-comparison sites",
+     "example_vendors": [
+      "EverQuote",
+      "MediaAlpha",
+      "QuoteWizard (LendingTree)",
+      "Insurify",
+      "The Zebra",
+      "Compare the Market (UK)"
+     ]
+    },
+    {
+     "tool_type": "Comparative raters used by independent agents (one data entry, quotes from many carriers)",
+     "example_vendors": [
+      "EZLynx (Applied Systems)",
+      "Vertafore PL Rating",
+      "ITC TurboRater",
+      "Bold Penguin (small commercial)"
+     ]
+    },
+    {
+     "tool_type": "Digital quote-and-bind front ends (usually part of the core policy suite)",
+     "example_vendors": [
+      "Guidewire (Jutro)",
+      "Duck Creek",
+      "EIS",
+      "Majesco"
+     ]
+    },
+    {
+     "tool_type": "Third-party data prefill",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Verisk",
+      "TransUnion"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Propensity and audience models (who is likely to buy or respond)",
+     "example_vendors": [
+      "Salesforce Einstein",
+      "Adobe AI (Sensei)",
+      "SAS Customer Intelligence 360",
+      "Pega Customer Decision Hub"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI marketing copy and creative, reviewed by compliance before use",
+     "example_vendors": [
+      "Adobe GenStudio / Firefly",
+      "Persado",
+      "Writer",
+      "Jasper"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Conversational quoting assistants (chat or voice that collects the quote details)",
+     "example_vendors": [
+      "Lemonade (in-house 'Maya')",
+      "Kore.ai",
+      "Salesforce Agentforce",
+      "Retell AI",
+      "Liberate"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Rising cost to acquire a customer; record shopping makes loyalty fragile",
+    "Consent rules for calls and texts (US TCPA, the Telephone Consumer Protection Act) and lead fraud",
+    "Every marketing message needs compliance sign-off",
+    "Many shoppers abandon the quote form partway"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Onboarding, policy documents and billing communications (CCM)",
+   "what_happens": "Once a policy is bound (in force), systems produce the policy pack: declarations page (one-page coverage summary), policy wording, ID cards, welcome letter and first bill. CCM (customer communications management) software fills templates with policy data and sends the result by print and mail, email, portal or e-signature. The same engine later produces renewals, regulatory letters and billing notices: payment reminders, past-due notices and cancellation-for-non-payment notices, which must meet state minimum notice periods.",
+   "non_ai_tools": [
+    {
+     "tool_type": "CCM / document composition platforms",
+     "example_vendors": [
+      "Smart Communications",
+      "Quadient Inspire",
+      "OpenText Exstream",
+      "Oracle Documaker",
+      "Messagepoint",
+      "Precisely EngageOne",
+      "GhostDraft"
+     ]
+    },
+    {
+     "tool_type": "Print-and-mail outsourcing",
+     "example_vendors": [
+      "Broadridge",
+      "Conduent",
+      "RRD"
+     ]
+    },
+    {
+     "tool_type": "E-signature and e-delivery",
+     "example_vendors": [
+      "DocuSign",
+      "Adobe Acrobat Sign",
+      "OneSpan"
+     ]
+    },
+    {
+     "tool_type": "Document archive / ECM (enterprise content management)",
+     "example_vendors": [
+      "Hyland OnBase",
+      "OpenText",
+      "IBM FileNet"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI-assisted template writing and plain-language rewriting",
+     "example_vendors": [
+      "Messagepoint (MARCIE)",
+      "Quadient (Inspire AI features)",
+      "Smart Communications",
+      "OpenText (Aviator)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI template rationalisation and migration (finding duplicates among thousands of legacy templates)",
+     "example_vendors": [
+      "Messagepoint",
+      "Quadient",
+      "OpenText"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Thousands of legacy templates, often one per state, product and version",
+    "Wording mandated by regulators differs from state to state",
+    "Changing a template still needs IT in many carriers",
+    "Print and postage are costly and paperless take-up is low",
+    "Confusing bills and payment notices are a leading cause of avoidable inbound calls"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Contact intake, authentication and routing",
+   "what_happens": "Calls, chats, emails, texts and paper mail arrive. An IVR (interactive voice response, the phone menu) or a natural-language system works out why the customer is calling and verifies who they are. Contacts that the IVR or a bot can finish (step 4) end there. The rest go to an ACD (automatic call distributor), which routes them to the right skilled human queue, such as billing, claims or licensed sales (step 5). WFM forecasts how many staff are needed. Inbound email and mail is sorted and indexed.",
+   "non_ai_tools": [
+    {
+     "tool_type": "CCaaS (cloud contact-centre platform: telephony, IVR, queues, recording)",
+     "example_vendors": [
+      "Genesys Cloud",
+      "NICE CXone",
+      "Amazon Connect",
+      "Five9",
+      "Talkdesk",
+      "Cisco Webex Contact Center",
+      "Avaya"
+     ]
+    },
+    {
+     "tool_type": "Workforce management (WFM) scheduling",
+     "example_vendors": [
+      "NICE",
+      "Verint / Calabrio (one company since Nov 2025)",
+      "Genesys"
+     ]
+    },
+    {
+     "tool_type": "SMS and messaging APIs",
+     "example_vendors": [
+      "Twilio",
+      "Sinch",
+      "Vonage"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Natural-language IVR and intent-based routing ('tell me why you're calling')",
+     "example_vendors": [
+      "Google Cloud CCAI (Customer Engagement Suite)",
+      "Microsoft (Nuance)",
+      "Amazon Lex",
+      "NICE Enlighten",
+      "Genesys AI"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Email, mail and document triage (IDP, intelligent document processing)",
+     "example_vendors": [
+      "Hyland",
+      "ABBYY",
+      "Hyperscience",
+      "Ushur",
+      "Indico Data"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Voice biometrics and fraud / deepfake detection",
+     "example_vendors": [
+      "Pindrop",
+      "Microsoft Nuance Gatekeeper",
+      "Daon"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Predictive (AI) matching of callers to agents",
+     "example_vendors": [
+      "Afiniti",
+      "Genesys Predictive Routing",
+      "NICE"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Volume spikes after catastrophes, at renewal season and during health open enrolment",
+    "Slow identity checks; account-takeover and deepfake fraud",
+    "Misrouted calls and repeated transfers frustrate customers"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Digital self-service (portals, apps, chatbots and voicebots)",
+   "what_happens": "Policyholders log in to download ID cards, pay bills, make endorsements (mid-term policy changes, such as adding a car) and check claim status. Chatbots, and increasingly voice AI agents, answer FAQs and complete simple transactions, handing over to a human when stuck. 'Containment' is the share of contacts finished without a human.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Policyholder portals and mobile apps (from the core suite or custom-built)",
+     "example_vendors": [
+      "Guidewire (Jutro)",
+      "Duck Creek",
+      "Majesco (Digital1st)",
+      "EIS",
+      "Sapiens"
+     ]
+    },
+    {
+     "tool_type": "Digital experience and low-code platforms",
+     "example_vendors": [
+      "Adobe Experience Manager",
+      "Sitecore",
+      "Liferay",
+      "OutSystems",
+      "Unqork"
+     ]
+    },
+    {
+     "tool_type": "Digital payments",
+     "example_vendors": [
+      "One Inc",
+      "InvoiceCloud",
+      "Paymentus",
+      "Stripe"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Scripted / NLU chatbots and virtual assistants (fixed intents)",
+     "example_vendors": [
+      "Kore.ai",
+      "LivePerson",
+      "IBM watsonx Assistant",
+      "Microsoft Copilot Studio"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI / agentic chat agents that complete transactions",
+     "example_vendors": [
+      "Salesforce Agentforce",
+      "Sierra",
+      "Decagon",
+      "Cognigy (NICE)",
+      "Ada",
+      "Notch (insurance-specific)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Autonomous voice AI agents on the phone line",
+     "example_vendors": [
+      "Parloa",
+      "PolyAI",
+      "ElevenLabs",
+      "Retell AI",
+      "Liberate"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Only 8% of customers are satisfied with contact-centre self-service tools (Deloitte, all industries)",
+    "Legacy core systems lack APIs, so bots can answer questions but cannot make the change",
+    "Risk of a bot giving a wrong ('hallucinated') answer about what a policy covers",
+    "Customers still want an easy route to a human"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Assisted service: agent desktop, CRM and knowledge",
+   "what_happens": "A CSR takes the contact using a CRM 'customer 360' screen that pulls policy, billing and claims data together. They follow knowledge articles, process the request and write wrap-up notes. Agency CSRs at brokers do the same work in agency management systems.",
+   "non_ai_tools": [
+    {
+     "tool_type": "CRM / customer-360 and case management",
+     "example_vendors": [
+      "Salesforce (Financial Services Cloud, Service Cloud)",
+      "Microsoft Dynamics 365",
+      "Pega Customer Service",
+      "ServiceNow Financial Services Operations"
+     ]
+    },
+    {
+     "tool_type": "Agency management systems (for brokers and independent agents)",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "HawkSoft",
+      "EZLynx"
+     ]
+    },
+    {
+     "tool_type": "Knowledge management",
+     "example_vendors": [
+      "eGain",
+      "Salesforce Knowledge",
+      "ServiceNow",
+      "Verint"
+     ]
+    },
+    {
+     "tool_type": "Desktop automation (RPA, robotic process automation)",
+     "example_vendors": [
+      "UiPath",
+      "Microsoft Power Automate",
+      "Automation Anywhere",
+      "SS&C Blue Prism",
+      "Pega Robotics"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Real-time agent assist (live transcript, suggested answers, knowledge lookup)",
+     "example_vendors": [
+      "Google CCAI Agent Assist",
+      "NICE Enlighten Copilot",
+      "Genesys Copilot",
+      "Cresta",
+      "ASAPP"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Automatic call summaries and wrap-up notes",
+     "example_vendors": [
+      "Salesforce Einstein",
+      "Microsoft Copilot for Service",
+      "Amazon Connect Contact Lens",
+      "Genesys",
+      "NICE"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI search over policy wordings and procedures",
+     "example_vendors": [
+      "Microsoft Copilot",
+      "Salesforce Agentforce",
+      "eGain AI",
+      "Glean"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "'Swivel-chair' work across many legacy, often green-screen, systems",
+    "Months of training for new CSRs, and high attrition",
+    "Inconsistent answers to coverage questions",
+    "Licensing rules limit what unlicensed staff may advise"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Claims and event-driven communications",
+   "what_happens": "After an accident or storm the customer reports FNOL (first notice of loss, the first report of a claim) by phone, app or text. They then expect proactive updates: adjuster assigned, inspection booked, payment sent. Two-way texting with adjusters, photo-upload links and status alerts cut 'where's my claim?' calls. The claim decision itself belongs to the claims domain.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Two-way texting and messaging for insurance",
+     "example_vendors": [
+      "Hi Marley",
+      "Twilio",
+      "Salesforce Digital Engagement"
+     ]
+    },
+    {
+     "tool_type": "Claims portals and status tracking",
+     "example_vendors": [
+      "Guidewire ClaimCenter",
+      "Duck Creek Claims",
+      "Snapsheet"
+     ]
+    },
+    {
+     "tool_type": "Photo and video capture / virtual inspection links",
+     "example_vendors": [
+      "CCC Intelligent Solutions",
+      "Snapsheet",
+      "WeGoLook (Crawford)"
+     ]
+    },
+    {
+     "tool_type": "Proactive outbound notifications (SMS, email, IVR)",
+     "example_vendors": [
+      "Genesys",
+      "NICE",
+      "Twilio"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Conversational FNOL intake (a bot or voice agent collects the claim facts)",
+     "example_vendors": [
+      "Lemonade (in-house 'AI Jim')",
+      "Liberate",
+      "Kore.ai",
+      "Parloa"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI drafting, translation and summaries inside claim message threads",
+     "example_vendors": [
+      "Hi Marley",
+      "Ushur",
+      "Salesforce Einstein"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Sentiment and vulnerability detection that escalates upset customers",
+     "example_vendors": [
+      "NICE",
+      "Verint",
+      "CallMiner"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Catastrophe (CAT) events multiply volumes overnight",
+    "Customers can't see where their claim stands: insurers deliver adequate digital claim updates only 22% of the time (J.D. Power 2025, as reported)",
+    "52% of customers who rate their digital claim experience poorly are likely to leave (J.D. Power 2025)"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Quality, compliance, complaints and voice of customer",
+   "what_happens": "Calls are recorded. QA analysts traditionally score a small sample for accuracy, required disclosures and empathy. Complaints are logged and answered within regulatory deadlines: a final response within 8 weeks under the UK FCA, after which the customer can go to the Financial Ombudsman. In the US, complaints filed with state insurance departments are forwarded to the carrier, which must reply within a state-set window, typically about two to four weeks. NPS/CSAT surveys and text analytics surface recurring pain points.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Call recording and quality management",
+     "example_vendors": [
+      "NICE",
+      "Verint / Calabrio (one company since Nov 2025)"
+     ]
+    },
+    {
+     "tool_type": "Complaint and case management",
+     "example_vendors": [
+      "Salesforce",
+      "Pega",
+      "ServiceNow",
+      "Aptean Respond (UK)"
+     ]
+    },
+    {
+     "tool_type": "Surveys / experience management (VoC, voice of customer)",
+     "example_vendors": [
+      "Medallia",
+      "Qualtrics",
+      "InMoment"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Speech and text analytics (scores 100% of interactions for compliance phrases and sentiment)",
+     "example_vendors": [
+      "CallMiner",
+      "NICE (Nexidia / Enlighten)",
+      "Verint / Calabrio"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "VoC text analytics and theme detection",
+     "example_vendors": [
+      "Medallia",
+      "Qualtrics XM Discover",
+      "InMoment"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI auto-QA scoring and agent coaching",
+     "example_vendors": [
+      "Observe.AI",
+      "Cresta",
+      "Level AI",
+      "NICE"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Sampling misses most problems",
+    "Regulators expect proof of fair outcomes (UK Consumer Duty; US NAIC complaint index)",
+    "New rules on AI governance and disclosure (the NAIC AI Model Bulletin)",
+    "Identifying and protecting vulnerable customers"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Retention, renewal and cross-sell",
+   "what_happens": "Before each renewal, the insurer predicts who may leave, for example after a rate rise. Renewals come every six or twelve months for US auto (six-month terms are common) and yearly for home and UK motor. The insurer sends renewal notices explaining the changes within regulator-set notice periods, triggers save calls from an agent or retention desk, and offers discounts or bundles. Life insurers fight lapse (policies ending over missed premiums) with reminders and grace-period notices. Cross-selling a second line raises retention.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Marketing automation and journey orchestration",
+     "example_vendors": [
+      "Salesforce Marketing Cloud",
+      "Adobe Journey Optimizer",
+      "Braze",
+      "Pega"
+     ]
+    },
+    {
+     "tool_type": "Agency/broker renewal workflows and client content",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore",
+      "Zywave"
+     ]
+    },
+    {
+     "tool_type": "Engagement and loyalty apps (e.g. telematics safe-driving apps)",
+     "example_vendors": [
+      "Cambridge Mobile Telematics",
+      "Arity (Allstate)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Churn / lapse prediction and retention modelling",
+     "example_vendors": [
+      "SAS",
+      "Verisk",
+      "Earnix",
+      "Salesforce Einstein",
+      "Databricks (custom ML)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Next-best-action / offer decision engines",
+     "example_vendors": [
+      "Pega Customer Decision Hub",
+      "Salesforce Einstein",
+      "Adobe Journey Optimizer",
+      "SAS"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI-personalised renewal and rate-change explanations",
+     "example_vendors": [
+      "Smart Communications",
+      "Messagepoint",
+      "Persado",
+      "Writer"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Record shopping: 57% of US auto customers shopped in 2025 (J.D. Power)",
+    "Watching only the renewal date is too late: late-term policy changes are 12% more likely to precede churn (Verisk 2026)",
+    "Frontline agents see little of a customer's churn risk or lifetime value (BCG 2026)",
+    "Limits on 'price walking' (charging loyal customers more), e.g. the UK FCA ban of 2022",
+    "Many US states restrict 'price optimisation' (setting renewal rates by how likely a customer is to shop around), so churn scores cannot freely drive renewal pricing"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS): Guidewire PolicyCenter, Duck Creek Policy, Sapiens, Majesco, EIS; life/annuity: FAST, Sapiens ALIS, Oracle OIPA, DXC (CyberLife / Vantage-One), or mainframe legacy",
+  "Billing system: Guidewire BillingCenter, Duck Creek Billing",
+  "Claims system: Guidewire ClaimCenter, Duck Creek Claims",
+  "CRM / customer 360: Salesforce Financial Services Cloud, Microsoft Dynamics 365, Pega",
+  "Agency management system at brokers: Applied Epic, Vertafore AMS360",
+  "Contact-centre platform holding interaction records (calls, chats, transcripts, recordings): Genesys, NICE, Amazon Connect",
+  "CCM template repository and document archive / ECM: OpenText, Hyland OnBase, IBM FileNet",
+  "Customer data platform / data warehouse: Snowflake, Databricks, Adobe or Salesforce CDP",
+  "Complaints register and consent/preference store"
+ ],
+ "data_inputs": [
+  "Customer and policy master data: contacts, policies, coverages, premiums, renewal dates",
+  "Interaction history: call recordings and transcripts, chats, emails, texts",
+  "Billing and payment status (missed payments signal lapse risk)",
+  "Claims status and adjuster notes",
+  "Marketing consent, channel preferences and do-not-call lists",
+  "Digital behaviour: portal and app clickstream, quote abandonment",
+  "Survey responses (NPS, CSAT) and complaint records",
+  "Third-party data: LexisNexis/Verisk prefill, property and vehicle data, credit-based insurance scores where allowed",
+  "Regulator-mandated wording and state- or country-specific notice rules",
+  "Telematics driving data (some auto insurers)"
+ ],
+ "adoption_facts": [
+  "GenAI adoption among insurers (any use) went from 8% in 2023 to 28% in 2024 and 44% in 2025, with 66% expected in 2026. Source: Celent surveys, cited by Hyland, 2025.",
+  "57% of US auto insurance customers shopped for a new policy in the past year, the highest rate J.D. Power has recorded; 47% of shoppers bought through digital channels. Source: J.D. Power 2025 U.S. Insurance Digital Experience Study, May 2025.",
+  "52% of auto and home claimants who rate their digital claim experience 'poor' or 'just OK' are likely to leave or not renew, against 4% of those rating it 'excellent' or 'perfect'. Source: J.D. Power 2025 U.S. Claims Digital Experience Study (fielded Dec 2024 to Aug 2025, released 2 Dec 2025).",
+  "Across all industries, only 8% of customers are satisfied with contact-centre self-service tools. Source: Deloitte, 'A new story for contact centres' (Deloitte Canada). Insurance Business, citing Deloitte Digital's 2025 Customer Service Excellence work, also reports that AI use in contact centres grew 15% from 2023 to 2025 while customer and employee experience scores fell about 0.5 points; that figure has not been checked against the report itself.",
+  "64% of contact-centre leaders surveyed report higher agent productivity, and 39% lower cost per contact, as a result of AI (all industries). Source: Deloitte Digital 2026 Global Contact Center Survey, June 2026.",
+  "Nearly 40% of 6,000 insurance customers in six markets rank 'loss of human touch' as their top concern about insurer GenAI. Source: Geneva Association, Nov 2025.",
+  "78% of P&C insurers have adopted GenAI in some form, but only 4% have scaled it across claims operations. The definition is broader and the sample P&C-only, so this is not comparable with the Celent figure above. Source: Bain & Company, as reported by Risk & Insurance, about 2025.",
+  "Salesforce is the largest insurance software vendor at about 15% share, ahead of Microsoft, Roper and Guidewire. Source: Apps Run The World insurance software forecast, 2024-2029 edition.",
+  "The NAIC Model Bulletin on insurers' use of AI (adopted by the NAIC in Dec 2023) had been adopted by 24 US states as of Aug 2025. Source: figure cited in vendor material, 2025.",
+  "Carriers whose retention improved were at least 10 points more likely to combine formal outreach with AI; late-term policy changes are 12% more likely to precede churn. Source: Verisk auto retention report, 2026.",
+  "Insurance-specific AI agent vendor Liberate (voice AI for P&C sales, service and claims) raised a $50M Series B led by Battery Ventures in Oct 2025, bringing total funding to about $72M. Source: Built In / Insurance Innovation Reporter, Oct 2025.",
+  "Vendor claim: Matic Insurance's voice AI handled 8,000+ calls in Q1 2025 and automated about 50% of low-value tasks while keeping NPS at 90. Source: Retell AI case study, 2025."
+ ],
+ "lines_of_business_notes": "P&C personal (auto, home): high-volume, low-premium, mass-market. Direct carriers run big contact centres and apps. Frequent renewal (six-month terms are common in US auto; home and UK motor renew yearly) makes shopping and retention central, and catastrophe surges dominate claim communications. P&C commercial/specialty: the customer is a business served mostly through brokers, so 'service' largely means broker service (broker portals, underwriting assistants). Volumes are lower and documents complex (policy forms, endorsements, certificates of insurance). CRM centres on broker relationships. Life & annuity: contracts last decades. Contact is rare but high-stakes (beneficiary changes, surrenders, death claims). Heavy paper and mainframe legacy; the focus is persistency (avoiding lapse). Servicing is often outsourced to TPAs (third-party administrators). Health: very high member-service volume (eligibility, EOBs, i.e. explanations of benefits, prior authorisations) with open-enrolment peaks. Communications are tightly regulated (HIPAA; CMS Medicare marketing rules), and Medicare Star ratings tie member experience to revenue. Reinsurance: business-to-business with no policyholder contact. Engagement means cedant (client insurer) and broker relationship management and portals; contact-centre and CCM tooling is largely irrelevant.",
+ "sources": [
+  "https://www.hyland.com/en/resources/articles/ai-adoption-in-insurance (Celent GenAI adoption figures)",
+  "https://www.jdpower.com/business/press-releases/2025-us-insurance-digital-experience-study",
+  "https://www.jdpower.com/business/press-releases/2025-us-claims-digital-experience-study/",
+  "https://www.businesswire.com/news/home/20251202739952/en/ (J.D. Power 2025 Claims Digital Experience Study release, 2 Dec 2025)",
+  "https://www.repairerdrivennews.com/2025/12/04/power-insurers-arent-providing-adequate-digital-claim-updates/ (22% adequate digital updates)",
+  "https://www.jdpower.com/business/press-releases/2025-us-auto-insurance-study",
+  "https://www.insurancebusinessmag.com/ca/news/technology/ai-spend-in-insurance-contact-centres-rises-but-service-falls-598756.aspx (Deloitte Digital 2025, as reported)",
+  "https://www.deloitte.com/ca/en/Industries/tmt/perspectives/a-new-story-for-contact-centres.html (8% satisfied with contact-centre self-service)",
+  "https://www.deloittedigital.com/us/en/news/press-releases/2026/deloitte-digital-2026-global-contact-center-survey.html (Deloitte Digital 2026 Global Contact Center Survey)",
+  "https://www.genevaassociation.org/node/20739 (Geneva Association customer GenAI survey, Nov 2025)",
+  "https://canadianunderwriter.ca/2025/11/25/blending-ai-and-the-human-touch-what-insurance-customers-want/",
+  "https://riskandinsurance.com/generative-ai-in-insurance-claims-faces-a-scale-problem/ (Bain figure)",
+  "https://datos-insights.com/reports/customer-communications-management-market-navigator/ (CCM vendors: Messagepoint, OpenText, Quadient, Smart Communications, Precisely, Cincom, GhostDraft, Oracle)",
+  "https://celent.com/en/insights/821375044 (Celent 2024 CCM Solutions: Global Insurance Edition)",
+  "https://himarley.com/ and https://www.himarley.com/hi-marleys-frequently-asked-questions/ (insurance texting)",
+  "https://www.retellai.com/use-cases/ai-voice-agent-for-insurance (Matic case, vendor claim)",
+  "https://www.kore.ai/customer-stories/national-insurance-provider (vendor case: ~45% self-service resolution)",
+  "https://www.propertycasualty360.com/amp/2026/02/02/what-insurers-should-know-about-deploying-voice-ai-agents/",
+  "https://builtin.com/articles/liberate-raises-50m-series-b-20251016 and https://iireporter.com/liberate-raises-50-million-to-expand-insurance-focused-ai-agents/ (Liberate Series B)",
+  "https://www.carriermanagement.com/news/2026/03/26/286131.htm (Notch Series A, conversational policy servicing; via search summary)",
+  "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-verint-a-leader-in-ai-driven-customer-experience-automation (Verint combined with Calabrio, closed Nov 2025)",
+  "https://www.forrester.com/report/customer-relationship-management-market-insights-2025-financial-services-and-insurance/RES189682",
+  "https://www.appsruntheworld.com/top-10-insurance-software-vendors-and-market-forecast/?amp=1 (Salesforce ~15% share)",
+  "https://www.verisk.com/blog/the-future-of-auto-insurance-retention-see-the-blind-spots-with-ai/",
+  "https://www.bcg.com/publications/2026/always-on-retention-how-ai-is-rewiring-insurance",
+  "https://www.sas.com/en_us/insights/articles/analytics/insurance-customer-retention-in-the-ai-age.html (retention benchmark: ~88% for one line, ~96% with three)",
+  "Method note: WebFetch could not reach analyst or vendor hosts in either the authoring or the review session (datos-insights.com, research.isg-one.com, insurancebusinessmag.com and jdpower.com failed to resolve under the network allowlist). The figures above therefore come from search-result summaries of those pages, not full-page reads.",
+  "Unsourced (author's and reviewer's general industry knowledge): most vendor-to-step mappings, role descriptions, KPI definitions, maturity labels, US six-month auto terms, US price-optimisation restrictions, state complaint-response windows, regulatory examples (UK FCA price-walking ban 2022, Consumer Duty 2023, FCA 8-week complaint deadline, NAIC complaint index, HIPAA/CMS rules) and the line-of-business contrasts."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[8].what_happens and lines_of_business_notes (P&C personal)",
+    "problem": "Factual error: it says renewal is 'usually yearly for auto and home'. In the US, personal auto is very often written on six-month terms (home is annual; UK motor is annual), so US auto carriers face a renewal and re-shopping moment twice a year.",
+    "fix": "Changed to 'every six or twelve months for US auto (six-month terms are common), yearly for home and UK motor', and made the line-of-business note match."
+   },
+   {
+    "where": "steps[3] WFM; steps[7] call recording/QM and speech analytics",
+    "problem": "Outdated vendor structure: Verint and Calabrio are listed as separate competitors. Calabrio (owned by Thoma Bravo) completed its take-private of Verint on 26 Nov 2025, and Verint is now a wholly owned Calabrio subsidiary.",
+    "fix": "Listed them as 'Verint / Calabrio (one company since Nov 2025)' and added the Thoma Bravo source."
+   },
+   {
+    "where": "steps[4].pain_points and adoption_facts (Deloitte)",
+    "problem": "Doubtful attribution: the '8% satisfied with self-service' figure traces to Deloitte Canada's article 'A new story for contact centres' (contact-centre self-service tools). Search snippets of the Deloitte Digital 2025 Customer Service Excellence report do not show it.",
+    "fix": "Re-attributed the 8% to Deloitte's contact-centre article, and flagged the other 2025 figures (15% AI growth, -0.5 CX/EX points) as known only through Insurance Business's write-up. Added the Deloitte Digital 2026 Global Contact Center Survey finding (64% of service leaders report higher agent productivity and 39% lower cost per contact from AI)."
+   },
+   {
+    "where": "steps[2].non_ai_tools (CCM platforms)",
+    "problem": "Omission: Oracle Documaker is missing. It is one of the most widely installed document composition engines at insurers. GhostDraft, an insurance-specific vendor, also appears in the cited Datos list but not in the tools.",
+    "fix": "Added Oracle Documaker and GhostDraft."
+   },
+   {
+    "where": "steps[2].what_happens / pain_points",
+    "problem": "Omission: billing communications are missing (payment reminders, past-due notices, cancellation-for-non-payment notices with statutory notice periods). Billing questions are among the biggest drivers of inbound calls.",
+    "fix": "Added billing and dunning notices, and state minimum notice periods, to what_happens. Added a pain point on billing-driven contacts."
+   },
+   {
+    "where": "steps[1].non_ai_tools",
+    "problem": "Omission: the agent-channel quote journey is missing. Independent agents quote many carriers at once in comparative raters. The US lead/comparison list also lacks Insurify and The Zebra.",
+    "fix": "Added a comparative-rater tool type (EZLynx (Applied Systems), Vertafore PL Rating, ITC TurboRater, Bold Penguin for small commercial) and a sentence in what_happens. Added Insurify and The Zebra."
+   },
+   {
+    "where": "steps[3].non_ai_tools (CCaaS)",
+    "problem": "Omission: Talkdesk, which sells a financial-services/insurance edition, and Cisco Webex Contact Center are widely used CCaaS platforms but are missing.",
+    "fix": "Added both."
+   },
+   {
+    "where": "steps[3].what_happens (sequencing)",
+    "problem": "Unclear order: as written, every contact goes from IVR to ACD routing, and self-service only comes afterwards (step 4). In practice the IVR or voicebot tries to finish the contact first, and only unresolved contacts are routed to a human queue.",
+    "fix": "Reworded: contacts the IVR or a bot can finish (step 4) end there, and the rest go to the ACD and on to skilled human queues (step 5)."
+   },
+   {
+    "where": "steps[8].pain_points",
+    "problem": "Omission: only the UK price-walking ban is mentioned. Many US states also restrict 'price optimisation', meaning setting renewal rates by how likely a customer is to shop around. This limits how far churn models can drive renewal pricing.",
+    "fix": "Added a US state price-optimisation restrictions pain point."
+   },
+   {
+    "where": "steps[4].ai_tools (GenAI agents); adoption_facts",
+    "problem": "Missing 2025-2026 insurance-specific AI entrants: Liberate raised a $50M Series B in Oct 2025 (total about $72M). Notch raised a $30M Series A in 2026 for conversational policy-servicing agents.",
+    "fix": "Added Notch to the GenAI agents list. Added a Liberate funding fact, which already sits in the voice-agent list."
+   },
+   {
+    "where": "steps[3].ai_tools (NL IVR)",
+    "problem": "Renamed product: Google has marketed Contact Center AI as the 'Customer Engagement Suite with Google AI' since 2024.",
+    "fix": "Shown as 'Google Cloud CCAI (Customer Engagement Suite)'."
+   },
+   {
+    "where": "steps[5].non_ai_tools (RPA)",
+    "problem": "Omission: Automation Anywhere and SS&C Blue Prism are widely used RPA tools at insurers.",
+    "fix": "Added both."
+   },
+   {
+    "where": "steps[6] pain_points / adoption_facts (J.D. Power claims)",
+    "problem": "The 52%/4% figure is confirmed (2025 U.S. Claims Digital Experience Study, released 2 Dec 2025, fielded Dec 2024 to Aug 2025). The step leaves out a relevant finding from the same study: insurers deliver adequate digital claim updates only 22% of the time.",
+    "fix": "Made the date precise and added the 22% finding to the 'can't see where their claim stands' pain point."
+   },
+   {
+    "where": "steps[7].what_happens",
+    "problem": "Vague: the US complaint deadline is not stated. State insurance departments forward consumer complaints and require the carrier to reply within a set window, typically about two to four weeks depending on the state.",
+    "fix": "Added that detail."
+   },
+   {
+    "where": "adoption_facts (Celent 44% vs Bain 78%)",
+    "problem": "The two GenAI adoption figures look contradictory to an outsider. They come from different surveys with different definitions and samples.",
+    "fix": "Added a note to the Bain item that it uses a broader definition and a P&C-only sample."
+   },
+   {
+    "where": "systems_of_record (life PAS)",
+    "problem": "Omission: major life/annuity admin platforms are missing.",
+    "fix": "Added Oracle OIPA and DXC (CyberLife / Vantage-One)."
+   },
+   {
+    "where": "steps[6].ai_tools (FNOL)",
+    "problem": "Unclear label: Lemonade's in-house claims bot is 'AI Jim'. 'Maya' handles onboarding and quotes.",
+    "fix": "Labelled it Lemonade (in-house 'AI Jim')."
+   },
+   {
+    "where": "sources (method note)",
+    "problem": "In this review WebFetch also could not reach jdpower.com or insurancebusinessmag.com. All checks were done through search-result summaries.",
+    "fix": "Updated the method note and added the new sources."
+   }
+  ]
+ }
+}

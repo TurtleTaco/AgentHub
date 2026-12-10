@@ -1,0 +1,678 @@
+{
+ "id": "fraud_siu",
+ "name": "Fraud detection & special investigations (SIU)",
+ "summary": "Insurers lose part of every claims dollar to fraud. It ranges from \"soft\" fraud (inflating a real loss, hiding a risk on an application) to \"hard\" fraud (staged crashes, fake identities, organised rings). It can be committed by customers, medical and repair providers, agents, vendors or employees. The fraud function scores applications and claims for suspicion, sends the riskiest to the SIU (special investigations unit, the insurer's in-house fraud investigators), builds evidence, denies or reduces bad claims, and reports suspected crime to state fraud bureaus and other authorities. It matters because the Coalition Against Insurance Fraud puts US fraud costs at about $308.6B a year (2022; the method is disputed), and every dollar caught goes straight to underwriting profit and to keeping premiums down.",
+ "roles": [
+  "Claims adjuster / handler: the first line of defence; spots red flags (warning signs such as a claim filed days after the policy started) and refers cases to the SIU",
+  "SIU investigator, desk or field: takes recorded statements, arranges EUOs (examinations under oath, sworn questioning the policy allows; usually conducted by counsel with the investigator attending), canvasses scenes, orders surveillance",
+  "SIU manager / director: owns caseloads, the anti-fraud plan regulators require, and savings reporting",
+  "Fraud analyst / data scientist: builds and tunes rules, scoring models and network analytics",
+  "Intelligence analyst: maps organised rings across claims and providers (a distinct role, especially at UK carriers)",
+  "Underwriter / new-business operations: catches application fraud such as misrepresentation, false garaging addresses and ghost broking (fake brokers selling invalid policies)",
+  "Medical / billing reviewer: checks provider bills in health, workers' comp and PIP (personal injury protection, no-fault auto medical cover)",
+  "Coverage / fraud counsel: conducts EUOs and handles denials, rescissions (cancelling a policy as if it never existed) and civil recovery",
+  "Compliance officer: files fraud referrals with state fraud bureaus and annual SIU reports",
+  "External parties: private investigation and surveillance firms, NICB (National Insurance Crime Bureau, an industry-funded nonprofit) agents, state fraud bureaus, prosecutors, and in the UK the IFB and the police IFED unit"
+ ],
+ "kpis": [
+  "SIU referral rate: share of claims sent to the SIU",
+  "Hit rate / referral acceptance: share of referrals confirmed suspicious or producing savings",
+  "False-positive rate: share of alerts on legitimate claims (these cost money and annoy customers)",
+  "Fraud savings / loss avoided: claims denied, reduced or withdrawn; measured as ROI on SIU spend",
+  "Time to detect: days from FNOL (first notice of loss, the first report of a claim) to the fraud flag",
+  "Case cycle time and cases per investigator",
+  "Recoveries: restitution and civil judgments collected",
+  "Regulatory timeliness: share of fraud referrals filed inside the state's legal deadline",
+  "Customer friction: legitimate claims delayed or taken off straight-through processing (fully automated handling)"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Front-end screening at quote / application",
+   "what_happens": "Before a policy is issued, the insurer checks identity, prior claims history and application answers. It is looking for misrepresentation (lying to get a cheaper price, such as a false garaging address or hidden drivers), synthetic or stolen identities, ghost broking, and in life insurance, undisclosed medical history.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Prior-loss and underwriting history databases",
+     "example_vendors": [
+      "LexisNexis Risk Solutions (C.L.U.E.)",
+      "Verisk (A-PLUS)",
+      "MIB Group (US life; formerly the Medical Information Bureau)",
+      "MIB CUE (UK; run by the Motor Insurers' Bureau, unrelated to MIB Group)"
+     ]
+    },
+    {
+     "tool_type": "Identity / KYC and public-records verification",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "TransUnion",
+      "Experian",
+      "Equifax"
+     ]
+    },
+    {
+     "tool_type": "Shared application-fraud databases",
+     "example_vendors": [
+      "Synectics Solutions (National SIRA, UK)",
+      "Insurance Fraud Register (UK)",
+      "Cifas (UK)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML application / underwriting fraud scoring",
+     "example_vendors": [
+      "FRISS",
+      "Shift Technology",
+      "LexisNexis Risk Solutions",
+      "Quantexa"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Digital identity, document and device-risk intelligence (IP, device fingerprint, behaviour, ID-document and deepfake checks)",
+     "example_vendors": [
+      "LexisNexis ThreatMetrix",
+      "LexisNexis Risk Solutions (IDVerse, acquired 2025)",
+      "TransUnion TruValidate",
+      "Socure",
+      "Experian"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Voice-based risk assessment for underwriting interviews",
+     "example_vendors": [
+      "Clearspeed"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Adding checks slows digital quote flows, so conversion drops",
+    "Ghost brokers and synthetic identities use real-looking data",
+    "Privacy laws (GDPR, state laws) limit data sharing",
+    "LexisNexis/Insurance Post 2025/26 survey: identity and application fraud are the fastest-growing types"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Automated claim fraud scoring at FNOL",
+   "what_happens": "As soon as a claim is reported, the claims system runs it through business rules (red flags) and ML models that give it a suspicion score. At the same time the claim is usually sent to the ISO ClaimSearch consortium (step 3), and its match reports feed the score. Low scores are fast-tracked for payment. High scores raise an alert and pause automated payment. Claims are often re-scored as new information arrives, such as notes, bills and photos. In PIP, workers' comp and health, medical bill review checks each provider bill for upcoding (billing a pricier code than the service given), unbundling and phantom services.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Claims administration systems with built-in fraud rules",
+     "example_vendors": [
+      "Guidewire ClaimCenter",
+      "Duck Creek Claims",
+      "Sapiens",
+      "Majesco"
+     ]
+    },
+    {
+     "tool_type": "Business rules engines",
+     "example_vendors": [
+      "FICO Blaze Advisor",
+      "IBM Operational Decision Manager",
+      "Pega"
+     ]
+    },
+    {
+     "tool_type": "Medical bill review platforms (PIP / workers' comp) that flag coding and fee-schedule anomalies",
+     "example_vendors": [
+      "Enlyte (Mitchell)",
+      "CorVel",
+      "Optum"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML / hybrid claims fraud scoring",
+     "example_vendors": [
+      "Shift Technology",
+      "FRISS",
+      "SAS Detection and Investigation",
+      "Verisk (ClaimDirector)",
+      "Charlee.ai"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "NLP (text analytics) on adjuster notes, emails and call transcripts",
+     "example_vendors": [
+      "Charlee.ai",
+      "CLARA Analytics (workers' comp)",
+      "Sprout.ai",
+      "Shift Technology"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Provider and billing anomaly analytics (upcoding, phantom billing, medical mills)",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Shift Technology",
+      "Codoxo"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Call-centre voice authentication and synthetic-voice (deepfake) detection on phone FNOL",
+     "example_vendors": [
+      "Pindrop",
+      "Nuance Gatekeeper (Microsoft)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Too many false positives overload SIU capacity",
+    "Models drift as fraud tactics change",
+    "Pressure for straight-through processing creates blind spots",
+    "AI scrutiny from regulators: the NAIC model bulletin on AI (2023) and Colorado SB21-169 on unfair discrimination (own knowledge)"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Consortium and external data enrichment",
+   "what_happens": "Usually at or just after FNOL, alongside scoring, the claim is matched against industry-wide shared databases to find prior or duplicate claims at other insurers, the same vehicle claimed twice, or known bad actors. The match results feed the fraud score. The claim is also enriched with public records and open-source intelligence (OSINT, such as social media).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Cross-carrier claims consortium databases",
+     "example_vendors": [
+      "Verisk ISO ClaimSearch (US)",
+      "NICB (member data, vehicle theft and salvage records)",
+      "MIB CUE (UK)",
+      "Insurance Fraud Register (UK)",
+      "Synectics National SIRA (UK)"
+     ]
+    },
+    {
+     "tool_type": "Public records / people-search platforms",
+     "example_vendors": [
+      "LexisNexis Accurint",
+      "TransUnion TLOxp",
+      "Thomson Reuters CLEAR"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Entity resolution (working out which records are the same person or business)",
+     "example_vendors": [
+      "Quantexa",
+      "Senzing",
+      "SAS"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI-assisted social media / open-web intelligence",
+     "example_vendors": [
+      "Carpe (Carpe Data)",
+      "Skopenow",
+      "ShadowDragon"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Consortium coverage and timeliness are uneven",
+    "Name and address variations cause missed or false matches",
+    "Charges per query add up",
+    "Legal limits on social media use and pretexting (obtaining information under false pretences)"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Organised fraud ring / network detection",
+   "what_happens": "Analysts and graph tools link claims through shared phone numbers, addresses, bank accounts, IP addresses, clinics, lawyers, tow trucks and body shops. The aim is to expose rings: staged-accident gangs ('crash for cash' in the UK), medical mills (clinics billing for unneeded treatment) and fake-claim factories.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Link-analysis / visual investigation software",
+     "example_vendors": [
+      "i2 Analyst's Notebook (i2 Group, part of N. Harris Computer; formerly IBM)",
+      "Verisk NetMap",
+      "Palantir"
+     ]
+    },
+    {
+     "tool_type": "Graph databases (used for in-house builds)",
+     "example_vendors": [
+      "Neo4j",
+      "TigerGraph",
+      "Amazon Neptune"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Graph ML / network analytics that scores rings and communities",
+     "example_vendors": [
+      "Quantexa",
+      "Shift Technology",
+      "SAS Visual Investigator",
+      "SymphonyAI NetReveal (formerly BAE Systems NetReveal)",
+      "FRISS"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "One carrier sees only part of a ring that spans many insurers",
+    "Building link charts by hand takes days",
+    "Innocent shared attributes, such as a large apartment block or a busy hospital, create noise"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Triage and SIU referral / case creation",
+   "what_happens": "Model alerts and adjuster referrals land in an SIU queue. A triage investigator accepts the case, returns it to claims with guidance, or closes it. Accepted cases open a file in the SIU case management system. Many US states require an SIU, a written anti-fraud plan and regular anti-fraud training for claims staff, for example NY 11 NYCRR 86 and California 10 CCR 2698.30 (own knowledge).",
+   "non_ai_tools": [
+    {
+     "tool_type": "SIU case management / investigation workflow",
+     "example_vendors": [
+      "Case IQ (formerly i-Sight)",
+      "Pega Case Management",
+      "Guidewire ClaimCenter SIU features",
+      "SAS Visual Investigator",
+      "FRISS",
+      "Clue (UK investigation management)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML alert prioritisation with explainable reason codes",
+     "example_vendors": [
+      "Shift Technology",
+      "FRISS",
+      "SAS",
+      "Verisk"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI referral / claim-file summaries for triage",
+     "example_vendors": [
+      "Shift Technology",
+      "Verisk",
+      "Microsoft Foundry / Azure OpenAI (in-house builds)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Referral volume exceeds investigator capacity",
+    "Adjuster referral quality varies",
+    "SIU talent gap: a top concern in Verisk's 2024 SIU survey",
+    "Regulatory reporting deadlines can start running at triage"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Investigation and evidence gathering",
+   "what_happens": "Investigators interview claimants and witnesses, take recorded statements, request EUOs (conducted by counsel), pull medical and repair records, run background checks, order surveillance, and verify facts against weather, telematics and vehicle crash-data records. Findings are logged in the case file.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Outsourced field investigation and surveillance",
+     "example_vendors": [
+      "CoventBridge Group",
+      "Ethos Risk Services",
+      "Sedgwick",
+      "Crawford & Company"
+     ]
+    },
+    {
+     "tool_type": "Weather and loss-verification data",
+     "example_vendors": [
+      "Cotality (formerly CoreLogic)",
+      "Verisk",
+      "DTN"
+     ]
+    },
+    {
+     "tool_type": "Vehicle crash-data retrieval and telematics",
+     "example_vendors": [
+      "Bosch CDR",
+      "CCC Intelligent Solutions",
+      "Cambridge Mobile Telematics"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI investigator copilots and medical-record summarisation",
+     "example_vendors": [
+      "Verisk (Discovery Navigator)",
+      "Shift Technology",
+      "Owl.co (life/disability)",
+      "CLARA Analytics",
+      "Wisedocs"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "Agentic AI investigation assistants that gather evidence and draft SIU case packets",
+     "example_vendors": [
+      "Shift Technology (SIU agents)",
+      "Hesper AI"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "AI OSINT / social media evidence discovery",
+     "example_vendors": [
+      "Carpe (Carpe Data)",
+      "Skopenow",
+      "Owl.co"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Voice risk analysis on claimant interviews",
+     "example_vendors": [
+      "Clearspeed"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Labour-intensive and costly, especially surveillance",
+    "Medical files can run to thousands of pages",
+    "Unfair-claims-practices laws cap delays, and a wrong denial risks a bad-faith lawsuit",
+    "Privacy and pretexting rules"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Document and photo forensics",
+   "what_happens": "Submitted photos, videos, invoices, receipts, medical bills and estimates are checked for editing, reuse from earlier claims, and AI generation (deepfakes, or cheap edits sometimes called 'shallowfakes'). Complex losses such as fires, big business claims or suspicious accounts go to forensic engineers and accountants.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Forensic engineering and accounting experts",
+     "example_vendors": [
+      "J.S. Held",
+      "Rimkus",
+      "EFI Global",
+      "S-E-A",
+      "MDD Forensic Accountants"
+     ]
+    },
+    {
+     "tool_type": "Metadata / EXIF review and reverse image search (manual)",
+     "example_vendors": [
+      "ExifTool / FotoForensics",
+      "Google Lens",
+      "TinEye"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Digital media forensics / deepfake and document-tamper detection",
+     "example_vendors": [
+      "Verisk Digital Media Forensics (incl. ISO ClaimSearch duplicate-image matching)",
+      "Attestiv",
+      "Truepic (photo provenance at capture)",
+      "Resistant AI"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Computer-vision damage assessment that flags inconsistent or recycled damage",
+     "example_vendors": [
+      "Tractable",
+      "CCC Intelligent Solutions",
+      "Verisk"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "GenAI editing tools make fakes cheap",
+    "Only 32% of insurers are very confident they could spot a deepfake, and 99% have seen manipulated or AI-altered documents (Verisk, March 2026)",
+    "Messaging apps strip metadata",
+    "Forensics shows tampering but cannot prove an invoice amount is false"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Decision, resolution and recovery",
+   "what_happens": "Possible outcomes: pay, negotiate the claim down, claimant withdraws, deny, rescind the policy, or sue for civil recovery and restitution. Savings are documented. Confirmed outcomes are fed back as labels to retrain the scoring models.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Legal / matter management",
+     "example_vendors": [
+      "Wolters Kluwer ELM",
+      "Mitratech",
+      "Onit"
+     ]
+    },
+    {
+     "tool_type": "SIU savings and performance reporting (BI dashboards)",
+     "example_vendors": [
+      "Microsoft Power BI",
+      "Tableau",
+      "Qlik"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Model monitoring and outcome-feedback retraining (MLOps)",
+     "example_vendors": [
+      "SAS",
+      "Databricks",
+      "DataRobot",
+      "Shift Technology"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Litigation-risk prediction on disputed claims",
+     "example_vendors": [
+      "CLARA Analytics",
+      "Charlee.ai"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "'Soft' savings are hard to measure credibly",
+    "Outcome labels for training are sparse and slow to arrive",
+    "Prosecutions are rare, so deterrence is weak",
+    "Wrongful denials bring bad-faith litigation",
+    "Payment redirection: fraudsters change the payee's bank details just before payout"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Regulatory fraud reporting and intelligence sharing",
+   "what_happens": "Most US states require insurers to report suspected fraud to the state fraud bureau within a set period, often 30-60 days. Reports are commonly filed through the NAIC Online Fraud Reporting System or NICB, alongside annual SIU and anti-fraud-plan reports. Insurers selling covered products (mainly permanent life insurance and annuities) file SARs (suspicious activity reports) with FinCEN for anti-money-laundering. UK insurers share intelligence through the IFB and IFR. (Own knowledge.)",
+   "non_ai_tools": [
+    {
+     "tool_type": "Fraud referral and reporting portals",
+     "example_vendors": [
+      "NAIC Online Fraud Reporting System (OFRS)",
+      "NICB referral via ISO ClaimSearch",
+      "State fraud bureau portals",
+      "FinCEN BSA E-Filing"
+     ]
+    },
+    {
+     "tool_type": "UK industry intelligence bodies",
+     "example_vendors": [
+      "Insurance Fraud Bureau (IFB)",
+      "Insurance Fraud Register (IFR)",
+      "City of London Police IFED"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI drafting of referral narratives and regulatory reports",
+     "example_vendors": [
+      "Shift Technology",
+      "SAS",
+      "Microsoft Foundry / Azure OpenAI (in-house builds)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "50+ different state forms and deadlines",
+    "The same case is reported to several bodies",
+    "Little feedback from law enforcement",
+    "Narratives are written by hand"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Claims administration system: the claim file of record (Guidewire ClaimCenter, Duck Creek Claims, Sapiens, in-house mainframes)",
+  "Policy administration system: application and policy data (Guidewire PolicyCenter, Duck Creek Policy)",
+  "SIU case management system (Case IQ, FRISS, Shift Technology, SAS Visual Investigator, Pega, or the SIU module of the claims system)",
+  "Industry consortium databases: Verisk ISO ClaimSearch and NICB (US), MIB Group (US life), CUE (run by the UK Motor Insurers' Bureau), Insurance Fraud Register and National SIRA (UK)",
+  "Fraud analytics data warehouse / lake holding model scores and alerts (Snowflake, Databricks, SAS)",
+  "Legal / matter management (Wolters Kluwer ELM, Mitratech)",
+  "Regulatory reporting portals: NAIC OFRS, state fraud bureau systems, FinCEN BSA E-Filing"
+ ],
+ "data_inputs": [
+  "Claim data: FNOL details, loss description, adjuster notes, reserves, payments",
+  "Policy / application data: inception date, coverage changes, payment history, agent or broker",
+  "Prior-claim history from consortium databases (ISO ClaimSearch, C.L.U.E., A-PLUS, CUE)",
+  "Identity, public-records, device and IP data",
+  "Provider and vendor bills: medical codes (CPT/ICD), repair estimates, tow and storage invoices",
+  "Photos, videos and PDFs (invoices, receipts, medical records)",
+  "Telematics, vehicle crash-data recorder output, weather and geolocation",
+  "Social media / open-source intelligence",
+  "Watchlists: known-fraudster registers, sanctions (OFAC)",
+  "Recorded statements, call audio, EUO transcripts"
+ ],
+ "adoption_facts": [
+  "2022 (survey taken Oct-Nov 2021): 80% of insurers in the Coalition Against Insurance Fraud / SAS 'State of Insurance Fraud Technology' study used predictive modelling against fraud, up from 55% in 2018, and 88% used automated red flags, the most-used anti-fraud technology. Source: SAS press release / Help Net Security, Jan 2022; Insurance Journal, Feb 2022.",
+  "2024: In Verisk's survey of 44 SIU leaders (March 2024, IFM Conference), generative AI (36%) and AI predictive analytics (34%) were the top technology trends of interest. 39% planned slightly more and 18% significantly more anti-fraud tech spending. Source: Carrier Management, Aug 2024.",
+  "2024: In a Deloitte survey (June 2024), 35% of insurance executives put fraud detection among their top five areas for gen AI development over the next year. Deloitte's 2025 predictions also estimate AI could save P&C insurers $80B-$160B by 2032 (the savings figure is from own knowledge of the report; not re-verified). Source: Deloitte Insights / Insurance Journal, June 2025.",
+  "2025: LexisNexis Risk Solutions bought IDVerse, a UK document-authentication and deepfake-detection firm (Feb 2025), to strengthen these checks for insurers. Source: industry vendor round-ups (secondary).",
+  "2026 (published 17 Mar 2026; fieldwork Dec 2025-Jan 2026): In Verisk's State of Insurance Fraud study of 300 US claims professionals at manager level or above (P&C, life and reinsurance companies and TPAs), 99% had encountered manipulated or AI-altered documentation and 98% said AI tools are driving a rise in digital fraud. Insurers facing digital media fraud reported using vendor AI detection (65%), consumer AI image detectors (58%), internal AI tools (50%) and manual review (44%). Only 32% were very confident they could spot a deepfake, and 43% very confident they could check digital media authenticity at scale. In a parallel consumer survey, 36% would consider digitally altering a claim image or document. Source: Verisk press release; Reinsurance News.",
+  "2026: FRISS 'State of Insurance Fraud 2026' (chapter 1): 58% of respondents said fraud schemes had grown in volume or complexity. Source: FRISS.",
+  "2026: Vendors moved to agentic AI for claims and SIU work. Carpe launched Carpe Claims, a suite of three AI products (July 2026). CLARA Analytics launched an agentic claims platform for casualty and workers' comp (Sept 2026). Start-up Hesper AI raised a $1.5M pre-seed round for an AI agent that runs flagged claims through the SIU workflow. Source: FinTech Global; Reinsurance News; Signalbase (vendor claims unverified).",
+  "2022: The Coalition Against Insurance Fraud estimated US insurance fraud at $308.6B a year (life $74.7B, Medicare/Medicaid $68.7B, P&C $45B). Rutgers (2024) criticises the method. Source: Coalition Against Insurance Fraud / CSU Global."
+ ],
+ "lines_of_business_notes": "P&C personal (auto, home): highest volume and most automated. Typical schemes: staged crashes, soft-tissue injury build-up, padded contents claims, PIP medical mills (NY, FL, MI), false garaging addresses, UK 'crash for cash'. Heaviest users of consortium data and ML scoring. P&C commercial/specialty: fewer, larger claims. Schemes include workers' comp malingering and provider billing fraud, premium fraud (understating payroll or misclassifying staff), arson, cargo theft and inflated business-interruption claims. More manual work and more forensic accountants and engineers. Life & annuity: application misrepresentation (checked against MIB), faked deaths, STOLI (stranger-originated life insurance, policies taken out by investors on someone else's life), elder exploitation and annuity account takeover; AML/SAR duties apply. Health: the largest dollar pool. Usually called 'payment integrity': pre-payment claim editing for upcoding and phantom billing (vendors such as Cotiviti, Optum, Codoxo), with NHCAA and CMS/HHS-OIG for government programmes. Reinsurance: no frontline investigation. It relies on the cedant's (the insurer that passed on the risk) SIU controls, plus claims audits and contract wording. (Mostly own knowledge.)",
+ "sources": [
+  "https://www.deloitte.com/us/en/insights/industry/financial-services/financial-services-industry-predictions/2025/ai-to-fight-insurance-fraud.html",
+  "https://www.insurancejournal.com/magazines/mag-features/2025/06/16/827428.htm",
+  "https://www.verisk.com/resources/campaigns/verisk-state-of-insurance-fraud-study/",
+  "https://www.verisk.com/company/newsroom/ai-editing-tools-are-fueling-a-new-era-of-insurance-fraud-according-to-new-research-from-verisk/",
+  "https://s29.q4cdn.com/767340216/files/doc_news/AI-Editing-Tools-Are-Fueling-a-New-Era-of-Insurance-Fraud-According-to-New-Research-from-Verisk-2026.pdf",
+  "https://www.reinsurancene.ws/ai-editing-tools-linked-to-rising-insurance-fraud-verisk-reports",
+  "https://www.verisk.com/insurance/products/claimsearch/image-forensics-solutions/",
+  "https://www.verisk.com/blog/digital-media-forensics-joins-the-guidewire-marketplace/",
+  "https://www.verisk.com/blog/challenges-in-insurance-claim-fraud-management/",
+  "https://www.carriermanagement.com/features/2024/08/13/265302.htm",
+  "https://sas.com/en_ae/news/press-releases/2022/january/coalition-insurance-fraud-tech-study-2021.html",
+  "https://www.helpnetsecurity.com/2022/01/28/insurance-fraud-technology/",
+  "https://www.insurancejournal.com/magazines/mag-features/2022/02/07/652548.htm",
+  "https://insurancefraud.org/wp-content/uploads/The-Impact-of-Insurance-Fraud-on-the-U.S.-Economy-Report-2022-8.26.2022.pdf",
+  "https://crr.rutgers.edu/wp-content/uploads/sites/22/Misinformation-About-Insurance-Fraud-11-2024.pdf",
+  "https://content.naic.org/insurance-topics/insurance-fraud",
+  "https://www.friss.com/downloads/the-state-of-insurance-fraud-2026-chapter-1",
+  "https://risk.lexisnexis.co.uk/insights-resources/white-paper/insurance-fraud-survey-report",
+  "https://a-us.storyblok.com/f/1012896/x/f38bea8177/insurance-fraud-detection-solutions-property-and-casualty-insurance-2024-edition-report-2.pdf (Celent 2024 P&C fraud detection vendor report)",
+  "https://insuranceaitools.pages.dev/guides/friss-vs-shift-technology/",
+  "https://www.resemble.ai/resources/deepfake-detection-tools-insurance-industry",
+  "https://fintech.global/2026/07/22/carpe-debuts-carpe-claims-with-three-new-ai-products/",
+  "https://fintech.global/2026/09/23/clara-analytics-launches-agentic-ai-claims-workforce/",
+  "https://www.trysignalbase.com/news/funding/hesper-ai-raises-1-5m-pre-seed-round",
+  "https://www.shift-technology.com/hubfs/2026%20Website%20Refresh/2026%20Solutions%20Spec%20Sheets/Shift%20Fraud%20%26%20Risk%20(EN).pdf?hsLang=en",
+  "https://itexus.com/insurance-fraud-detection-companies/ (secondary source for the LexisNexis-IDVerse deal)",
+  "NOTE: WebFetch was blocked by the session's network allowlist in both the authoring and review passes (verisk.com, sas.com, carriermanagement.com, deloitte.com and storyblok.com would not resolve), so the facts above come from search-result snippets. Unsourced items rest on industry knowledge: vendor product names and owners (for example Verisk A-PLUS, SymphonyAI NetReveal, i2/N. Harris, Microsoft Foundry), state SIU rules (NY 11 NYCRR 86, CA 10 CCR 2698.30), the NAIC OFRS and FinCEN SAR process, UK bodies (IFB, IFR, CUE, IFED, National SIRA), and the Deloitte $80B-$160B figure."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[0].non_ai_tools[0] (prior-loss databases)",
+    "problem": "'Verisk (ISO ClaimSearch underwriting)' is mislabelled. ISO ClaimSearch is Verisk's claims-side database. Verisk's prior-loss database for underwriting, the counterpart to LexisNexis C.L.U.E., is A-PLUS.",
+    "fix": "Replaced with 'Verisk (A-PLUS)'."
+   },
+   {
+    "where": "steps[0], steps[2], systems_of_record, data_inputs",
+    "problem": "'MIB Group (US life)' and 'MIB CUE (UK)' look like one organisation. They are not: MIB Group is the former Medical Information Bureau; CUE is run by the UK Motor Insurers' Bureau.",
+    "fix": "Added a short note to each to tell them apart; added A-PLUS to data_inputs."
+   },
+   {
+    "where": "roles[1], roles[7], steps[5].what_happens",
+    "problem": "Investigators are said to 'run EUOs'. In US practice an EUO is usually conducted by coverage or fraud counsel. The SIU investigator arranges it and attends, and takes recorded statements themselves.",
+    "fix": "Investigator now 'arranges' EUOs that counsel conducts; counsel now 'conducts EUOs'."
+   },
+   {
+    "where": "steps[1] / steps[2] sequencing",
+    "problem": "Consortium matching is shown as happening after scoring. In fact the claim goes to ISO ClaimSearch at or just after FNOL (first notice of loss), alongside scoring, and the matches feed the score (Verisk ClaimDirector, for example, uses ClaimSearch data).",
+    "fix": "Kept the step order but changed both what_happens texts to say the two run in parallel and the matches feed the score."
+   },
+   {
+    "where": "steps[2].non_ai_tools[0] (consortium databases)",
+    "problem": "'LexisNexis Claims Datafill' is a tool that pre-fills claim data at FNOL, not a cross-carrier consortium database (reviewer's own knowledge; not checked online).",
+    "fix": "Replaced with Synectics National SIRA, which also covers claims; clarified what NICB data covers."
+   },
+   {
+    "where": "steps[6].non_ai_tools[1]",
+    "problem": "'Verisk ISO ClaimSearch image matching' is computer-vision duplicate detection, so it is AI and should not be in the non-AI row.",
+    "fix": "Moved it into the AI row as part of Verisk Digital Media Forensics; the non-AI row now has manual tools (ExifTool / FotoForensics, Google Lens, TinEye)."
+   },
+   {
+    "where": "steps[3] network analytics",
+    "problem": "Verisk NetMap was listed as both non-AI link analysis and AI graph ML; it is mainly link analysis and visualisation. SymphonyAI NetReveal (formerly BAE Systems NetReveal), widely used by UK insurers for network fraud analytics, was missing.",
+    "fix": "Removed NetMap from the AI row and added SymphonyAI NetReveal; noted that i2 belongs to N. Harris and used to be IBM."
+   },
+   {
+    "where": "steps[1] (FNOL scoring)",
+    "problem": "Medical bill review is missing, although a medical / billing reviewer role is listed. Bill review in PIP (personal injury protection) and workers' comp is a main fraud control. Phone-FNOL voice and deepfake checks are also missing.",
+    "fix": "Added bill review (Enlyte (Mitchell), CorVel, Optum), provider / billing anomaly AI (CLARA, Shift, Codoxo) and call-centre voice / synthetic-voice detection (Pindrop, Nuance Gatekeeper); updated what_happens."
+   },
+   {
+    "where": "steps[0].ai_tools[1]",
+    "problem": "Missing a 2025 move: LexisNexis Risk Solutions bought IDVerse (February 2025) for document checks and deepfake detection in insurance.",
+    "fix": "Added LexisNexis (IDVerse) to the digital identity row and an adoption fact."
+   },
+   {
+    "where": "steps[5] (investigation)",
+    "problem": "Missing the 2025-2026 agentic AI tools for investigation (Shift Technology's SIU agents, start-up Hesper AI), Wisedocs for medical-record summaries, and Ethos Risk Services, a major US surveillance firm.",
+    "fix": "Added an agentic investigation-assistant row (pilot/emerging) and the extra vendors."
+   },
+   {
+    "where": "steps[6].non_ai_tools[0]",
+    "problem": "The tool type covers forensic accountants, but every vendor listed is mainly an engineering firm.",
+    "fix": "Added MDD Forensic Accountants."
+   },
+   {
+    "where": "steps[4].ai_tools[1], steps[8].ai_tools[0]",
+    "problem": "Azure OpenAI is now sold inside Microsoft Foundry (renamed from Azure AI Foundry in 2025; reviewer's own knowledge).",
+    "fix": "Renamed to 'Microsoft Foundry / Azure OpenAI (in-house builds)'."
+   },
+   {
+    "where": "adoption_facts[3], steps[6].pain_points",
+    "problem": "The 2026 Verisk fact is right but vague. Search confirmed: published 17 March 2026, fieldwork December 2025 to January 2026, 300 US claims professionals at manager level or above in P&C, life, reinsurance and TPAs; 32% very confident they could spot a deepfake, 43% very confident they could check authenticity at scale, 99% had seen manipulated documents. The 65/58/50/44% usage figures were not found again.",
+    "fix": "Made the wording more precise and added the confirmed numbers and source."
+   },
+   {
+    "where": "adoption_facts[0]",
+    "problem": "Confirmed (80% predictive modelling, up from 55% in 2018; 88% automated red flags); survey taken October-November 2021.",
+    "fix": "Added survey timing and the Insurance Journal source."
+   },
+   {
+    "where": "adoption_facts (omission)",
+    "problem": "No 2026 facts on the shift to agentic AI in claims and SIU work.",
+    "fix": "Added Carpe Claims (July 2026), CLARA agentic platform (September 2026) and Hesper AI's pre-seed round. These come from trade press and vendor material."
+   },
+   {
+    "where": "summary; steps[4]; steps[7].pain_points; steps[8]",
+    "problem": "Smaller gaps: fraud by agents, vendors and employees; required annual anti-fraud training for claims staff; payee bank details changed before payout; the SAR (suspicious activity report) duty covers only certain products.",
+    "fix": "Added a short phrase for each."
+   }
+  ]
+ }
+}
