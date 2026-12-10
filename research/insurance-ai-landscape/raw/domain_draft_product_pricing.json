@@ -1,0 +1,669 @@
+{
+ "id": "product_pricing",
+ "name": "Product development, pricing & actuarial",
+ "summary": "This is the \"factory\" side of insurance: deciding what to sell, what to charge for it, and proving to regulators and investors that the price is adequate, not excessive, and not unfairly discriminatory. Actuaries (statisticians licensed by professional bodies) build the models that estimate future claims, product managers turn those into rate tables and policy wording, and compliance teams file both with state regulators before anything can be sold. Getting this right drives the loss ratio (claims paid divided by premium), which is the single biggest lever on an insurer's profit; getting it wrong (under-pricing a book for two years) is how carriers go insolvent.",
+ "roles": [
+  "Pricing actuary (P&C: Fellow/Associate of the Casualty Actuarial Society; life/health: Society of Actuaries)",
+  "Reserving / valuation actuary (estimates money owed on claims already incurred)",
+  "Capital / risk actuary (economic capital, Solvency II, ORSA)",
+  "Product manager / product owner (owns the P&L for a line, e.g. homeowners in Texas)",
+  "Rate developer / rating analyst (turns actuarial output into rating-engine tables and rules)",
+  "Forms & compliance analyst / state filing specialist (SERFF filings, regulator objections)",
+  "Data scientist / predictive modeler",
+  "Underwriting director (sign-off on appetite and rules)",
+  "Chief Actuary / Chief Pricing Officer",
+  "Regulator-side rate & form reviewer (state Department of Insurance)"
+ ],
+ "kpis": [
+  "Loss ratio (claims / earned premium) and combined ratio (loss + expense ratio; <100% = underwriting profit)",
+  "Rate adequacy / rate indication vs. rate taken (how much rate the data says you need vs. what you filed)",
+  "Speed to market / time to file-and-implement a rate change (often 6-18 months end-to-end in US personal lines)",
+  "Regulatory approval rate and number of objections per filing",
+  "Lift / Gini of pricing model (how well it separates good and bad risks)",
+  "Retention and conversion (quote-to-bind) by price segment; price elasticity",
+  "Reserve adequacy / prior-year development (did past reserves prove too low or too high)",
+  "Solvency ratio / SCR coverage (Solvency II), RBC ratio (US)",
+  "Model run time and number of models in production (operational)",
+  "Premium growth at target profitability"
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS) and its embedded or stand-alone rating engine (where the filed rates actually execute): Guidewire PolicyCenter, Duck Creek Policy/Rating, Majesco, Sapiens, Insurity, EIS, Socotra",
+  "Actuarial modelling platforms: Akur8, Earnix, WTW Radar/Emblem (P&C); Moody's AXIS, FIS Prophet, Milliman Integrate (life)",
+  "Reserving systems: WTW ResQ, Arius (Milliman, now Akur8), Addactis IBNRS",
+  "Capital models: WTW Igloo, Aon ReMetrica/Tyche, Moody's RiskIntegrity",
+  "SERFF (NAIC's System for Electronic Rates and Forms Filing) and the Interstate Insurance Compact as the regulatory record of what was filed and approved",
+  "Forms libraries: Verisk ISO forms + Mozart Form Composer",
+  "Enterprise data warehouse / lakehouse (Snowflake, Databricks, SQL Server) feeding actuarial data marts",
+  "Excel (still a de facto system of record for many rate indications and reserve reviews)"
+ ],
+ "data_inputs": [
+  "Internal policy and claims history: exposures, premiums, paid/incurred losses by accident year (loss development triangles)",
+  "Rating variables per risk: age, territory/ZIP, vehicle, construction, protection class, credit-based insurance score, prior claims",
+  "Third-party data: Verisk ISO loss costs and advisory rates, LexisNexis Risk Solutions, TransUnion, CoreLogic/Cotality property data, MVRs, aerial imagery",
+  "Catastrophe model output (AAL, PML) from Verisk Touchstone or Moody's RMS",
+  "Competitor rate filings and rate comparisons (SERFF public access, Quadrant MapPro, Perr & Knight)",
+  "Economic assumptions: inflation / loss trend, investment yields, mortality & lapse tables (life), medical cost trend (health)",
+  "Reinsurance treaty terms and costs",
+  "Expense allocations and target profit/cost of capital",
+  "Regulatory constraints: state rating laws, prohibited variables, prior-approval vs file-and-use status"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Market research, product concept & business case",
+   "what_happens": "Product managers and actuaries identify a gap (new coverage, new state, new segment), size the opportunity, benchmark competitor rates and filings, and get approval for a business case and project plan. CAS workshops list research & development, business case, process/roles, project plan and post-launch evaluation as the success factors of a product launch.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Competitive rate & filing intelligence",
+     "example_vendors": [
+      "Quadrant Information Services (MapPro, InsureWatch)",
+      "Perr & Knight (StateFilings.com / filing research)",
+      "S&P Global Market Intelligence",
+      "SERFF Public Access (free state filing search)",
+      "AM Best"
+     ]
+    },
+    {
+     "tool_type": "Product management & collaboration",
+     "example_vendors": [
+      "Atlassian Jira / Confluence",
+      "Microsoft Excel / PowerPoint",
+      "Smartsheet"
+     ]
+    },
+    {
+     "tool_type": "Bureau / advisory content",
+     "example_vendors": [
+      "Verisk ISO (advisory loss costs, forms, rules)",
+      "NCCI (workers comp)",
+      "AAIS"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "LLM-based competitor filing mining (read thousands of SERFF PDFs to extract rate changes, objections, variables)",
+     "example_vendors": [
+      "Milliman (LLM filing-analysis service)",
+      "Verisk ISO",
+      "In-house copilots on Azure OpenAI / Anthropic"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "GenAI market-research assistants",
+     "example_vendors": [
+      "Microsoft 365 Copilot",
+      "ChatGPT Enterprise",
+      "Perplexity Enterprise"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Competitor filings are unstructured PDFs; comparing them is manual and slow",
+    "Business cases rely on judgement about regulatory approval odds, which vary by state",
+    "Product, actuarial and IT are often in different reporting lines with different incentives"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Data assembly & experience analysis",
+   "what_happens": "Analysts pull policy, premium and claims history into loss development triangles (claims by accident year vs. months of maturity), clean it, add external data and compute trends (loss cost inflation, frequency, severity). This is often 50%+ of pricing effort.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Data warehouse / lakehouse",
+     "example_vendors": [
+      "Snowflake",
+      "Databricks",
+      "Microsoft SQL Server / Azure Synapse",
+      "Oracle"
+     ]
+    },
+    {
+     "tool_type": "ETL, data prep & BI",
+     "example_vendors": [
+      "Alteryx",
+      "Informatica",
+      "Microsoft Power BI",
+      "Tableau",
+      "SAS"
+     ]
+    },
+    {
+     "tool_type": "Statistical / actuarial programming",
+     "example_vendors": [
+      "R",
+      "Python",
+      "SAS",
+      "Microsoft Excel / VBA"
+     ]
+    },
+    {
+     "tool_type": "Third-party risk data",
+     "example_vendors": [
+      "Verisk ISO",
+      "LexisNexis Risk Solutions",
+      "TransUnion",
+      "Cotality (CoreLogic)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML data-quality, anomaly detection & automated feature engineering",
+     "example_vendors": [
+      "Databricks",
+      "DataRobot",
+      "H2O.ai",
+      "Akur8 (data prep module)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI coding / SQL assistants for actuaries",
+     "example_vendors": [
+      "GitHub Copilot",
+      "Microsoft Copilot",
+      "Snowflake Cortex",
+      "Databricks Assistant"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "WTW 2026: 42% of insurers cite poor data quality/accessibility and weak IT support as the top barrier to analytics",
+    "Legacy policy systems store data in inconsistent formats across lines and acquisitions",
+    "Spreadsheets remain the glue; manual reconciliation introduces errors"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Actuarial pricing: rate indication & risk modelling",
+   "what_happens": "Actuaries estimate how much total premium is needed (the overall rate indication) and how to spread it across risks using GLMs (generalized linear models, the industry-standard regression) or increasingly ML models; cat models supply expected hurricane/earthquake losses; life/health actuaries project cash flows with mortality, lapse and medical-trend assumptions.",
+   "non_ai_tools": [
+    {
+     "tool_type": "GLM / statistical modelling",
+     "example_vendors": [
+      "WTW Emblem (part of Radar)",
+      "SAS",
+      "R (glm, mgcv)",
+      "Python (statsmodels, scikit-learn)",
+      "Microsoft Excel"
+     ]
+    },
+    {
+     "tool_type": "Life & health cash-flow / pricing models",
+     "example_vendors": [
+      "Moody's AXIS",
+      "FIS Prophet (Insurance Risk Suite)",
+      "Milliman Integrate (ex MG-ALFA)",
+      "RNA Analytics R3S",
+      "Milliman Health Cost Guidelines"
+     ]
+    },
+    {
+     "tool_type": "Catastrophe models",
+     "example_vendors": [
+      "Verisk Touchstone / Touchstone Re",
+      "Moody's RMS (Intelligent Risk Platform)",
+      "Oasis LMF (open source)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML-native pricing platforms (transparent/constrained ML that produces regulator-readable GLM-like outputs)",
+     "example_vendors": [
+      "Akur8",
+      "Earnix",
+      "WTW Radar",
+      "hyperexponential hx Renew (commercial/specialty)",
+      "Quantee"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "AutoML / gradient boosting for risk segmentation (usually as challenger models)",
+     "example_vendors": [
+      "DataRobot",
+      "H2O.ai",
+      "Databricks ML",
+      "Amazon SageMaker"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI for model documentation & peer review",
+     "example_vendors": [
+      "Microsoft Copilot",
+      "Anthropic Claude / OpenAI (in-house)",
+      "PwC / EY actuarial GenAI accelerators"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "US regulators often require models to be explainable; black-box ML is hard to file",
+    "hyperexponential 2025: 38% of actuaries cite lack of underwriter/business buy-in as a blocker to deploying pricing models",
+    "Model risk governance lagging behind adoption (MIT-SOA 2025/26 study)"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Rate structure, rating algorithm & price positioning",
+   "what_happens": "Modelled risk costs are converted into a rating algorithm (base rates x relativity tables x rules) that a rating engine can execute; the team tests competitiveness, expected retention and dislocation (how many customers get big increases) and chooses the final rate plan.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Stand-alone rating engines",
+     "example_vendors": [
+      "Earnix Enterprise Rating",
+      "Duck Creek Rating",
+      "CGI Ratabase",
+      "Verisk Sequel Rulebook",
+      "WTW Radar Live",
+      "Guidewire PricingCenter / Rating"
+     ]
+    },
+    {
+     "tool_type": "Bureau rating content (pre-built filed tables)",
+     "example_vendors": [
+      "Verisk ISO Electronic Rating Content (ERC)",
+      "NCCI",
+      "Zywave"
+     ]
+    },
+    {
+     "tool_type": "Competitive rate comparison / impact analysis",
+     "example_vendors": [
+      "Quadrant MapPro",
+      "Perr & Knight",
+      "Microsoft Excel"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Price optimization / demand & elasticity modelling (constrained in many US states; common in UK/EU)",
+     "example_vendors": [
+      "Earnix",
+      "WTW Radar",
+      "Akur8",
+      "Quantee"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Model-to-rating-engine deployment (no manual re-coding of relativities)",
+     "example_vendors": [
+      "Akur8 (Deploy)",
+      "Earnix",
+      "Guidewire PricingCenter (launched Oct 2025)",
+      "hyperexponential"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Translating actuarial logic into rating-engine code is manual; a one-cent discrepancy is a compliance issue",
+    "Legacy rating engines need extensive coding/testing for minor changes",
+    "Price optimization is restricted or banned in several US states (unfair discrimination concerns)"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Policy forms & wording drafting",
+   "what_happens": "Product and legal teams write or adapt the contract language (forms, endorsements) for the product, usually starting from ISO standard forms, and check consistency with regulator-approved wording and other states' versions.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Standard forms libraries",
+     "example_vendors": [
+      "Verisk ISO forms",
+      "AAIS",
+      "NCCI (workers comp forms)"
+     ]
+    },
+    {
+     "tool_type": "Forms composition & lifecycle management",
+     "example_vendors": [
+      "Verisk Mozart Form Composer",
+      "Smart Communications",
+      "Quadient Inspire",
+      "OpenText Exstream"
+     ]
+    },
+    {
+     "tool_type": "Document management",
+     "example_vendors": [
+      "Microsoft Word / SharePoint",
+      "OpenText",
+      "Box"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI policy-language search, drafting & comparison",
+     "example_vendors": [
+      "Verisk Mozart (GenAI features)",
+      "Microsoft Copilot",
+      "Harvey / in-house legal LLMs",
+      "Cytora (wording analytics)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Thousands of state-specific form variants; version control is hard",
+    "Ambiguous wording shows up years later as coverage litigation",
+    "Form changes trigger refiling in every affected state"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Regulatory rate & form filing",
+   "what_happens": "The compliance team packages actuarial memoranda, rate tables and forms and files them with each state insurance department through SERFF (the NAIC's System for Electronic Rates and Forms Filing); regulators review under prior-approval, file-and-use or use-and-file rules and issue objections the actuary must answer. Review can add months between pricing analysis and implementation.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Regulatory filing portals",
+     "example_vendors": [
+      "SERFF (NAIC)",
+      "Interstate Insurance Product Regulation Commission (Compact, life/annuity)",
+      "State DOI portals"
+     ]
+    },
+    {
+     "tool_type": "Filing management / compliance tracking",
+     "example_vendors": [
+      "FilingRamp",
+      "Oracle Insurance Compliance Tracker",
+      "Perr & Knight StateFilings.com",
+      "Wolters Kluwer compliance"
+     ]
+    },
+    {
+     "tool_type": "Outsourced filing & actuarial consulting",
+     "example_vendors": [
+      "Perr & Knight",
+      "Milliman",
+      "Pinnacle Actuarial Resources",
+      "WTW",
+      "Oliver Wyman"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "LLM analysis of regulator objections & filing drafting assistants",
+     "example_vendors": [
+      "Milliman (LLM filing analysis)",
+      "In-house GenAI on Azure OpenAI / Anthropic",
+      "Verisk Mozart + FilingRamp integration"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "Regulator-side AI review of pricing GLMs (NAIC Model Review Team experiments)",
+     "example_vendors": [
+      "NAIC",
+      "State DOIs (e.g. Connecticut AI questionnaires)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "50 different state rulebooks; prior-approval states can take 6+ months",
+    "Several states now require disclosure of AI/ML used in rate models, adding review cycles",
+    "SERFF itself is mid-modernization (first new release March 2025)"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Implementation in core systems, testing & launch",
+   "what_happens": "Approved rates, rules and forms are configured into the policy administration system / rating engine, regression-tested against the filed rate pages, and released to agents and digital channels on the approved effective date.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Policy administration systems (PAS)",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Majesco",
+      "Sapiens",
+      "Insurity",
+      "EIS",
+      "Socotra"
+     ]
+    },
+    {
+     "tool_type": "Test automation & rating QA",
+     "example_vendors": [
+      "Tricentis",
+      "Selenium",
+      "UiPath",
+      "ValueMomentum (rating QA services)"
+     ]
+    },
+    {
+     "tool_type": "System integrators",
+     "example_vendors": [
+      "Accenture",
+      "Cognizant",
+      "EY",
+      "PwC",
+      "Capgemini"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI-assisted rate testing and configuration (auto-generate test cases, compare engine vs. filed tables)",
+     "example_vendors": [
+      "Guidewire PricingCenter",
+      "Earnix",
+      "Akur8",
+      "Tricentis (AI test generation)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI code assistants for PAS configuration (Gosu, Duck Creek templates)",
+     "example_vendors": [
+      "GitHub Copilot",
+      "Guidewire AI tools",
+      "Cognizant / Accenture accelerators"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Actuaries see IT as a blocker; implementation backlogs delay rate changes by months",
+    "Dual maintenance of logic in actuarial tool and rating engine",
+    "Cutover timing must align with regulator effective dates and renewal cycles"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Reserving & financial reporting",
+   "what_happens": "Reserving actuaries estimate the money owed on claims already incurred but not yet paid (IBNR: incurred but not reported) using chain-ladder and related methods on loss triangles; life actuaries run valuation models; results feed statutory, GAAP and IFRS 17 statements and loop back into pricing assumptions.",
+   "non_ai_tools": [
+    {
+     "tool_type": "P&C loss reserving systems",
+     "example_vendors": [
+      "WTW ResQ (~500 companies)",
+      "Arius (Milliman, now Akur8)",
+      "Addactis IBNRS",
+      "Microsoft Excel"
+     ]
+    },
+    {
+     "tool_type": "Life valuation & actuarial modelling",
+     "example_vendors": [
+      "Moody's AXIS",
+      "FIS Prophet",
+      "Milliman Integrate",
+      "WTW RiskAgility FM"
+     ]
+    },
+    {
+     "tool_type": "IFRS 17 / LDTI finance subledgers",
+     "example_vendors": [
+      "Moody's RiskIntegrity for IFRS 17",
+      "SAS",
+      "Aptitude Software",
+      "Oracle"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML / individual-claim reserving",
+     "example_vendors": [
+      "Akur8 Reserving",
+      "WTW ResQ (ML extensions)",
+      "SAS",
+      "In-house Python (chainladder)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI reserving documentation, memo drafting & assumption governance",
+     "example_vendors": [
+      "EY / PwC actuarial GenAI accelerators",
+      "Microsoft Copilot",
+      "In-house LLMs"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Quarter-end crunch; heavy manual documentation of assumptions",
+    "Reserving and pricing often use different data cuts and disagree",
+    "IFRS 17 / LDTI added large reporting complexity since 2023"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Capital modelling, monitoring & re-pricing",
+   "what_happens": "Capital actuaries run stochastic models to size the capital the company must hold (Solvency II SCR, US RBC, ORSA, rating-agency models); product teams monitor loss ratios, retention and competitor moves monthly and trigger the next rate change, restarting the cycle.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Economic capital models",
+     "example_vendors": [
+      "WTW Igloo (1,000+ users, 150+ companies)",
+      "Aon ReMetrica / Tyche",
+      "Moody's RiskIntegrity",
+      "Milliman"
+     ]
+    },
+    {
+     "tool_type": "Performance dashboards & monitoring",
+     "example_vendors": [
+      "Microsoft Power BI",
+      "Tableau",
+      "Qlik",
+      "SAS"
+     ]
+    },
+    {
+     "tool_type": "Reinsurance structuring & cat models",
+     "example_vendors": [
+      "Verisk Touchstone Re",
+      "Moody's RMS",
+      "Aon / Guy Carpenter / Gallagher Re analytics"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Portfolio monitoring, drift & anomaly detection on pricing models",
+     "example_vendors": [
+      "Earnix",
+      "Akur8",
+      "Quantee",
+      "DataRobot"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI narrative reporting for ORSA / board packs",
+     "example_vendors": [
+      "Microsoft Copilot",
+      "Workiva",
+      "In-house LLMs"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Capital models are slow to run and hard to validate",
+    "Model proliferation: pricing, reserving and capital models use different assumptions",
+    "Rate change signals arrive but the filing/implementation cycle lags 6-18 months"
+   ]
+  }
+ ],
+ "adoption_facts": [
+  "WTW 2026 Advanced Analytics & AI Survey (Mar 2026, 59 US/Canada P&C insurers): almost 80% rely on advanced rating & pricing models and a further 11% plan to; insurers with more sophisticated analytics posted combined ratios 6 points lower and premium growth 3 points higher over 2022-2024; 42% cite data quality/IT support as the top barrier",
+  "WTW 2024 P&C Insurance Advanced Analytics Survey: 84% of respondents use analytics for pricing (vs 83% in 2021)",
+  "hyperexponential 2025 survey of 350 underwriters & pricing actuaries (US/UK commercial & specialty): 100% of actuaries are investing or plan to invest in pricing/rating technology within 5 years; fear of AI replacement among actuaries fell to 49% from 80%; 38% cite lack of underwriter buy-in as a deployment blocker",
+  "SOA Member AI Survey, Spring 2026 (964 respondents): among actuaries with 10 or fewer years' experience, the share reporting no AI use fell from 27% (2025) to 9% (2026); the 2025 wave found most actuaries spent under 5 hours/week on AI/ML",
+  "PwC Global Actuarial Modernization Survey 2025: GenAI is already showing early impact in actuarial modelling, mainly accelerating model development and streamlining documentation",
+  "NAIC (as of March 2025): 92% of health insurer respondents were using, planning, or exploring AI; several states now require disclosure of AI/ML use in rate-model filings",
+  "Vendor footprints (self-reported): Akur8 used daily by 900+ actuaries, valued ~$432M (Sept 2024); WTW ResQ used by ~500 companies; WTW Igloo 1,000+ users in 150+ companies; Earnix reached $1B valuation (2021)",
+  "SERFF modernization: first release of the new NAIC filing platform went live March 3, 2025"
+ ],
+ "lines_of_business_notes": "P&C personal (auto, home): most data-rich and ML-heavy; GLM/ML rating with hundreds of variables, heavy state rate-filing burden, price optimization restricted in many US states; tools = Akur8, Earnix, WTW Radar, Quadrant. P&C commercial & specialty: fewer, larger, heterogeneous risks; pricing is underwriter-led with actuarial models embedded in quoting tools (hyperexponential hx Renew, Earnix, Excel raters), heavy use of ISO loss costs and cat models; Lloyd's/London market uses Igloo/ReMetrica/Tyche for capital. Life & annuity: product development is a multi-year cash-flow projection exercise (mortality, lapse, interest) in AXIS/Prophet/Integrate; filing often via the Interstate Compact; AI adoption is mainly in experience studies, underwriting and documentation, not pricing. Health: annual ACA/Medicare rate filings governed by ASOP 8 and medical-trend forecasting; dominated by consulting actuaries (Milliman, Wakely, Optum) and claims-cost benchmarks (Milliman Health Cost Guidelines); AI used for risk adjustment and cost prediction. Reinsurance: pricing is deal-by-deal treaty analysis using cedent data, cat models (Verisk Touchstone Re, Moody's RMS) and capital models; little regulatory rate filing; AI used for submission ingestion and exposure data cleansing.",
+ "sources": [
+  "https://content.naic.org/sites/default/files/pfr-24.pdf",
+  "https://www.guidewire.com/resources/blog/industry-trends/us-rate-filings-101-navigating-the-system-behind-insurance-pricing",
+  "https://www.casact.org/sites/default/files/presentation/rpm_2016_presentations_workshop-3-hess.pdf",
+  "https://www.akur8.com/blog/actuarial-strategies-for-insurance-product-development",
+  "https://content.naic.org/industry/serff",
+  "https://content.naic.org/industry/serff/modernization",
+  "https://docs.oracle.com/cd/E52503_01/tracker_6_8_2_user_guide_pc.pdf",
+  "https://celent.com/insights/316805733",
+  "https://celent.com/insights/224269373",
+  "https://datos-insights.com/?p=32167",
+  "https://www.cbinsights.com/esp/insurance/p&c-insurance-tech/insurance-pricing-software",
+  "https://www.verisk.com/about/vendor-alliances/iso-electronic-rating-content",
+  "https://www.verisk.com/company/newsroom/earnix-announces-integration-with-verisk-erc-solution-to-boost-efficiency-in-commercial-insurance-pricing/",
+  "https://www.verisk.com/insurance/products/mozart/",
+  "https://www.verisk.com/newsroom/insurance-product-management-gets-easier-thanks-to-verisks-mozart-form-composer-integration-with-filingramp/",
+  "https://www.verisk.com/blog/smarter-forms-faster-decisions-inside-the-new-era-for-mozart-and-genai/",
+  "https://wtwco.com/solutions/products/resq",
+  "https://wtwco.com/en-ch/solutions/products/igloo",
+  "https://arius.milliman.com/en/about-us",
+  "https://www.akur8.com/reserving/arius",
+  "https://aon.com/tyche",
+  "https://www.aon.com/en/capabilities/strategy-and-technology-group/capital-modeling-solutions",
+  "https://www.moodys.com/web/en/us/solutions/capital-management/actuarial-modeling.html",
+  "https://www.fisglobal.com/en/products/fis-insurance-risk-suite",
+  "https://integrate.milliman.com/",
+  "https://www.cgi.com/us/en-us/solutions/ratabase/ratabase-actuarial",
+  "https://www.verisk.com/products/touchstone-re/",
+  "https://www.prnewswire.com/news-releases/leading-national-insurance-carriers-select-quadrants-insurewatch-for-comparative-rating-and-competitive-pricing-analysis-for-auto-and-home-insurance-193834821.html",
+  "https://www.wtwco.com/en-us/news/2026/03/insurers-using-advanced-analytics-and-ai-report-strong-returns-on-investment-and-premium-growth",
+  "https://www.wtwco.com/en-us/news/2024/05/the-insurance-industry-has-big-ambitions-for-analytics-but-struggles-to-realize-benefits-as-progress",
+  "https://www.insurancejournal.com/news/national/2025/12/24/852124.htm",
+  "https://www.reinsurancene.ws/ai-replacement-fears-fall-sharply-among-underwriters-and-actuaries-hyperexponential/",
+  "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf",
+  "https://www.soa.org/4ac5cf/globalassets/assets/files/resources/research-report/2025/2025-11-ait-172-ai-quarter-survey-report.pdf",
+  "https://www.pwc.com/gx/en/industries/financial-services/insurance/global-actuarial-modernization-survey-2025.html",
+  "https://www.ey.com/en_us/insights/insurance/ai-in-actuarial-functions-how-insurers-transform-operations",
+  "https://rsmus.com/insights/services/financial-management/gen-ai-in-actuarial-work.html",
+  "https://www.deloitte.com/us/en/industries/financial-services/articles/future-of-actuarial-pricing.html",
+  "https://www.insurancebusinessmag.com/us/news/technology/actuarial-ai-governance-is-lagging-as-adoption-accelerates-mitsoa-study-599627.aspx",
+  "https://www.milliman.com/en/insight/analyzing-insurance-product-filings-artificial-intelligence-llm",
+  "https://content.naic.org/sites/default/files/call_materials/Can%20Gen%20AI%20Review%20a%20Pricing%20GLM.pdf",
+  "https://www.spglobal.com/market-intelligence/en/news-insights/research/2025/10/insurers-seek-to-strike-balance-between-benefits-risks-of-ai-and-aerial-imagery",
+  "https://www.guidewire.com/resources/blog/technology/from-patchwork-to-powerhouse-the-new-era-of-unified-pricing-and-rating.md",
+  "https://www.insurancejournal.com/news/national/2025/09/25/840417.htm",
+  "https://actuary.org/resources/regulatory-filings-for-health-benefits-accident-and-health-insurance-and-entities-providing-health-benefits/",
+  "https://www.milliman.com/fr-fr/health/actuarial-consulting",
+  "https://a16z.com/announcement/investing-in-hyperexponential/",
+  "https://multiples.vc/private-comps/akur8",
+  "https://www.cbinsights.com/company/earnix/financials",
+  "https://hyperexponential.com/news/hyperexponential-and-akur8-partnership",
+  "https://www.salary.com/research/answers/what-does-a-pricing-actuary-do",
+  "https://www.builtinboston.com/job/finance/actuary-pricing/36235"
+ ]
+}

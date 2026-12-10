@@ -1,0 +1,648 @@
+{
+ "id": "underwriting_pc",
+ "name": "Underwriting & risk selection (P&C commercial & personal)",
+ "summary": "Underwriting is the insurer's \"buy decision\": deciding which risks (a business, a building, a car) to insure, on what terms, and at what price, from the moment a broker's submission arrives until a policy is bound (the insurer's binding commitment to cover). It is where an insurer's profit or loss is largely set: pick and price risks well and the loss ratio (claims paid / premium earned) stays healthy; pick badly and no amount of claims efficiency saves the year. In P&C (property & casualty, i.e. non-life) this spans fully automated personal auto/home quotes to judgment-heavy commercial and specialty accounts handled by human underwriters with software support.",
+ "roles": [
+  "Commercial underwriter (judgment-based risk decisions, broker negotiation)",
+  "Underwriting assistant / technician (intake, clearance, data entry, document chasing)",
+  "Chief underwriting officer (CUO) and underwriting managers (appetite, authority limits, referrals)",
+  "Pricing actuary (rate models, rating algorithms)",
+  "Risk engineer / loss control surveyor (site inspections)",
+  "Broker / agent / wholesaler (submits the risk, negotiates)",
+  "Underwriting operations and data/analytics teams",
+  "Compliance/regulatory filing analysts (rate and form filings)"
+ ],
+ "kpis": [
+  "Loss ratio and combined ratio (claims + expenses / premium)",
+  "Hit ratio / quote-to-bind rate",
+  "Submission-to-quote ratio (share of submissions that get a quote)",
+  "Quote turnaround time (hours or days from submission to quote)",
+  "Gross written premium (GWP) and new-business growth",
+  "Rate adequacy / rate change vs. technical price",
+  "Straight-through-processing (STP) rate (policies issued with no human touch)",
+  "Premium per underwriter / submissions handled per underwriter",
+  "Retention (renewal rate) and portfolio mix vs. appetite",
+  "Time spent on core underwriting vs. administrative work"
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS) - stores quotes, policies, rating, endorsements (Guidewire PolicyCenter, Duck Creek Policy, Majesco, Insurity, Sapiens)",
+  "Underwriting workbench - the underwriter's desktop that sits in front of the PAS (Federato, Send, Cytora, Insurity, Unqork, Appian/Pega-built)",
+  "Document/content management (ECM) - submission files, loss runs, SOVs (Vertafore ImageRight, Hyland OnBase, OpenText)",
+  "Rating engine - computes premium from rating variables (Earnix, hx Renew, PAS-native rating, ISO ERC)",
+  "Agency / broker management systems on the distribution side (Applied Epic, Vertafore AMS360) and broker portals",
+  "Data warehouse / BI for portfolio management (Snowflake, Power BI, Tableau)"
+ ],
+ "data_inputs": [
+  "Broker submission package: ACORD forms (standard US application forms, e.g. ACORD 125 general info, 126 liability, 140 property), cover email, supplemental apps",
+  "Loss runs (prior-carrier claims history reports, usually PDFs)",
+  "Statement of values (SOV) spreadsheets listing every insured location and its value",
+  "Exposure data: payroll, revenue, vehicle schedules, driver lists",
+  "Third-party business data: Dun & Bradstreet, Experian, OSHA records, web/social footprint (Carpe Data, Planck)",
+  "Personal-lines data prefill: motor vehicle records (MVR), CLUE claims history (LexisNexis), credit-based insurance scores (TransUnion, LexisNexis), property characteristics (Verisk 360Value, CoreLogic)",
+  "Property intelligence: aerial/satellite imagery and derived roof condition, vegetation, pool/trampoline flags (Cape Analytics, Nearmap/Betterview, ZestyAI, EagleView, Vexcel)",
+  "Catastrophe (cat) model outputs: wildfire, flood, hurricane, quake scores (Moody's RMS, Verisk, ZestyAI Z-FIRE)",
+  "Inspection / loss-control survey reports",
+  "Internal: prior quotes, portfolio concentration, appetite guidelines, rate filings"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Submission intake & document ingestion",
+   "what_happens": "A broker emails (or uploads via portal) a submission: ACORD forms, loss runs, SOV spreadsheets, supplemental apps. Someone (traditionally an underwriting assistant) opens attachments, keys core fields into the PAS/workbench and files documents.",
+   "pain_points": [
+    "Unstructured PDFs/Excel in dozens of formats; keying is slow and error-prone",
+    "Submission intake was the most-cited challenge in ~150 carrier/MGA/wholesaler interviews (Insurance Business, 2025)",
+    "Incomplete submissions trigger back-and-forth with brokers"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "Email and shared inboxes",
+     "example_vendors": [
+      "Microsoft Outlook/Exchange",
+      "Google Workspace"
+     ]
+    },
+    {
+     "tool_type": "Broker portals / agency management systems (distribution side)",
+     "example_vendors": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "Vertafore PL Rating",
+      "Ivans"
+     ]
+    },
+    {
+     "tool_type": "Document/content management (ECM)",
+     "example_vendors": [
+      "Vertafore ImageRight",
+      "Hyland OnBase",
+      "OpenText"
+     ]
+    },
+    {
+     "tool_type": "Robotic process automation (RPA) and OCR",
+     "example_vendors": [
+      "UiPath",
+      "Automation Anywhere",
+      "ABBYY",
+      "Kofax (Tungsten)"
+     ]
+    },
+    {
+     "tool_type": "Industry data standards",
+     "example_vendors": [
+      "ACORD forms",
+      "ACORD/Ivans eDocs"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Submission intake / intelligent document processing (reads ACORD, SOV, loss runs into structured data)",
+     "example_vendors": [
+      "Cytora (Applied Systems)",
+      "Kalepa",
+      "Convr",
+      "FurtherAI",
+      "Sixfold"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Loss-run and SOV extraction specialists",
+     "example_vendors": [
+      "CogniSure AI",
+      "Indico Data",
+      "V7 Go",
+      "Unstract",
+      "SortSpoke"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Agentic multi-document intake frameworks",
+     "example_vendors": [
+      "Deloitte (AWS Marketplace agents)",
+      "Insurants",
+      "Kanerika"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Clearance & registration",
+   "what_happens": "Check the account is not already submitted by another broker (duplicate / broker-of-record conflict), register it, assign to an underwriter, and run sanctions/OFAC checks. Clearance decides who 'owns' the account.",
+   "pain_points": [
+    "Entity matching across misspelled names, DBAs and addresses",
+    "Broker-of-record disputes are a common reason a quote gets pulled mid-cycle"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "PAS clearance / account modules",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Majesco",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Business identity and sanctions screening",
+     "example_vendors": [
+      "Dun & Bradstreet",
+      "LexisNexis Bridger",
+      "Dow Jones Risk & Compliance",
+      "Experian"
+     ]
+    },
+    {
+     "tool_type": "Workflow / BPM routing",
+     "example_vendors": [
+      "Pega",
+      "Appian",
+      "ServiceNow"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI entity resolution and auto-clearance inside workbenches",
+     "example_vendors": [
+      "Federato",
+      "Cytora",
+      "Kalepa",
+      "Send"
+     ],
+     "maturity": "early adoption"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Triage & appetite matching",
+   "what_happens": "Decide which submissions deserve underwriter time: does the risk fit the carrier's appetite (what it wants to write), is it winnable, and how big is the premium? Out-of-appetite risks are declined fast; good ones are prioritized.",
+   "pain_points": [
+    "Roughly a quarter to a third of commercial submissions are declined on appetite; one vendor estimate says 60% never get quoted",
+    "Underwriters work first-in-first-out instead of highest-value-first",
+    "Slow declines damage broker relationships"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "Business rules engines and appetite guides",
+     "example_vendors": [
+      "FICO Blaze Advisor",
+      "IBM ODM",
+      "InRule",
+      "Sapiens Decision"
+     ]
+    },
+    {
+     "tool_type": "Spreadsheets and PDF appetite guides",
+     "example_vendors": [
+      "Microsoft Excel",
+      "SharePoint"
+     ]
+    },
+    {
+     "tool_type": "Low-code workflow platforms",
+     "example_vendors": [
+      "Appian",
+      "Pega",
+      "Unqork"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Appetite, winnability and priority scoring (RiskOps)",
+     "example_vendors": [
+      "Federato",
+      "Cytora (Applied)",
+      "Kalepa",
+      "Convr",
+      "Sixfold"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Broker-side appetite matching / market placement",
+     "example_vendors": [
+      "Coverforce",
+      "QuoteSweep",
+      "Bold Penguin",
+      "Highwing"
+     ],
+     "maturity": "early adoption"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Risk assessment & data enrichment",
+   "what_happens": "The underwriter builds a picture of the risk: pulls third-party data (business records, claims history, property imagery, cat scores), reads loss runs, may order an inspection, and forms a view on hazards and controls.",
+   "pain_points": [
+    "Dozens of data vendors, each with its own portal and contract",
+    "Underwriters spend ~40% of time on admin rather than assessing risk (Accenture)",
+    "Imagery and cat scores must be regulator-approved before they can drive rating in many states"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "Insurance data bureaus and reports (CLUE, MVR, ISO property data, replacement cost)",
+     "example_vendors": [
+      "Verisk (ISO, 360Value)",
+      "LexisNexis Risk Solutions",
+      "TransUnion",
+      "CoreLogic"
+     ]
+    },
+    {
+     "tool_type": "Business and financial data",
+     "example_vendors": [
+      "Dun & Bradstreet",
+      "Experian",
+      "S&P Global",
+      "Moody's"
+     ]
+    },
+    {
+     "tool_type": "Catastrophe (cat) models",
+     "example_vendors": [
+      "Moody's RMS",
+      "Verisk Extreme Event Solutions (AIR)",
+      "CoreLogic",
+      "KatRisk"
+     ]
+    },
+    {
+     "tool_type": "Physical inspections / loss control",
+     "example_vendors": [
+      "Mueller Services",
+      "US-Reports",
+      "Alacrity",
+      "in-house risk engineers"
+     ]
+    },
+    {
+     "tool_type": "Data marketplaces / APIs into the workbench",
+     "example_vendors": [
+      "Verisk Data Exchange",
+      "LexisNexis APIs",
+      "Snowflake Marketplace"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Property intelligence from aerial imagery (roof condition, vegetation, pools, wildfire)",
+     "example_vendors": [
+      "Cape Analytics (Moody's)",
+      "Nearmap / Betterview",
+      "ZestyAI",
+      "EagleView",
+      "Vexcel"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Commercial business risk data from web/public sources",
+     "example_vendors": [
+      "Planck (Applied)",
+      "Carpe Data",
+      "Cytora",
+      "Kalepa"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Cyber risk scoring for cyber insurance",
+     "example_vendors": [
+      "SecurityScorecard",
+      "BitSight",
+      "CyberCube",
+      "Coalition"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI risk summaries / copilots that read loss runs and draft underwriting narratives",
+     "example_vendors": [
+      "Sixfold",
+      "Gradient AI",
+      "Federato",
+      "FurtherAI",
+      "Microsoft Copilot"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Pricing, rating & quoting",
+   "what_happens": "Compute the technical price (actuarial rate from a filed rating plan), apply underwriter judgment (schedule credits/debits), decide terms, limits and exclusions, and send a quote to the broker. Personal lines do this in seconds via the rating engine; large commercial takes days and spreadsheets.",
+   "pain_points": [
+    "Specialty pricing still lives in Excel models that are hard to govern",
+    "Rate filings constrain how fast new variables can be used",
+    "Slow quotes lose business: one vendor estimate puts lost viable submissions at 35-45% due to quoting latency"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "PAS-native rating engines",
+     "example_vendors": [
+      "Guidewire Rating",
+      "Duck Creek Rating",
+      "Majesco",
+      "Insurity"
+     ]
+    },
+    {
+     "tool_type": "Standalone pricing/rating platforms",
+     "example_vendors": [
+      "Earnix",
+      "WTW Radar",
+      "Verisk ISO Electronic Rating Content",
+      "Sapiens"
+     ]
+    },
+    {
+     "tool_type": "Actuarial spreadsheets and statistical tools",
+     "example_vendors": [
+      "Microsoft Excel",
+      "SAS",
+      "R / Python"
+     ]
+    },
+    {
+     "tool_type": "Comparative raters (personal lines, agent side)",
+     "example_vendors": [
+      "Vertafore PL Rating",
+      "EZLynx (Applied)",
+      "Zywave"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML pricing model builders (transparent GLM/GBM for actuaries)",
+     "example_vendors": [
+      "Akur8",
+      "hyperexponential hx Renew",
+      "Earnix",
+      "Quantee"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Predictive underwriting risk scores feeding price",
+     "example_vendors": [
+      "Gradient AI",
+      "Verisk",
+      "LexisNexis",
+      "Octo (telematics)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI quote-letter and terms drafting",
+     "example_vendors": [
+      "Sixfold",
+      "Federato",
+      "FurtherAI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Referral, authority & peer review",
+   "what_happens": "If the account exceeds the underwriter's authority (premium size, limits, hazard class), it is referred up to a senior underwriter or CUO who approves, amends or declines. Large accounts may also go to a peer review or reinsurance (facultative) check.",
+   "pain_points": [
+    "Referrals handled by email/Teams with no audit trail",
+    "Bottlenecks at senior underwriters",
+    "Inconsistent decisions across offices"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "Workflow / BPM and authority rules in the PAS",
+     "example_vendors": [
+      "Pega",
+      "Appian",
+      "Guidewire PolicyCenter",
+      "Duck Creek"
+     ]
+    },
+    {
+     "tool_type": "Collaboration tools",
+     "example_vendors": [
+      "Microsoft Teams",
+      "Outlook",
+      "SharePoint"
+     ]
+    },
+    {
+     "tool_type": "Underwriting workbench referral queues",
+     "example_vendors": [
+      "Send",
+      "Insurity",
+      "Unqork",
+      "Federato"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Copilots that assemble referral packs and explain deviations from guidelines",
+     "example_vendors": [
+      "Sixfold",
+      "Federato",
+      "Cytora",
+      "Insurity AI"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "Decision-consistency / guideline-adherence analytics",
+     "example_vendors": [
+      "Gradient AI",
+      "hyperexponential",
+      "Earnix"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Bind, issue & post-bind",
+   "what_happens": "Broker accepts; underwriter binds (the coverage is now legally in force), the PAS issues policy documents, billing starts, and any subject-to conditions (inspections, missing documents) are tracked. Quotes often expire if no bind request arrives within ~30 days.",
+   "pain_points": [
+    "Policy forms and endorsements assembled from hundreds of templates; wording errors",
+    "Post-bind inspections discover risks that should have changed the price",
+    "Bound data must flow cleanly into billing, claims and reinsurance systems"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "Policy administration systems (issue and manage the policy)",
+     "example_vendors": [
+      "Guidewire PolicyCenter",
+      "Duck Creek Policy",
+      "Majesco",
+      "Insurity",
+      "Sapiens",
+      "Origami Risk (MGAs)"
+     ]
+    },
+    {
+     "tool_type": "Customer communications / document generation",
+     "example_vendors": [
+      "Smart Communications",
+      "Quadient Inspire",
+      "OpenText Exstream"
+     ]
+    },
+    {
+     "tool_type": "E-signature and document delivery",
+     "example_vendors": [
+      "DocuSign",
+      "Adobe Sign"
+     ]
+    },
+    {
+     "tool_type": "Policy form and wording libraries",
+     "example_vendors": [
+      "Verisk ISO forms",
+      "AAIS forms"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI policy-wording review and comparison (checks issued forms vs. quoted terms)",
+     "example_vendors": [
+      "Expert.ai",
+      "Sixfold",
+      "FurtherAI",
+      "Hyperscience"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "Post-bind property monitoring / change detection from imagery",
+     "example_vendors": [
+      "Nearmap/Betterview",
+      "Cape Analytics",
+      "ZestyAI"
+     ],
+     "maturity": "early adoption"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Renewal & portfolio steering (feeds back into intake)",
+   "what_happens": "Months before expiry the account comes back as a renewal; underwriters review loss experience, exposure changes and portfolio goals, then re-price or non-renew. Portfolio managers steer appetite so the whole book, not just each account, meets loss-ratio targets.",
+   "pain_points": [
+    "Renewals are 're-underwritten' from scratch because data was never stored structurally",
+    "Portfolio concentration (e.g. wildfire zones) only visible in quarterly reports"
+   ],
+   "non_ai_tools": [
+    {
+     "tool_type": "BI / reporting and data warehouses",
+     "example_vendors": [
+      "Snowflake",
+      "Microsoft Power BI",
+      "Tableau",
+      "Qlik"
+     ]
+    },
+    {
+     "tool_type": "Exposure management / accumulation tools",
+     "example_vendors": [
+      "Moody's RMS",
+      "Verisk",
+      "Aon ImpactOnDemand"
+     ]
+    },
+    {
+     "tool_type": "PAS renewal processing",
+     "example_vendors": [
+      "Guidewire",
+      "Duck Creek",
+      "Majesco"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Portfolio-aware underwriting goals and renewal prioritization",
+     "example_vendors": [
+      "Federato",
+      "Cytora",
+      "hyperexponential",
+      "Earnix"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Imagery-based renewal change detection",
+     "example_vendors": [
+      "Nearmap/Betterview",
+      "Cape Analytics",
+      "ZestyAI"
+     ],
+     "maturity": "early adoption"
+    }
+   ]
+  }
+ ],
+ "adoption_facts": [
+  "Accenture 'Underwriting rewritten' (Aug 2025, 430 underwriting executives): AI in use in underwriting tasks at ~14% today, expected to reach ~70% within three years; 17% say AI/GenAI substantially affects underwriting tasks today vs. 75% expected in three years.",
+  "Accenture / The Institutes underwriter time study: the average underwriter spends ~40% of time on administrative tasks, 30% on negotiation/sales support and only 30% on actual underwriting; the 2024 survey still found more than a third of time on non-core work.",
+  "EY GenAI in insurance survey (spring 2025, n=100): commercial P&C carriers lead GenAI adoption at 78%; 49% of insurers use GenAI for enhanced data aggregation.",
+  "SAS / Coleman Parkes global survey (Oct 2024, 236 insurance respondents): 89% of insurers planned to invest in GenAI in 2025.",
+  "Insurance Business (2025): across ~150 interviews with carrier, MGA and wholesaler leaders, submission intake (turning emails, applications, loss runs and schedules into usable data) was the most-cited transformation challenge.",
+  "Datos Insights 'Underwriting Workbench Market Navigator' (2025) covers 21 leading providers for North American P&C, including Federato, Send, Cytora, Appian, Insillion, Kalepa, hyperexponential; Celent's 2024 'Unlocking Underwriting Success' likewise profiled 21 workbenches.",
+  "Market consolidation 2024-2025: Nearmap combined with Betterview (2024), Applied Systems acquired Cytora (2025), Moody's agreed to acquire Cape Analytics (2025); Federato raised $100M in Nov 2025 (CB Insights).",
+  "Nearmap launched a Betterview Accelerator embedding property flags as 'underwriting issues' directly inside Guidewire PolicyCenter (Oct 2025), a sign that property intelligence is becoming a standard PAS plug-in."
+ ],
+ "lines_of_business_notes": "P&C personal (auto, home): near-fully automated straight-through underwriting; rating engine + bureau data prefill (MVR, CLUE, credit score, property characteristics, aerial imagery) decide most quotes in seconds, humans handle exceptions. P&C commercial: small business is moving toward STP via APIs and digital platforms; mid-market and specialty (E&S, marine, cyber, D&O) remain judgment-heavy, broker-submitted, with underwriting workbenches, loss-run analysis and Excel pricing; AI focus is intake, triage and copilots. Life & annuity: different process entirely (medical records, electronic health data, accelerated underwriting engines; covered by Celent 'New Business & Underwriting Systems' reports), out of scope here. Health: group and individual medical underwriting is actuarial/population-based and heavily regulated (ACA limits individual underwriting in the US). Reinsurance: treaty and facultative underwriting of insurers' portfolios, driven by cat models, exposure data and actuarial pricing rather than per-risk submissions.",
+ "sources": [
+  "https://www.mckinsey.com/industries/financial-services/our-insights/insurance-blog/the-future-underwriting-operating-system-from-inbox-to-ai-nerve-center",
+  "https://www.insurancejournal.com/perspectives/expert-insured/why-submission-triage-is-the-hidden-bottleneck-in-your-underwriting-workflow.htm",
+  "https://www.v7labs.com/blog/insurance-underwriting-process",
+  "https://www.resourcepro.com/?p=13213",
+  "https://www.accenture.com/us-en/insights/insurance/underwriting-rewritten",
+  "https://insuranceblog.accenture.com/why-underwriters-dont-underwrite-much",
+  "https://www.accenture.com/en/industries/insurance/insurance-underwriting",
+  "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-genai-in-insurance-spring-2025-survey-summary-and-findings.pdf",
+  "https://www.sas.com/en_is/news/press-releases/2024/october/generative-ai-in-insurance-research-study.html",
+  "https://datos-insights.com/reports/underwriting-workbench-market-navigator-ins-2025-102172/",
+  "https://datos-insights.com/reports/p-c-commercial-underwriting-workbench",
+  "https://celent.com/insights/562120480",
+  "https://unqork.com/celent-insurance-underwriting-report",
+  "https://www.businesswire.com/news/home/20240925931829/en",
+  "https://celent.com/insights/576044545",
+  "https://www.cbinsights.com/company/federato/alternatives-competitors",
+  "https://www.hyperexponential.com/blog/hx-vs-federato",
+  "https://www.celent.com/en/directory/companies/send-technology-solutions-limited-send/solutions/160060634",
+  "https://www.nearmap.com/insurance",
+  "https://www.nearmap.com/us/en/aerial-view-blog/investing-in-the-future-of-property-insurance",
+  "https://propertyintelligencereport.substack.com/p/cuos-dont-want-pixels-anymore",
+  "https://www.cbinsights.com/compare/betterview-vs-cape-analytics",
+  "https://venturebeat.com/business/how-cape-analytics-is-using-ai-and-aerial-imagery-for-home-insurance-inspections",
+  "https://www.insurancebusinessmag.com/us/news/technology/submission-intake-is-insurance-transformations-biggest-headache-598845.aspx",
+  "https://iireporter.com/west-bend-mutual-selects-cognisure-ai-to-automate-commercial-submission-intake/",
+  "https://www.insurancethoughtleadership.com/ai-machine-learning/making-ai-work-commercial-submission-intake",
+  "https://www.furtherai.com/blog/insurance-submission-processing-platforms",
+  "https://www.quotesweep.com/blog/why-commercial-submissions-go-unquoted",
+  "https://www.quotesweep.com/blog/one-in-three-commercial-quotes-decline-at-appetite",
+  "https://iireporter.com/fixing-underwritings-front-door/",
+  "https://kalepa.com/post/strengthen-broker-relationships",
+  "https://delos.so/blog/ai-powered-commercial-insurance-underwriting",
+  "https://www.vertafore.com/sites/default/files/documents/Infographic-Commercial-Submissions-Agency-2024.pdf",
+  "NOTE: 8 of 12 planned WebSearch calls ran before the workflow-wide search budget was exhausted; searches on personal-lines data vendors, pricing engines, Datos AI survey and PAS market share were refused, so those tool lists (steps 4, 5, 7) draw on widely-known vendor positioning rather than freshly fetched pages."
+ ]
+}

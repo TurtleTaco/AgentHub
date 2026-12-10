@@ -1,0 +1,613 @@
+{
+ "id": "underwriting_life",
+ "name": "Underwriting & new business (life, annuity, health, group)",
+ "summary": "Underwriting is how a life or health insurer decides whether to accept an applicant and at what price, by assessing mortality (death) or morbidity (illness) risk from the application, medical evidence and third-party data. \"New business\" is the end-to-end pipeline from quote to issued policy. It matters because a 4-6 week paper process causes 10-20% of approved applicants to walk away (never \"placed\"), and mis-priced risk compounds over decades-long contracts; speeding and automating the pipeline while holding mortality results is the industry's central operational bet.",
+ "roles": [
+  "Life underwriter (reviews evidence, assigns risk class: preferred/standard/substandard or decline)",
+  "Chief underwriter / underwriting director (sets guidelines, approves large or complex cases)",
+  "Medical director (physician who rules on complex medical impairments)",
+  "Underwriting assistant / case manager (orders requirements, chases missing items)",
+  "New business associate (data entry, NIGO = 'not in good order' fixes, policy issue)",
+  "Agent / financial advisor (sells, submits application, delivers policy)",
+  "BGA case manager (brokerage general agency staff who shepherd cases for independent agents)",
+  "Paramedical examiner (collects height/weight, blood, urine at applicant's home)",
+  "Pricing / underwriting actuary (prices products, measures mortality slippage from accelerated programs)",
+  "Reinsurance underwriter (reviews facultative cases ceded to a reinsurer)",
+  "Group underwriter (prices employer groups from census data)",
+  "Benefits broker / consultant and enrollment counselor (group)",
+  "Data scientist / model owner (builds and governs mortality risk scores)"
+ ],
+ "kpis": [
+  "Cycle time: application-to-issue days (traditional 30-45 days; accelerated same-day to ~1 week)",
+  "Straight-through processing (STP) rate: % of applications decided with no human underwriter",
+  "Accelerated underwriting (AUW) qualification rate: % of eligible applicants approved without labs/exam",
+  "Placement ratio: % of approved policies actually paid for and put in force",
+  "Not-taken rate / withdrawal rate during underwriting",
+  "NIGO rate (not-in-good-order applications requiring rework)",
+  "Underwriter productivity: cases decided per underwriter per day",
+  "Mortality slippage / protective value: extra deaths vs. priced assumption when evidence is waived",
+  "Misrepresentation / tobacco non-disclosure rate caught by data (e.g., Rx or lab)",
+  "Cost per policy issued (acquisition expense)",
+  "Group: quote turnaround time, quote-to-bind ratio, enrollment participation rate, employer persistency"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Quote, needs analysis and application intake",
+   "what_happens": "The agent (or the consumer directly) runs an illustration (projection of premiums and values), then completes an electronic application ('e-app'), often as a 'drop ticket' (short form that triggers a tele-interview). Health plans and Medicare products run an enrollment application instead of a medical questionnaire.",
+   "non_ai_tools": [
+    {
+     "tool_type": "E-application & illustration platforms",
+     "example_vendors": [
+      "iPipeline (iGO e-App, iSolve)",
+      "Hexure (FireLight)",
+      "Zinnia (ex-Ebix / SE2)",
+      "Equisoft (Apply, Illustrate)",
+      "Breathe Life (part of Zinnia)"
+     ]
+    },
+    {
+     "tool_type": "Agency CRM & distribution management",
+     "example_vendors": [
+      "Salesforce Financial Services Cloud",
+      "Microsoft Dynamics 365",
+      "iPipeline AgentOne",
+      "Equisoft/centralize"
+     ]
+    },
+    {
+     "tool_type": "E-signature & tele-interview services",
+     "example_vendors": [
+      "DocuSign",
+      "Adobe Sign",
+      "ExamOne (Quest) tele-interview",
+      "APPS (American Para Professional Systems)"
+     ]
+    },
+    {
+     "tool_type": "Health plan enrollment platforms (ACA / Medicare)",
+     "example_vendors": [
+      "Softheon",
+      "HealthEdge (HealthRules)",
+      "Cognizant TriZetto (Facets/QNXT enrollment)",
+      "HealthSherpa",
+      "Benefitalign"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Conversational / reflexive questionnaire and virtual assistant",
+     "example_vendors": [
+      "iPipeline",
+      "Zinnia",
+      "Sureify",
+      "Haven Technologies (MassMutual)",
+      "Bestow"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Document intake OCR / IDP for paper apps and forms",
+     "example_vendors": [
+      "Hyland (OnBase)",
+      "ABBYY",
+      "UiPath Document Understanding",
+      "Kofax (Tungsten)",
+      "Google Document AI"
+     ],
+     "maturity": "widely adopted"
+    }
+   ],
+   "pain_points": [
+    "Long applications (50+ health questions) cause abandonment",
+    "NIGO: 20-40% of paper apps arrive with missing signatures or answers",
+    "Agents juggle 5-10 carrier portals with different forms"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Identity, consent and instant third-party data pulls",
+   "what_happens": "Within seconds of submission the carrier pulls electronic data: MIB (Medical Information Bureau, an industry-shared database of prior applications), prescription (Rx) history, MVR (motor vehicle record), credit-based mortality scores, and increasingly EHR (electronic health records) via patient-portal or network connections.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Industry data hubs & Rx / MVR / identity data",
+     "example_vendors": [
+      "MIB Group (MIB Checking, Insurance Activity Index)",
+      "Milliman IntelliScript (Rx)",
+      "Verisk (Rx, MVR, criminal)",
+      "LexisNexis Risk Solutions (identity, MVR, public records)",
+      "TransUnion (TrueRisk Life)"
+     ]
+    },
+    {
+     "tool_type": "EHR / medical record retrieval networks",
+     "example_vendors": [
+      "Verisk Clareto (EHR + HIE access)",
+      "LexisNexis Human API",
+      "Milliman IntelliScript Irix EHR",
+      "Epic/Cerner patient-portal connections via aggregators",
+      "MIB EHR"
+     ]
+    },
+    {
+     "tool_type": "Integration / orchestration hubs",
+     "example_vendors": [
+      "iPipeline",
+      "Zinnia",
+      "Munich Re alitheia hub",
+      "ExamOne (Quest) data services",
+      "MuleSoft / Boomi (generic iPaaS)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Credit- and data-based mortality risk scores",
+     "example_vendors": [
+      "LexisNexis Risk Classifier",
+      "TransUnion TrueRisk Life",
+      "Milliman Irix / Risk Score",
+      "Verisk Life Risk Navigator",
+      "RGA Digital Health Data scores"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "EHR summarization & structuring (NLP / LLM)",
+     "example_vendors": [
+      "Verisk Clareto EHR Triage Engine",
+      "DigitalOwl",
+      "LexisNexis Human API",
+      "Munich Re (EHR summarizer within alitheia)",
+      "Zinnia / Swiss Re Life Guide data tools"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "EHR hit rates are still ~50-70% of applicants, data is messy and unstructured",
+    "Consent and privacy rules (HIPAA, state insurance AI bulletins) constrain data use",
+    "Each data source is a separate contract, cost and integration"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Rules-engine triage and accelerated underwriting decision",
+   "what_happens": "A rules engine reads the application plus pulled data and sorts the case: instant approve ('accelerated' or 'fluidless' path, no exam), refer to a human underwriter, or order more evidence. Accelerated programs usually cover ages ~18-60 and face amounts up to about $1-3 million.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Reinsurer-provided underwriting rules engines",
+     "example_vendors": [
+      "Munich Re alitheia (formerly ALLFINANZ)",
+      "Swiss Re Magnum",
+      "RGA AURA NEXT",
+      "SCOR Velogica",
+      "Hannover Re hr|ReFlex"
+     ]
+    },
+    {
+     "tool_type": "General business rules management systems",
+     "example_vendors": [
+      "FICO Blaze Advisor",
+      "IBM Operational Decision Manager",
+      "InRule",
+      "Red Hat Decision Manager (Drools)",
+      "Sapiens Decision"
+     ]
+    },
+    {
+     "tool_type": "Underwriting manuals (reference risk-class tables)",
+     "example_vendors": [
+      "Swiss Re Life Guide",
+      "Munich Re MIRA",
+      "RGA Global Underwriting Manual",
+      "Hannover Re manual",
+      "Gen Re CORE"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Predictive mortality / lab-waiver models (decide who can skip exams)",
+     "example_vendors": [
+      "Munich Re",
+      "RGA",
+      "Swiss Re",
+      "SCOR",
+      "Milliman"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Smoker / misrepresentation propensity models",
+     "example_vendors": [
+      "Munich Re",
+      "RGA",
+      "LexisNexis Risk Solutions",
+      "ExamOne (Quest) analytics",
+      "TransUnion"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Rules sprawl: thousands of rules nobody fully owns",
+    "Regulators (NAIC AI Model Bulletin 2023, Colorado SB21-169) demand testing for unfair discrimination",
+    "Mortality slippage: waived exams can miss undisclosed conditions"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Evidence gathering: paramed exam, labs and APS",
+   "what_happens": "If the case is not accelerated, a paramedical examiner visits the applicant for vitals, blood and urine; the underwriter may also order an APS (attending physician statement, a copy of the applicant's doctor records). This is the slowest step, often 2-4 weeks.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Paramedical exam & lab networks",
+     "example_vendors": [
+      "ExamOne (Quest Diagnostics)",
+      "APPS (American Para Professional Systems)",
+      "Clinical Reference Laboratory (CRL)",
+      "LabCorp"
+     ]
+    },
+    {
+     "tool_type": "APS / medical records retrieval services",
+     "example_vendors": [
+      "Parameds.com",
+      "EMSI",
+      "ExamOne APS retrieval",
+      "Verisk (via Clareto)",
+      "Datavant / Ciox (provider-side release of information)"
+     ]
+    },
+    {
+     "tool_type": "Requirements ordering & tracking (part of new-business workbench)",
+     "example_vendors": [
+      "iPipeline",
+      "Zinnia",
+      "Munich Re alitheia",
+      "Sapiens UnderwritingPro"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "APS / medical record summarization (NLP, generative AI)",
+     "example_vendors": [
+      "DigitalOwl",
+      "Verisk EHR Triage Engine",
+      "Munich Re (APS summarizer)",
+      "EXL",
+      "Zinnia Underwriting AI"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Lab result interpretation & digital biomarker scoring",
+     "example_vendors": [
+      "ExamOne (Quest) Risk IQ",
+      "CRL Smart Score",
+      "Milliman",
+      "Hannover Re"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "APS takes 2-4 weeks and costs $100-300 per record",
+    "Underwriters read 100-500 page records manually",
+    "Applicants drop out while waiting ('not-taken')"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Underwriter review and risk classification (the workbench)",
+   "what_happens": "A human underwriter works the referred case in an underwriting workbench: reviews evidence, consults the manual, applies debits/credits, and assigns a risk class (e.g., Preferred Plus, Standard, Table B = substandard) or declines. Large or unusual cases go to the medical director or reinsurer.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Underwriting workbench / new business case management",
+     "example_vendors": [
+      "Munich Re alitheia",
+      "iPipeline (Resonant / underwriting workbench)",
+      "Sapiens UnderwritingPro",
+      "Zinnia",
+      "EXL LifePRO new business"
+     ]
+    },
+    {
+     "tool_type": "Document and content management",
+     "example_vendors": [
+      "Hyland OnBase",
+      "IBM FileNet",
+      "OpenText",
+      "Microsoft SharePoint"
+     ]
+    },
+    {
+     "tool_type": "Reinsurance facultative submission & administration",
+     "example_vendors": [
+      "RGA FAC",
+      "Munich Re",
+      "Swiss Re",
+      "TAI (reinsurance admin)",
+      "Sapiens ReinsurancePro"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Underwriter copilots / decision-support (case summaries, suggested risk class)",
+     "example_vendors": [
+      "Swiss Re Life Guide (gen-AI assistant)",
+      "Munich Re alitheia AI",
+      "DigitalOwl",
+      "EXL",
+      "Sixfold"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Audit / quality-assurance sampling models",
+     "example_vendors": [
+      "RGA",
+      "Munich Re",
+      "Verisk",
+      "Milliman"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Experienced underwriters are retiring; training takes 5+ years",
+    "Inconsistent decisions between underwriters",
+    "Explainability needed for adverse actions and reinsurer audits"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Decision, offer and requirement communication",
+   "what_happens": "The system prices the final premium from the risk class, generates approval, counter-offer (rated case) or decline letters, and notifies the agent. Adverse decisions carry legal notices (FCRA, state adverse-action rules).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Policy administration / new business issue engines",
+     "example_vendors": [
+      "Verisk FAST",
+      "Majesco L&AH Core",
+      "Sapiens CoreSuite for Life & Pensions",
+      "EXL LifePRO",
+      "Vitech V3",
+      "Oracle Insurance Policy Administration",
+      "Equisoft/manage"
+     ]
+    },
+    {
+     "tool_type": "Agent status & case tracking portals",
+     "example_vendors": [
+      "iPipeline AgentOne",
+      "Zinnia",
+      "Equisoft",
+      "Salesforce Experience Cloud"
+     ]
+    },
+    {
+     "tool_type": "Customer communications management (letters)",
+     "example_vendors": [
+      "Smart Communications",
+      "Quadient Inspire",
+      "OpenText Exstream",
+      "Messagepoint"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Generative letter drafting & adverse-action explanation",
+     "example_vendors": [
+      "Smart Communications",
+      "Messagepoint",
+      "Microsoft Azure OpenAI (in-house builds)",
+      "AWS Bedrock (in-house builds)"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "Agent-facing chatbots for case status",
+     "example_vendors": [
+      "iPipeline",
+      "Salesforce Agentforce",
+      "Kore.ai",
+      "Zinnia"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Rated offers (higher premium) are often not taken",
+    "Explaining model-driven declines in plain language",
+    "Status calls from agents consume new-business staff time"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Issue, e-delivery, payment and placement",
+   "what_happens": "The policy contract is generated, delivered electronically for e-signature, and initial premium collected; the policy goes 'in force' and is handed to the policy administration system and reinsurance cession.",
+   "non_ai_tools": [
+    {
+     "tool_type": "E-delivery and e-signature",
+     "example_vendors": [
+      "iPipeline DocFast",
+      "DocuSign",
+      "Adobe Sign",
+      "Zinnia"
+     ]
+    },
+    {
+     "tool_type": "Policy document generation / printing",
+     "example_vendors": [
+      "Quadient Inspire",
+      "Smart Communications",
+      "OpenText Exstream",
+      "Broadridge"
+     ]
+    },
+    {
+     "tool_type": "Premium payment / billing",
+     "example_vendors": [
+      "Paymentus",
+      "Fiserv",
+      "InvoiceCloud",
+      "PAS native billing (Majesco, Sapiens)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Placement-risk / not-taken propensity nudging",
+     "example_vendors": [
+      "iPipeline",
+      "Sureify",
+      "Salesforce",
+      "in-house data science"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "10-20% of approved policies never placed",
+    "Paper delivery still common for older agents",
+    "Hand-off errors between new-business and admin systems"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Group benefits: RFP, quoting, underwriting and enrollment",
+   "what_happens": "For employer-paid life, disability and dental, a broker sends an RFP with an employee census; the group underwriter prices the case from demographics and claims experience (medical questions only for small groups or large voluntary amounts). After sale, employees enroll via a benefits-administration platform and data flows to the carrier by EDI/API.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Group quoting / rating engines",
+     "example_vendors": [
+      "FINEOS (Limelight Health)",
+      "Majesco L&AH",
+      "Vitech V3",
+      "Ebix/Zinnia group",
+      "Sapiens"
+     ]
+    },
+    {
+     "tool_type": "Benefits administration & enrollment platforms",
+     "example_vendors": [
+      "Workday",
+      "ADP",
+      "Businessolver",
+      "bswift",
+      "Employee Navigator",
+      "Selerix",
+      "Benefitfocus (Voya)"
+     ]
+    },
+    {
+     "tool_type": "Carrier-broker-benadmin connectivity (EDI / API)",
+     "example_vendors": [
+      "Ideon (Vericred)",
+      "Noyo",
+      "Ebix",
+      "Zywave"
+     ]
+    },
+    {
+     "tool_type": "Group policy administration",
+     "example_vendors": [
+      "FINEOS AdminSuite",
+      "Majesco",
+      "Vitech",
+      "Sapiens"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "RFP and census ingestion / normalization (IDP + ML)",
+     "example_vendors": [
+      "ThreeFlow",
+      "FINEOS",
+      "Nayya",
+      "Zywave",
+      "UiPath"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Employee decision support / personalized plan recommendation",
+     "example_vendors": [
+      "Nayya",
+      "Jellyvision (ALEX)",
+      "Businessolver (Sofia)",
+      "Flimp"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Evidence-of-insurability (EOI) automation for excess voluntary amounts",
+     "example_vendors": [
+      "Munich Re alitheia",
+      "RGA",
+      "Swiss Re Magnum",
+      "FINEOS"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Census spreadsheets arrive in hundreds of formats",
+    "Quote turnaround measured in days while brokers want hours",
+    "EDI feeds break at renewal, causing coverage gaps"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS) for life & annuity (e.g., Verisk FAST, Majesco, Sapiens, EXL LifePRO, Vitech V3, Oracle OIPA)",
+  "New business & underwriting workbench (e.g., Munich Re alitheia, iPipeline, Sapiens UnderwritingPro, Zinnia)",
+  "E-application / distribution platform (iPipeline, Hexure, Equisoft)",
+  "Underwriting rules engine (Swiss Re Magnum, RGA AURA NEXT, SCOR Velogica, alitheia)",
+  "Document / content management (Hyland OnBase, IBM FileNet)",
+  "Agency / producer management and CRM (Salesforce FSC, iPipeline AgentOne)",
+  "Reinsurance administration (TAI, Sapiens ReinsurancePro)",
+  "Group benefits admin & quoting (FINEOS, Majesco, Vitech) plus benefits-enrollment platforms (Workday, bswift, Businessolver)",
+  "Health plan core admin / enrollment (Cognizant TriZetto Facets/QNXT, HealthEdge HealthRules, Softheon)"
+ ],
+ "data_inputs": [
+  "Application answers (health, lifestyle, financial, tobacco, avocations)",
+  "MIB codes (prior application findings shared across insurers)",
+  "Prescription (Rx) history",
+  "Motor vehicle record (MVR)",
+  "Credit-based mortality scores and public records",
+  "Electronic health records (EHR) and attending physician statements (APS)",
+  "Paramedical exam vitals and blood/urine lab results",
+  "Criminal and identity verification data",
+  "Reinsurer underwriting manual ratings (debits/credits)",
+  "Employer census (age, gender, salary, zip, occupation) and prior claims experience for group",
+  "Mortality tables and company experience studies for pricing"
+ ],
+ "lines_of_business_notes": "P&C is not this domain (it prices property/liability risk with inspections and CAT models). Individual life: full medical underwriting with exams/APS, increasingly replaced by accelerated (fluidless) paths up to ~$1-3M. Annuities: minimal underwriting (suitability and anti-money-laundering checks, not health) except underwritten/enhanced annuities. Health (US): ACA individual and small group are guaranteed-issue and community-rated, so 'underwriting' is enrollment, eligibility and risk adjustment; medical underwriting survives in Medicare Supplement outside open enrollment, short-term medical, supplemental and employer stop-loss. Group life/disability: experience- and demographic-rated at the employer level; individual medical questions only for small groups or amounts above the guaranteed-issue limit (EOI). Reinsurance: life reinsurers (Munich Re, Swiss Re, RGA, SCOR, Hannover Re) supply the manuals, rules engines and mortality models most carriers run, and underwrite large 'facultative' cases themselves.",
+ "adoption_facts": [
+  "NAIC Life Insurance AI/ML Survey (results released Dec 2023, 93 US life insurers): 58% currently use, plan to use, or plan to explore AI/ML; underwriting and marketing were the leading use cases. [Recalled; could not be re-verified this turn: web search budget exhausted and content.naic.org blocked]",
+  "NAIC Health Insurance AI/ML Survey (2024): about 84% of responding health insurers reported using AI/ML, led by utilization management and claims. [Recalled; unverified this turn]",
+  "Munich Re US Life Accelerated Underwriting Survey (2023): over 90% of participating carriers offered an accelerated underwriting program, with EHR usage the fastest-growing data source. [Recalled; www.munichre.com blocked this turn]",
+  "Society of Actuaries Accelerated Underwriting Practices Survey (2022): AUW programs commonly cap at $1M-$3M face amount and ages up to ~60; typically 40-60% of eligible applicants are approved without labs or exams. [Recalled; www.soa.org blocked this turn]",
+  "Deloitte 2025 Global Insurance Outlook (survey of ~200 US insurance executives, 2024): 76% said their organization had implemented generative AI in at least one business function. [Recalled; www2.deloitte.com blocked this turn]",
+  "McKinsey (2020-2021, 'The future of life insurance'): traditional fully underwritten life takes 4-6 weeks; accelerated digital underwriting can issue in minutes to days, and roughly 10-20% of approved applicants are lost during long cycles. [Recalled; unverified this turn]"
+ ],
+ "sources": [
+  "NAIC - Life Insurance Artificial Intelligence/Machine Learning Survey findings (Dec 2023), content.naic.org [fetch blocked this session]",
+  "NAIC - Health Insurance AI/ML Survey (2024), content.naic.org [fetch blocked]",
+  "Munich Re US Life - Accelerated Underwriting Survey (2023), munichre.com/us-life [fetch blocked]",
+  "Society of Actuaries - Accelerated Underwriting Practices Survey Report (2022), soa.org [fetch blocked]",
+  "Deloitte Center for Financial Services - 2025 Global Insurance Outlook (2024), deloitte.com [fetch blocked]",
+  "McKinsey & Company - The future of life insurance: Reimagining the industry for the decade ahead (2020) and Harnessing the power of digital in life insurance (2021), mckinsey.com",
+  "LIMRA / LOMA - accelerated underwriting and workplace benefits technology research, limra.com [fetch blocked]",
+  "Celent / Datos Insights - Life & Annuity new business and underwriting workbench vendor reports (2023-2025)",
+  "Vendor documentation: Munich Re alitheia, Swiss Re Magnum & Life Guide, RGA AURA NEXT, SCOR Velogica, iPipeline, Zinnia, Verisk FAST & Clareto, LexisNexis Risk Solutions (Risk Classifier, Human API), Milliman IntelliScript, MIB Group, ExamOne, DigitalOwl, FINEOS, Ideon, Noyo, ThreeFlow, Nayya",
+  "NOTE: this turn's shared WebSearch budget (200 calls) was already exhausted when this agent started and direct fetches to primary sources were blocked by the session network policy, so all figures above are from the agent's recalled knowledge of the named publications and should be spot-checked before external use."
+ ]
+}
