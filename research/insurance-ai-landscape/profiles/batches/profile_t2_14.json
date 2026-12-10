@@ -1,0 +1,1561 @@
+{
+ "searches_used": 3,
+ "fetches_used": 7,
+ "profiles": [
+  {
+   "cid": "c0679",
+   "name": "CoverMyMeds",
+   "website": "https://www.covermymeds.com",
+   "status": "active",
+   "parent": "McKesson Corporation",
+   "hq_city": "Columbus",
+   "hq_country": "United States",
+   "founded": 2008,
+   "founders": [
+    "Sam Rajan",
+    "Matt Scantland"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by McKesson (announced 2017, ~$1.1B upfront plus earn-out); now part of McKesson Prescription Technology Solutions",
+   "investors": [
+    "Francisco Partners"
+   ],
+   "kind": "non_ai",
+   "focus": "Electronic prior authorization network and medication-access technology connecting prescribers, pharmacies, PBMs, health plans and pharma manufacturers",
+   "problem": "Manual fax- and phone-based prescription prior authorizations delay therapy, drive abandonment and cost PBMs and plans heavy administrative effort; CoverMyMeds digitizes request, review and determination",
+   "differentiators": "Largest US ePA network embedded in major EHRs and pharmacy systems; free to prescribers and pharmacies, paid by payers and pharma; McKesson scale",
+   "unique_angle": "Network-effect ePA rail funded by payers and pharma, free to providers",
+   "ai_approach": "Mainly rules and workflow automation; some predictive analytics for PA likelihood and automation, no core AI product",
+   "delivery": "Cloud network/SaaS; web portal plus EHR- and pharmacy-system integrations and payer/PBM APIs (NCPDP SCRIPT ePA standard)",
+   "integrations": [
+    "Epic and other major EHRs",
+    "Pharmacy management systems",
+    "PBM and health-plan PA systems",
+    "NCPDP SCRIPT ePA standard",
+    "McKesson RelayHealth pharmacy network"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "CoverMyMeds Electronic Prior Authorization (ePA)",
+     "description": "Network that lets prescribers and pharmacies submit prescription prior authorization requests electronically to any PBM or plan.",
+     "capabilities": [
+      "EHR-embedded and web PA submission",
+      "Payer-specific question sets",
+      "Real-time status tracking",
+      "Electronic determinations and appeals",
+      "Pharmacy-initiated PA requests"
+     ]
+    },
+    {
+     "name": "Payer and PBM PA solutions",
+     "description": "Intake and workflow tooling for health plans and PBMs to receive, review and decide electronic PA requests.",
+     "capabilities": [
+      "Electronic PA intake from providers",
+      "Criteria question sets",
+      "Automated or accelerated determinations",
+      "Reporting on turnaround times"
+     ]
+    },
+    {
+     "name": "RxBenefit Clarity (real-time benefit check)",
+     "description": "Point-of-prescribing benefit and out-of-pocket cost check so prescribers see coverage and PA requirements up front.",
+     "capabilities": [
+      "Patient-specific benefit and cost lookup",
+      "PA requirement flags",
+      "Therapeutic alternatives",
+      "EHR integration"
+     ]
+    },
+    {
+     "name": "Pharma access and patient support solutions",
+     "description": "Hub, benefit verification and affordability services for manufacturers of specialty and brand medications.",
+     "capabilities": [
+      "Benefit verification",
+      "Specialty therapy enrollment",
+      "Copay and affordability support",
+      "Patient onboarding workflows"
+     ]
+    }
+   ],
+   "primary_category": "pharmacy_benefit_tech",
+   "categories": [
+    "pharmacy_benefit_tech"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2017-01",
+     "text": "McKesson agreed to acquire CoverMyMeds for about $1.1B upfront plus potential earn-out; deal closed in 2017"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: covermymeds.com (fetch blocked in this session (host not in allowed network))",
+    "memory: McKesson 2017 acquisition announcement"
+   ],
+   "notes": "Website and Wikipedia not fetchable in this session; profile from knowledge. Employee count not confirmed (bin estimated). Product names other than ePA (e.g., RxBenefit Clarity) from memory; verify. Tagged pharmacy_benefit_tech because prescription PA/real-time benefit is explicitly included there and medical prior_auth excludes PBM prior auth."
+  },
+  {
+   "cid": "c0680",
+   "name": "Covr Financial Technologies",
+   "website": "https://www.covrtech.com",
+   "status": "active",
+   "hq_city": "Hartford",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Series B",
+   "stage_raw": "Series B (2022, led by Stone Point Capital per Preqin)",
+   "total_raised_text": "$93.8M total per CB Insights (may include non-equity)",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 15,
+    "date": "2022-04",
+    "leads": [
+     "Stone Point Capital"
+    ]
+   },
+   "investors": [
+    "Stone Point Capital",
+    "Sony Innovation Fund by IGV"
+   ],
+   "kind": "non_ai",
+   "focus": "White-label digital platform and brokerage letting banks, wealth managers and advisors sell multi-carrier life, LTC and disability insurance",
+   "problem": "Advisors and banks lack the licensing, carrier access and digital process to offer protection products; paper applications and long underwriting cycles lose clients",
+   "differentiators": "Embedded, fully digital application with multi-carrier marketplace (29 carriers claimed), back-office licensed agency support, white-label for financial institutions; 30,000+ advisors claimed",
+   "unique_angle": "Turns wealth and bank channels into digital life-insurance distribution without in-house agency",
+   "ai_approach": "Little or no AI; rules-driven digital applications, accelerated-underwriting carrier integrations and analytics (Covr Insights)",
+   "delivery": "SaaS white-label platform plus licensed brokerage/agency services; revenue from carrier commissions and platform fees",
+   "integrations": [
+    "Carrier accelerated-underwriting and e-app systems",
+    "Bank and wealth-management advisor platforms",
+    "CRM systems used by advisors"
+   ],
+   "customers_named": [
+    "Allstate Financial Services"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Covr Advisor (Advisor 3.0)",
+     "description": "Digital embedded platform for wealth managers and financial advisors to quote, apply and place life, LTC and disability cover.",
+     "capabilities": [
+      "Multi-carrier quoting",
+      "Digital application and e-signature",
+      "Case status tracking",
+      "Licensed agent support",
+      "Advisor client dashboards"
+     ]
+    },
+    {
+     "name": "Covr Pro",
+     "description": "Version of the platform for independent financial advisors and RIAs.",
+     "capabilities": [
+      "Self-serve onboarding for independent advisors",
+      "Multi-carrier marketplace",
+      "Back-office case management"
+     ]
+    },
+    {
+     "name": "White-label digital platform for financial institutions",
+     "description": "Branded consumer and advisor journeys letting banks and broker-dealers offer life insurance to their clients.",
+     "capabilities": [
+      "Bank-branded consumer journeys",
+      "Simplified-issue and accelerated-underwriting products",
+      "Embedded referral flows",
+      "Compliance and supervision tooling"
+     ]
+    },
+    {
+     "name": "Covr Insights",
+     "description": "Analytics that identify coverage gaps and protection opportunities across an advisor or bank client book.",
+     "capabilities": [
+      "Coverage gap identification",
+      "Book-level opportunity analytics",
+      "Advisor prompts"
+     ]
+    }
+   ],
+   "primary_category": "life_new_business_distribution",
+   "categories": [
+    "life_new_business_distribution"
+   ],
+   "buyers": [
+    "broker_agency",
+    "embedded_partner",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2024-11",
+     "text": "Launched Advisor 3.0 digital insurance platform for advisors",
+     "url": "https://fintech.global/2024/11/18/covr-launches-advisor-3-0-to-transform-digital-insurance-processes/"
+    },
+    {
+     "date": "2024",
+     "text": "Allstate Financial Services selected Covr to provide life, long-term care and disability insurance solutions",
+     "url": "https://prnewswire.com/news-releases/allstate-financial-services-selects-covr-to-provide-life-insurance-long-term-care-and-disability-insurance-solutions-302306004.html"
+    },
+    {
+     "date": "2021",
+     "text": "Launched new insurance product suite with investment from Sony Innovation Fund by IGV",
+     "url": "https://prnewswire.com:443/news-releases/covr-financial-technologies-launches-new-insurance-product-suite-with-investment-from-sony-innovation-fund-by-igv-301279941.html"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://covrtech.com/",
+    "https://www.cbinsights.com/company/covr-financial-technologies",
+    "https://www.preqin.com/data/profile/asset/covr-financial-technologies-llc/236473",
+    "https://fintech.global/2024/11/18/covr-launches-advisor-3-0-to-transform-digital-insurance-processes/",
+    "https://prnewswire.com/news-releases/allstate-financial-services-selects-covr-to-provide-life-insurance-long-term-care-and-disability-insurance-solutions-302306004.html"
+   ],
+   "notes": "Facts from search snippets (site fetch blocked). Founding year conflicts (CB Insights 2016, Preqin 2013) so left blank. CB Insights total $93.8M may include debt; Series B amount $15M per Preqin unverified. Leadership: Mike Kalen cited as CEO in 2024; a 2026 release reportedly names Sam Barnett CEO. Acts partly as a licensed brokerage, but primary offering is the distribution platform. Not related to COVR Global (c0681)."
+  },
+  {
+   "cid": "c0681",
+   "name": "COVR Global",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2024,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (2025-06)",
+   "total_raised_usd_m": 2.5,
+   "total_raised_text": "$2.5M (approx. GBP 1.8M)",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 2.5,
+    "date": "2025-06",
+    "leads": [
+     "MTech Capital"
+    ]
+   },
+   "investors": [
+    "MTech Capital",
+    "B Capital"
+   ],
+   "kind": "ai_native",
+   "focus": "AI claims Decision Engine automating document processing, coverage determination, triage, liability and settlement for insurers",
+   "problem": "Adjusters spend days reading documents and policy wordings to decide coverage and liability; COVR returns real-time, explainable claim decisions to speed settlement and cut leakage",
+   "differentiators": "Combines AI/ML with explicit decision logic across the claims lifecycle; focuses on the decision (coverage, liability, settlement) rather than intake",
+   "unique_angle": "Coverage and liability decisioning engine, not just claims document extraction",
+   "ai_approach": "ML and LLM document understanding combined with rules/decision logic for coverage and liability determination",
+   "delivery": "SaaS/API decision engine integrated with insurer claims systems",
+   "integrations": [
+    "Insurer claims management systems (API)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "International expansion planned"
+   ],
+   "products": [
+    {
+     "name": "COVR Decision Engine",
+     "description": "AI decision engine that ingests claim documents and policy terms and returns coverage, triage, liability and settlement decisions in real time.",
+     "capabilities": [
+      "Claims document processing",
+      "Coverage determination against policy wording",
+      "Claim triage and routing",
+      "Liability assessment",
+      "Settlement recommendation and automation"
+     ]
+    }
+   ],
+   "primary_category": "claims_decision_document_ai",
+   "categories": [
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2025-06",
+     "text": "Raised $2.5M seed led by MTech Capital with B Capital to develop its AI claims decision engine and expand internationally",
+     "url": "https://fintech.global/2025/06/25/insurtech-covr-global-raises-2-5m-for-ai-claims-engine/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://fintech.global/2025/06/25/insurtech-covr-global-raises-2-5m-for-ai-claims-engine/",
+    "https://coverager.com/covr-global-raises-2-5-million/",
+    "https://nordic9.com/news/covr-global-raised-a-25-million-seed-round-led-by-mtech-capital-joined-by-b-capital/"
+   ],
+   "notes": "Website unknown. Dealroom describes COVR as a digital consulting firm, conflicting with press; treated as claims AI software. Lines inferred (damage coverage and liability use cases suggest motor/property). Name collision with Covr Financial Technologies (c0680), unrelated."
+  },
+  {
+   "cid": "c0682",
+   "name": "Creatio",
+   "website": "https://www.creatio.com",
+   "status": "active",
+   "hq_city": "Boston",
+   "hq_country": "United States",
+   "founded": 2002,
+   "founders": [
+    "Katherine Kostereva"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Series B",
+   "stage_raw": "Series B (2024, $200M led by Sapphire Ventures)",
+   "total_raised_usd_m": 268,
+   "total_raised_text": "~$268M ($68M Series A 2021 + $200M Series B 2024)",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 200,
+    "date": "2024-06",
+    "leads": [
+     "Sapphire Ventures"
+    ]
+   },
+   "valuation_usd_m": 1200,
+   "investors": [
+    "Sapphire Ventures",
+    "Volition Capital"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "No-code CRM and workflow automation platform with insurance templates for onboarding, underwriting workflows, claims and policy servicing",
+   "problem": "Insurers juggle legacy CRMs and manual processes across sales, service and claims; Creatio lets business teams build and change customer workflows without heavy IT",
+   "differentiators": "Single no-code platform combining CRM, BPM and AI agents; fast composable app building; lower total cost than Salesforce/Microsoft for mid-size insurers",
+   "unique_angle": "CRM and BPM fused on one no-code, agentic platform",
+   "ai_approach": "Predictive ML scoring, GenAI copilots and no-code AI agent builder (Creatio.ai) embedded in CRM and workflows",
+   "delivery": "SaaS (cloud) or on-premises; marketplace apps and partner implementations",
+   "integrations": [
+    "Microsoft 365 / Outlook",
+    "Google Workspace",
+    "Creatio Marketplace connectors",
+    "REST/OData APIs to core policy and claims systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Middle East",
+    "Asia-Pacific",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Creatio Studio",
+     "description": "No-code platform for building workflow apps, processes and AI agents.",
+     "capabilities": [
+      "Visual process designer (BPMN)",
+      "No-code app and page builder",
+      "AI agent builder",
+      "Composable components and marketplace"
+     ]
+    },
+    {
+     "name": "Creatio Sales",
+     "description": "CRM for pipeline, account and opportunity management, used by carrier and broker sales teams.",
+     "capabilities": [
+      "Lead and opportunity management",
+      "Customer 360 view",
+      "Forecasting",
+      "Sales workflow automation"
+     ]
+    },
+    {
+     "name": "Creatio Marketing",
+     "description": "Multichannel campaign management and marketing automation.",
+     "capabilities": [
+      "Campaign designer",
+      "Email marketing",
+      "Lead scoring",
+      "Customer journey orchestration"
+     ]
+    },
+    {
+     "name": "Creatio Service",
+     "description": "Case and service management for contact centres and policy servicing.",
+     "capabilities": [
+      "Case management and SLAs",
+      "Omnichannel service",
+      "Knowledge base",
+      "Service process automation"
+     ]
+    },
+    {
+     "name": "Financial Services Creatio / insurance solutions",
+     "description": "Industry templates for insurers covering customer onboarding, policy servicing, underwriting workflows and claims handling.",
+     "capabilities": [
+      "Policyholder onboarding workflows",
+      "Underwriting task orchestration",
+      "Claims case workflows",
+      "Policy servicing requests",
+      "Agent and broker relationship management"
+     ]
+    },
+    {
+     "name": "Creatio.ai",
+     "description": "Embedded AI layer of predictive, generative and agentic capabilities across the platform.",
+     "capabilities": [
+      "Predictive scoring",
+      "GenAI copilots and summarisation",
+      "Autonomous AI agents",
+      "Natural-language app building"
+     ]
+    }
+   ],
+   "primary_category": "crm_marketing_retention",
+   "categories": [
+    "crm_marketing_retention",
+    "process_automation_lowcode_rules"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2024-06",
+     "text": "Raised $200M Series B led by Sapphire Ventures at a valuation above $1.2B"
+    },
+    {
+     "date": "2021-01",
+     "text": "Raised $68M Series A led by Volition Capital, its first institutional round"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: creatio.com/industries/insurance (fetch blocked in this session (host not in allowed network))",
+    "memory: Creatio funding announcements 2021 and 2024"
+   ],
+   "notes": "Formerly bpm'online (Terrasoft). Horizontal CRM/low-code vendor: tagged to carrier CRM primary with low-code secondary per tagging rule 6. Funding and valuation from memory (well-reported); employee bin estimated. No insurer customers confirmed."
+  },
+  {
+   "cid": "c0683",
+   "name": "Creative Virtual",
+   "website": "https://www.creativevirtual.com",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2003,
+   "founders": [
+    "Chris Ezekiel"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Bootstrapped",
+   "stage_raw": "Privately held; no disclosed venture funding",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "V-Person conversational AI virtual agents and V-Portal knowledge management for insurer and financial-services contact centres and websites",
+   "problem": "High contact-centre volumes and inconsistent answers across channels; Creative Virtual deflects routine queries to virtual agents and gives human agents one knowledge source",
+   "differentiators": "Two decades of enterprise deployments; hybrid approach combining curated knowledge, NLP and GenAI with human-in-the-loop control for regulated industries",
+   "unique_angle": "Knowledge-management-first conversational AI with controlled, compliant answers",
+   "ai_approach": "NLP intent matching plus GenAI/LLM integration over a curated knowledge base, with human review and live-chat handoff",
+   "delivery": "SaaS (hosted), multichannel deployment on web, mobile, messaging and agent desktops",
+   "integrations": [
+    "Live chat platforms",
+    "CRM and contact-centre systems",
+    "Messaging channels"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "V-Person",
+     "description": "Conversational virtual agents and chatbots for customer self-service.",
+     "capabilities": [
+      "Natural-language intent recognition",
+      "Multichannel deployment",
+      "Live-chat escalation",
+      "Transactional integrations",
+      "Analytics and conversation reporting"
+     ]
+    },
+    {
+     "name": "V-Portal",
+     "description": "Knowledge management and conversational AI platform that maintains one knowledgebase for bots, websites and agents.",
+     "capabilities": [
+      "Central knowledgebase",
+      "Content workflow and approvals",
+      "Personalised answers by channel",
+      "GenAI-assisted content creation"
+     ]
+    },
+    {
+     "name": "Agent assist / live chat integration",
+     "description": "Gives contact-centre agents suggested answers and seamless bot-to-human handover.",
+     "capabilities": [
+      "Agent-facing knowledge suggestions",
+      "Bot-to-human handover with context",
+      "Hybrid human/AI chat"
+     ]
+    }
+   ],
+   "primary_category": "conversational_voice_ai_agents",
+   "categories": [
+    "conversational_voice_ai_agents",
+    "contact_center_agent_assist"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "memory: creativevirtual.com (fetch blocked in this session (host not in allowed network))"
+   ],
+   "notes": "Kind changed from ai_native to horizontal_enterprise: cross-industry conversational AI vendor (banking, telecom, retail, public sector, insurance) per facet definition. Site not fetchable; no insurer customers or recent news verified. Employee bin and funding status from memory."
+  },
+  {
+   "cid": "c0684",
+   "name": "Cropin",
+   "website": "https://www.cropin.com",
+   "status": "active",
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "founded": 2010,
+   "founders": [
+    "Krishna Kumar",
+    "Kunal Prasad",
+    "Chittaranjan Jena"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series D+",
+   "stage_raw": "Series D (approx. $14M led by Google and JSW Ventures)",
+   "total_raised_text": "Undisclosed total; rounds include ~$20M Series C (ABC World Asia) and ~$14M (Google, JSW Ventures)",
+   "last_round": {
+    "type": "Series D",
+    "amount_usd_m": 14,
+    "leads": [
+     "Google",
+     "JSW Ventures"
+    ]
+   },
+   "investors": [
+    "ABC World Asia",
+    "Google",
+    "JSW Ventures",
+    "Chiratae Ventures",
+    "Ankur Capital",
+    "BEENEXT",
+    "Invested Development"
+   ],
+   "kind": "ai_native",
+   "focus": "Agri-intelligence cloud giving crop insurers and agri lenders satellite-based crop, acreage, yield and risk data plus farm digitisation apps",
+   "problem": "Crop insurers lack reliable plot-level data on what is planted, crop health and yields, making pricing slow and claims verification costly and fraud-prone",
+   "differentiators": "Plot-level models trained on years of global farm data across hundreds of crops; combines ground data apps with satellite AI and GenAI on Google Cloud",
+   "unique_angle": "Industry cloud for agriculture with plot-level crop intelligence",
+   "ai_approach": "Computer vision on satellite imagery, ML crop and yield models, GenAI (Cropin Sage) and an agriculture micro language model (Aksara)",
+   "delivery": "SaaS cloud platform, APIs and mobile apps",
+   "integrations": [
+    "Satellite imagery providers (Sentinel, Landsat)",
+    "Weather data feeds",
+    "Google Cloud",
+    "Insurer and lender systems via API"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "India",
+    "Southeast Asia",
+    "Africa",
+    "Latin America",
+    "Europe",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Cropin Cloud",
+     "description": "Integrated agri industry cloud combining apps, data hub and intelligence layers.",
+     "capabilities": [
+      "End-to-end farm and supply-chain digitisation",
+      "Unified agri data model",
+      "Plot-level monitoring",
+      "APIs for partners"
+     ]
+    },
+    {
+     "name": "Cropin Apps",
+     "description": "Mobile and web apps for farm management, grower engagement and field data collection.",
+     "capabilities": [
+      "Farmer and plot registration",
+      "Geo-tagged field data capture",
+      "Package-of-practice tracking",
+      "Traceability"
+     ]
+    },
+    {
+     "name": "Cropin Data Hub",
+     "description": "Data pipelines that ingest and harmonise satellite, weather and ground data.",
+     "capabilities": [
+      "Satellite and weather ingestion",
+      "Data harmonisation",
+      "Data quality management"
+     ]
+    },
+    {
+     "name": "Cropin Intelligence",
+     "description": "AI models for crop detection, acreage, health, yield and risk used by insurers and lenders.",
+     "capabilities": [
+      "Crop type and acreage detection",
+      "Crop stress and health monitoring",
+      "Yield estimation",
+      "Weather and climate risk scoring",
+      "Claims verification support for crop insurance"
+     ]
+    },
+    {
+     "name": "Cropin Sage",
+     "description": "GenAI agri-intelligence platform built with Google Cloud for querying crop and land insights in natural language.",
+     "capabilities": [
+      "Natural-language queries on agri data",
+      "Regional crop and yield insights",
+      "Scenario analysis"
+     ]
+    },
+    {
+     "name": "Cropin Aksara",
+     "description": "Open-source micro language model for climate-smart agriculture.",
+     "capabilities": [
+      "Agronomy question answering",
+      "Localised advisory"
+     ]
+    }
+   ],
+   "primary_category": "crop_agri_microinsurance",
+   "categories": [
+    "crop_agri_microinsurance"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2024",
+     "text": "Launched Cropin Sage, a GenAI agri-intelligence platform built on Google Cloud"
+    },
+    {
+     "date": "2024",
+     "text": "Released Cropin Aksara, an open-source micro language model for agriculture"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: cropin.com (fetch blocked in this session (host not in allowed network))",
+    "memory: Cropin funding coverage (Series C ABC World Asia; Google/JSW Ventures round)"
+   ],
+   "notes": "Insurance is one segment; most revenue from agribusiness, food companies and governments. Round dates and total raised not confirmed, so left blank. Lines mapped to travel_pet_warranty (facet includes crop/agri)."
+  },
+  {
+   "cid": "c0685",
+   "name": "CUBE",
+   "website": "https://www.cube.global",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2011,
+   "founders": [
+    "Ben Richmond"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-backed (Hg investment, 2024)",
+   "investors": [
+    "Hg"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "AI regulatory intelligence and change management mapping global and US state insurance regulations to insurers' obligations, policies and controls",
+   "problem": "Insurers face thousands of regulatory updates across jurisdictions and states; manual horizon scanning and obligation mapping is slow, costly and risks non-compliance",
+   "differentiators": "Large machine-readable regulatory corpus across 180+ jurisdictions, expanded with Thomson Reuters Regulatory Intelligence and Oden US insurance regulatory content",
+   "unique_angle": "Combines global regulatory corpus with US state-level insurance requirements content",
+   "ai_approach": "NLP and LLM classification of regulatory text, automated obligation extraction and mapping to internal policies and controls",
+   "delivery": "SaaS with APIs and GRC connectors; content subscriptions",
+   "integrations": [
+    "GRC platforms (ServiceNow, Archer and similar)",
+    "Policy management systems",
+    "APIs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "United Kingdom",
+    "Europe",
+    "North America",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "RegPlatform",
+     "description": "AI-powered regulatory intelligence capturing and classifying rules, guidance and updates worldwide.",
+     "capabilities": [
+      "Global regulatory horizon scanning",
+      "Machine-readable regulatory content",
+      "Topic and jurisdiction classification",
+      "Alerts and change summaries"
+     ]
+    },
+    {
+     "name": "RegAssure",
+     "description": "Regulatory change management that maps changes to obligations, policies and controls.",
+     "capabilities": [
+      "Obligation extraction",
+      "Impact assessment",
+      "Mapping to policies and controls",
+      "Audit trail"
+     ]
+    },
+    {
+     "name": "RegConnect",
+     "description": "Integration layer delivering CUBE content into GRC and enterprise systems.",
+     "capabilities": [
+      "API feeds",
+      "GRC connectors",
+      "Workflow integration"
+     ]
+    },
+    {
+     "name": "Regulatory Intelligence (ex-Thomson Reuters)",
+     "description": "Expert-curated regulatory news, rulebooks and analysis acquired from Thomson Reuters.",
+     "capabilities": [
+      "Rulebooks and regulatory news",
+      "Expert analysis",
+      "Enforcement tracking"
+     ]
+    },
+    {
+     "name": "Oden insurance regulatory content",
+     "description": "US state-by-state insurance regulatory requirements content and research for carriers.",
+     "capabilities": [
+      "State insurance law and requirement summaries",
+      "Regulatory change alerts by state",
+      "Compliance research for product and market conduct"
+     ]
+    }
+   ],
+   "primary_category": "regulatory_change_grc",
+   "categories": [
+    "regulatory_change_grc"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2024",
+     "text": "Acquired Thomson Reuters Regulatory Intelligence and Oden insurance regulatory businesses, expanding into US insurance compliance content"
+    },
+    {
+     "date": "2024",
+     "text": "Hg made a significant investment in CUBE to fund growth and acquisitions"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: cube.global (fetch blocked in this session (host not in allowed network))",
+    "memory: 2024 CUBE acquisition of Thomson Reuters Regulatory Intelligence and Oden"
+   ],
+   "notes": "Alias Oden Insurance Services merged into this profile. Cross-industry RegTech (banks, insurers). Hg investment details and headcount from memory; jurisdiction count is marketing claim."
+  },
+  {
+   "cid": "c0686",
+   "name": "Curacel",
+   "website": "https://www.curacel.co",
+   "status": "active",
+   "hq_city": "Lagos",
+   "hq_country": "Nigeria",
+   "founded": 2019,
+   "founders": [
+    "Henry Mascot",
+    "Moyo Sodipo"
+   ],
+   "employees_bin": "11-50",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (2023, $3M led by Atlantica Ventures)",
+   "total_raised_usd_m": 4,
+   "total_raised_text": "~$4M ($1M pre-seed 2021 + $3M seed 2023)",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 3,
+    "date": "2023-01",
+    "leads": [
+     "Atlantica Ventures"
+    ]
+   },
+   "investors": [
+    "Atlantica Ventures",
+    "Ingressive Capital"
+   ],
+   "kind": "ai_native",
+   "focus": "AI claims automation and fraud detection for health and auto insurers plus embedded insurance APIs, across Africa and MENA",
+   "problem": "African insurers process claims manually and lose money to fraud and waste, while low penetration needs cheap digital distribution; Curacel automates claims and embeds cover",
+   "differentiators": "Built for African market data, HMO and provider networks; combines claims/fraud AI with an embedded distribution API connecting fintechs to insurers",
+   "unique_angle": "Claims AI plus embedded insurance rails for emerging African markets",
+   "ai_approach": "ML fraud and anomaly detection, document/claims data extraction, computer vision for auto damage",
+   "delivery": "SaaS platforms and APIs",
+   "integrations": [
+    "Insurer and HMO core systems",
+    "Healthcare provider networks",
+    "Fintech and mobile-money platforms (embedded API)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Nigeria",
+    "Ghana",
+    "Kenya",
+    "Egypt",
+    "Africa",
+    "MENA"
+   ],
+   "products": [
+    {
+     "name": "Curacel Health",
+     "description": "Claims automation and fraud detection for health insurers and HMOs, with provider claim submission.",
+     "capabilities": [
+      "Provider claims submission portal",
+      "Automated claims vetting",
+      "Fraud, waste and abuse detection",
+      "Tariff and benefit checks",
+      "Claims analytics"
+     ]
+    },
+    {
+     "name": "Curacel Auto",
+     "description": "Digital auto claims processing with photo-based damage assessment.",
+     "capabilities": [
+      "Digital FNOL",
+      "Photo damage assessment",
+      "Fraud flags",
+      "Repair cost estimation"
+     ]
+    },
+    {
+     "name": "Curacel Grow",
+     "description": "Embedded insurance API letting fintechs and platforms sell insurers' products.",
+     "capabilities": [
+      "Product catalogue API",
+      "Policy issuance",
+      "Premium collection",
+      "Claims submission via API"
+     ]
+    }
+   ],
+   "primary_category": "claims_decision_document_ai",
+   "categories": [
+    "claims_decision_document_ai",
+    "claims_fraud_analytics",
+    "payment_integrity_fwa",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "health_payer",
+    "embedded_partner"
+   ],
+   "lines": [
+    "health_medical",
+    "personal_auto",
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2023-01",
+     "text": "Raised $3M seed led by Atlantica Ventures to expand claims automation and embedded insurance across Africa"
+    },
+    {
+     "date": "2021",
+     "text": "Raised $1M pre-seed led by Ingressive Capital"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "memory: curacel.co (fetch blocked in this session (host not in allowed network))",
+    "memory: Curacel seed and pre-seed announcements"
+   ],
+   "notes": "Funding amounts and dates from memory; verify. Health claims (HMOs) is a large share of the business, hence the payment_integrity_fwa secondary. No insurer customers confirmed in this session."
+  },
+  {
+   "cid": "c0687",
+   "name": "Custom Software Solutions Inc.",
+   "website": "https://www.cssionline.com",
+   "status": "active",
+   "hq_country": "Canada",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; no funding disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Power Broker broker management system for Canadian P&C insurance brokerages",
+   "problem": "Canadian P&C brokers need a system of record for clients, policies, accounting and carrier downloads that follows CSIO standards",
+   "differentiators": "Canada-specific broker management system built around CSIO standards and Canadian brokerage workflows",
+   "unique_angle": "Niche Canadian broker management system competing with Applied and Keal",
+   "ai_approach": "None",
+   "delivery": "Licensed software (on-premises or hosted)",
+   "integrations": [
+    "CSIO standards (policy download, eDocs)",
+    "Canadian P&C insurer download feeds"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "Power Broker",
+     "description": "Broker management system for Canadian P&C brokerages covering client, policy and accounting management.",
+     "capabilities": [
+      "Client and policy management",
+      "Broker accounting and receivables",
+      "Document management",
+      "Carrier policy download (CSIO)",
+      "Renewal and activity tracking"
+     ]
+    }
+   ],
+   "primary_category": "agency_broker_management",
+   "categories": [
+    "agency_broker_management"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "memory: cssionline.com (fetch blocked in this session (host not in allowed network))"
+   ],
+   "notes": "Very little public information; HQ city, founding year, size and ownership unknown. Product description from batch one-liner and general Canadian BMS knowledge. Check whether still independent."
+  },
+  {
+   "cid": "c0688",
+   "name": "Cyberscout",
+   "website": "https://www.cyberscout.com",
+   "status": "acquired",
+   "parent": "TransUnion (via Sontiq)",
+   "hq_city": "Scottsdale",
+   "hq_country": "United States",
+   "founded": 2003,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Sontiq (2020); Sontiq acquired by TransUnion for $638M (2021)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "White-label identity theft resolution, data breach response and cyber incident assistance services insurers bundle into policies",
+   "problem": "Insurers offering identity theft and cyber endorsements need a fulfilment partner to restore identities and handle breach response for policyholders",
+   "differentiators": "Long-standing insurance channel (formerly IDT911); fully managed resolution specialists; now backed by TransUnion credit and identity data",
+   "unique_angle": "Service fulfilment behind insurers' identity-theft and cyber endorsements",
+   "ai_approach": "None material; people-based resolution services with monitoring tools",
+   "delivery": "Managed service (white-label), call centre and monitoring platforms",
+   "integrations": [
+    "TransUnion credit and identity monitoring",
+    "Insurer policy and endorsement programmes"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "Identity theft resolution services",
+     "description": "Fully managed identity restoration for policyholders, delivered under insurer brands.",
+     "capabilities": [
+      "Dedicated resolution specialists",
+      "Credit freezes and fraud alerts",
+      "Restoration paperwork handling",
+      "Policyholder education"
+     ]
+    },
+    {
+     "name": "Data breach response services",
+     "description": "Breach notification, call centre and credit monitoring for businesses covered by cyber policies.",
+     "capabilities": [
+      "Breach notification mailing",
+      "Incident call centre",
+      "Credit and identity monitoring for affected individuals",
+      "Regulatory notification support"
+     ]
+    },
+    {
+     "name": "Cyber incident assistance for SMB policyholders",
+     "description": "Pre- and post-incident help desk and risk education for small businesses holding cyber cover.",
+     "capabilities": [
+      "Cyber help desk",
+      "Risk education resources",
+      "Incident triage and referral"
+     ]
+    },
+    {
+     "name": "Identity and credit monitoring",
+     "description": "White-label monitoring products bundled with insurance policies.",
+     "capabilities": [
+      "Credit monitoring",
+      "Dark web monitoring",
+      "Alerts"
+     ]
+    }
+   ],
+   "primary_category": "claims_tpa_adjusting_services",
+   "categories": [
+    "claims_tpa_adjusting_services"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "cyber",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2021-12",
+     "text": "TransUnion completed acquisition of Sontiq (parent of Cyberscout and IdentityForce) for $638M"
+    },
+    {
+     "date": "2020",
+     "text": "Sontiq acquired Cyberscout"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: cyberscout.com (fetch blocked in this session (host not in allowed network))",
+    "memory: TransUnion-Sontiq acquisition (2021)"
+   ],
+   "notes": "Formerly IDT911. Founders not confirmed (Adam Levin served as founder/chairman of CyberScout; Matt Cullina was CEO). No ontology category fits perfectly: tagged as outsourced claims/incident fulfilment service for identity-theft and cyber endorsements. Brand may now be folded into TransUnion."
+  },
+  {
+   "cid": "c0689",
+   "name": "Cyberwrite",
+   "website": "https://www.cyberwrite.com",
+   "status": "active",
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "founders": [
+    "Nir Perry"
+   ],
+   "employees_bin": "11-50",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; funding not disclosed",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI cyber risk profiling and financial-loss quantification for SME cyber underwriting, broker sales and portfolio management",
+   "problem": "Insurers cannot cheaply assess thousands of small businesses for cyber exposure; Cyberwrite generates outside-in risk profiles and expected loss without lengthy questionnaires",
+   "differentiators": "Quantifies cyber exposure in financial terms per business and industry, combining outside-in scanning with AI loss modelling for SMEs",
+   "unique_angle": "Financial-impact cyber quantification tailored to SME insurance",
+   "ai_approach": "ML models over external scan data, firmographics and incident data to estimate likelihood and financial loss",
+   "delivery": "SaaS and API",
+   "integrations": [
+    "Insurer underwriting and rating systems (API)",
+    "Broker portals"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Israel",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Cyber Risk Profiler",
+     "description": "Outside-in cyber risk report on a business with estimated financial impact.",
+     "capabilities": [
+      "External attack-surface scan",
+      "Industry benchmarking",
+      "Financial loss estimation",
+      "Coverage recommendation"
+     ]
+    },
+    {
+     "name": "Cyber underwriting and pricing engine",
+     "description": "Automated SME cyber underwriting with risk scores and pricing inputs.",
+     "capabilities": [
+      "Risk scoring",
+      "Automated referral rules",
+      "Pricing inputs",
+      "Questionnaire reduction"
+     ]
+    },
+    {
+     "name": "Cyber portfolio analytics",
+     "description": "Portfolio-level cyber exposure and accumulation monitoring for carriers and reinsurers.",
+     "capabilities": [
+      "Portfolio risk monitoring",
+      "Accumulation analysis",
+      "Loss scenario estimation"
+     ]
+    },
+    {
+     "name": "Broker sales enablement reports",
+     "description": "Risk reports brokers share with SME clients to explain exposure and sell cyber cover.",
+     "capabilities": [
+      "Client-facing risk reports",
+      "Lead prioritisation",
+      "Cross-sell insights"
+     ]
+    }
+   ],
+   "primary_category": "cyber_risk_assessment",
+   "categories": [
+    "cyber_risk_assessment"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency",
+    "reinsurer"
+   ],
+   "lines": [
+    "cyber"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "memory: cyberwrite.com (fetch blocked in this session (host not in allowed network))"
+   ],
+   "notes": "Site not fetchable and no search spent; product names are descriptive, from memory. Founding year (around 2016), funding and customers unverified."
+  },
+  {
+   "cid": "c0690",
+   "name": "Daffodil Health",
+   "website": "https://www.daffodilhealth.com",
+   "status": "active",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "11-50",
+   "stage": "Series A",
+   "stage_raw": "Series A (2026-02, $16.3M led by Flare Capital Partners)",
+   "total_raised_usd_m": 20.9,
+   "total_raised_text": "$20.9M",
+   "last_round": {
+    "type": "Series A",
+    "amount_usd_m": 16.3,
+    "date": "2026-02",
+    "leads": [
+     "Flare Capital Partners"
+    ]
+   },
+   "investors": [
+    "Flare Capital Partners",
+    "LRVHealth",
+    "Maverick Ventures"
+   ],
+   "kind": "ai_native",
+   "focus": "AI SaaS for health plans and TPAs: in-house out-of-network repricing, pre-payment integrity and No Surprises Act dispute management",
+   "problem": "Plans pay percent-of-savings middlemen to reprice out-of-network claims and struggle with No Surprises Act IDR volumes; Daffodil brings repricing and disputes in-house, transparently",
+   "differentiators": "Transparent benchmark-based repricing with real-time reporting and flat SaaS economics instead of percent-of-savings fees; automates open negotiation and IDR workflows",
+   "unique_angle": "Replaces percent-of-savings repricing vendors with in-house AI tooling",
+   "ai_approach": "ML pricing benchmarks and claim analysis, automated pre-pay review and LLM-assisted dispute document workflows",
+   "delivery": "SaaS",
+   "integrations": [
+    "Health plan and TPA claims adjudication systems",
+    "Pricing benchmark datasets",
+    "Federal IDR portal workflows"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Out-of-Network Repricing",
+     "description": "Lets payers reprice out-of-network claims in-house using transparent benchmarks.",
+     "capabilities": [
+      "Benchmark-based pricing",
+      "Real-time reporting",
+      "Configurable reimbursement policies",
+      "Flat-fee economics"
+     ]
+    },
+    {
+     "name": "Pre-Payment Integrity",
+     "description": "Pre-pay review that catches improper or overpriced claims before payment.",
+     "capabilities": [
+      "Pre-pay claim review",
+      "Pricing and coding checks",
+      "Savings tracking"
+     ]
+    },
+    {
+     "name": "No Surprises Act dispute management",
+     "description": "Workflow automation for open negotiation and federal IDR disputes.",
+     "capabilities": [
+      "Open negotiation tracking",
+      "IDR filing and evidence packages",
+      "Deadline management",
+      "Outcome analytics"
+     ]
+    }
+   ],
+   "primary_category": "payment_integrity_fwa",
+   "categories": [
+    "payment_integrity_fwa"
+   ],
+   "buyers": [
+    "health_payer",
+    "benefits_admin"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2026-02",
+     "text": "Raised $16.3M Series A led by Flare Capital Partners with LRVHealth and Maverick Ventures, bringing total funding to $20.9M",
+     "url": "https://www.businesswire.com/news/home/20260217231553/en/Daffodil-Health-Raises-%2416.3M-Series-A-to-Break-Health-Plans-Reliance-on-Percent-of-Savings-Middlemen"
+    },
+    {
+     "date": "2024-05",
+     "text": "Launched with $4.6M seed to automate healthcare pricing and reduce admin spend",
+     "url": "https://www.businesswire.com/news/home/20240510225023/en"
+    },
+    {
+     "date": "2026-07",
+     "text": "Company release says No Surprises Act IDR filings surpassed 5 million cases",
+     "url": "https://www.businesswire.com/news/home/20260730799895/en/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.businesswire.com/news/home/20260217231553/en/Daffodil-Health-Raises-%2416.3M-Series-A-to-Break-Health-Plans-Reliance-on-Percent-of-Savings-Middlemen",
+    "https://www.businesswire.com/news/home/20240510225023/en",
+    "https://hitconsultant.net/2024/05/16/daffodil-health-secures-4-6m-for-ai-powered-healthcare-pricing-admin-solution",
+    "https://www.flarecapital.com/insight/investing-in-daffodil-health",
+    "https://www.mobihealthnews.com/news/daffodil-health-raises-163m-ai-claims-automation"
+   ],
+   "notes": "Funding confirmed via search snippets; site not fetchable. Founders and founding year not confirmed (public launch May 2024). Employee bin estimated from stage."
+  },
+  {
+   "cid": "c0691",
+   "name": "Daisy Intelligence",
+   "website": "https://www.daisyintelligence.com",
+   "status": "active",
+   "hq_city": "Toronto",
+   "hq_country": "Canada",
+   "founded": 2003,
+   "founders": [
+    "Gary Saarenvirta"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; funding details not confirmed",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Autonomous AI that scores every claim for fraud and automates low-risk claims for P&C and health insurers",
+   "problem": "SIU teams review only a fraction of claims and rules-based flags generate false positives; Daisy ranks all claims so investigators focus on the most suspicious",
+   "differentiators": "Fully autonomous, no-data-science-required models run on the insurer's full claims history; outcome-based results; also proven in retail merchandising",
+   "unique_angle": "Same autonomous AI engine serves insurance fraud and retail merchandising",
+   "ai_approach": "Autonomous ML, network and anomaly analytics over claims, policy and provider data to score fraud and triage claims",
+   "delivery": "SaaS / managed analytics service with periodic scored outputs",
+   "integrations": [
+    "Insurer claims and policy systems (data extracts)",
+    "SIU case management tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Canada",
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Daisy Insurance Claims Fraud Detection",
+     "description": "Scores 100% of claims and delivers a ranked list of suspicious claims and networks to SIU.",
+     "capabilities": [
+      "Claim-level fraud scoring",
+      "Provider and network anomaly detection",
+      "Explainable reason codes",
+      "Prioritised SIU referrals"
+     ]
+    },
+    {
+     "name": "Daisy Claims Automation",
+     "description": "Identifies low-risk claims suitable for fast-track or straight-through settlement.",
+     "capabilities": [
+      "Low-risk claim identification",
+      "Fast-track recommendations",
+      "Claims leakage insights"
+     ]
+    },
+    {
+     "name": "Daisy Retail Merchandising (non-insurance)",
+     "description": "AI for retail promotion, pricing and inventory decisions.",
+     "capabilities": [
+      "Promotion planning",
+      "Price optimisation",
+      "Inventory forecasting"
+     ]
+    }
+   ],
+   "primary_category": "claims_fraud_analytics",
+   "categories": [
+    "claims_fraud_analytics",
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "memory: daisyintelligence.com (fetch blocked in this session (host not in allowed network))"
+   ],
+   "notes": "Ontology lists Daisy Intelligence as an example of claims_fraud_analytics. Retail merchandising line is out of insurance scope. Funding, headcount and customers not verified this session."
+  },
+  {
+   "cid": "c0692",
+   "name": "Damco Solutions",
+   "website": "https://www.damcogroup.com",
+   "status": "active",
+   "hq_city": "Plainsboro",
+   "hq_country": "United States",
+   "founded": 1996,
+   "founders": [],
+   "employees_bin": "1001-5000",
+   "stage": "Bootstrapped",
+   "stage_raw": "Privately held IT services firm",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Insurance IT services, BPO and the InsureEdge policy, billing and claims platform for carriers, MGAs, brokers and TPAs",
+   "problem": "Small and mid-size insurers, MGAs and agencies need affordable core modernisation, custom development and back-office capacity without large-vendor cost",
+   "differentiators": "Combines an owned core platform (InsureEdge) with offshore engineering and insurance back-office operations from India",
+   "unique_angle": "Offshore IT/BPO firm that also licenses its own insurance core",
+   "ai_approach": "Services-led; builds AI, IDP and analytics solutions for clients; InsureEdge mostly rules-based",
+   "delivery": "IT services and managed services; InsureEdge as cloud SaaS or hosted; offshore BPO",
+   "integrations": [
+    "Microsoft Dynamics 365 and Azure",
+    "Salesforce",
+    "Insurer core systems",
+    "Agency management systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "United Kingdom",
+    "Middle East",
+    "Asia-Pacific",
+    "India"
+   ],
+   "products": [
+    {
+     "name": "InsureEdge",
+     "description": "Cloud insurance platform covering policy administration, billing, claims and distribution portals for carriers, MGAs, brokers and TPAs.",
+     "capabilities": [
+      "Product configuration and policy administration",
+      "Billing and collections",
+      "Claims management",
+      "Agent and broker portals",
+      "Reporting"
+     ]
+    },
+    {
+     "name": "Insurance BPO / back-office services",
+     "description": "Outsourced agency and carrier operations such as policy checking, certificates, endorsements and renewals.",
+     "capabilities": [
+      "Policy checking",
+      "Certificate of insurance issuance",
+      "Endorsement and renewal processing",
+      "Loss run and submission support"
+     ]
+    },
+    {
+     "name": "Insurance application development and modernisation",
+     "description": "Custom development, legacy modernisation, integration and QA for insurers.",
+     "capabilities": [
+      "Legacy modernisation",
+      "Custom portal and app development",
+      "System integration",
+      "Testing and QA"
+     ]
+    },
+    {
+     "name": "Data, analytics and AI services",
+     "description": "Data engineering, BI and AI/IDP solutions for insurance operations.",
+     "capabilities": [
+      "Data warehousing and BI",
+      "Intelligent document processing",
+      "Predictive analytics"
+     ]
+    },
+    {
+     "name": "CRM and Microsoft Dynamics implementation",
+     "description": "Implementation of Dynamics 365 and Salesforce for insurers and agencies.",
+     "capabilities": [
+      "CRM implementation",
+      "Workflow automation",
+      "Integration with core systems"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si",
+    "regional_midmarket_core",
+    "bpo_outsourcing"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "memory: damcogroup.com (fetch blocked in this session (host not in allowed network))"
+   ],
+   "notes": "Aliases Damco Group (InsureEdge) and InsureEdge (Damco Solutions) merged here. Founding year and headcount from memory; delivery centres in India. Possible duplicate if InsureEdge profiled separately."
+  },
+  {
+   "cid": "c0693",
+   "name": "Danlaw",
+   "website": "https://www.danlawinc.com",
+   "status": "active",
+   "hq_city": "Novi",
+   "hq_country": "United States",
+   "founded": 1980,
+   "founders": [
+    "Raju Dandu"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Bootstrapped",
+   "stage_raw": "Privately held",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "OBD-II telematics devices, connected-vehicle data platform and services powering insurers' usage-based insurance and fleet programmes",
+   "problem": "Insurers launching UBI need reliable, certified plug-in devices and data pipelines to capture driving behaviour across vehicle makes",
+   "differentiators": "Automotive-grade embedded engineering heritage; designs and manufactures its own OBD devices with cloud data services for insurers, OEMs and fleets",
+   "unique_angle": "Automotive embedded-electronics firm supplying white-label UBI hardware",
+   "ai_approach": "Little AI; device firmware and data platform, driving-event detection mostly rules/algorithmic",
+   "delivery": "Hardware devices plus cloud data services/API; white-label",
+   "integrations": [
+    "Vehicle OBD-II port and CAN bus",
+    "Cellular networks (LTE-M)",
+    "Insurer UBI scoring platforms",
+    "Telematics service providers"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Europe",
+    "India",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Danlaw DataLogger OBD-II telematics devices",
+     "description": "Plug-in OBD-II devices capturing driving and vehicle data for UBI and fleet programmes.",
+     "capabilities": [
+      "Trip and driving event capture",
+      "GPS location",
+      "Vehicle diagnostics",
+      "Cellular connectivity",
+      "Over-the-air updates"
+     ]
+    },
+    {
+     "name": "Connected vehicle data platform",
+     "description": "Cloud platform and APIs delivering device data to insurers and partners.",
+     "capabilities": [
+      "Device management",
+      "Data ingestion and normalisation",
+      "APIs for insurer scoring",
+      "Crash and event alerts"
+     ]
+    },
+    {
+     "name": "Automotive embedded software and testing (Mx-Suite)",
+     "description": "Embedded software engineering and model-based test tools for automotive OEMs and suppliers.",
+     "capabilities": [
+      "Embedded software development",
+      "Model-based testing",
+      "Validation services"
+     ]
+    }
+   ],
+   "primary_category": "telematics_connected_mobility",
+   "categories": [
+    "telematics_connected_mobility"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "memory: danlawinc.com (fetch blocked in this session (host not in allowed network))"
+   ],
+   "notes": "Insurance telematics is one business among automotive embedded engineering services. Headcount, insurer customers and recent news not verified this session."
+  }
+ ]
+}

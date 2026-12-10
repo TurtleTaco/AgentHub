@@ -1,0 +1,1325 @@
+{
+ "profiles": [
+  {
+   "cid": "c1866",
+   "name": "AgentMethods",
+   "website": "https://www.agentmethods.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": null,
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; funding not disclosed (appears bootstrapped)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Websites, email newsletters, social posting and quote-request tools for independent insurance agencies.",
+   "problem": "Independent agents lack time and skills to run a modern website and steady marketing that brings in quote requests and keeps clients engaged.",
+   "differentiators": "Insurance-specific site templates with carrier-compliant content library, built-in quote forms and done-for-you email and social content aimed at small agencies.",
+   "unique_angle": "Turnkey agency marketing stack priced for small independent agencies.",
+   "ai_approach": "None material; templated content and marketing automation.",
+   "delivery": "SaaS (hosted websites and marketing subscriptions)",
+   "integrations": [
+    "Comparative raters / online quoting forms (not verified)",
+    "Social media platforms",
+    "Email delivery"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Agency Websites",
+     "description": "Hosted, mobile-responsive website templates built for independent insurance agencies.",
+     "capabilities": [
+      "Insurance content library by line",
+      "Quote request and service forms",
+      "SEO basics",
+      "Agency branding and carrier logos"
+     ]
+    },
+    {
+     "name": "Email Marketing / Newsletters",
+     "description": "Pre-written insurance newsletters and email campaigns sent to an agency's clients and prospects.",
+     "capabilities": [
+      "Pre-written insurance content",
+      "Scheduled campaigns",
+      "Client list management"
+     ]
+    },
+    {
+     "name": "Social Media Posting",
+     "description": "Ready-made insurance social posts published to agency social accounts.",
+     "capabilities": [
+      "Content calendar",
+      "Automated posting"
+     ]
+    },
+    {
+     "name": "Online Quoting Tools",
+     "description": "Quote-intake forms on agency sites that collect prospect data for personal and commercial lines.",
+     "capabilities": [
+      "Line-specific quote forms",
+      "Lead delivery to agency"
+     ]
+    }
+   ],
+   "primary_category": "agency_broker_management",
+   "categories": [
+    "agency_broker_management"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.agentmethods.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. HQ city, founding year and size unverified. Tagged as agency client-engagement tooling (no dedicated agency-marketing category in ontology)."
+  },
+  {
+   "cid": "c1872",
+   "name": "Airbus Defence and Space (Airbus Intelligence / OneAtlas)",
+   "website": "https://www.intelligence-airbusds.com",
+   "status": "active",
+   "parent": "Airbus SE",
+   "hq_city": "Toulouse",
+   "hq_country": "France",
+   "founded": 2014,
+   "founders": [],
+   "employees_bin": "10001+",
+   "employees_approx": 35000,
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Division of Airbus SE (Euronext: AIR)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Very-high-resolution optical and radar satellite imagery, elevation data and AI change detection licensed to insurers and reinsurers.",
+   "problem": "Insurers lack timely, objective views of insured sites and post-event damage; satellite imagery supports exposure checks, catastrophe footprints and remote loss assessment.",
+   "differentiators": "Owns its constellation (Pleiades Neo 30cm, Pleiades, SPOT, TerraSAR-X/PAZ radar) with rapid tasking, deep archive and the OneAtlas platform with analytics.",
+   "unique_angle": "Constellation owner selling imagery plus tasking, not a reseller.",
+   "ai_approach": "Deep-learning object and change detection (buildings, damage) on optical and SAR imagery via OneAtlas analytics.",
+   "delivery": "Cloud platform and APIs (OneAtlas), data licensing, satellite tasking, streaming basemaps",
+   "integrations": [
+    "OneAtlas APIs (WMTS/streaming)",
+    "GIS tools (Esri ArcGIS, QGIS)",
+    "Partner analytics platforms"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "Europe",
+    "North America",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "OneAtlas",
+     "description": "Cloud platform giving streaming, download and API access to Airbus imagery, basemaps and analytics.",
+     "capabilities": [
+      "Global basemap streaming",
+      "Archive search and download",
+      "Tasking orders",
+      "API access"
+     ]
+    },
+    {
+     "name": "OneAtlas Living Library / Basemap",
+     "description": "Continuously refreshed global imagery layers for broad-area monitoring.",
+     "capabilities": [
+      "Frequent refresh of mosaics",
+      "Large-area exposure views"
+     ]
+    },
+    {
+     "name": "OneAtlas Analytics (change and object detection)",
+     "description": "AI services detecting buildings, objects and changes between image dates.",
+     "capabilities": [
+      "Building footprint extraction",
+      "Change detection",
+      "Damage mapping after events"
+     ]
+    },
+    {
+     "name": "Pleiades Neo",
+     "description": "30cm very-high-resolution optical constellation with rapid revisit and tasking.",
+     "capabilities": [
+      "30cm resolution",
+      "Intraday revisit",
+      "Emergency tasking"
+     ]
+    },
+    {
+     "name": "Pleiades and SPOT",
+     "description": "50cm and 1.5m optical satellites for site and regional coverage.",
+     "capabilities": [
+      "Regional monitoring",
+      "Large archive since 1986 (SPOT)"
+     ]
+    },
+    {
+     "name": "TerraSAR-X / TanDEM-X / PAZ radar",
+     "description": "Synthetic aperture radar imagery that sees through cloud and at night.",
+     "capabilities": [
+      "Flood extent mapping",
+      "All-weather acquisition",
+      "Ground deformation"
+     ]
+    },
+    {
+     "name": "WorldDEM / WorldDEM Neo",
+     "description": "Global high-accuracy digital elevation models.",
+     "capabilities": [
+      "Terrain and elevation for flood modelling",
+      "Global coverage"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery",
+    "property_claims_estimating"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "date": "2025-10",
+     "text": "Airbus, Thales and Leonardo signed an MoU to combine their space businesses into a new European space company (expected operational around 2027)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.intelligence-airbusds.com",
+    "https://en.wikipedia.org/wiki/Airbus_Defence_and_Space"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Airbus Defence and Space division HQ is Taufkirchen (Germany); the Earth-observation/Intelligence unit is run from Toulouse, kept as HQ for this entry. Employee count is division-level (approximate, from memory). No insurer customers verified."
+  },
+  {
+   "cid": "c1873",
+   "name": "Akkodis",
+   "website": "https://www.akkodis.com",
+   "status": "active",
+   "parent": "Adecco Group",
+   "hq_city": "Zurich",
+   "hq_country": "Switzerland",
+   "founded": 2022,
+   "founders": [],
+   "employees_bin": "10001+",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Adecco Group business unit (formed 2022 from AKKA Technologies + Modis)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Engineering and IT consulting, including IFRS 17, SAP FPSL and finance-system implementations for insurers.",
+   "problem": "Insurers need specialist people to implement IFRS 17 sub-ledgers, SAP finance and data platforms and modernise legacy IT without in-house capacity.",
+   "differentiators": "Large engineering and IT talent pool combining consulting, solutions and staffing (Adecco), with SAP finance and data practices.",
+   "unique_angle": "Staffing-backed engineering consultancy rather than a pure insurance SI.",
+   "ai_approach": "None as product; delivers data, AI and cloud projects as services.",
+   "delivery": "Consulting, project delivery, managed services, staff augmentation",
+   "integrations": [
+    "SAP FPSL / S/4HANA",
+    "IFRS 17 sub-ledgers",
+    "Cloud hyperscalers (AWS, Azure, GCP)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "IFRS 17 / SAP FPSL implementation services",
+     "description": "Implementation and integration of SAP Financial Products Subledger and IFRS 17 finance architectures for insurers.",
+     "capabilities": [
+      "IFRS 17 finance architecture",
+      "SAP FPSL configuration",
+      "Data integration and reconciliation",
+      "Testing"
+     ]
+    },
+    {
+     "name": "Akkodis Consulting",
+     "description": "Technology and engineering consulting across digital, data, cloud and cybersecurity.",
+     "capabilities": [
+      "Digital transformation",
+      "Data and AI projects",
+      "Cybersecurity"
+     ]
+    },
+    {
+     "name": "Akkodis Solutions / Managed Services",
+     "description": "Project and managed-service delivery from delivery centres.",
+     "capabilities": [
+      "Application management",
+      "Cloud and infrastructure",
+      "Software engineering"
+     ]
+    },
+    {
+     "name": "Akkodis Talent",
+     "description": "Technology staff augmentation leveraging Adecco Group reach.",
+     "capabilities": [
+      "IT and engineering contractors",
+      "Recruitment"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2022-09",
+     "text": "Akkodis brand launched by Adecco Group, combining AKKA Technologies (acquired 2022) and Modis."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.akkodis.com",
+    "https://en.wikipedia.org/wiki/Akkodis"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Insurance is one of many industries; IFRS 17/SAP FPSL practice per batch one-liner, no insurer clients verified. Employee count about 50,000 at formation (bin only)."
+  },
+  {
+   "cid": "c1874",
+   "name": "Alarm.com",
+   "website": "https://www.alarm.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Tysons",
+   "hq_country": "United States",
+   "founded": 2000,
+   "founders": [],
+   "employees_bin": "1001-5000",
+   "employees_approx": 2000,
+   "stage": "Public",
+   "stage_raw": "Public (NASDAQ: ALRM, IPO June 2015)",
+   "investors": [
+    "ABS Capital Partners",
+    "Technology Crossover Ventures (TCV)"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Connected home security, video, smart-water and sensor platform used in insurer loss-prevention and smart-home discount programs.",
+   "problem": "Water, fire and theft losses are found late; connected sensors, shut-off valves and monitoring prevent or limit losses and document protective devices for discounts.",
+   "differentiators": "Large installed base via thousands of security dealers, broad device ecosystem and AI video analytics on a single cloud platform.",
+   "unique_angle": "Dealer-installed IoT base reaching millions of homes for insurer programs.",
+   "ai_approach": "Computer-vision video analytics (person/vehicle detection) and ML on sensor and usage data for anomaly alerts.",
+   "delivery": "Cloud SaaS platform sold through service-provider dealers; mobile apps; hardware",
+   "integrations": [
+    "Z-Wave and partner IoT devices",
+    "Security dealer networks",
+    "Central monitoring stations"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Global (service-provider partners)"
+   ],
+   "products": [
+    {
+     "name": "Alarm.com Interactive Security",
+     "description": "Cloud-connected intrusion, fire and life-safety monitoring platform for homes and businesses.",
+     "capabilities": [
+      "Remote arming and alerts",
+      "Sensor monitoring",
+      "Professional monitoring integration"
+     ]
+    },
+    {
+     "name": "Smart Water Solutions (Water Dragon valve, leak sensors)",
+     "description": "Leak detection and automatic shut-off to prevent water damage.",
+     "capabilities": [
+      "Leak sensors",
+      "Automatic water shut-off valve",
+      "Flow monitoring alerts"
+     ]
+    },
+    {
+     "name": "Video Analytics / Video Monitoring",
+     "description": "Cloud video surveillance with AI detection for residential and commercial sites.",
+     "capabilities": [
+      "Person and vehicle detection",
+      "Remote video verification",
+      "Clip storage"
+     ]
+    },
+    {
+     "name": "OpenEye",
+     "description": "Cloud-managed commercial video surveillance (acquired 2021).",
+     "capabilities": [
+      "Commercial video management",
+      "Hybrid cloud recording"
+     ]
+    },
+    {
+     "name": "Alarm.com for Business",
+     "description": "Commercial security, access control and video for SMBs.",
+     "capabilities": [
+      "Access control",
+      "Multi-site management"
+     ]
+    },
+    {
+     "name": "EnergyHub",
+     "description": "Subsidiary platform for utilities managing distributed energy devices.",
+     "capabilities": [
+      "Smart thermostat demand response",
+      "DER management"
+     ]
+    }
+   ],
+   "primary_category": "inspection_loss_control",
+   "categories": [
+    "inspection_loss_control"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2015-06",
+     "text": "IPO on NASDAQ (ALRM)."
+    },
+    {
+     "date": "2021",
+     "text": "Acquired OpenEye, cloud video surveillance provider, expanding commercial offering."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.alarm.com",
+    "https://en.wikipedia.org/wiki/Alarm.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. No dedicated IoT/smart-home loss-prevention category; tagged inspection_loss_control. Insurance is a partner channel, not core revenue. Specific insurer partners not verified."
+  },
+  {
+   "cid": "c1875",
+   "name": "ALE Housing",
+   "website": "https://alehousing.com",
+   "status": "unknown",
+   "parent": null,
+   "hq_city": null,
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Temporary (additional living expense) housing placement for displaced policyholders on behalf of insurers and adjusters.",
+   "problem": "Adjusters must quickly find and manage suitable temporary housing for displaced policyholders, controlling ALE cost and claimant satisfaction.",
+   "differentiators": "Not verified; typical peers offer nationwide furnished-housing inventory, rapid placement and direct billing to carriers.",
+   "unique_angle": "Specialist ALE housing service for property claims.",
+   "ai_approach": "None.",
+   "delivery": "Managed service",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ALE temporary housing placement",
+     "description": "Locating, contracting and managing temporary housing for policyholders displaced by covered losses.",
+     "capabilities": [
+      "Housing search and placement",
+      "Lease and furniture management",
+      "Direct billing to insurer",
+      "Catastrophe surge support"
+     ]
+    }
+   ],
+   "primary_category": "property_claims_estimating",
+   "categories": [
+    "property_claims_estimating",
+    "claims_tpa_adjusting_services"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://alehousing.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Company could not be verified (status unknown). Not to be confused with ALE Solutions (Houston). No ontology category for ALE housing; tagged to property claims supply chain (closest analog to rental vehicle coordination in auto)."
+  },
+  {
+   "cid": "c1883",
+   "name": "Allvue Systems",
+   "website": "https://www.allvuesystems.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Miami",
+   "hq_country": "United States",
+   "founded": 2019,
+   "founders": [],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-backed (Vista Equity Partners)",
+   "investors": [
+    "Vista Equity Partners"
+   ],
+   "kind": "non_ai",
+   "focus": "Private-credit and alternatives portfolio management, fund and investment accounting software used by insurers' investment arms.",
+   "problem": "Insurers expanding private-credit and alternatives allocations struggle to track, value and account for illiquid holdings in spreadsheets and legacy systems.",
+   "differentiators": "Front-to-back private credit coverage (trade capture, compliance, accounting, investor reporting) in one suite, strong in CLO and direct lending.",
+   "unique_angle": "Deep private-credit and CLO tooling rather than general investment accounting.",
+   "ai_approach": "Limited; conventional portfolio and accounting software.",
+   "delivery": "SaaS / hosted",
+   "integrations": [
+    "Market data feeds",
+    "Fund administrators",
+    "General ledgers",
+    "Data warehouses"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Credit Management (portfolio management)",
+     "description": "Front-office portfolio and trade management for private and syndicated credit, including CLOs.",
+     "capabilities": [
+      "Trade capture",
+      "Compliance testing",
+      "Cash and position management",
+      "CLO waterfall"
+     ]
+    },
+    {
+     "name": "Fund and Investment Accounting",
+     "description": "Accounting for private funds and investment portfolios.",
+     "capabilities": [
+      "Multi-entity accounting",
+      "Allocations and fees",
+      "Financial reporting"
+     ]
+    },
+    {
+     "name": "Portfolio Monitoring",
+     "description": "Collection and analysis of portfolio company financial and ESG data.",
+     "capabilities": [
+      "Data collection templates",
+      "KPI tracking",
+      "ESG reporting"
+     ]
+    },
+    {
+     "name": "Investor Portal and Fundraising/CRM",
+     "description": "Investor relations and fundraising workflow tools.",
+     "capabilities": [
+      "Investor reporting portal",
+      "Pipeline CRM"
+     ]
+    },
+    {
+     "name": "Data Management / Analytics",
+     "description": "Centralised data warehouse and BI across Allvue modules.",
+     "capabilities": [
+      "Data aggregation",
+      "Dashboards"
+     ]
+    }
+   ],
+   "primary_category": "financial_regulatory_reporting",
+   "categories": [
+    "financial_regulatory_reporting"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "reinsurer"
+   ],
+   "lines": [
+    "annuities_retirement",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2019",
+     "text": "Allvue formed from the combination of Vista-backed AltaReturn and Black Mountain Systems."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.allvuesystems.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Primarily serves asset managers and private-credit funds; insurers are a secondary buyer segment. Employee bin from memory."
+  },
+  {
+   "cid": "c1886",
+   "name": "Amera (Amera Health Solutions)",
+   "website": "https://www.ycombinator.com/companies/amera",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Seattle",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "1-10",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Y Combinator Fall 2025",
+   "investors": [
+    "Y Combinator"
+   ],
+   "kind": "ai_native",
+   "focus": "AI automation of claims-processing workflows and claims data ingestion for health insurance payers and TPAs.",
+   "problem": "Payers and TPAs process claims with manual data entry, pended-claim review and fragmented intake, driving cost, delays and errors.",
+   "differentiators": "Early-stage YC company targeting AI-first automation of pended claims and intake rather than replacing the adjudication core.",
+   "unique_angle": "YC F25 AI agents for payer and TPA claims operations.",
+   "ai_approach": "LLM-based document extraction and agentic workflow automation for claims intake and processing.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Payer claims administration systems",
+    "EDI 837 / claims intake channels (likely)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Amera claims automation",
+     "description": "AI that ingests claims data and documents and automates claims-processing steps for payers and TPAs.",
+     "capabilities": [
+      "Claims data ingestion",
+      "Document extraction",
+      "Workflow automation for pended claims"
+     ]
+    }
+   ],
+   "primary_category": "payer_core_admin_enrollment",
+   "categories": [
+    "payer_core_admin_enrollment"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Part of Y Combinator Fall 2025 batch."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.ycombinator.com/companies/amera",
+    "https://www.vcbacked.co/yc/industry/insurance"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Founders, founding year and funding not verified; YC standard investment not recorded as a number."
+  },
+  {
+   "cid": "c1889",
+   "name": "Anchor Point Group",
+   "website": "https://www.anchorpointgroup.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Boulder",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Wildfire hazard and risk assessment, property-level wildfire data, and mitigation consulting for insurers, utilities and communities.",
+   "problem": "Insurers need credible property- and community-level wildfire exposure and mitigation information to underwrite and keep coverage available in the wildland-urban interface.",
+   "differentiators": "Field-validated wildfire science combining GIS modelling, on-site home ignition zone assessments and mitigation work.",
+   "unique_angle": "Wildfire consultancy pairing field assessments with hazard data.",
+   "ai_approach": "None material; GIS and fire-behaviour modelling.",
+   "delivery": "Consulting and data services; field assessments",
+   "integrations": [
+    "GIS (Esri)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States (Western US)"
+   ],
+   "products": [
+    {
+     "name": "Wildfire hazard and risk assessment",
+     "description": "GIS-based wildfire hazard and risk modelling at property and community scale.",
+     "capabilities": [
+      "Fuel and terrain analysis",
+      "Fire-behaviour modelling",
+      "Property-level hazard ratings"
+     ]
+    },
+    {
+     "name": "Home ignition zone / defensible space assessments",
+     "description": "On-site evaluation of structures and surroundings for wildfire vulnerability and mitigation.",
+     "capabilities": [
+      "Field inspections",
+      "Mitigation recommendations"
+     ]
+    },
+    {
+     "name": "Community Wildfire Protection Plans",
+     "description": "Community-scale wildfire planning for counties and fire districts.",
+     "capabilities": [
+      "Risk mapping",
+      "Mitigation prioritisation"
+     ]
+    },
+    {
+     "name": "Utility wildfire mitigation planning",
+     "description": "Wildfire risk analysis supporting utility mitigation plans.",
+     "capabilities": [
+      "Asset exposure analysis",
+      "Mitigation planning"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics",
+    "inspection_loss_control"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.anchorpointgroup.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Founding year (around 1999-2000, unconfirmed), founders and named insurer clients not verified."
+  },
+  {
+   "cid": "c1890",
+   "name": "AntWorks",
+   "website": "https://www.antworks.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Singapore",
+   "hq_country": "Singapore",
+   "founded": 2015,
+   "founders": [
+    "Asheesh Mehra"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Series A",
+   "stage_raw": "Series A (2019)",
+   "total_raised_usd_m": 15,
+   "total_raised_text": "$15M+ (Series A)",
+   "last_round": {
+    "type": "Series A",
+    "amount_usd_m": 15,
+    "date": "2019-04",
+    "leads": [
+     "SBI Investment"
+    ]
+   },
+   "investors": [
+    "SBI Investment"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Intelligent document processing and automation platform (CMR+, ANTstein) applied to insurance underwriting and claims documents.",
+   "problem": "Insurers handle large volumes of unstructured documents in underwriting and claims that require manual reading and keying.",
+   "differentiators": "Proprietary fractal-science pattern recognition for unstructured data, positioned as needing less training data than deep learning; IDP plus RPA in one platform.",
+   "unique_angle": "Fractal-science pattern recognition instead of standard neural OCR.",
+   "ai_approach": "Proprietary fractal-based pattern recognition plus ML/NLP for document classification and extraction; RPA bots.",
+   "delivery": "Software platform (cloud or on-prem)",
+   "integrations": [
+    "RPA bots",
+    "Enterprise document repositories",
+    "Core insurance systems via APIs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Asia-Pacific",
+    "India",
+    "North America",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "CMR+ (Cognitive Machine Reading)",
+     "description": "Intelligent document processing that classifies and extracts data from structured and unstructured documents.",
+     "capabilities": [
+      "Document classification",
+      "Data extraction",
+      "Handwriting and image handling",
+      "Human-in-the-loop validation"
+     ]
+    },
+    {
+     "name": "ANTstein / ANTstein SQUARE",
+     "description": "Integrated automation platform combining data ingestion, IDP and process automation.",
+     "capabilities": [
+      "End-to-end automation",
+      "Data curation",
+      "Workflow orchestration"
+     ]
+    },
+    {
+     "name": "QueenBOT",
+     "description": "RPA bot component of the ANTstein platform.",
+     "capabilities": [
+      "Task automation",
+      "Bot orchestration"
+     ]
+    }
+   ],
+   "primary_category": "document_ai_idp_horizontal",
+   "categories": [
+    "document_ai_idp_horizontal"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "commercial_pc",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2019-04",
+     "text": "Raised $15M Series A led by SBI Investment."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.antworks.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Recent activity uncertain: 2021-2022 press reported cash-flow problems and layoffs; status should be rechecked. Tagged horizontal IDP because one-liner names two functions (underwriting and claims). Not a 2025-26 startup despite the discovery angle."
+  },
+  {
+   "cid": "c1894",
+   "name": "APOLLO Insurance Solutions Ltd.",
+   "website": "https://apollocover.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Vancouver",
+   "hq_country": "Canada",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private, venture-backed (rounds not verified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Canadian digital insurance broker/MGA with APOLLO Exchange platform and embedded APIs placing insurers' products via brokers and partners.",
+   "problem": "Insurers and brokers lack efficient digital channels to quote, bind and service small commercial and tenant policies through partners and associations.",
+   "differentiators": "Licensed Canadian intermediary owning its digital platform, combining online quote-and-bind, broker exchange and partner embedding.",
+   "unique_angle": "Canadian embedded and broker-exchange platform for small commercial and tenant covers.",
+   "ai_approach": "None material; rules-based digital quote-and-bind.",
+   "delivery": "Web platform, white-label portals, APIs",
+   "integrations": [
+    "Insurer rating APIs",
+    "Partner platforms (property managers, associations)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "APOLLO Exchange",
+     "description": "Digital marketplace through which brokers and partners quote and bind products from multiple insurers.",
+     "capabilities": [
+      "Multi-insurer quoting",
+      "Online binding",
+      "Policy documents and servicing"
+     ]
+    },
+    {
+     "name": "Embedded insurance / partner APIs",
+     "description": "White-label and API distribution of insurance inside partner journeys.",
+     "capabilities": [
+      "Embedded quote and bind",
+      "Partner-branded portals"
+     ]
+    },
+    {
+     "name": "Small business and professional liability online",
+     "description": "Online quote-and-bind for professionals and small businesses.",
+     "capabilities": [
+      "Instant quotes",
+      "Certificates"
+     ]
+    },
+    {
+     "name": "Tenant insurance programs",
+     "description": "Tenant insurance distributed through property managers and landlords.",
+     "capabilities": [
+      "Proof-of-insurance tracking",
+      "Online purchase"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas",
+    "comparative_rating_quote_bind"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://apollocover.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Funding, founders and founding year not verified. Also acts as a risk intermediary (broker/MGA); tagged on its licensed platform per ontology rules."
+  },
+  {
+   "cid": "c1903",
+   "name": "Arx Nimbus",
+   "website": "https://www.arxnimbus.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Chicago",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; not disclosed",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Thrivaca cyber risk quantification that translates security posture into financial loss exposure for enterprises, cyber insurers and brokers.",
+   "problem": "Boards, insurers and brokers cannot express cyber risk in dollars to set limits, price cover and prioritise security spending.",
+   "differentiators": "Patented actuarial approach mapping control maturity (e.g., NIST CSF) to quantified loss exposure and ROI of remediation.",
+   "unique_angle": "Actuarial cyber quantification aimed at limits and transfer decisions.",
+   "ai_approach": "Actuarial and statistical modelling of cyber loss; AI role not verified.",
+   "delivery": "SaaS / assessment service",
+   "integrations": [
+    "NIST CSF and control frameworks",
+    "Security assessment inputs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Thrivaca",
+     "description": "Cyber risk quantification platform producing financial loss exposure and risk-reduction ROI from security controls data.",
+     "capabilities": [
+      "Financial cyber loss exposure",
+      "Control maturity mapping (NIST CSF)",
+      "Remediation ROI",
+      "Insurance limit and transfer analysis"
+     ]
+    }
+   ],
+   "primary_category": "cyber_risk_assessment",
+   "categories": [
+    "cyber_risk_assessment"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "cyber"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.arxnimbus.com",
+    "https://www.cbinsights.com/company/kovrr/alternatives-competitors"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. ai_native posture from batch is uncertain: methodology described as actuarial; may better fit non_ai. Main buyers appear to be enterprises; insurer/broker use per batch."
+  },
+  {
+   "cid": "c1910",
+   "name": "Augurisk",
+   "website": "https://www.augurisk.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; not disclosed",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Address-level natural hazard, climate, environmental and crime risk scores and reports via API for insurers and real estate.",
+   "problem": "Underwriters and property buyers lack a single, fast view of multi-peril, climate and neighbourhood risk for an address.",
+   "differentiators": "One API and report combining many perils, forward-looking climate projections and crime/environmental factors into simple scores.",
+   "unique_angle": "Multi-peril plus crime scores in one address-level API.",
+   "ai_approach": "ML models aggregating hazard, climate and crime datasets into address-level risk scores.",
+   "delivery": "API, web risk reports",
+   "integrations": [
+    "REST API",
+    "Real estate listing platforms"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Augurisk Risk API",
+     "description": "Address-level API returning natural hazard, climate, environmental and crime risk scores.",
+     "capabilities": [
+      "Flood, wildfire, hurricane, earthquake, tornado scores",
+      "Climate projections",
+      "Crime risk",
+      "Environmental hazards"
+     ]
+    },
+    {
+     "name": "Augurisk Risk Report",
+     "description": "Consumer- and professional-facing property risk report for any US address.",
+     "capabilities": [
+      "Composite risk score",
+      "Peril breakdown",
+      "Shareable reports"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics",
+    "property_data_imagery"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.augurisk.com"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Founding year, founders and funding not verified. Real estate is a major non-insurance segment."
+  },
+  {
+   "cid": "c1912",
+   "name": "Autoavaliar",
+   "website": "https://www.autoavaliar.com.br",
+   "status": "unknown",
+   "parent": null,
+   "hq_city": null,
+   "hq_country": "Brazil",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Used-vehicle valuation and B2B vehicle auction/remarketing platform for Brazilian dealerships; insurer salvage use unconfirmed.",
+   "problem": "Dealers (and potentially insurers) need accurate used-vehicle valuations and fast B2B remarketing of traded-in or recovered vehicles.",
+   "differentiators": "Dealer-centred valuation workflow tied to a B2B buyer network for quick resale in Brazil.",
+   "unique_angle": "Dealer trade-in valuation linked to B2B auctions in Brazil.",
+   "ai_approach": "None verified.",
+   "delivery": "SaaS / online marketplace",
+   "integrations": [
+    "Dealer management systems",
+    "FIPE price table (likely)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Brazil"
+   ],
+   "products": [
+    {
+     "name": "Vehicle valuation (avaliacao)",
+     "description": "Tool for dealers to appraise used vehicles for trade-in and pricing.",
+     "capabilities": [
+      "Appraisal workflow",
+      "Market price references",
+      "Photo and condition capture"
+     ]
+    },
+    {
+     "name": "B2B auctions / remarketing",
+     "description": "Online B2B marketplace to sell used vehicles to a network of buyers.",
+     "capabilities": [
+      "Online auctions",
+      "Buyer network",
+      "Logistics support"
+     ]
+    }
+   ],
+   "primary_category": "auto_claims_supply_chain",
+   "categories": [
+    "auto_claims_supply_chain",
+    "auto_damage_ai_estimating"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.autoavaliar.com.br"
+   ],
+   "notes": "Website fetch failed in this session (DNS/network block on all hosts); profile built from knowledge and batch verification notes. Insurance relevance unconfirmed: core customers are car dealerships. Candidate for out_of_scope if no insurer salvage/total-loss use is found."
+  },
+  {
+   "cid": "c1923",
+   "name": "Bayzat",
+   "website": "https://www.bayzat.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Dubai",
+   "hq_country": "United Arab Emirates",
+   "founded": 2013,
+   "founders": [
+    "Talal Bayaa",
+    "Brian Habibi"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series C",
+   "stage_raw": "Series C (Dec 2022)",
+   "total_raised_usd_m": 60,
+   "total_raised_text": "$60M+ (company-reported; CB Insights lists $53.5M)",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 25,
+    "date": "2022-12",
+    "leads": [
+     "DisruptAD"
+    ]
+   },
+   "investors": [
+    "DisruptAD",
+    "Ischyros New York",
+    "Point72 Ventures",
+    "Mubadala",
+    "BECO Capital",
+    "Silicon Badia",
+    "Hamed Kanoo"
+   ],
+   "kind": "non_ai",
+   "focus": "HR, payroll and employee health-insurance platform; licensed broker distributing and servicing insurers' group medical policies for UAE/KSA employers.",
+   "problem": "SMEs struggle to buy, administer and service mandatory employee health insurance alongside HR and payroll, and insurers struggle to reach SMEs efficiently.",
+   "differentiators": "Combines HR/payroll system of record with in-house licensed brokerage, so enrollment, additions and deletions flow straight from HR data to insurers.",
+   "unique_angle": "HR system doubling as a licensed group-medical broker in the Gulf.",
+   "ai_approach": "Limited; conventional HR and insurance workflow software.",
+   "delivery": "SaaS web and mobile app; brokerage services",
+   "integrations": [
+    "UAE WPS payroll",
+    "Insurer member enrollment",
+    "Employee mobile app"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Middle East"
+   ],
+   "products": [
+    {
+     "name": "Bayzat Health Insurance",
+     "description": "Group medical insurance quoting, placement and servicing for employers via Bayzat's licensed brokerage.",
+     "capabilities": [
+      "Multi-insurer quotes",
+      "Member additions and deletions",
+      "Claims and card support",
+      "Renewals"
+     ]
+    },
+    {
+     "name": "Bayzat HR",
+     "description": "Core HR, attendance and leave management for SMEs.",
+     "capabilities": [
+      "Employee records",
+      "Leave and attendance",
+      "Document management"
+     ]
+    },
+    {
+     "name": "Bayzat Payroll",
+     "description": "WPS-compliant payroll processing in the UAE.",
+     "capabilities": [
+      "WPS payroll runs",
+      "End-of-service calculations"
+     ]
+    },
+    {
+     "name": "Bayzat Benefits / Rewards",
+     "description": "Employee perks and discounts delivered through the Bayzat app.",
+     "capabilities": [
+      "Discount marketplace",
+      "Employee engagement"
+     ]
+    },
+    {
+     "name": "Bayzat mobile app",
+     "description": "Employee self-service for HR, payslips and insurance cards.",
+     "capabilities": [
+      "Digital insurance card",
+      "Self-service requests"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2022-12",
+     "text": "Raised $25M Series C led by DisruptAD with Ischyros New York to expand in the Middle East, focusing on Saudi Arabia.",
+     "url": "https://www.wamda.com/en/2022/12/bayzat-raises-25-million-series-c-round"
+    },
+    {
+     "date": "2019",
+     "text": "Raised $16M Series B led by Point72 Ventures and Mubadala."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.wamda.com/en/2022/12/bayzat-raises-25-million-series-c-round",
+    "https://www.zawya.com/en/press-release/companies-news/bayzat-targets-becoming-middle-east-leader-in-hr-and-insuretech-following-25mln-series-c-round-led-by-disruptad-b6n7l84u",
+    "https://mena.entrepreneur.com/finance/bayzat-raises-us5-million-from-silicon-badia-beco-capital/305939",
+    "https://www.forbesmiddleeast.com/ar/lists/?p=116",
+    "https://www.bayzat.com"
+   ],
+   "notes": "Funding facts from search results (Wamda, Zawya, Forbes ME, Entrepreneur ME); totals differ by source. Website fetch failed. Employee bin from memory. Tagged ben-admin because the HR system of record drives enrollment; brokerage is the insurance revenue line."
+  },
+  {
+   "cid": "c1935",
+   "name": "Biglink AI",
+   "website": null,
+   "status": "active",
+   "parent": null,
+   "hq_city": "Seoul",
+   "hq_country": "South Korea",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Early-stage; Seoul Fintech Lab tenant (H1 2025); no disclosed rounds",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Hyper-personalized GenAI chatbot that builds customer personas, risk factors, look-alike targets and sales scripts for insurance agents.",
+   "problem": "Korea's 600,000+ insurance agents rely on face-to-face selling without consistent training or data-driven targeting and scripts.",
+   "differentiators": "Uses customer segment data with its own personalization layer on top of commercial LLM APIs to tailor recommendations across insurers' products.",
+   "unique_angle": "Segment-data personas and scripts for Korean agent forces.",
+   "ai_approach": "LLM APIs (ChatGPT, Claude, Gemini) with proprietary hyper-personalization and segment models; reports conflict on foundation-model use for core recommendations.",
+   "delivery": "SaaS chatbot / web app",
+   "integrations": [
+    "Commercial LLM APIs (OpenAI, Anthropic, Google)",
+    "Customer segment datasets"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "South Korea"
+   ],
+   "products": [
+    {
+     "name": "Biglink AI insurance sales chatbot",
+     "description": "GenAI chatbot for agents that turns customer segment data into personas, risk insights and tailored sales scripts.",
+     "capabilities": [
+      "Customer persona generation",
+      "Risk factor identification",
+      "Look-alike target groups",
+      "Personalized sales scripts",
+      "Cross-insurer product recommendations"
+     ]
+    }
+   ],
+   "primary_category": "broker_agent_ai_sales_automation",
+   "categories": [
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2026-04",
+     "text": "Korea Times interview profiles Biglink AI's hyper-personalized insurance marketing chatbot.",
+     "url": "https://www.koreatimes.co.kr/business/banking-finance/20260409/biglink-ai-reshapes-insurance-marketing-with-hyper-personalized-chatbot"
+    },
+    {
+     "date": "2025",
+     "text": "Selected as a new tenant of Seoul Fintech Lab for the first half of 2025.",
+     "url": "https://www.venturesquare.net/en/974771"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.koreatimes.co.kr/business/banking-finance/20260409/biglink-ai-reshapes-insurance-marketing-with-hyper-personalized-chatbot",
+    "https://www.venturesquare.net/en/974771",
+    "https://completeaitraining.com/news/biglink-ai-uses-personalized-chatbot-to-help-insurance/"
+   ],
+   "notes": "Facts from search results; website, founders, founding year and funding not found. Korean company name may be Big Link."
+  }
+ ],
+ "searches_used": 2,
+ "fetches_used": 5
+}

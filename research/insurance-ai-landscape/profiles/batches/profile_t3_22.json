@@ -1,0 +1,1542 @@
+{
+ "profiles": [
+  {
+   "cid": "c1810",
+   "name": "Unbound",
+   "status": "active",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2024,
+   "founders": [
+    "Rajaram (Raj) Srinivasan",
+    "Vignesh Subbiah"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed ($4M)",
+   "total_raised_usd_m": 4.0,
+   "total_raised_text": "$4M",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 4.0
+   },
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "AI usage governance and security gateway controlling employee and developer use of GenAI tools in regulated firms, including insurers.",
+   "problem": "Uncontrolled employee use of ChatGPT, copilots and coding assistants leaks customer data (GLBA/PII) and breaks compliance obligations.",
+   "differentiators": "Gateway sits between users and many AI apps/models, discovering shadow AI, redacting sensitive data and routing prompts to approved models.",
+   "unique_angle": "Usage-side AI gateway rather than model-validation governance.",
+   "ai_approach": "LLM routing plus NLP-based sensitive-data detection and redaction on prompts; policy rules engine.",
+   "delivery": "SaaS gateway / browser and IDE extensions",
+   "integrations": [
+    "OpenAI / ChatGPT",
+    "Microsoft Copilot",
+    "GitHub Copilot",
+    "Anthropic Claude",
+    "Google Gemini",
+    "SSO / identity providers"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Unbound AI Gateway",
+     "description": "Gateway that discovers, governs and secures enterprise use of GenAI applications and coding assistants.",
+     "capabilities": [
+      "Shadow-AI discovery and inventory",
+      "Sensitive-data (PII/GLBA) redaction in prompts",
+      "Policy-based routing to approved models",
+      "Usage audit logs for compliance",
+      "Coding-assistant governance"
+     ]
+    }
+   ],
+   "primary_category": "ai_governance_model_risk",
+   "categories": [
+    "ai_governance_model_risk",
+    "regulatory_change_grc"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "text": "Raised a $4M seed round to build its AI security gateway (amount per batch one-liner; date not verified)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [],
+   "notes": "No website in batch; product domain not verified. Founders and city from memory (low confidence). Horizontal cross-industry AI security vendor; insurer relevance is via regulated-industry marketing (GLBA), so scope is marginal. Kind overridden from ai_native to horizontal_enterprise. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1811",
+   "name": "Understory",
+   "website": "https://understoryweather.com",
+   "status": "active",
+   "hq_city": "Madison",
+   "hq_country": "United States",
+   "founded": 2012,
+   "founders": [
+    "Alex Kubicek"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "VC-backed; Series A c.2016 (memory, unverified)",
+   "investors": [
+    "True Ventures",
+    "Monsanto Growth Ventures",
+    "American Family Ventures"
+   ],
+   "kind": "non_ai",
+   "focus": "Ground-sensor hail and severe-weather data, now packaged mainly as parametric hail cover for auto dealers written through its own MGA.",
+   "problem": "Dealers and insurers lack precise, verifiable hail measurements at a specific lot, making hail losses slow and contentious to settle.",
+   "differentiators": "Owns a dense proprietary ground-sensor network measuring hail size and energy at street level rather than inferring from radar.",
+   "unique_angle": "Proprietary hail sensor network doubling as a parametric trigger.",
+   "ai_approach": "Sensor physics and analytics on ground-station data; limited ML. Parametric triggers are rules-based.",
+   "delivery": "Parametric insurance product via MGA; data feeds / API",
+   "integrations": [
+    "Proprietary ground weather stations",
+    "Radar data",
+    "Carrier capacity partners"
+   ],
+   "customers_named": [
+    "American Family Insurance (investor/partner, memory)"
+   ],
+   "geographies": [
+    "United States (hail belt: Texas, Colorado, Midwest)"
+   ],
+   "products": [
+    {
+     "name": "Parametric dealer hail protection",
+     "description": "Index-based hail cover for auto dealership inventory that pays on sensor-measured hail at the lot.",
+     "capabilities": [
+      "Sensor-measured hail trigger",
+      "Fast fixed payouts",
+      "Coverage for dealer lot inventory",
+      "Deductible-gap cover alongside traditional policies"
+     ]
+    },
+    {
+     "name": "Understory weather sensor network and hail data",
+     "description": "Ground-level weather stations producing high-resolution hail and wind observations for insurers.",
+     "capabilities": [
+      "Hail size and energy measurement",
+      "Street-level storm footprints",
+      "Claims verification data",
+      "Event alerts"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics",
+    "parametric_platforms"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc",
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://understoryweather.com"
+   ],
+   "notes": "Batch says now primarily an MGA writing parametric hail cover; risk-bearing MGA activity is out of scope per tagging rules, so tagged on its licensed weather data with parametric as secondary. Scope borderline. Kind overridden from ai_native to non_ai (sensor/data company). Funding details from memory only. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1812",
+   "name": "UpGuard",
+   "website": "https://www.upguard.com",
+   "status": "active",
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "founded": 2012,
+   "founders": [
+    "Mike Baukes",
+    "Alan Sharp-Paul"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed (round history not verified)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Attack-surface monitoring and security ratings plus third-party cyber risk data used by cyber insurers for underwriting and portfolio monitoring.",
+   "problem": "Cyber underwriters need fast outside-in evidence of an applicant's and portfolio's security posture and vendor exposure without lengthy questionnaires.",
+   "differentiators": "Combines security ratings, attack-surface scanning, data-leak detection and vendor questionnaires in one self-serve platform with transparent scoring.",
+   "unique_angle": "Breach and data-leak research heritage behind its ratings.",
+   "ai_approach": "Automated scanning with rules-based scoring; ML/LLM features for questionnaire and evidence analysis.",
+   "delivery": "SaaS; API",
+   "integrations": [
+    "Public DNS/IP and web scanning data",
+    "Dark-web and leak sources",
+    "Jira",
+    "ServiceNow",
+    "Slack",
+    "API to underwriting platforms"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "North America",
+    "Australia/APAC",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "UpGuard BreachSight",
+     "description": "External attack-surface management monitoring an organisation's internet-facing assets and leaked credentials.",
+     "capabilities": [
+      "Asset discovery",
+      "Vulnerability and misconfiguration detection",
+      "Security rating (0-950)",
+      "Data-leak and credential monitoring"
+     ]
+    },
+    {
+     "name": "UpGuard Vendor Risk",
+     "description": "Third-party risk management combining security ratings with questionnaires and evidence review.",
+     "capabilities": [
+      "Vendor security ratings",
+      "Security questionnaires",
+      "Evidence/document analysis",
+      "Continuous vendor monitoring",
+      "Remediation workflows"
+     ]
+    },
+    {
+     "name": "UpGuard Trust Exchange",
+     "description": "Free trust page and questionnaire exchange where companies share security documentation.",
+     "capabilities": [
+      "Security profile sharing",
+      "Questionnaire reuse"
+     ]
+    },
+    {
+     "name": "UpGuard Cyber Risk API / ratings data",
+     "description": "Programmatic access to ratings and scan findings used by insurers in underwriting and portfolio monitoring.",
+     "capabilities": [
+      "Applicant risk lookup",
+      "Portfolio monitoring",
+      "Findings export"
+     ]
+    }
+   ],
+   "primary_category": "cyber_risk_assessment",
+   "categories": [
+    "cyber_risk_assessment",
+    "regulatory_change_grc"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "broker_agency"
+   ],
+   "lines": [
+    "cyber"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.upguard.com"
+   ],
+   "notes": "Horizontal cybersecurity vendor; insurance is one of several use cases (secondary TPRM tag reflects insurers using it for their own vendor risk). Founding/founders well known; employee bin approximate; funding not verified. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1813",
+   "name": "UPMC WorkPartners",
+   "website": "https://www.workpartners.com",
+   "status": "active",
+   "parent": "UPMC",
+   "hq_city": "Pittsburgh",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Subsidiary of UPMC (UPMC Insurance Services Division)",
+   "kind": "it_services",
+   "focus": "Absence and disability management, workers' comp claims administration (TPA), return-to-work and health-and-productivity analytics for employers and insurers.",
+   "problem": "Employers and insurers struggle to coordinate leave, disability and workers' comp claims, delaying return to work and inflating lost-time costs.",
+   "differentiators": "Integrated disability management backed by UPMC's clinical network, combining occupational health, case management, EAP and analytics.",
+   "unique_angle": "Health-system-owned integrated absence, disability and comp administrator.",
+   "ai_approach": "None material; analytics and reporting on absence and claims data.",
+   "delivery": "Managed service / TPA with online portals",
+   "integrations": [
+    "Employer HRIS and payroll feeds",
+    "UPMC provider network",
+    "Carrier disability systems"
+   ],
+   "customers_named": [
+    "UPMC"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Absence management",
+     "description": "Administration of FMLA, state leave, ADA accommodations and short-term disability for employers.",
+     "capabilities": [
+      "Leave intake and eligibility",
+      "FMLA/state leave compliance",
+      "ADA accommodation management",
+      "STD/LTD claims administration"
+     ]
+    },
+    {
+     "name": "Workers' compensation claims management",
+     "description": "Third-party administration and medical management of workers' comp claims for employers and self-insureds.",
+     "capabilities": [
+      "Claims administration",
+      "Nurse case management",
+      "Return-to-work coordination",
+      "Provider network access"
+     ]
+    },
+    {
+     "name": "Integrated disability management",
+     "description": "Combined management of occupational and non-occupational disability to shorten lost time.",
+     "capabilities": [
+      "Single intake",
+      "Clinical case management",
+      "Transitional duty programs"
+     ]
+    },
+    {
+     "name": "Health and productivity analytics",
+     "description": "Human-capital analytics linking absence, disability, comp and health data.",
+     "capabilities": [
+      "Lost-time analytics",
+      "Cost benchmarking",
+      "Program ROI reporting"
+     ]
+    },
+    {
+     "name": "LifeSolutions EAP",
+     "description": "Employee assistance and behavioural health programmes delivered with UPMC.",
+     "capabilities": [
+      "Counselling",
+      "Work-life services",
+      "Supervisor consultation"
+     ]
+    }
+   ],
+   "primary_category": "absence_disability_leave",
+   "categories": [
+    "absence_disability_leave",
+    "claims_tpa_adjusting_services",
+    "injury_medical_management"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "tpa_adjuster",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "group_benefits",
+    "workers_comp"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.workpartners.com"
+   ],
+   "notes": "People-based TPA/service business, so ai_posture set to it_services (batch said non_ai). LifeSolutions EAP attribution from memory. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1814",
+   "name": "Upsure",
+   "status": "unknown",
+   "hq_country": "Singapore",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Modular core insurance suite covering policy, underwriting, claims and distribution, built within the InsureMO API middleware ecosystem.",
+   "problem": "Small and mid-size APAC insurers need a modern, modular core without a multi-year tier-1 replacement project.",
+   "differentiators": "Assembles modular core components on InsureMO's API platform, enabling incremental deployment by line or channel.",
+   "unique_angle": "Core suite built as part of the InsureMO ecosystem.",
+   "ai_approach": "None material identified.",
+   "delivery": "Cloud SaaS on InsureMO",
+   "integrations": [
+    "InsureMO (eBaoTech)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Asia-Pacific (Southeast Asia)"
+   ],
+   "products": [
+    {
+     "name": "Upsure core insurance suite",
+     "description": "Modular policy, underwriting, claims and distribution modules running on InsureMO.",
+     "capabilities": [
+      "Policy administration",
+      "Underwriting rules",
+      "Claims handling",
+      "Distribution/agent portal"
+     ]
+    }
+   ],
+   "primary_category": "regional_midmarket_core",
+   "categories": [
+    "regional_midmarket_core",
+    "composable_lowcode_core"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [],
+   "notes": "Could not verify company existence, website, founding or funding; profile rests on batch one-liner only. Possible confusion with other 'Upsure' brands; treat as unverified. Lines assumed (InsureMO ecosystem is mainly P&C). WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1815",
+   "name": "UVeye",
+   "website": "https://www.uveye.com",
+   "status": "active",
+   "hq_city": "Teaneck",
+   "hq_country": "United States",
+   "founded": 2016,
+   "founders": [
+    "Amir Hever",
+    "Ohad Hever",
+    "David Oren"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series D+",
+   "stage_raw": "Late-stage VC; ~$191M financing (equity + debt) Oct 2024 (memory)",
+   "total_raised_text": "~$380M incl. debt (memory, unverified)",
+   "last_round": {
+    "type": "Late-stage equity + debt",
+    "amount_usd_m": 191.0,
+    "date": "2024-10"
+   },
+   "investors": [
+    "W. R. Berkley",
+    "Toyota Tsusho",
+    "Hyundai Motor",
+    "Volvo Cars Tech Fund",
+    "GM Ventures",
+    "CarMax",
+    "Hanaco Ventures"
+   ],
+   "kind": "ai_native",
+   "focus": "AI drive-through vehicle inspection scanners detecting body, tyre and undercarriage damage for dealers, fleets, OEMs and insurers.",
+   "problem": "Manual vehicle inspections are slow, inconsistent and miss damage, weakening condition evidence for underwriting, claims and remarketing.",
+   "differentiators": "Hardware-plus-AI tunnels scan a whole vehicle, including undercarriage and tyres, in seconds with standardised condition reports.",
+   "unique_angle": "Fixed drive-through scanners covering undercarriage and tyres, not phone photos.",
+   "ai_approach": "Computer vision and deep learning over multi-camera imagery for damage, tyre and undercarriage anomaly detection.",
+   "delivery": "Installed hardware plus SaaS (per-scan / subscription); API",
+   "integrations": [
+    "Dealer management systems",
+    "Fleet maintenance systems",
+    "OEM service platforms",
+    "Remarketing/auction platforms"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Israel",
+    "Japan"
+   ],
+   "products": [
+    {
+     "name": "Atlas",
+     "description": "360-degree drive-through exterior scanner detecting dents, scratches and body damage.",
+     "capabilities": [
+      "Full exterior damage detection",
+      "Standardised condition reports",
+      "Before/after comparison",
+      "Seconds-long scans"
+     ]
+    },
+    {
+     "name": "Helios",
+     "description": "Undercarriage scanner detecting leaks, missing parts and frame damage.",
+     "capabilities": [
+      "Undercarriage imaging",
+      "Leak and corrosion detection",
+      "Missing/damaged component alerts"
+     ]
+    },
+    {
+     "name": "Artemis",
+     "description": "Tyre inspection system measuring tread depth and tyre condition.",
+     "capabilities": [
+      "Tread depth measurement",
+      "Sidewall damage detection",
+      "Tyre brand/spec recognition"
+     ]
+    },
+    {
+     "name": "Automated Vehicle Inspection (AVI) for fleets",
+     "description": "Fleet deployment of UVeye scanners at depots, e.g. Amazon delivery stations.",
+     "capabilities": [
+      "Daily fleet condition checks",
+      "Maintenance triage",
+      "Damage accountability"
+     ]
+    }
+   ],
+   "primary_category": "auto_damage_ai_estimating",
+   "categories": [
+    "auto_damage_ai_estimating",
+    "auto_claims_supply_chain"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2024-10",
+     "text": "Raised about $191M in combined equity and debt financing to scale AI vehicle inspection (memory)."
+    },
+    {
+     "date": "2023",
+     "text": "Amazon deployed UVeye-powered Automated Vehicle Inspection at delivery stations (memory)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.uveye.com"
+   ],
+   "notes": "Main buyers are dealers, OEMs and fleets (Amazon, CarMax, GM, Toyota partnerships); insurer use (claims, pre-insurance inspection) is secondary; W. R. Berkley is an investor. Engineering HQ in Tel Aviv, Israel; US HQ per batch. Funding figures from memory. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1816",
+   "name": "Vaisala",
+   "website": "https://www.vaisala.com",
+   "status": "active",
+   "hq_city": "Vantaa",
+   "hq_country": "Finland",
+   "founded": 1936,
+   "founders": [
+    "Vilho Väisälä"
+   ],
+   "employees_bin": "1001-5000",
+   "employees_approx": 2400,
+   "stage": "Public",
+   "stage_raw": "Public (Nasdaq Helsinki: VAIAS)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Xweather lightning detection (NLDN, GLD360) and weather data/API licensed to insurers for claims verification, alerts and risk analytics.",
+   "problem": "Adjusters and underwriters need authoritative, time-stamped evidence of lightning, hail and storm events at a location to validate claims and assess exposure.",
+   "differentiators": "Operates the US National Lightning Detection Network and global GLD360 network; decades of observation-grade measurement heritage.",
+   "unique_angle": "Owner-operator of the reference US lightning detection network.",
+   "ai_approach": "Primarily sensor networks and physical algorithms; some ML in Xweather forecasting and nowcasting.",
+   "delivery": "Data subscriptions, API, web apps (Xweather)",
+   "integrations": [
+    "Xweather Weather API",
+    "GIS platforms",
+    "Claims systems via API"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "North America",
+    "Europe",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "National Lightning Detection Network (NLDN)",
+     "description": "Ground-based network detecting cloud-to-ground and cloud lightning across the continental US.",
+     "capabilities": [
+      "Stroke-level location and timing",
+      "Historical archive",
+      "Claims verification evidence"
+     ]
+    },
+    {
+     "name": "GLD360",
+     "description": "Global lightning dataset providing worldwide lightning detection.",
+     "capabilities": [
+      "Global coverage",
+      "Real-time feeds",
+      "Historical data"
+     ]
+    },
+    {
+     "name": "Xweather Weather API",
+     "description": "Weather data API (from the AerisWeather acquisition) for current, forecast and historical conditions.",
+     "capabilities": [
+      "Historical weather lookups",
+      "Storm reports",
+      "Alerts",
+      "Maps and layers"
+     ]
+    },
+    {
+     "name": "Xweather lightning and storm verification for insurance",
+     "description": "Location-specific lightning and severe-weather reports used to validate property claims.",
+     "capabilities": [
+      "Address-level event reports",
+      "Lightning proximity analysis",
+      "Hail/wind event data",
+      "Batch claim checks"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2021",
+     "text": "Acquired AerisWeather, which became the basis of the Xweather weather-data business."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.vaisala.com"
+   ],
+   "notes": "Large cross-industry environmental measurement company; insurance is a small vertical of Xweather. Employee count approximate (~2,400). WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1817",
+   "name": "ValidMind",
+   "website": "https://validmind.com",
+   "status": "active",
+   "hq_city": "Palo Alto",
+   "hq_country": "United States",
+   "founded": 2022,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (~$8.1M, 2024, memory)",
+   "total_raised_text": "~$8.1M seed (memory, unverified)",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 8.1,
+    "leads": [
+     "Point72 Ventures"
+    ]
+   },
+   "investors": [
+    "Point72 Ventures"
+   ],
+   "kind": "ai_native",
+   "focus": "Model risk management platform automating model documentation, validation, inventory and AI governance for banks and insurers.",
+   "problem": "Model risk and AI governance teams spend months manually documenting and validating pricing, reserving and AI models to satisfy regulators.",
+   "differentiators": "Developer library auto-generates tests and documentation from model code, feeding a governance platform with inventory and validation workflows.",
+   "unique_angle": "Documentation generated directly from model code via open-source library.",
+   "ai_approach": "GenAI/LLM drafting of model documentation plus automated statistical testing of ML and traditional models.",
+   "delivery": "SaaS (cloud or private deployment) plus open-source Python library",
+   "integrations": [
+    "Python / Jupyter",
+    "Databricks",
+    "AWS SageMaker",
+    "Snowflake",
+    "MLflow"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "ValidMind Platform",
+     "description": "Model risk management and AI governance platform for documentation, validation and inventory.",
+     "capabilities": [
+      "Model inventory",
+      "Automated documentation",
+      "Validation workflows and findings",
+      "Regulatory mapping (SR 11-7, EU AI Act, NAIC AI bulletin)",
+      "Ongoing monitoring"
+     ]
+    },
+    {
+     "name": "ValidMind Library",
+     "description": "Open-source developer framework that runs tests and logs documentation evidence from model code.",
+     "capabilities": [
+      "Test suites for ML and LLM models",
+      "Automatic evidence logging",
+      "Notebook integration"
+     ]
+    }
+   ],
+   "primary_category": "ai_governance_model_risk",
+   "categories": [
+    "ai_governance_model_risk"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2024",
+     "text": "Raised a seed round of about $8.1M led by Point72 Ventures (memory, unverified)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://validmind.com"
+   ],
+   "notes": "Funding figures and lead investor from memory; founders not confirmed. Banking is the primary market, insurers secondary. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1818",
+   "name": "Vantel",
+   "website": "https://www.vantel.com",
+   "status": "active",
+   "hq_city": "Stockholm",
+   "hq_country": "Sweden",
+   "founded": 2024,
+   "founders": [
+    "Love Redin",
+    "Ulme Wennberg"
+   ],
+   "employees_bin": "1-10",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed ($2M, YC W25)",
+   "total_raised_usd_m": 2.0,
+   "total_raised_text": "$2M",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 2.0,
+    "leads": []
+   },
+   "investors": [
+    "Y Combinator",
+    "Inception Fund",
+    "Rebel Fund"
+   ],
+   "kind": "ai_native",
+   "focus": "AI-native operating system for commercial insurance brokerages, starting with automated policy analysis, contract review, submissions, quoting and servicing.",
+   "problem": "Commercial brokers spend hours manually reading, comparing and checking policies and preparing submissions and renewals.",
+   "differentiators": "Broker-specific AI agents built around policy and contract analysis, aiming to automate around half of brokers' manual workflows.",
+   "unique_angle": "Nordic-founded YC broker OS starting from policy and contract review.",
+   "ai_approach": "LLM-based document understanding and agentic workflows for policy comparison, contract review and submission preparation.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Email",
+    "Broker management systems",
+    "Carrier portals"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Nordics",
+    "Europe",
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Vantel AI",
+     "description": "AI workspace for commercial brokers automating policy analysis and contract review.",
+     "capabilities": [
+      "Policy checking and comparison",
+      "Contract and coverage review",
+      "Submission preparation",
+      "Quote comparison",
+      "Servicing task automation"
+     ]
+    }
+   ],
+   "primary_category": "broker_agent_ai_sales_automation",
+   "categories": [
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "text": "Raised a $2M seed round from Y Combinator, Inception Fund and Rebel Fund.",
+     "url": "https://www.vantel.com/blog/vantel-raises-2m-seed-from-ycombinator-inception-fund-rebel-fund"
+    },
+    {
+     "text": "Launched Vantel AI, built for commercial insurance brokers.",
+     "url": "https://www.vantel.com/blog/launching-vantel-ai-built-for-commercial-insurance-brokers"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ycombinator.com/companies/vantel",
+    "https://www.vantel.com/blog/vantel-raises-2m-seed-from-ycombinator-inception-fund-rebel-fund",
+    "https://www.vantel.com/blog/launching-vantel-ai-built-for-commercial-insurance-brokers"
+   ],
+   "notes": "YC directory lists Stockholm, Sweden (batch said San Francisco); team size 2-5 per sources. Founders, founding year and seed from search results; pages themselves not fetched. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1819",
+   "name": "Vantor",
+   "website": "https://www.vantor.com",
+   "status": "active",
+   "parent": "Advent International",
+   "hq_city": "Westminster",
+   "hq_country": "United States",
+   "founded": 1992,
+   "founders": [],
+   "employees_bin": "1001-5000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (Advent International took Maxar private, 2023)",
+   "investors": [
+    "Advent International"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "High-resolution satellite imagery, 3D geospatial data and AI analytics used by insurers for catastrophe response and exposure assessment.",
+   "problem": "Insurers need rapid, reliable views of damage and exposure after catastrophes when ground access is limited.",
+   "differentiators": "Owns the WorldView/Legion very-high-resolution constellation and a long imagery archive, plus 3D terrain and change-detection analytics.",
+   "unique_angle": "Owner of a very-high-resolution commercial satellite constellation.",
+   "ai_approach": "Computer vision and geospatial AI for feature extraction, change and damage detection on satellite imagery.",
+   "delivery": "Imagery subscriptions, platform/API, analytics services",
+   "integrations": [
+    "GIS platforms (Esri)",
+    "Cloud geospatial platforms",
+    "Partner property-data and cat analytics vendors"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Satellite imagery (WorldView Legion constellation)",
+     "description": "30cm-class satellite imagery with frequent revisit for event response.",
+     "capabilities": [
+      "Rapid post-event tasking",
+      "High revisit rates",
+      "Archive imagery"
+     ]
+    },
+    {
+     "name": "Vivid basemaps",
+     "description": "Cloud-free, colour-balanced global imagery basemaps.",
+     "capabilities": [
+      "Portfolio-level visual context",
+      "Regular refresh"
+     ]
+    },
+    {
+     "name": "Precision3D / 3D digital twin",
+     "description": "Global 3D surface models and terrain data derived from satellite imagery.",
+     "capabilities": [
+      "Building heights and 3D context",
+      "Terrain models",
+      "Accurate geolocation"
+     ]
+    },
+    {
+     "name": "Geospatial platform and analytics",
+     "description": "Online platform for accessing imagery and AI-derived change and damage analytics.",
+     "capabilities": [
+      "Change detection",
+      "Damage assessment",
+      "API access",
+      "Streaming imagery"
+     ]
+    },
+    {
+     "name": "Open Data Program",
+     "description": "Free pre- and post-event imagery released for major disasters.",
+     "capabilities": [
+      "Disaster imagery release",
+      "Event footprints"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery",
+    "property_claims_estimating",
+    "exposure_accumulation_management"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025-10",
+     "text": "Maxar Intelligence rebranded as Vantor as Maxar split into Vantor (intelligence) and Lanteris (space systems) (memory)."
+    },
+    {
+     "date": "2023-05",
+     "text": "Advent International completed its acquisition of Maxar Technologies, taking it private (about $6.4B equity value)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.vantor.com"
+   ],
+   "notes": "Rebrand of Maxar Intelligence (formerly DigitalGlobe lineage, founded 1992); status set active under the new name (batch said rebranded). Government/defence is the dominant market; insurance is a niche vertical often served via partners. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1820",
+   "name": "Veridox",
+   "website": "https://www.veridox.ai",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "AI forensics detecting AI-generated, edited and manipulated images and documents submitted in insurance claims.",
+   "problem": "Generative AI makes fake damage photos, invoices and documents cheap, letting fraudulent claims slip past adjusters.",
+   "differentiators": "Insurance-specific forensic models for both images and documents, flagging synthetic or tampered evidence at intake.",
+   "unique_angle": "Generative-AI-era claims evidence forensics for UK insurers.",
+   "ai_approach": "Computer vision and forensic ML models for synthetic-image, tamper and metadata analysis; document forgery detection.",
+   "delivery": "SaaS / API",
+   "integrations": [
+    "Claims systems via API",
+    "FNOL portals"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Veridox forensic detection",
+     "description": "API and dashboard that scores claim images and documents for AI generation or manipulation.",
+     "capabilities": [
+      "AI-generated image detection",
+      "Photo tamper and metadata analysis",
+      "Document and invoice forgery detection",
+      "Risk scoring and explanations"
+     ]
+    }
+   ],
+   "primary_category": "document_media_voice_forensics",
+   "categories": [
+    "document_media_voice_forensics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.veridox.ai"
+   ],
+   "notes": "Founders, founding year, funding and customers not verified. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1821",
+   "name": "Vinli",
+   "website": "https://www.vinli.com",
+   "status": "unknown",
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "founded": 2014,
+   "founders": [
+    "Mark Haidar"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "VC-backed (rounds not verified)",
+   "kind": "non_ai",
+   "focus": "Connected-car data platform and OBD devices enabling driving-behaviour data sharing with insurers for usage-based programs.",
+   "problem": "Insurers lack an easy channel to obtain consented vehicle and driving data from older non-connected cars for UBI pricing and engagement.",
+   "differentiators": "OBD-II plug-in hardware plus developer platform and white-label carrier deals (e.g. T-Mobile SyncUP DRIVE).",
+   "unique_angle": "Carrier/telco white-label connected-car platform for older vehicles.",
+   "ai_approach": "None material; telematics data collection and scoring APIs.",
+   "delivery": "OBD device plus cloud platform/API",
+   "integrations": [
+    "OBD-II devices",
+    "Mobile apps",
+    "Insurer UBI programs",
+    "Telco networks (T-Mobile)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Vinli connected-car platform",
+     "description": "Cloud platform and APIs that ingest vehicle and trip data from OBD devices and apps.",
+     "capabilities": [
+      "Trip and driving-behaviour data",
+      "Vehicle diagnostics",
+      "Developer APIs",
+      "Consent management"
+     ]
+    },
+    {
+     "name": "Vinli OBD device / T-Mobile SyncUP DRIVE",
+     "description": "Plug-in device turning older cars into connected cars, sold white-label via carriers.",
+     "capabilities": [
+      "Wi-Fi hotspot",
+      "Location tracking",
+      "Crash/diagnostic alerts"
+     ]
+    },
+    {
+     "name": "Insurance data-sharing",
+     "description": "Driver-consented sharing of driving data with insurers for UBI discounts.",
+     "capabilities": [
+      "Driving score export",
+      "UBI program enrolment"
+     ]
+    }
+   ],
+   "primary_category": "telematics_connected_mobility",
+   "categories": [
+    "telematics_connected_mobility"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.vinli.com"
+   ],
+   "notes": "Current operating status unclear; activity appears to have slowed after c.2019. Founder and T-Mobile SyncUP DRIVE link from memory. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1822",
+   "name": "Virtuoso QA",
+   "website": "https://www.virtuosoqa.com",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "horizontal_enterprise",
+   "focus": "AI-powered codeless test automation platform with a dedicated Guidewire test-automation solution for insurers.",
+   "problem": "Insurers upgrading and configuring Guidewire and other cores face slow, brittle manual or scripted regression testing.",
+   "differentiators": "Natural-language test authoring with self-healing tests and prebuilt Guidewire test assets.",
+   "unique_angle": "Prebuilt Guidewire regression packs on a codeless AI test platform.",
+   "ai_approach": "NLP test authoring, ML self-healing locators, generative AI test-step creation and visual regression.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Guidewire PolicyCenter",
+    "Guidewire BillingCenter",
+    "Guidewire ClaimCenter",
+    "Jira",
+    "Azure DevOps",
+    "Jenkins / CI-CD tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Virtuoso",
+     "description": "Codeless AI test automation platform for web apps and APIs.",
+     "capabilities": [
+      "Natural-language test authoring",
+      "Self-healing tests",
+      "Visual regression",
+      "API testing",
+      "CI/CD integration"
+     ]
+    },
+    {
+     "name": "Virtuoso for Guidewire",
+     "description": "Test automation solution with prebuilt journeys for Guidewire InsuranceSuite.",
+     "capabilities": [
+      "PolicyCenter/BillingCenter/ClaimCenter test packs",
+      "Upgrade regression testing",
+      "End-to-end policy-to-claim journeys"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.virtuosoqa.com"
+   ],
+   "notes": "Horizontal QA product; ontology places insurance test automation under it_services_si. Founding, funding and customers not verified. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1823",
+   "name": "Volante Global",
+   "website": "https://www.volanteglobal.com",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "International MGA platform and incubator providing operating infrastructure, capacity access and governance to specialty underwriting teams.",
+   "problem": "Experienced underwriting teams wanting to launch an MGA lack capacity relationships, compliance, systems and back-office functions.",
+   "differentiators": "Hub model supporting multiple specialty MGAs with shared services, carrier relationships and governance across several countries.",
+   "unique_angle": "Multi-country MGA hub supporting specialty underwriter teams.",
+   "ai_approach": "None material.",
+   "delivery": "MGA platform / managed services",
+   "integrations": [
+    "Lloyd's and company-market capacity providers",
+    "Policy admin and bordereaux systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe",
+    "Canada",
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "MGA hub / incubation platform",
+     "description": "Shared infrastructure, capacity access and governance for specialty underwriting teams operating as MGAs.",
+     "capabilities": [
+      "Capacity sourcing",
+      "Compliance and delegated-authority governance",
+      "Finance, claims and operations support",
+      "Technology and data infrastructure"
+     ]
+    }
+   ],
+   "primary_category": "mga_program_enablement",
+   "categories": [
+    "mga_program_enablement"
+   ],
+   "buyers": [
+    "mga_mgu"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.volanteglobal.com"
+   ],
+   "notes": "Volante Global also has significant Canadian (Toronto) operations; HQ attribution uncertain. Founding, ownership and size not verified. Part of the business is risk-bearing MGA activity, which is out of scope; tagged on platform/incubation services. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1824",
+   "name": "Voxy Health",
+   "website": "https://www.voxyhealth.ai",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "AI-driven member engagement and outreach platform for health plans.",
+   "problem": "Health plans struggle to reach members at scale for care gaps, enrolment and Stars-related outreach with limited staff.",
+   "differentiators": "AI-personalised, automated multichannel outreach designed specifically for health plan members.",
+   "unique_angle": "AI outreach engine dedicated to health plan member engagement.",
+   "ai_approach": "Conversational and generative AI for personalised voice/SMS outreach; predictive targeting of members.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Health plan member and claims data",
+    "CRM / care management systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Voxy Health engagement platform",
+     "description": "AI member outreach platform for health plans.",
+     "capabilities": [
+      "Automated multichannel outreach",
+      "Care-gap and quality campaigns",
+      "Personalised messaging",
+      "Engagement analytics"
+     ]
+    }
+   ],
+   "primary_category": "care_management_member_engagement",
+   "categories": [
+    "care_management_member_engagement"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.voxyhealth.ai"
+   ],
+   "notes": "Very little public information; founders, HQ city, founding and funding unknown. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1825",
+   "name": "Wamy",
+   "status": "active",
+   "hq_city": "Miami",
+   "hq_country": "United States",
+   "founders": [
+    "Edgar Harutyunyan"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "AI workforce platform that reads claim files, analyses evidence and supports P&C property claims and property litigation decisions.",
+   "problem": "Property claims and litigation teams drown in documents, estimates, photos and deposition audio, slowing coverage decisions and inflating litigation cost.",
+   "differentiators": "Processes whole claim and litigation files, including deposition audio, to validate coverage and recommend next steps.",
+   "unique_angle": "Covers property litigation files including deposition audio.",
+   "ai_approach": "LLM agents with document understanding, image analysis and speech-to-text over claim and litigation files.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Claims systems",
+    "Document repositories",
+    "Estimating tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States (Florida)"
+   ],
+   "products": [
+    {
+     "name": "Wamy AI Claim Intelligence Platform",
+     "description": "AI workforce that ingests claim and litigation files and recommends coverage and handling actions.",
+     "capabilities": [
+      "Document reading and summarisation",
+      "Evidence and photo analysis",
+      "Deposition audio analysis",
+      "Coverage validation",
+      "Next-step recommendations"
+     ]
+    }
+   ],
+   "primary_category": "property_claims_estimating",
+   "categories": [
+    "property_claims_estimating",
+    "claims_decision_document_ai",
+    "subrogation_litigation_legal_spend"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025-12",
+     "text": "Emerged from stealth with its AI Claim Intelligence Platform for P&C property claims.",
+     "url": "https://www.prnewswire.com/news-releases/stealth-mode-startup-wamy-unveils-ai-workforce-platform-for-property--casualty-claims-302631712.html"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://amp.claimsjournal.com/services/newswire/2025/12/03/334335.htm",
+    "https://coverager.com/wamy-exits-stealth-with-an-ai-workforce-platform-for-pc-claims/",
+    "https://www.prnewswire.com/news-releases/stealth-mode-startup-wamy-unveils-ai-workforce-platform-for-property--casualty-claims-302631712.html"
+   ],
+   "notes": "Website not identified. Tagged primary property_claims_estimating because the ontology lists 'property claims AI workforces' there; claims document AI and litigation as secondaries. Funding and team size unknown. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1826",
+   "name": "WarrantyHub",
+   "website": "https://www.warrantyhub.com",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Warranty claims management and tracking software for TPAs, home warranty companies and manufacturers.",
+   "problem": "Warranty administrators juggle claims, contractor dispatch and approvals across email and spreadsheets, causing delays and cost leakage.",
+   "differentiators": "Purpose-built warranty claims workflow with contractor bidding heritage (formerly BidBoxPro).",
+   "unique_angle": "Contractor-bid workflow origins applied to warranty claims.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Contractor/service networks",
+    "Email and SMS notifications"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "WarrantyHub claims platform",
+     "description": "Cloud system for logging, tracking, dispatching and approving warranty claims.",
+     "capabilities": [
+      "Claim intake and tracking",
+      "Contractor dispatch and bids",
+      "Authorisation workflows",
+      "Customer status updates",
+      "Reporting"
+     ]
+    }
+   ],
+   "primary_category": "warranty_protection_admin",
+   "categories": [
+    "warranty_protection_admin"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "embedded_partner"
+   ],
+   "lines": [
+    "travel_pet_warranty",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.warrantyhub.com"
+   ],
+   "notes": "Rebrand of BidBoxPro per batch. HQ city, founding, funding unknown. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1827",
+   "name": "WeatherCheck",
+   "website": "https://www.weathercheck.co",
+   "status": "active",
+   "hq_city": "Louisville",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "Hail and severe-weather property damage detection and alerts for property owners, managers and insurers.",
+   "problem": "Property owners and insurers learn about storm damage late, leading to hidden losses, larger claims and missed claim deadlines.",
+   "differentiators": "Property-level storm-impact alerts combining weather data with modelled damage likelihood for portfolios.",
+   "unique_angle": "Address-level storm damage alerts aimed at owners and insurers alike.",
+   "ai_approach": "ML models combining radar/hail data and property attributes to estimate damage likelihood.",
+   "delivery": "SaaS; alerts; API",
+   "integrations": [
+    "Radar and storm-report data",
+    "Property portfolio lists"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "WeatherCheck storm alerts and damage detection",
+     "description": "Monitoring that flags properties likely damaged by hail and wind events.",
+     "capabilities": [
+      "Property-level hail/wind alerts",
+      "Damage likelihood scoring",
+      "Portfolio event reports",
+      "Claims documentation support"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics",
+    "exposure_accumulation_management"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.weathercheck.co"
+   ],
+   "notes": "Founders, founding and funding not verified; AI posture kept as batch-provided but unconfirmed. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1828",
+   "name": "Web Benefits Design",
+   "website": "https://www.webbenefitsdesign.com",
+   "status": "active",
+   "hq_city": "Orlando",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Benefits administration technology and services: custom enrollment sites, decision support, COBRA and ACA compliance for employers and brokers.",
+   "problem": "Employers and brokers need accurate benefits enrollment, carrier data feeds and COBRA/ACA compliance without building in-house administration.",
+   "differentiators": "Combines custom-branded enrollment technology with full-service administration and compliance for broker-led mid-market employers.",
+   "unique_angle": "Broker-channel ben-admin bundling tech with COBRA/ACA services.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS plus managed services",
+   "integrations": [
+    "Carrier EDI feeds",
+    "Payroll systems",
+    "HRIS"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Benefits enrollment platform",
+     "description": "Custom-branded online enrollment sites with carrier data feeds.",
+     "capabilities": [
+      "Online enrollment",
+      "Eligibility management",
+      "Carrier EDI",
+      "Payroll deduction files"
+     ]
+    },
+    {
+     "name": "Decision support",
+     "description": "Plan comparison tools to help employees choose benefits.",
+     "capabilities": [
+      "Plan comparisons",
+      "Cost modelling"
+     ]
+    },
+    {
+     "name": "COBRA administration",
+     "description": "COBRA notices, elections and premium collection.",
+     "capabilities": [
+      "Notices",
+      "Premium billing",
+      "Compliance tracking"
+     ]
+    },
+    {
+     "name": "ACA compliance",
+     "description": "ACA measurement and 1094/1095 reporting services.",
+     "capabilities": [
+      "Hours tracking",
+      "1094-C/1095-C filing"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment",
+    "employee_decision_support"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "broker_agency"
+   ],
+   "lines": [
+    "group_benefits",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.webbenefitsdesign.com"
+   ],
+   "notes": "Founding, size and ownership not verified. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  },
+  {
+   "cid": "c1829",
+   "name": "Web-Est",
+   "website": "https://www.web-est.com",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Web-based auto collision damage estimating software for body shops and appraisers producing insurer-ready estimates.",
+   "problem": "Body shops and independent appraisers need affordable, accurate collision estimates acceptable to insurers without expensive desktop systems.",
+   "differentiators": "Browser-based, lower-cost alternative to the dominant estimating platforms.",
+   "unique_angle": "Low-cost web-based alternative to CCC, Mitchell and Audatex.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS (browser-based)",
+   "integrations": [
+    "OEM parts and labour databases",
+    "Insurer estimate exchange (EMS)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Web-Est estimating",
+     "description": "Online collision estimating system using parts and labour data.",
+     "capabilities": [
+      "Collision estimate writing",
+      "Parts and labour lookups",
+      "Insurer-ready estimate output",
+      "Photo attachment"
+     ]
+    }
+   ],
+   "primary_category": "auto_damage_ai_estimating",
+   "categories": [
+    "auto_damage_ai_estimating"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.web-est.com"
+   ],
+   "notes": "Primary users are body shops and appraisers (no buyer facet value for repairers); founding, HQ city and ownership not verified. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner and model knowledge."
+  }
+ ],
+ "searches_used": 2,
+ "fetches_used": 6
+}

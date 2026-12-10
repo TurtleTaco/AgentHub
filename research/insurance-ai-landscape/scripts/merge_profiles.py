@@ -77,6 +77,8 @@ if len(sys.argv) > 2:
         pc = p.get('primary_category')
         p['categories'] = [c for c in dict.fromkeys([pc] + (p.get('categories') or [])) if c in cats][:4]
         if pc not in cats and p['categories']: p['primary_category'] = p['categories'][0]
+        p['buyers'] = [b for b in (p.get('buyers') or []) if b in fac.get('buyer', set())]
+        p['lines'] = [l for l in (p.get('lines') or []) if l in fac.get('line_of_business', set())]
     out = [p for p in out if p['cid'] not in set(dropped)]
     json.dump(out, open(os.path.join(ROOT, 'profiles', 'companies.json'), 'w'), ensure_ascii=False, indent=1)
     print('fact-check verdicts', dict(verdicts), 'fields corrected', applied.most_common(12), 'duplicates dropped', len(dropped))

@@ -1,0 +1,1836 @@
+{
+ "searches_used": 2,
+ "fetches_used": 6,
+ "profiles": [
+  {
+   "cid": "c1450",
+   "name": "ChainThat",
+   "website": "https://chainthat.com",
+   "status": "acquired",
+   "parent": "Xceedance",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Subsidiary of Xceedance (since 2019 per batch record)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Distributed-ledger contract platform for placing, administering and settling reinsurance and specialty insurance contracts.",
+   "problem": "Removes duplicate data entry, manual reconciliation and slow settlement between cedents, brokers and reinsurers on specialty and reinsurance contracts.",
+   "differentiators": "Shared-ledger contract record giving all parties one version of terms, premiums and settlements; backed by Xceedance's insurance operations, consulting and technology services.",
+   "unique_angle": "Early blockchain-native reinsurance contract platform, now inside an insurance services firm.",
+   "ai_approach": "None material; distributed ledger and smart-contract workflow rather than ML.",
+   "delivery": "Cloud SaaS / permissioned DLT network, implemented with Xceedance services",
+   "integrations": [
+    "Xceedance operations and analytics services",
+    "Participant broker/cedent/reinsurer back-office systems via APIs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom / London market",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "ChainThat Platform",
+     "description": "Distributed-ledger platform that records, places and settles reinsurance and specialty insurance contracts across market participants.",
+     "capabilities": [
+      "Shared contract record across cedent, broker and reinsurer",
+      "Placement workflow and contract certainty",
+      "Premium and claims settlement tracking",
+      "Smart-contract driven technical accounting",
+      "API connectivity to participant systems"
+     ]
+    }
+   ],
+   "primary_category": "reinsurance_placement_risk_exchanges",
+   "categories": [
+    "reinsurance_placement_risk_exchanges",
+    "reinsurance_administration"
+   ],
+   "buyers": [
+    "reinsurer",
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2019",
+     "text": "ChainThat became a subsidiary of Xceedance (per batch record; not re-verified in this run)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://chainthat.com"
+   ],
+   "notes": "Website fetch failed (host blocked in this session); profile built from batch one-liner and memory. ChainThat later positioned itself as a broader cloud insurance platform for specialty/commercial carriers and MGAs; if confirmed, mga_delegated_authority_admin may be a better primary. Founding year believed c.2016 but not confirmed, so left empty. Placement vs administration split is a judgment call; the one-liner leads with placement/settlement."
+  },
+  {
+   "cid": "c1451",
+   "name": "Checkbook",
+   "website": "https://checkbook.io",
+   "status": "active",
+   "parent": null,
+   "hq_city": "San Mateo",
+   "hq_country": "United States",
+   "founded": 2014,
+   "founders": [
+    "PJ Gupta",
+    "Vinit Shah"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed; latest round not confirmed",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Digital check, push-to-card, ACH, virtual card and instant bank payout APIs for insurance claims, refunds and vendor disbursements.",
+   "problem": "Replaces costly, slow, fraud-prone paper claim checks with instant digital payouts that claimants redeem through their preferred payment method.",
+   "differentiators": "Recipient-choice digital check redeemable via card, ACH, RTP or print; one API across many rails; positioned for claims and multi-party disbursements.",
+   "unique_angle": "Digital check as universal payout instrument with recipient-chosen rail.",
+   "ai_approach": "None material; payments orchestration with verification and fraud controls.",
+   "delivery": "API plus web dashboard (SaaS)",
+   "integrations": [
+    "Visa Direct",
+    "Mastercard Send",
+    "ACH / Same-Day ACH",
+    "RTP network",
+    "FedNow",
+    "PayPal / Venmo"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Digital Checks",
+     "description": "Email/SMS-delivered digital checks that the recipient deposits through the method they choose.",
+     "capabilities": [
+      "Recipient selects deposit method",
+      "Bank verification and authentication",
+      "Bulk/batch sending",
+      "Print-and-mail fallback"
+     ]
+    },
+    {
+     "name": "Instant Payments (Push-to-Card / RTP)",
+     "description": "Real-time payouts to debit cards and bank accounts for urgent claim settlements.",
+     "capabilities": [
+      "Push-to-debit card",
+      "Real-time bank payments",
+      "Payment status tracking"
+     ]
+    },
+    {
+     "name": "ACH Payments",
+     "description": "Standard and same-day ACH payouts and collections via API.",
+     "capabilities": [
+      "Same-day ACH",
+      "Account verification",
+      "Recurring payments"
+     ]
+    },
+    {
+     "name": "Virtual Cards",
+     "description": "Single-use virtual card disbursements for vendors and claimants.",
+     "capabilities": [
+      "Single-use cards",
+      "Vendor payments",
+      "Spend controls"
+     ]
+    },
+    {
+     "name": "Print & Mail Checks",
+     "description": "Outsourced paper check printing and mailing for recipients who still need paper.",
+     "capabilities": [
+      "Check printing",
+      "Mailing",
+      "Positive-pay style controls"
+     ]
+    },
+    {
+     "name": "Payments API & Dashboard",
+     "description": "Single developer API and portal to orchestrate payouts across rails.",
+     "capabilities": [
+      "REST API",
+      "Webhooks",
+      "Reporting and reconciliation",
+      "Multi-party payouts"
+     ]
+    }
+   ],
+   "primary_category": "billing_payments_disbursements",
+   "categories": [
+    "billing_payments_disbursements"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://checkbook.io"
+   ],
+   "notes": "Website fetch failed (host blocked). Founders and founding year from memory; funding totals, investors and headcount not confirmed, so left empty. Listed as an ontology example in billing_payments_disbursements."
+  },
+  {
+   "cid": "c1452",
+   "name": "Checkout.com",
+   "website": "https://www.checkout.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2012,
+   "founders": [
+    "Guillaume Pousaz"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Growth/PE",
+   "stage_raw": "Series D (2022); private late-stage",
+   "total_raised_usd_m": 1830,
+   "total_raised_text": "~$1.8B",
+   "last_round": {
+    "type": "Series D",
+    "amount_usd_m": 1000,
+    "date": "2022-01",
+    "leads": [
+     "Altimeter Capital",
+     "Dragoneer Investment Group",
+     "Tiger Global Management"
+    ]
+   },
+   "valuation_usd_m": 12000,
+   "investors": [
+    "Insight Partners",
+    "DST Global",
+    "Coatue",
+    "Tiger Global",
+    "Altimeter Capital",
+    "Dragoneer Investment Group",
+    "GIC",
+    "Qatar Investment Authority"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Global card acquiring, local payment methods and payouts that insurers and insurtechs use to collect premiums and pay refunds.",
+   "problem": "Reduces failed recurring premium payments, cross-border acceptance friction and payment fraud for digital insurers and embedded insurance sellers.",
+   "differentiators": "Global acquiring footprint, ML-driven authorisation optimisation, in-house fraud and 3DS, payouts and issuing on a single API.",
+   "unique_angle": "Tier-one global acquirer; insurance is a minor vertical.",
+   "ai_approach": "ML for fraud detection, authorisation-rate optimisation (Intelligent Acceptance) and risk scoring.",
+   "delivery": "API / SaaS payments platform",
+   "integrations": [
+    "Visa",
+    "Mastercard",
+    "American Express",
+    "Apple Pay",
+    "Google Pay",
+    "PayPal",
+    "Local APMs (iDEAL, SEPA, Klarna and others)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Middle East",
+    "Asia-Pacific",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Unified Payments (Acquiring)",
+     "description": "Global card acquiring and payment processing through a single API.",
+     "capabilities": [
+      "Card acquiring in many markets",
+      "Recurring and stored-credential payments",
+      "Multi-currency settlement",
+      "Unified reporting"
+     ]
+    },
+    {
+     "name": "Intelligent Acceptance",
+     "description": "ML engine that optimises authorisation rates on each transaction.",
+     "capabilities": [
+      "Dynamic message optimisation",
+      "Retry logic",
+      "Issuer-specific tuning"
+     ]
+    },
+    {
+     "name": "Fraud Detection",
+     "description": "Machine-learning fraud screening with configurable rules.",
+     "capabilities": [
+      "ML risk scoring",
+      "Custom rules",
+      "Chargeback reduction"
+     ]
+    },
+    {
+     "name": "Authentication (3DS)",
+     "description": "Strong customer authentication and 3-D Secure orchestration.",
+     "capabilities": [
+      "3DS2",
+      "SCA exemptions management"
+     ]
+    },
+    {
+     "name": "Payouts",
+     "description": "Pay out funds to cards and bank accounts, e.g., refunds or claim payments.",
+     "capabilities": [
+      "Card payouts",
+      "Bank payouts",
+      "Cross-border payouts"
+     ]
+    },
+    {
+     "name": "Issuing",
+     "description": "Card issuing for businesses building payment products.",
+     "capabilities": [
+      "Virtual and physical cards",
+      "Spend controls"
+     ]
+    },
+    {
+     "name": "Flow (checkout components)",
+     "description": "Pre-built payment UI components for web and mobile checkouts.",
+     "capabilities": [
+      "Hosted and embedded checkout",
+      "Local payment method display"
+     ]
+    },
+    {
+     "name": "Network Tokens & Vault",
+     "description": "Card tokenisation to keep recurring credentials up to date.",
+     "capabilities": [
+      "Network tokenisation",
+      "Account updater"
+     ]
+    }
+   ],
+   "primary_category": "billing_payments_disbursements",
+   "categories": [
+    "billing_payments_disbursements"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2022-01",
+     "text": "Raised $1B Series D at a $40B valuation."
+    },
+    {
+     "date": "2025",
+     "text": "Employee share buyback reportedly valued the company at about $12B, after a 2023 internal markdown to ~$11B."
+    },
+    {
+     "date": "2025-11",
+     "text": "Disclosed an extortion attempt by the ShinyHunters group on a legacy storage system, refused to pay, and pledged a donation to cybersecurity research instead."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.checkout.com"
+   ],
+   "notes": "Well-known company; facts from memory because fetches were blocked. Valuation set to the latest reported $12B (2025); the 2022 peak was $40B. Series D lead list is approximate. Insurance is peripheral (premium collection for some insurtechs); scope is borderline."
+  },
+  {
+   "cid": "c1453",
+   "name": "Checkr",
+   "website": "https://checkr.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2014,
+   "founders": [
+    "Daniel Yanisse",
+    "Jonathan Perichon"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Series D+",
+   "stage_raw": "Series E (2021)",
+   "total_raised_usd_m": 679,
+   "total_raised_text": "~$679M",
+   "last_round": {
+    "type": "Series E",
+    "amount_usd_m": 250,
+    "date": "2021-04",
+    "leads": []
+   },
+   "valuation_usd_m": 4600,
+   "investors": [
+    "Accel",
+    "Y Combinator",
+    "GV",
+    "T. Rowe Price",
+    "Fidelity",
+    "Durable Capital Partners",
+    "Founders Fund",
+    "Bloomberg Beta"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Background screening, motor vehicle record checks and continuous driver monitoring; driver/MVR data sold to insurers for underwriting.",
+   "problem": "Gives insurers fast, compliant API access to driver history and MVR data for underwriting and monitoring, replacing slow manual state record pulls.",
+   "differentiators": "API-first screening platform with broad DMV and court connectivity, continuous MVR monitoring, ML-assisted record matching and a large gig-driver dataset.",
+   "unique_angle": "Gig-economy background-check API repurposed as insurance driver data.",
+   "ai_approach": "ML and NLP for record matching, charge classification and adjudication automation.",
+   "delivery": "API plus web dashboard (SaaS)",
+   "integrations": [
+    "State DMV / MVR sources",
+    "County, state and federal court records",
+    "HRIS and ATS platforms (e.g., Workday, Greenhouse)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "Motor Vehicle Record (MVR) Checks",
+     "description": "On-demand driving record retrieval from state sources.",
+     "capabilities": [
+      "Multi-state MVR pulls",
+      "License status and violations",
+      "API delivery"
+     ]
+    },
+    {
+     "name": "Continuous Check / Continuous MVR",
+     "description": "Ongoing monitoring that alerts on new violations or criminal records.",
+     "capabilities": [
+      "Ongoing driver monitoring",
+      "Alerting on new records",
+      "Fleet and gig driver oversight"
+     ]
+    },
+    {
+     "name": "Background Checks",
+     "description": "Criminal, identity and sex-offender screening via API.",
+     "capabilities": [
+      "County, state and federal searches",
+      "SSN trace",
+      "Global screening"
+     ]
+    },
+    {
+     "name": "Identity Verification",
+     "description": "Verification of candidate identity before screening.",
+     "capabilities": [
+      "Document and selfie checks",
+      "Fraud reduction"
+     ]
+    },
+    {
+     "name": "Employment & Income Verification (Truework)",
+     "description": "Automated employment and income verification.",
+     "capabilities": [
+      "Payroll-connected verification",
+      "Instant and researched verifications"
+     ]
+    },
+    {
+     "name": "Drug & Health Screening",
+     "description": "Drug testing and occupational health screening.",
+     "capabilities": [
+      "Lab network scheduling",
+      "Results management"
+     ]
+    },
+    {
+     "name": "Checkr Assess",
+     "description": "Adjudication tooling for fair-chance hiring decisions.",
+     "capabilities": [
+      "Configurable adjudication rules",
+      "Compliance workflows"
+     ]
+    },
+    {
+     "name": "GoodHire",
+     "description": "Background screening product for small businesses.",
+     "capabilities": [
+      "Self-serve screening",
+      "SMB packages"
+     ]
+    }
+   ],
+   "primary_category": "personal_lines_consumer_vehicle_data",
+   "categories": [
+    "personal_lines_consumer_vehicle_data"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2021-04",
+     "text": "Raised $250M Series E at a $4.6B valuation."
+    },
+    {
+     "date": "2024",
+     "text": "Acquired Truework (income and employment verification), as reported."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://checkr.com/industries/insurance"
+   ],
+   "notes": "Fetch blocked; facts from memory. Core market is employment screening; insurance (driver/MVR data) is a secondary use. Headcount bin reflects the post-2022 layoffs. Series E leads not confirmed. Truework deal date approximate."
+  },
+  {
+   "cid": "c1454",
+   "name": "Cigniti Technologies",
+   "website": "https://www.cigniti.com",
+   "status": "acquired",
+   "parent": "Coforge",
+   "hq_city": "Hyderabad",
+   "hq_country": "India",
+   "founded": 1998,
+   "founders": [
+    "C. V. Subramanyam"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Listed (NSE/BSE); majority-owned by Coforge since 2024, merger into Coforge announced 2025",
+   "investors": [
+    "Coforge"
+   ],
+   "kind": "it_services",
+   "focus": "Independent software testing, QA automation and digital assurance services, including Guidewire and other insurance core-platform testing.",
+   "problem": "Reduces defects, release risk and testing cost during insurers' core system implementations, upgrades and digital transformation programmes.",
+   "differentiators": "Large dedicated QA workforce, insurance and Guidewire testing accelerators, AI-led test automation IP (BlueSwan), now combined with Coforge's insurance practice.",
+   "unique_angle": "Testing-only specialist now merged into an insurance-heavy SI.",
+   "ai_approach": "AI/ML-assisted test automation, test optimisation and predictive quality analytics delivered within services.",
+   "delivery": "Managed services and onsite-offshore projects",
+   "integrations": [
+    "Guidewire",
+    "Duck Creek",
+    "Majesco",
+    "Salesforce",
+    "SAP"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "United Kingdom",
+    "Europe",
+    "India",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Insurance Testing Services",
+     "description": "End-to-end QA for P&C, life and annuity insurers' policy, billing and claims systems.",
+     "capabilities": [
+      "Functional and regression testing",
+      "Data migration testing",
+      "Regulatory change testing",
+      "UAT support"
+     ]
+    },
+    {
+     "name": "Guidewire Testing",
+     "description": "Testing accelerators and services for Guidewire InsuranceSuite implementations and cloud upgrades.",
+     "capabilities": [
+      "PolicyCenter/BillingCenter/ClaimCenter testing",
+      "Upgrade and cloud migration testing",
+      "Automation frameworks"
+     ]
+    },
+    {
+     "name": "Test Automation",
+     "description": "Scriptless and framework-based automation across web, mobile and API layers.",
+     "capabilities": [
+      "Automation framework build",
+      "CI/CD integration",
+      "Continuous testing"
+     ]
+    },
+    {
+     "name": "Performance & Security Testing",
+     "description": "Load, performance and application security testing services.",
+     "capabilities": [
+      "Load and stress testing",
+      "Penetration and vulnerability testing"
+     ]
+    },
+    {
+     "name": "BlueSwan",
+     "description": "Cigniti's AI-driven quality assurance platform and accelerators.",
+     "capabilities": [
+      "Predictive and prescriptive QA analytics",
+      "Test optimisation",
+      "Automation accelerators"
+     ]
+    },
+    {
+     "name": "Digital Assurance & Engineering",
+     "description": "Broader digital engineering and assurance services for transformation programmes.",
+     "capabilities": [
+      "Digital engineering",
+      "Data and AI assurance",
+      "Cloud testing"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2024-05",
+     "text": "Coforge acquired a majority (about 54%) stake in Cigniti through a share purchase and open offer."
+    },
+    {
+     "date": "2025-05",
+     "text": "Coforge announced the amalgamation of Cigniti into Coforge via a share swap."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.cigniti.com/insurance/"
+   ],
+   "notes": "Fetch blocked; facts from memory. Once the merger completes, Cigniti may no longer exist as a separate entity, so consider rolling it into Coforge to avoid duplicates. Insurance customers not confirmed."
+  },
+  {
+   "cid": "c1455",
+   "name": "Circuit",
+   "website": "https://www.circuitsecurity.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founders": [
+    "Harry Donnelly"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Early-stage; Lloyd's Lab Cohort 14 with Lloyd's investment (per batch)",
+   "investors": [
+    "Lloyd's (Lloyd's Lab)"
+   ],
+   "kind": "non_ai",
+   "focus": "Digital-asset recovery technology that moves crypto to safe wallets during an attack, making crypto custody and theft risk insurable.",
+   "problem": "Makes crypto theft losses preventable and quantifiable so insurers can underwrite digital-asset custody and theft cover.",
+   "differentiators": "Pre-signed, automated asset-extraction transactions triggered when a threat is detected; works without taking custody of keys; Lloyd's Lab backing.",
+   "unique_angle": "Loss-prevention rails that make crypto theft an insurable risk.",
+   "ai_approach": "Threat detection and automated response; no material ML disclosed.",
+   "delivery": "SaaS / API integrated into custody wallets",
+   "integrations": [
+    "Crypto custody wallets and MPC providers",
+    "Public blockchain networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "United Kingdom / Lloyd's market"
+   ],
+   "products": [
+    {
+     "name": "Circuit Proactive Asset Recovery",
+     "description": "Automated system that moves digital assets to pre-designated secure wallets when a compromise is detected.",
+     "capabilities": [
+      "Pre-signed recovery transactions",
+      "Threat-triggered asset extraction",
+      "Non-custodial design",
+      "Supports insurance underwriting of crypto theft risk"
+     ]
+    }
+   ],
+   "primary_category": "cyber_risk_assessment",
+   "categories": [
+    "cyber_risk_assessment"
+   ],
+   "buyers": [
+    "reinsurer",
+    "carrier_pc"
+   ],
+   "lines": [
+    "cyber",
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "text": "Selected for Lloyd's Lab Cohort 14 with Lloyd's investment (per batch record)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.circuitsecurity.com"
+   ],
+   "notes": "Fetch blocked. Founder name from memory (medium-low confidence). Scope doubt: Circuit mainly sells to crypto custodians, exchanges and institutions; insurers are partners that offer cover on top of it. The tagging rule excludes Lloyd's Lab cohort labels unless the company licenses technology. Mapped to cyber_risk_assessment (active-insurance risk platform) as the closest fit."
+  },
+  {
+   "cid": "c1456",
+   "name": "City Computers Ltd (Polygonal)",
+   "website": "https://www.citycomputers.co.uk",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Bootstrapped",
+   "stage_raw": "Private, independently owned (no known VC funding)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Polygonal modular underwriting, policy, claims, accounting and reinsurance administration software for London market insurers and MGAs.",
+   "problem": "Replaces fragmented spreadsheets and legacy systems for specialty underwriting, claims and inwards/outwards reinsurance accounting in the London market.",
+   "differentiators": "Long-established London market specialist; modular suite covering direct, delegated authority, inwards and outwards reinsurance on one database.",
+   "unique_angle": "Niche London-market suite spanning direct and reinsurance administration.",
+   "ai_approach": "None.",
+   "delivery": "Licensed software, on-premise or hosted",
+   "integrations": [
+    "London market messaging (ACORD / LIMOSS)",
+    "General ledger and finance systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom / London market",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Polygonal",
+     "description": "Modular insurance and reinsurance administration suite for London market insurers, syndicates and MGAs.",
+     "capabilities": [
+      "Underwriting and policy administration",
+      "Claims management",
+      "Outwards and inwards reinsurance administration",
+      "Technical accounting and credit control",
+      "Delegated authority / binder handling",
+      "Regulatory and management reporting"
+     ]
+    }
+   ],
+   "primary_category": "reinsurance_administration",
+   "categories": [
+    "reinsurance_administration",
+    "mga_delegated_authority_admin"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer",
+    "mga_mgu"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.citycomputers.co.uk"
+   ],
+   "notes": "Fetch blocked. Listed as an ontology example in reinsurance_administration ('City Computers (Polygonal)'). HQ city not confirmed (possibly London). The stage is inferred as privately owned with no known funding. Module names are given as capabilities rather than separate product names because they could not be confirmed."
+  },
+  {
+   "cid": "c1457",
+   "name": "Claim Di",
+   "website": "https://www.claimdi.com",
+   "status": "unknown",
+   "parent": "Anywhere To Go Co., Ltd. (developer)",
+   "hq_city": "Bangkok",
+   "hq_country": "Thailand",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Mobile motor accident notification, claim settlement and surveyor dispatch platform used by Thai non-life insurers.",
+   "problem": "Cuts roadside waiting time and surveyor cost on minor motor accidents by letting drivers report and settle claims digitally between insurers.",
+   "differentiators": "Cross-insurer adoption in Thailand; app-to-app exchange of accident details between parties; insurer-agnostic surveyor dispatch.",
+   "unique_angle": "Cross-insurer motor claims app built for Thailand's knock-for-knock market.",
+   "ai_approach": "Minimal; mobile capture and dispatch workflow, no material AI disclosed.",
+   "delivery": "Mobile app plus insurer web portal (SaaS)",
+   "integrations": [
+    "Thai insurers' claims systems",
+    "Surveyor networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Thailand",
+    "Southeast Asia"
+   ],
+   "products": [
+    {
+     "name": "Claim Di app",
+     "description": "Driver app for reporting motor accidents and exchanging details with the other party and insurers.",
+     "capabilities": [
+      "Accident notification (FNOL)",
+      "Photo and location capture",
+      "Party-to-party information exchange",
+      "Claim status tracking"
+     ]
+    },
+    {
+     "name": "Claim Di insurer and surveyor platform",
+     "description": "Back-office portal for insurers to receive notifications and dispatch surveyors.",
+     "capabilities": [
+      "Surveyor dispatch and tracking",
+      "Claims intake dashboard",
+      "Knock-for-knock settlement support"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.claimdi.com"
+   ],
+   "notes": "Fetch blocked. Developer/owner (Anywhere To Go / A2G) from memory, medium-low confidence. Current operating status unverified. Could also fit auto_damage_ai_estimating ('motor claims automation apps including emerging markets'), but under the intake-before-decision rule, FNOL/dispatch maps to claims_systems_fnol_intake."
+  },
+  {
+   "cid": "c1458",
+   "name": "Claim Titan",
+   "website": "https://claimtitan.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Claims management and mobile field software for independent adjusters, adjusting firms and TPAs.",
+   "problem": "Replaces spreadsheets and email for assigning, tracking, documenting and invoicing claims across field adjusters, especially during CAT deployments.",
+   "differentiators": "Purpose-built for IA firms: mobile adjuster app, assignment routing and invoicing in one system, with estimating-platform connectivity.",
+   "unique_angle": "Lightweight IA-firm system of record with built-in invoicing.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS web application plus iOS/Android mobile apps",
+   "integrations": [
+    "Xactimate / XactAnalysis"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Claim Titan Claims Management",
+     "description": "Web-based claim file handling system for adjusting firms.",
+     "capabilities": [
+      "Claim assignment intake and routing",
+      "File notes, documents and diaries",
+      "Fee schedules and invoicing",
+      "Reporting and client portal"
+     ]
+    },
+    {
+     "name": "Claim Titan Mobile",
+     "description": "Mobile app for field adjusters to work claims on site.",
+     "capabilities": [
+      "Photo and document capture",
+      "Scheduling and inspections",
+      "Offline field work"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://claimtitan.com"
+   ],
+   "notes": "Fetch blocked; profile from batch one-liner and general knowledge of IA claims software. HQ city, founding year and funding unknown. Xactimate integration is likely but not confirmed."
+  },
+  {
+   "cid": "c1459",
+   "name": "Claimable",
+   "website": "https://www.claimable.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Cloud claims management software for insurers, MGAs, TPAs and loss adjusters.",
+   "problem": "Replaces legacy or spreadsheet claims handling with configurable digital workflow, cutting cycle times and improving oversight of delegated claims.",
+   "differentiators": "Cloud-native, configurable claims system sized for UK MGAs, TPAs and mid-size carriers, with quick deployment and adjuster/supplier collaboration.",
+   "unique_angle": "UK SaaS claims system aimed at MGAs and TPAs.",
+   "ai_approach": "Workflow automation; no material AI confirmed.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Policy administration systems via API",
+    "Payment providers",
+    "Loss adjuster and supplier networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Claimable claims platform",
+     "description": "Configurable cloud claims management system covering FNOL to settlement.",
+     "capabilities": [
+      "Digital FNOL capture",
+      "Claims workflow and case management",
+      "Reserves and payments",
+      "Adjuster and supplier management",
+      "Bordereaux and MI reporting",
+      "Customer communications"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "mga_mgu",
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.claimable.com"
+   ],
+   "notes": "Fetch blocked; profile from batch one-liner. HQ city, founders, founding year and funding unknown. The capabilities listed are typical of the category and not individually confirmed."
+  },
+  {
+   "cid": "c1460",
+   "name": "ClaimPartner",
+   "website": "",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "Unknown",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Early-stage startup (pitch-competition stage, 2025)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI-native platform centralising policyholder-broker interactions, with AI risk assessment and policy review.",
+   "problem": "Reduces manual policy review and fragmented broker-client communication, helping intermediaries spot coverage gaps and service clients and claims faster.",
+   "differentiators": "AI-native design around the policyholder-broker relationship; recognised at InsurTech NY and the State Farm Startup Pitch Competition at ITC Vegas 2025.",
+   "unique_angle": "Single AI hub for policyholder-broker servicing and policy review.",
+   "ai_approach": "LLM-based policy document review and risk assessment (as described in event listings).",
+   "delivery": "SaaS (assumed)",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ClaimPartner platform",
+     "description": "AI-native platform that centralises policyholder-broker interactions and reviews policies for risk and coverage.",
+     "capabilities": [
+      "AI policy review",
+      "Risk assessment",
+      "Policyholder-broker communication hub",
+      "Claims support for policyholders"
+     ]
+    }
+   ],
+   "primary_category": "broker_agent_ai_sales_automation",
+   "categories": [
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2025-10-14",
+     "text": "Pitched in the State Farm Startup Pitch Competition at InsureTech Connect (ITC) Vegas 2025.",
+     "url": "https://vegas.insuretechconnect.com/2025-agenda/state-farm-startup-pitch-competition-claimpartner"
+    },
+    {
+     "date": "2025",
+     "text": "Listed by InsurTech NY as a startup offering risk assessment and policy review.",
+     "url": "https://www.insurtechny.com/?p=14151"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://vegas.insuretechconnect.com/2025-agenda/state-farm-startup-pitch-competition-claimpartner",
+    "https://www.insurtechny.com/?p=14151"
+   ],
+   "notes": "Very thin public footprint. A search could not confirm the 'InsurTech NY 2025 Top 10 finalist' claim; InsurTech NY only lists it as a startup offering risk assessment and policy review. Website, HQ and founders unknown; US location is likely but unconfirmed. The name suggests claims advocacy for policyholders; if it acts as a public adjuster or brokerage rather than licensing software, it may be out of scope."
+  },
+  {
+   "cid": "c1461",
+   "name": "ClaimRuler",
+   "website": "https://www.claimruler.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Cloud claims management system for independent adjusting firms, TPAs, CAT adjusters and carriers.",
+   "problem": "Centralises claim assignments, field documentation, reporting and invoicing so adjusting firms can scale through catastrophe surges.",
+   "differentiators": "Configurable workflows, mobile adjuster access, client portals and billing aimed at IA/TPA operations and CAT deployments.",
+   "unique_angle": "IA/TPA-centric claims system built for CAT surge volumes.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS web application with mobile access",
+   "integrations": [
+    "Xactimate / XactAnalysis",
+    "Accounting systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ClaimRuler claims management system",
+     "description": "Cloud system of record for adjusting firms and TPAs to manage claims end to end.",
+     "capabilities": [
+      "Assignment intake and adjuster routing",
+      "Document, photo and diary management",
+      "Invoicing and fee billing",
+      "Client portal and status reporting",
+      "CAT deployment management",
+      "Custom workflows and analytics"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.claimruler.com"
+   ],
+   "notes": "Fetch blocked; profile from batch one-liner. HQ city, founding year, ownership and funding unknown. Integration list not confirmed."
+  },
+  {
+   "cid": "c1462",
+   "name": "Clarity AI",
+   "website": "https://clarity.ai",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founded": 2017,
+   "founders": [
+    "Rebeca Minguela"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series B",
+   "stage_raw": "Series B (2022)",
+   "total_raised_text": "Over $100M reported (SoftBank Vision Fund 2-led 2021 round; TCV-led Series B 2022)",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 50,
+    "leads": [
+     "TCV"
+    ]
+   },
+   "investors": [
+    "SoftBank Vision Fund 2",
+    "TCV",
+    "BlackRock",
+    "Kibo Ventures"
+   ],
+   "kind": "ai_native",
+   "focus": "AI-driven sustainability, climate and ESG data and analytics for insurers' investment portfolios and regulatory reporting.",
+   "problem": "Gives insurers' investment and risk teams reliable ESG, climate and SFDR/Taxonomy data at scale, replacing inconsistent, manual sustainability assessment.",
+   "differentiators": "ML/NLP pipelines covering tens of thousands of companies and funds; regulatory-ready modules (SFDR, EU Taxonomy); distribution through BlackRock Aladdin.",
+   "unique_angle": "Machine-learning-first ESG data provider, rather than an analyst-led rating agency.",
+   "ai_approach": "ML and NLP for data extraction, estimation of missing data, controversy detection from news and reliability scoring.",
+   "delivery": "SaaS web platform, APIs and data feeds",
+   "integrations": [
+    "BlackRock Aladdin",
+    "Portfolio and risk management systems via API/data feeds"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Regulatory Reporting (SFDR & EU Taxonomy)",
+     "description": "Data and tools to meet EU sustainable finance disclosure and taxonomy requirements.",
+     "capabilities": [
+      "PAI indicators",
+      "Taxonomy alignment estimates",
+      "Fund-level reporting"
+     ]
+    },
+    {
+     "name": "Climate",
+     "description": "Climate analytics including emissions, net-zero targets and temperature alignment.",
+     "capabilities": [
+      "Scope 1-3 emissions data",
+      "Temperature alignment",
+      "Net-zero target assessment"
+     ]
+    },
+    {
+     "name": "ESG Risk",
+     "description": "Company- and portfolio-level ESG risk scores.",
+     "capabilities": [
+      "Sector-specific materiality",
+      "Portfolio aggregation",
+      "Reliability scores"
+     ]
+    },
+    {
+     "name": "Controversies",
+     "description": "NLP monitoring of news for company controversies.",
+     "capabilities": [
+      "News-based controversy detection",
+      "Severity scoring",
+      "Alerts"
+     ]
+    },
+    {
+     "name": "Impact",
+     "description": "Measures portfolio contribution to SDGs and impact themes.",
+     "capabilities": [
+      "SDG alignment",
+      "Impact metrics"
+     ]
+    },
+    {
+     "name": "Exclusions",
+     "description": "Screening for controversial activities and norms-based exclusions.",
+     "capabilities": [
+      "Business-involvement screening",
+      "Custom exclusion lists"
+     ]
+    },
+    {
+     "name": "Nature & Biodiversity",
+     "description": "Nature-related risk and biodiversity impact data.",
+     "capabilities": [
+      "Biodiversity footprint",
+      "Nature-related risk indicators"
+     ]
+    },
+    {
+     "name": "Consumer Sustainability / Tech Kit",
+     "description": "APIs and widgets embedding sustainability data in digital products.",
+     "capabilities": [
+      "API access",
+      "Embeddable components"
+     ]
+    }
+   ],
+   "primary_category": "esg_emerging_risk_intelligence",
+   "categories": [
+    "esg_emerging_risk_intelligence"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "annuities_retirement",
+    "life",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2022",
+     "text": "Raised a $50M Series B led by TCV."
+    },
+    {
+     "date": "2021",
+     "text": "Raised about $50M in a round led by SoftBank Vision Fund 2."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://clarity.ai"
+   ],
+   "notes": "Fetch blocked; facts from memory. Large operations in Madrid (company origins); HQ given as New York per batch. Exact total funding is not confirmed, so total_raised_usd_m is left empty. Insurers buy it mainly as investors (asset side), so its underwriting relevance is limited. Listed as an ontology example in esg_emerging_risk_intelligence."
+  },
+  {
+   "cid": "c1463",
+   "name": "ClassicPlan Premium Financing",
+   "website": "https://www.classicplan.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private premium finance company",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Premium finance lending for personal and commercial insurance premiums, sold through agents and brokers in the Western US.",
+   "problem": "Lets insureds pay large premiums in instalments while agents and carriers receive premium upfront, supporting placement and retention.",
+   "differentiators": "Regional, agent-centric premium finance with online quoting, e-signature agreements and payment portals for Western US agencies.",
+   "unique_angle": "Regional agent-focused premium financier for Western US.",
+   "ai_approach": "None.",
+   "delivery": "Lending service with online agent portal",
+   "integrations": [
+    "Agency management systems (quote export)",
+    "Online payment portal"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Western United States"
+   ],
+   "products": [
+    {
+     "name": "Commercial Premium Financing",
+     "description": "Financing of commercial lines premiums through agents.",
+     "capabilities": [
+      "Instalment loans",
+      "Agent-originated quotes",
+      "Cancellation and reinstatement handling"
+     ]
+    },
+    {
+     "name": "Personal Lines Premium Financing",
+     "description": "Financing for personal auto and home premiums.",
+     "capabilities": [
+      "Instalment plans",
+      "Online payments"
+     ]
+    },
+    {
+     "name": "Agent Portal",
+     "description": "Online quoting and contract origination for agents.",
+     "capabilities": [
+      "Online quoting",
+      "E-signature finance agreements",
+      "Account status lookup"
+     ]
+    }
+   ],
+   "primary_category": "premium_finance",
+   "categories": [
+    "premium_finance"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.classicplan.com"
+   ],
+   "notes": "Fetch blocked; profile from batch one-liner. HQ city (likely California), founding year and ownership unknown. Product names are generic descriptions, not confirmed brand names."
+  },
+  {
+   "cid": "c1464",
+   "name": "Clausematch",
+   "website": "https://www.clausematch.com",
+   "status": "acquired",
+   "parent": "Corlytics",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2012,
+   "founders": [
+    "Evgeny Likhoded"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Corlytics (2023)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Policy management, regulatory change and compliance-mapping SaaS for regulated financial firms, including insurers.",
+   "problem": "Replaces manual tracking of regulatory changes and policy documents, cutting the effort to map obligations to internal policies and controls and evidence compliance.",
+   "differentiators": "AI-assisted regulatory mapping linked to collaborative policy management; combined with Corlytics' regulatory intelligence after the 2023 acquisition.",
+   "unique_angle": "Links live regulatory text directly to internal policies.",
+   "ai_approach": "NLP to map regulatory obligations to internal policies and controls; Corlytics regulatory-intelligence models.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Corlytics regulatory intelligence",
+    "GRC and document management systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe",
+    "North America",
+    "Middle East"
+   ],
+   "products": [
+    {
+     "name": "Policy Management",
+     "description": "Collaborative authoring, approval, publication and attestation of internal policies and procedures.",
+     "capabilities": [
+      "Version control and approvals",
+      "Attestation tracking",
+      "Policy library",
+      "Audit trail"
+     ]
+    },
+    {
+     "name": "Regulatory Change Management",
+     "description": "Tracking regulatory updates and assessing their impact on policies.",
+     "capabilities": [
+      "Horizon scanning feeds",
+      "Impact assessment workflow",
+      "Change tracking"
+     ]
+    },
+    {
+     "name": "Compliance / Regulatory Mapping",
+     "description": "AI-assisted mapping of regulatory obligations to internal policies and controls.",
+     "capabilities": [
+      "NLP obligation extraction",
+      "Policy-to-regulation linking",
+      "Gap analysis"
+     ]
+    },
+    {
+     "name": "Controls Management",
+     "description": "Linking obligations, policies and controls for evidence of compliance.",
+     "capabilities": [
+      "Control library",
+      "Ownership and testing evidence"
+     ]
+    }
+   ],
+   "primary_category": "regulatory_change_grc",
+   "categories": [
+    "regulatory_change_grc"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2023",
+     "text": "Acquired by Corlytics, a regulatory intelligence company."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.clausematch.com"
+   ],
+   "notes": "Fetch blocked; facts from memory. The product may now be sold under the Corlytics brand. Listed as an ontology example in regulatory_change_grc. Main customers are banks; insurers are a secondary segment. The lines are nominal because the product is largely line-agnostic."
+  },
+  {
+   "cid": "c1465",
+   "name": "CloudTalk",
+   "website": "https://www.cloudtalk.io",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Bratislava",
+   "hq_country": "Slovakia",
+   "founded": 2016,
+   "founders": [
+    "Viktor Vanek"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series A",
+   "stage_raw": "Series A",
+   "total_raised_text": "$26M+ (Series A, as recalled)",
+   "last_round": {
+    "type": "Series A",
+    "amount_usd_m": 26,
+    "leads": [
+     "Lightspeed Venture Partners"
+    ]
+   },
+   "investors": [
+    "Lightspeed Venture Partners",
+    "Point Nine Capital"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Cloud call-centre, power dialer and AI voice-agent software marketed to insurance agencies among other verticals.",
+   "problem": "Helps agencies and insurers make and route sales and service calls efficiently, track conversations and automate repetitive calls without on-premise telephony.",
+   "differentiators": "SMB-friendly pricing, many CRM integrations, built-in dialers and AI conversation intelligence plus voice agents.",
+   "unique_angle": "SMB-priced CCaaS with dialers for agency sales teams.",
+   "ai_approach": "Speech-to-text transcription, sentiment and call summaries (conversation intelligence) and LLM-based AI voice agents.",
+   "delivery": "Cloud SaaS (CCaaS) with desktop, web and mobile apps",
+   "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Pipedrive",
+    "Zendesk",
+    "Zoho CRM",
+    "Freshdesk"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Cloud Call Center / Business Phone",
+     "description": "Virtual phone numbers, IVR and call routing in the cloud.",
+     "capabilities": [
+      "International numbers",
+      "IVR and skills-based routing",
+      "Call queues",
+      "Call recording"
+     ]
+    },
+    {
+     "name": "Power, Smart and Predictive Dialers",
+     "description": "Outbound dialing tools for sales teams.",
+     "capabilities": [
+      "Automated dialing",
+      "Campaign lists",
+      "Voicemail drop"
+     ]
+    },
+    {
+     "name": "Conversation Intelligence (AI)",
+     "description": "AI transcription and analysis of calls.",
+     "capabilities": [
+      "Transcription",
+      "Sentiment analysis",
+      "Call summaries",
+      "Topic extraction"
+     ]
+    },
+    {
+     "name": "AI Voice Agent",
+     "description": "Automated voice agent that handles inbound and outbound calls.",
+     "capabilities": [
+      "Automated qualification calls",
+      "After-hours answering",
+      "CRM logging"
+     ]
+    },
+    {
+     "name": "SMS & WhatsApp messaging",
+     "description": "Text messaging alongside voice.",
+     "capabilities": [
+      "Two-way SMS",
+      "WhatsApp messaging"
+     ]
+    },
+    {
+     "name": "Analytics & Workflow Automation",
+     "description": "Call analytics dashboards and workflow designer.",
+     "capabilities": [
+      "Real-time dashboards",
+      "Agent performance",
+      "Workflow automation"
+     ]
+    }
+   ],
+   "primary_category": "contact_center_agent_assist",
+   "categories": [
+    "contact_center_agent_assist",
+    "conversational_voice_ai_agents"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [
+    {
+     "text": "Raised a $26M Series A led by Lightspeed Venture Partners (as recalled; date not confirmed)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.cloudtalk.io"
+   ],
+   "notes": "Fetch blocked; funding and founder details from memory (medium-low confidence). Insurance is one of many verticals; this is a horizontal vendor."
+  },
+  {
+   "cid": "c1466",
+   "name": "Cocoon",
+   "website": "https://www.meetcocoon.com",
+   "status": "acquired",
+   "parent": "TriNet",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2019,
+   "founders": [
+    "Mahima Chawla",
+    "Amber Feng",
+    "Lauren Dai"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Series A (2021); reported acquisition by TriNet (2026)",
+   "total_raised_usd_m": 25,
+   "total_raised_text": "$25M+ ($5M seed + $20M Series A; plus undisclosed ADP Ventures)",
+   "last_round": {
+    "type": "Series A",
+    "amount_usd_m": 20,
+    "date": "2021-09",
+    "leads": [
+     "Index Ventures"
+    ]
+   },
+   "investors": [
+    "Index Ventures",
+    "First Round Capital",
+    "SemperVirens",
+    "XYZ Venture Capital",
+    "Magnify Ventures",
+    "ADP Ventures"
+   ],
+   "kind": "non_ai",
+   "focus": "Automated employee leave-management platform handling compliance, state and disability-carrier claims and payroll calculations for employers.",
+   "problem": "Removes the manual work and compliance risk HR teams face coordinating leave across state programs, disability insurers and payroll.",
+   "differentiators": "End-to-end employee-facing leave experience that files state and insurance claims and calculates pay top-ups, with integrations into payroll, HRIS and carriers.",
+   "unique_angle": "Employer-side leave concierge that orchestrates insurer and state claims.",
+   "ai_approach": "Rules-based compliance and calculation engine; no material AI disclosed.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Payroll providers",
+    "HRIS platforms",
+    "Disability insurance carriers",
+    "State paid family and medical leave programs",
+    "ADP"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Cocoon Leave Platform",
+     "description": "Software that plans, administers and pays employee leaves of absence.",
+     "capabilities": [
+      "Leave planning and employee guidance",
+      "Federal and state leave compliance (FMLA, PFML)",
+      "Claims filing with state programs and disability carriers",
+      "Payroll and top-up calculations",
+      "HR and manager dashboards",
+      "Return-to-work coordination"
+     ]
+    }
+   ],
+   "primary_category": "absence_disability_leave",
+   "categories": [
+    "absence_disability_leave"
+   ],
+   "buyers": [
+    "benefits_admin"
+   ],
+   "lines": [
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2021-09",
+     "text": "Launched with a $20M Series A led by Index Ventures, following a $5M seed also led by Index.",
+     "url": "https://techcrunch.com/2021/09/29/employee-leave-startup-cocoon-launches-after-raising-20m-in-new-funding"
+    },
+    {
+     "date": "2026-04",
+     "text": "Reported (Financial Times headline cited by Tracxn): TriNet to acquire Cocoon to expand leave management for SMBs.",
+     "url": "https://tracxn.com/d/companies/cocoon/__-LtVbQrn6DKK8TEG3JSDnpi6mMH-CDd1lNVSGYuAqk0"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://techcrunch.com/2021/09/29/employee-leave-startup-cocoon-launches-after-raising-20m-in-new-funding",
+    "https://www.businesswire.com/news/home/20210929005577/en/Cocoon-Launches-to-Bring-Clarity-and-Simplicity-to-the-Employee-Leave-Experience",
+    "https://tracxn.com/d/companies/cocoon/__-LtVbQrn6DKK8TEG3JSDnpi6mMH-CDd1lNVSGYuAqk0",
+    "https://ventures.adp.com/portfolio/cocoon/",
+    "https://www.hr-brew.com/stories/2024/04/22/starting-up-this-startup-founder-wants-to-disrupt-nightmare-leave-management-systems"
+   ],
+   "notes": "Status set to acquired (parent TriNet) based only on an April 2026 FT headline cited by Tracxn and Tracxn's 'Acquired' label; deal terms and closing are not confirmed. The company also uses the cocoon.com domain. Total-funding figures disagree across sources ($25.5M to $28.5M); $25M is the sum of the confirmed rounds. Listed as an ontology example in absence_disability_leave."
+  },
+  {
+   "cid": "c1467",
+   "name": "Cogility",
+   "website": "https://www.cogility.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Irvine",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Cogynt continuous-intelligence platform detecting behavioural patterns in streaming data, applied to insurance claims fraud and risk analytics.",
+   "problem": "Spots evolving fraud schemes and risky behaviour patterns across claims and other event streams sooner than static rules, with explainable alerts for investigators.",
+   "differentiators": "Hierarchical complex-event processing with explainable AI and no-code model authoring; roots in national security and insider-threat analytics.",
+   "unique_angle": "Defence-grade behavioural analytics engine repurposed for insurance fraud.",
+   "ai_approach": "Explainable AI combining complex event processing, behavioural pattern models and ML scoring over streaming data.",
+   "delivery": "SaaS / cloud or on-premise deployment",
+   "integrations": [
+    "Streaming data platforms (e.g., Kafka)",
+    "Claims and policy data sources",
+    "Case management tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Cogynt",
+     "description": "Continuous-intelligence platform that models and detects behavioural patterns in real time.",
+     "capabilities": [
+      "Hierarchical complex event processing",
+      "Behavioural pattern and risk scoring",
+      "Explainable alerts",
+      "Streaming data ingestion"
+     ]
+    },
+    {
+     "name": "Cogynt Authoring",
+     "description": "No-code tool for analysts to build and tune detection models.",
+     "capabilities": [
+      "Visual model building",
+      "Pattern templates",
+      "Model versioning"
+     ]
+    },
+    {
+     "name": "Cogynt Analyst Workstation",
+     "description": "Investigator interface for reviewing alerts and evidence.",
+     "capabilities": [
+      "Alert triage",
+      "Link and timeline views",
+      "Case collaboration"
+     ]
+    },
+    {
+     "name": "Insurance fraud solution",
+     "description": "Packaged application of Cogynt for claims fraud detection.",
+     "capabilities": [
+      "Claims fraud pattern detection",
+      "Organised ring detection",
+      "Risk prioritisation"
+     ]
+    }
+   ],
+   "primary_category": "claims_fraud_analytics",
+   "categories": [
+    "claims_fraud_analytics"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "workers_comp",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.cogility.com"
+   ],
+   "notes": "Fetch blocked; profile from batch one-liner and memory. Listed as an ontology example in claims_fraud_analytics. Insurance is one of several verticals (national security, financial crime). Founding year, headcount and funding unknown. Product sub-module names are approximate."
+  },
+  {
+   "cid": "c1468",
+   "name": "Comissio",
+   "website": "https://www.comissio.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Insurance commission processing, agent/carrier hierarchy management, tracking and reporting SaaS for agencies.",
+   "problem": "Replaces spreadsheet reconciliation of carrier commission statements and manual split calculations across agent hierarchies, reducing errors and missed revenue.",
+   "differentiators": "Built specifically for insurance commission hierarchies (uplines, overrides, splits) with statement import and reconciliation.",
+   "unique_angle": "Insurance-specific commission engine handling multi-level agent hierarchies.",
+   "ai_approach": "None material disclosed.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Carrier commission statements (CSV/Excel/PDF import)",
+    "Accounting and payroll systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Comissio commission platform",
+     "description": "SaaS for processing, reconciling and paying insurance commissions across agent and carrier hierarchies.",
+     "capabilities": [
+      "Carrier statement import and reconciliation",
+      "Agent/carrier hierarchy and split management",
+      "Commission calculation and payout reports",
+      "Agent portal and statements",
+      "Revenue and production dashboards"
+     ]
+    }
+   ],
+   "primary_category": "producer_licensing_compensation",
+   "categories": [
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "life",
+    "health_medical",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.comissio.com"
+   ],
+   "notes": "Fetch blocked. The batch gives no HQ; United States is inferred from the US-style agent/carrier hierarchy model and is not confirmed. Listed as an ontology example in producer_licensing_compensation. The lines are a guess, since hierarchy commissions are typical of life, health and Medicare agencies."
+  },
+  {
+   "cid": "c1469",
+   "name": "Commission Tracker",
+   "website": "",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Commission tracking and reconciliation software for independent insurance agencies.",
+   "problem": "Helps agencies verify carrier commission payments against expected amounts and track producer splits without spreadsheets.",
+   "differentiators": "Narrow, agency-focused commission reconciliation tool; little public detail available.",
+   "unique_angle": "Single-purpose commission reconciliation for independent agencies.",
+   "ai_approach": "None.",
+   "delivery": "Software (SaaS or desktop; not confirmed)",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Commission Tracker",
+     "description": "Software for tracking expected versus received carrier commissions and producer splits.",
+     "capabilities": [
+      "Commission statement entry/import",
+      "Reconciliation of expected vs received",
+      "Producer split tracking",
+      "Reporting"
+     ]
+    }
+   ],
+   "primary_category": "producer_licensing_compensation",
+   "categories": [
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [],
+   "notes": "No website in the batch and none could be verified, since the search budget was spent and fetches were blocked. 'Commission Tracker' is a generic name, so it may be confused with other products or with modules inside agency systems. Listed as an ontology example in producer_licensing_compensation. Consider dropping it if no distinct vendor can be identified."
+  }
+ ]
+}
