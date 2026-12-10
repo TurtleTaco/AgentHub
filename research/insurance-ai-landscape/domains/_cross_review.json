@@ -1,0 +1,92 @@
+[
+ {
+  "where": "where_ai_lands_first[3] (auto photo damage)",
+  "problem": "Overstates AI maturity. The CCC figure (26.4% of repairable inspections in 2025) counts all photo-based estimates. Many of those are still written by human appraisers working from photos, so the number does not measure AI adoption.",
+  "fix": "Say that the 26.4% covers photo-based estimates in general, not AI. Split maturity: AI damage triage is widely adopted; touchless estimates are early adoption (as in the claims_pc digest)."
+ },
+ {
+  "where": "where_ai_lands_first[5] (health payer)",
+  "problem": "The AHIP figure (68% of electronic prior-auth approvals answered in real time) is used as evidence for AI. Real-time ePA comes mostly from rules-based automation, not AI.",
+  "fix": "Keep the figure but say it is mostly rules-based automation. Keep AI-driven PA at early adoption."
+ },
+ {
+  "where": "buyer_types: Benefits broker / administrator",
+  "problem": "Ease is listed as a separate platform next to Employee Navigator, but it is now part of Employee Navigator (the distribution digest says 'Employee Navigator (incl. Ease)').",
+  "fix": "Change to 'Employee Navigator (incl. Ease)'."
+ },
+ {
+  "where": "horizontal_tools: Foundation-model platforms",
+  "problem": "The vendor names are out of date for late 2026. Azure OpenAI now sits inside Microsoft Foundry (renamed from Azure AI Foundry in Nov 2025), and Google sells its enterprise assistant as Gemini Enterprise. The digest uses these names.",
+  "fix": "Change to 'Microsoft Foundry (Azure OpenAI) / Microsoft 365 Copilot' and 'Google Vertex AI / Gemini Enterprise'."
+ },
+ {
+  "where": "glossary: Risk adjustment",
+  "problem": "Wrong for the ACA. There, risk adjustment moves money between plans (from plans with healthier members to plans with sicker ones). It is not a government payment. Only Medicare Advantage works as a sickness-adjusted government payment.",
+  "fix": "Reword to cover both: adjusted government payments in Medicare Advantage, and transfers between plans in the ACA."
+ },
+ {
+  "where": "glossary: PML",
+  "problem": "'The loss expected at a given return period' reads as an average. A PML is a loss size that has a stated small chance of being exceeded.",
+  "fix": "Define it as the loss size with a given annual chance of being exceeded, e.g. 1-in-100 years (1%)."
+ },
+ {
+  "where": "lines_of_business (mid-market) vs buyer_types (broker/agency)",
+  "problem": "'Captive' is used in two different senses: a captive insurer that a company owns, and a captive agent who sells for one carrier. Neither is defined, which will confuse outsiders.",
+  "fix": "Add a glossary entry that explains both meanings."
+ },
+ {
+  "where": "value_chain_overview",
+  "problem": "'Underwrite on a carrier's paper' is undefined jargon. The paragraph is also wordy.",
+  "fix": "Shorten the paragraph and say 'on a carrier's behalf'. Add a 'Paper / fronting' glossary entry."
+ },
+ {
+  "where": "glossary",
+  "problem": "These terms are used in the explainer but not defined: captive, self-insurance, paper/fronting, delegated authority/coverholder, wholesale broker, AMS, comparative rater, underwriting workbench, long-tail, in-force book, MIB/Rx data, PBM, Stars/HEDIS, EDI clearinghouse, telematics. Expense ratio (inside combined ratio) and ORSA (inside Solvency II) are also unexplained.",
+  "fix": "Add short entries for these terms and explain expense ratio and ORSA inside the existing entries."
+ },
+ {
+  "where": "buyer_types",
+  "problem": "A major buyer type is missing: corporate risk managers and self-insured employers. They buy risk management information systems (RMIS) such as Origami Risk and Riskonnect, plus TPA and captive services. The mid-market line describes this behaviour, but nobody is listed as the buyer.",
+  "fix": "Add a 'Corporate risk manager / self-insured employer' buyer type."
+ },
+ {
+  "where": "horizontal_tools",
+  "problem": "Enterprise content management (Hyland OnBase, OpenText, IBM FileNet, Vertafore ImageRight) is missing. The digest lists it as a system of record in 6 domains, and it is where the IDP and GenAI tools get their documents.",
+  "fix": "Add an ECM / document archive row marked as non-AI."
+ },
+ {
+  "where": "value_chain_steps[1]",
+  "problem": "'Commissions are the main cost after claims' is too strong. It holds for many P&C and life lines, but not for health or direct writers.",
+  "fix": "Change to 'often the biggest cost after claims'."
+ },
+ {
+  "where": "value_chain_steps[6]",
+  "problem": "Carriers do not buy cat bonds. They sponsor or issue them, and investors buy them.",
+  "fix": "Change to 'buy reinsurance (treaty or facultative) or issue cat bonds'."
+ },
+ {
+  "where": "lines_of_business: Health insurance",
+  "problem": "'Law caps admin margins through MLR floors' is imprecise. MLR rules set a minimum share of premium that must go to care, which caps admin costs plus profit at 15-20%.",
+  "fix": "Reword to say that."
+ },
+ {
+  "where": "lines_of_business: Life & annuity",
+  "problem": "Annuity sales are now reviewed against a best-interest standard (the NAIC's 2020 revised model regulation), not simple suitability.",
+  "fix": "Change to 'suitability / best-interest review'."
+ },
+ {
+  "where": "lines_of_business: Workers' compensation",
+  "problem": "'Required by law' is not true everywhere: in Texas, workers' comp is optional for employers.",
+  "fix": "Change to 'required in almost every US state'."
+ },
+ {
+  "where": "lines_of_business: Personal auto; Specialty",
+  "problem": "Small precision problems. 'Highest-volume' should be 'largest by premium'. Specialty is also written by admitted specialty carriers, not only E&S carriers and Lloyd's. MGAs 'without own capital' is true of most, not all.",
+  "fix": "Use 'largest P&C line by premium', 'often written by', and 'usually without its own balance sheet'."
+ },
+ {
+  "where": "where_ai_lands_first, horizontal_tools tool_type labels, lines_of_business",
+  "problem": "Too dense for outsiders: long 'Why' clauses and bracketed lists of sub-features in the tool labels.",
+  "fix": "Shorten each item to one 'Why' sentence and one maturity tag, and cut the bracketed lists from the tool labels."
+ }
+]

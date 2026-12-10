@@ -10175,5 +10175,829 @@
    ]
   }
  ],
- "cross": {}
+ "cross": {
+  "value_chain_overview": "Customers pay premium up front; claims are paid later, sometimes years later, and the insurer invests the money in between (the \"float\"). A carrier designs and prices a product, sells it through agents, brokers, MGAs, comparison sites or directly, then underwrites and binds each risk. It then issues, bills and services the policy and pays claims. It passes peak risk to reinsurers and cat-bond investors, and finance turns it all into reserves, solvency ratios and regulatory reports. Brokers and agents sit between buyer and carrier; MGAs underwrite on a carrier's behalf; TPAs and independent adjusters run claims under contract; reinsurers sit behind the carrier.",
+  "value_chain_steps": [
+   {
+    "name": "1. Product design & pricing",
+    "plain": "Decide what to sell and what to charge. Actuaries model future claims; rates and policy forms are filed with regulators.",
+    "domains": [
+     "product_pricing",
+     "health_payer_ops"
+    ]
+   },
+   {
+    "name": "2. Distribution & sales",
+    "plain": "Reach buyers through agents, brokers, MGAs, comparison sites, direct digital or embedded partners. Commissions are often the biggest cost after claims.",
+    "domains": [
+     "distribution",
+     "customer_service"
+    ]
+   },
+   {
+    "name": "3. Underwriting & risk selection",
+    "plain": "Decide which risks to accept, on what terms and at what price, then bind cover. Application fraud is screened here.",
+    "domains": [
+     "underwriting_pc",
+     "underwriting_life",
+     "fraud_siu",
+     "health_payer_ops"
+    ]
+   },
+   {
+    "name": "4. Policy issuance & servicing",
+    "plain": "Record the sale as a policy in the policy admin system (PAS), then handle documents, mid-term changes (endorsements), renewals and cancellations.",
+    "domains": [
+     "policy_admin",
+     "customer_service",
+     "data_it"
+    ]
+   },
+   {
+    "name": "5. Billing, payments & commissions",
+    "plain": "Collect premium, chase late payers, pay producer commissions, issue refunds and pay out claim money.",
+    "domains": [
+     "billing_payments",
+     "health_payer_ops",
+     "distribution"
+    ]
+   },
+   {
+    "name": "6. Claims & benefits",
+    "plain": "Take the loss report, check coverage, investigate, value, pay, recover from at-fault parties and fight fraud. Claims are the biggest cost line.",
+    "domains": [
+     "claims_pc",
+     "claims_life_health",
+     "health_payer_ops",
+     "fraud_siu"
+    ]
+   },
+   {
+    "name": "7. Reinsurance & capital",
+    "plain": "Model catastrophe and capital risk, then buy reinsurance (treaty or facultative) or issue cat bonds so one bad event cannot sink the carrier.",
+    "domains": [
+     "reinsurance_capital",
+     "product_pricing"
+    ]
+   },
+   {
+    "name": "8. Finance, reserving & compliance",
+    "plain": "Estimate what is still owed (reserves), close the books under IFRS 17, US GAAP and statutory rules, prove solvency and stay compliant.",
+    "domains": [
+     "finance_compliance",
+     "product_pricing"
+    ]
+   },
+   {
+    "name": "9. Enabling platforms: data, IT & operations",
+    "plain": "Core systems, data platforms, integration, automation, outsourcing (BPO) and AI governance that every stage above runs on.",
+    "domains": [
+     "data_it"
+    ]
+   }
+  ],
+  "lines_of_business": [
+   {
+    "name": "Personal auto",
+    "what_it_covers": "Liability, collision and comprehensive cover for private cars; the largest P&C line by premium.",
+    "how_workflows_differ": "Quoting is mass-market and mostly automated, prefilled from bureau, credit and telematics data, with heavy price shopping. Claims centre on photo estimating, total-loss valuation, injury negotiation and subrogation.",
+    "typical_core_vendors": [
+     "Guidewire",
+     "Duck Creek",
+     "CCC Intelligent Solutions",
+     "Cambridge Mobile Telematics",
+     "LexisNexis Risk Solutions"
+    ]
+   },
+   {
+    "name": "Homeowners / personal property",
+    "what_it_covers": "Dwelling, contents and liability for homeowners and renters; heavily exposed to catastrophes.",
+    "how_workflows_differ": "Underwriting runs on property data and aerial imagery (roof, wildfire and hail scores). Claims surge after storms and are handled with Xactimate estimates and independent adjusters; reinsurance cost feeds straight into price.",
+    "typical_core_vendors": [
+     "Guidewire",
+     "Duck Creek",
+     "Verisk (ISO, Xactimate)",
+     "Cape Analytics (Moody's)",
+     "Nearmap / EagleView"
+    ]
+   },
+   {
+    "name": "Commercial P&C: small business",
+    "what_it_covers": "Business owner's policies (BOP), general liability, commercial auto and small workers' comp for small firms.",
+    "how_workflows_differ": "High-volume \"flow\" business: agents quote through carrier portals, comparative raters and exchanges, and risks inside appetite go straight through. Independent agents control most of this premium.",
+    "typical_core_vendors": [
+     "Guidewire",
+     "Duck Creek",
+     "Insurity",
+     "Bold Penguin",
+     "Applied Systems (Epic, Ivans)"
+    ]
+   },
+   {
+    "name": "Commercial P&C: mid-market & large",
+    "what_it_covers": "Multi-line property, casualty, auto, umbrella and risk-management programmes for larger companies.",
+    "how_workflows_differ": "Brokers send submissions (ACORD forms, schedules of values, loss runs) that underwriters work through in a workbench, with negotiation, risk engineering and premium audit. Large buyers often self-insure, set up captives and hire TPAs.",
+    "typical_core_vendors": [
+     "Guidewire",
+     "Duck Creek",
+     "Federato",
+     "Cytora (Applied Systems)",
+     "Origami Risk"
+    ]
+   },
+   {
+    "name": "Specialty, E&S & London market",
+    "what_it_covers": "Marine, aviation, energy, cyber, D&O, property cat and other hard-to-place risks, often written by E&S carriers and Lloyd's syndicates.",
+    "how_workflows_differ": "Business arrives via wholesale brokers. In London a lead underwriter sets terms and others take shares of the risk (subscription placement on MRC slips via Whitespace or PPL). Much is written by MGAs and Lloyd's coverholders under delegated authority, who report through bordereaux. E&S carriers can set their own rates and forms.",
+    "typical_core_vendors": [
+     "hyperexponential",
+     "Whitespace",
+     "Novidea",
+     "Sapiens",
+     "Velonetic"
+    ]
+   },
+   {
+    "name": "Workers' compensation",
+    "what_it_covers": "Employer cover required in almost every US state: medical care and lost wages for injured employees.",
+    "how_workflows_differ": "Priced on payroll by job class (NCCI or state bureau rates), with premium audited after the term. Claims are long-tail and medical-heavy, often run by TPAs with nurse case managers, bill review, pharmacy benefit managers (PBMs) and return-to-work programmes.",
+    "typical_core_vendors": [
+     "Guidewire",
+     "Origami Risk",
+     "Sedgwick (TPA)",
+     "Enlyte (Mitchell, Genex)",
+     "CLARA Analytics"
+    ]
+   },
+   {
+    "name": "Life & annuity",
+    "what_it_covers": "Term and permanent life protection, plus annuities for retirement savings and income.",
+    "how_workflows_differ": "Life underwriting assesses mortality (Rx history, MIB, APS, accelerated underwriting); annuity sales get a suitability / best-interest review instead. Policies last decades, so policy admin, actuarial valuation and outsourced in-force administration dominate. Claims are rare but large.",
+    "typical_core_vendors": [
+     "Oracle OIPA",
+     "Sapiens",
+     "iPipeline",
+     "Hexure FireLight",
+     "Moody's AXIS / FIS Prophet"
+    ]
+   },
+   {
+    "name": "Group benefits",
+    "what_it_covers": "Employer-sponsored life, short- and long-term disability, dental, vision and absence/leave cover.",
+    "how_workflows_differ": "Priced on the employer's staff list (census), not on individuals; EOI is needed only above guaranteed-issue limits. Enrollment data flows from benefits-admin platforms, and claims are mostly disability and leave (FMLA, state paid leave).",
+    "typical_core_vendors": [
+     "FINEOS",
+     "EIS",
+     "Majesco",
+     "Employee Navigator",
+     "Noyo"
+    ]
+   },
+   {
+    "name": "Health insurance",
+    "what_it_covers": "Medical and pharmacy cover through employers, ACA exchanges, Medicare Advantage and Medicaid managed care.",
+    "how_workflows_differ": "Billions of electronic claims are checked against provider contracts, on top of prior authorization, payment integrity, risk adjustment and Stars/HEDIS quality scores. Medical loss ratio (MLR) rules make plans spend 80-85% of premium on care, capping admin costs plus profit at 15-20%.",
+    "typical_core_vendors": [
+     "Cognizant TriZetto (Facets, QNXT)",
+     "HealthEdge",
+     "Optum",
+     "Cotiviti",
+     "Availity"
+    ]
+   },
+   {
+    "name": "Reinsurance",
+    "what_it_covers": "Insurance for insurers: whole portfolios (treaty), single large risks (facultative), and catastrophe risk sold to investors as cat bonds/ILS.",
+    "how_workflows_differ": "Renewals bunch at set dates (1/1, 4/1, 6/1, 7/1) and are driven by cat and capital models. Placement is broker-led, and accounting runs on bordereaux and technical accounts, not individual policies.",
+    "typical_core_vendors": [
+     "Moody's RMS",
+     "Verisk (Touchstone, Analyze Re)",
+     "SAP FS-RI",
+     "Sapiens ReinsurancePro",
+     "WTW Igloo"
+    ]
+   }
+  ],
+  "buyer_types": [
+   {
+    "name": "Carrier (P&C)",
+    "role_in_market": "Licensed insurer that holds auto, home, commercial and specialty risk on its own balance sheet.",
+    "what_they_buy": "Core suites (policy, billing, claims), bureau and property data, rating tools, estimating, fraud analytics, CCM, contact centre and GenAI copilots."
+   },
+   {
+    "name": "Carrier (life/annuity)",
+    "role_in_market": "Holds long-dated mortality, longevity and savings risk; much of its value sits in the in-force book.",
+    "what_they_buy": "L&A policy admin, illustration and e-app, accelerated-underwriting rules and data, actuarial and IFRS 17/LDTI engines, and outsourced TPA administration."
+   },
+   {
+    "name": "Health payer",
+    "role_in_market": "Health insurer or managed-care plan that pays providers for members' care under MLR rules.",
+    "what_they_buy": "Core admin and claims systems (CAPS), EDI clearinghouses, prior-auth and care-management platforms, payment integrity, risk adjustment, PBM services and claims BPO."
+   },
+   {
+    "name": "Reinsurer",
+    "role_in_market": "Insures insurers and absorbs peak and catastrophe risk. Life reinsurers also sell underwriting manuals and rules engines to carriers.",
+    "what_they_buy": "Cat and capital models, exposure-data tools, treaty pricing, reinsurance admin and accounting, electronic placement platforms."
+   },
+   {
+    "name": "MGA / MGU",
+    "role_in_market": "Intermediary that underwrites, prices and binds on a carrier's behalf under delegated authority, usually without its own balance sheet.",
+    "what_they_buy": "Cloud policy admin and rating (Socotra, Origami, Insurity), underwriting workbenches, data enrichment, bordereaux and carrier-reporting tools."
+   },
+   {
+    "name": "Broker / agency",
+    "role_in_market": "Places and services cover for clients, paid mainly by commission. Independent agents and brokers work with many carriers; captive agents sell for one.",
+    "what_they_buy": "Agency management systems (Applied, Vertafore), comparative raters, CRM, proposal and certificate (COI) tools, commission reconciliation, AI servicing and placement copilots."
+   },
+   {
+    "name": "TPA / independent adjuster",
+    "role_in_market": "Runs claims for carriers and self-insured employers for a fee, and supplies surge capacity after catastrophes (Sedgwick, Crawford, Gallagher Bassett).",
+    "what_they_buy": "Claims systems, estimating, bill review, field mobile apps, AI triage, medical summarization and examiner copilots."
+   },
+   {
+    "name": "Corporate risk manager / self-insured employer",
+    "role_in_market": "Large company that keeps much of its own risk (self-insurance, captives) and buys the rest through brokers.",
+    "what_they_buy": "Risk management information systems (RMIS: Origami Risk, Riskonnect), TPA claims services, captive management and broker analytics."
+   },
+   {
+    "name": "Benefits broker / administrator",
+    "role_in_market": "Advises employers on benefits, then runs quoting, enrollment and the eligibility data feeds between employers and carriers.",
+    "what_they_buy": "Benefits-admin and enrollment platforms (Employee Navigator, incl. Ease), group quoting and RFP tools, carrier connectivity APIs (Noyo, Ideon), CRM."
+   },
+   {
+    "name": "Embedded / affinity partner",
+    "role_in_market": "Non-insurer brand (retailer, car maker, airline, bank, fintech) that offers cover at its own point of sale.",
+    "what_they_buy": "Insurance-as-a-service APIs and white-label MGAs (Cover Genius, bolttech, Sure, Boost), payments, offer-optimisation tools."
+   }
+  ],
+  "horizontal_tools": [
+   {
+    "tool_type": "Customer communications management (CCM) / document composition",
+    "example_vendors": [
+     "Smart Communications",
+     "Quadient Inspire",
+     "OpenText Exstream",
+     "Messagepoint",
+     "Oracle Documaker"
+    ],
+    "used_in_domains": [
+     "customer_service",
+     "policy_admin",
+     "billing_payments",
+     "claims_life_health",
+     "health_payer_ops",
+     "underwriting_pc",
+     "underwriting_life",
+     "data_it"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Enterprise content management (ECM) / document archive",
+    "example_vendors": [
+     "Hyland OnBase",
+     "OpenText",
+     "IBM FileNet",
+     "Vertafore ImageRight"
+    ],
+    "used_in_domains": [
+     "claims_life_health",
+     "customer_service",
+     "data_it",
+     "policy_admin",
+     "underwriting_life",
+     "underwriting_pc"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "CRM / customer 360 and case management",
+    "example_vendors": [
+     "Salesforce Financial Services Cloud",
+     "Microsoft Dynamics 365",
+     "Pega",
+     "HubSpot",
+     "AgencyZoom (Vertafore)"
+    ],
+    "used_in_domains": [
+     "customer_service",
+     "distribution",
+     "claims_life_health",
+     "claims_pc",
+     "health_payer_ops",
+     "policy_admin",
+     "underwriting_life"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Intelligent document processing (IDP) / document AI",
+    "example_vendors": [
+     "Hyperscience",
+     "ABBYY",
+     "Tungsten Automation (Kofax)",
+     "Indico Data",
+     "Instabase"
+    ],
+    "used_in_domains": [
+     "billing_payments",
+     "claims_life_health",
+     "claims_pc",
+     "customer_service",
+     "data_it",
+     "distribution",
+     "finance_compliance",
+     "health_payer_ops",
+     "policy_admin",
+     "underwriting_life",
+     "underwriting_pc",
+     "reinsurance_capital"
+    ],
+    "is_ai": true
+   },
+   {
+    "tool_type": "RPA, low-code and workflow/BPM",
+    "example_vendors": [
+     "UiPath",
+     "Automation Anywhere",
+     "Microsoft Power Automate",
+     "Pega",
+     "Appian"
+    ],
+    "used_in_domains": [
+     "data_it",
+     "policy_admin",
+     "health_payer_ops",
+     "claims_pc",
+     "claims_life_health",
+     "customer_service",
+     "underwriting_pc",
+     "fraud_siu",
+     "reinsurance_capital"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Foundation-model platforms, GenAI copilots and agents",
+    "example_vendors": [
+     "Microsoft Foundry (Azure OpenAI) / Microsoft 365 Copilot",
+     "Amazon Bedrock",
+     "Google Vertex AI / Gemini Enterprise",
+     "Anthropic Claude",
+     "ChatGPT Enterprise"
+    ],
+    "used_in_domains": [
+     "billing_payments",
+     "claims_life_health",
+     "claims_pc",
+     "customer_service",
+     "data_it",
+     "distribution",
+     "finance_compliance",
+     "fraud_siu",
+     "health_payer_ops",
+     "policy_admin",
+     "product_pricing",
+     "reinsurance_capital",
+     "underwriting_life",
+     "underwriting_pc"
+    ],
+    "is_ai": true
+   },
+   {
+    "tool_type": "Cloud data platform, warehouse and BI",
+    "example_vendors": [
+     "Snowflake",
+     "Databricks",
+     "Microsoft Fabric / Power BI",
+     "Google BigQuery",
+     "Tableau"
+    ],
+    "used_in_domains": [
+     "data_it",
+     "finance_compliance",
+     "fraud_siu",
+     "health_payer_ops",
+     "product_pricing",
+     "underwriting_pc",
+     "reinsurance_capital",
+     "distribution"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Predictive ML / data-science platforms",
+    "example_vendors": [
+     "SAS",
+     "Databricks",
+     "DataRobot",
+     "H2O.ai",
+     "Earnix"
+    ],
+    "used_in_domains": [
+     "data_it",
+     "product_pricing",
+     "fraud_siu",
+     "customer_service",
+     "billing_payments",
+     "underwriting_life",
+     "claims_pc",
+     "claims_life_health"
+    ],
+    "is_ai": true
+   },
+   {
+    "tool_type": "Contact-centre platform (CCaaS: telephony, IVR, queues)",
+    "example_vendors": [
+     "Genesys",
+     "NICE",
+     "Amazon Connect",
+     "Five9",
+     "Twilio"
+    ],
+    "used_in_domains": [
+     "customer_service",
+     "claims_pc",
+     "claims_life_health",
+     "health_payer_ops",
+     "billing_payments",
+     "policy_admin",
+     "data_it"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Conversational AI: chat and voice agents, agent assist, speech analytics",
+    "example_vendors": [
+     "Google Cloud Customer Engagement Suite",
+     "Salesforce Agentforce",
+     "Kore.ai",
+     "Parloa / PolyAI",
+     "CallMiner"
+    ],
+    "used_in_domains": [
+     "customer_service",
+     "billing_payments",
+     "claims_pc",
+     "claims_life_health",
+     "health_payer_ops",
+     "policy_admin",
+     "distribution"
+    ],
+    "is_ai": true
+   },
+   {
+    "tool_type": "Payments and disbursement hubs (premium in, claims out)",
+    "example_vendors": [
+     "One Inc",
+     "Paymentus",
+     "InvoiceCloud",
+     "Adyen / Stripe",
+     "Zelis"
+    ],
+    "used_in_domains": [
+     "billing_payments",
+     "claims_pc",
+     "claims_life_health",
+     "health_payer_ops",
+     "customer_service",
+     "distribution"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "E-signature and e-delivery",
+    "example_vendors": [
+     "DocuSign",
+     "Adobe Acrobat Sign",
+     "OneSpan",
+     "iPipeline (life e-app)"
+    ],
+    "used_in_domains": [
+     "policy_admin",
+     "customer_service",
+     "distribution",
+     "underwriting_life",
+     "underwriting_pc",
+     "reinsurance_capital"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Identity, KYC, sanctions screening and third-party risk data",
+    "example_vendors": [
+     "LexisNexis Risk Solutions",
+     "TransUnion",
+     "Socure",
+     "Experian",
+     "LSEG World-Check"
+    ],
+    "used_in_domains": [
+     "underwriting_life",
+     "underwriting_pc",
+     "fraud_siu",
+     "billing_payments",
+     "claims_life_health",
+     "claims_pc",
+     "finance_compliance",
+     "distribution"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "GRC, model risk management and AI governance",
+    "example_vendors": [
+     "Archer",
+     "ServiceNow IRM",
+     "IBM OpenPages",
+     "Workiva / AuditBoard",
+     "Monitaur / Credo AI"
+    ],
+    "used_in_domains": [
+     "finance_compliance",
+     "data_it",
+     "product_pricing",
+     "distribution"
+    ],
+    "is_ai": false
+   },
+   {
+    "tool_type": "Fraud and anomaly analytics (scoring, link analysis)",
+    "example_vendors": [
+     "Shift Technology",
+     "FRISS",
+     "SAS",
+     "Verisk",
+     "Quantexa"
+    ],
+    "used_in_domains": [
+     "fraud_siu",
+     "claims_pc",
+     "claims_life_health",
+     "health_payer_ops",
+     "underwriting_life",
+     "underwriting_pc",
+     "billing_payments"
+    ],
+    "is_ai": true
+   }
+  ],
+  "glossary": [
+   {
+    "term": "Written vs earned premium",
+    "meaning": "Written = premium on policies sold in a period; earned = the share of it for cover already provided."
+   },
+   {
+    "term": "Carrier",
+    "meaning": "The licensed insurer whose balance sheet actually bears the risk."
+   },
+   {
+    "term": "Paper / fronting",
+    "meaning": "A carrier's 'paper' is its licence and balance sheet. A fronting carrier issues policies for an MGA or captive and passes most of the risk on to reinsurers."
+   },
+   {
+    "term": "Producer",
+    "meaning": "US licensing term covering agents and brokers who sell insurance."
+   },
+   {
+    "term": "Captive",
+    "meaning": "Two meanings: a captive insurer is an insurance company a business owns to cover its own risks; a captive agent sells for only one carrier."
+   },
+   {
+    "term": "Self-insurance",
+    "meaning": "A large company or employer pays its own claims instead of buying cover, often using a TPA, with excess insurance above a set amount."
+   },
+   {
+    "term": "MGA / MGU",
+    "meaning": "Managing general agent/underwriter: underwrites, prices and binds for a carrier under delegated authority, usually without its own balance sheet."
+   },
+   {
+    "term": "Delegated authority / coverholder",
+    "meaning": "Permission for an MGA or (at Lloyd's) a coverholder to quote and bind on an insurer's behalf within agreed limits."
+   },
+   {
+    "term": "Wholesale broker",
+    "meaning": "Broker that places hard-to-place risks with E&S carriers or Lloyd's for retail agents who lack access to those markets."
+   },
+   {
+    "term": "Bordereau (pl. bordereaux)",
+    "meaning": "Periodic spreadsheet of policies, premiums or claims that an MGA reports to its carrier, or a carrier reports to its reinsurer."
+   },
+   {
+    "term": "Agency management system (AMS)",
+    "meaning": "An agent's or broker's system of record for clients, policies and commissions (e.g. Applied Epic, Vertafore AMS360)."
+   },
+   {
+    "term": "Comparative rater",
+    "meaning": "Tool that lets an agent enter a risk once and get quotes from many carriers."
+   },
+   {
+    "term": "Submission",
+    "meaning": "The package a broker sends to quote a commercial risk: ACORD application, SOV, loss runs, supplements."
+   },
+   {
+    "term": "SOV / loss run",
+    "meaning": "A schedule of values (SOV) lists insured locations and their values; a loss run is the applicant's past-claims history."
+   },
+   {
+    "term": "ACORD",
+    "meaning": "Nonprofit that sets insurance data standards: ACORD application forms, AL3 and XML formats."
+   },
+   {
+    "term": "Underwriting workbench",
+    "meaning": "The underwriter's desktop in front of the PAS, showing submissions, data, guidelines and pricing in one place."
+   },
+   {
+    "term": "Bind / binder",
+    "meaning": "Bind = the insurer commits to provide cover; a binder is temporary proof of cover before the policy is issued."
+   },
+   {
+    "term": "PAS",
+    "meaning": "Policy administration system: the core system of record for each policy contract."
+   },
+   {
+    "term": "Endorsement",
+    "meaning": "A mid-term change to a policy, e.g. adding a driver or changing limits."
+   },
+   {
+    "term": "In-force book",
+    "meaning": "All policies currently active. In life insurance most of the value and admin work sits here."
+   },
+   {
+    "term": "Admitted carrier",
+    "meaning": "Insurer licensed in a state; must file rates and forms and is backed by the state guaranty fund."
+   },
+   {
+    "term": "E&S (excess & surplus)",
+    "meaning": "Non-admitted market for hard-to-place risks; free to set rates and forms, sold through surplus-lines brokers."
+   },
+   {
+    "term": "SERFF",
+    "meaning": "The NAIC's electronic system for filing rates and policy forms with US state regulators."
+   },
+   {
+    "term": "Telematics",
+    "meaning": "Driving data from a phone app or in-car device, used to price auto cover and detect crashes."
+   },
+   {
+    "term": "Loss ratio",
+    "meaning": "Incurred claims (often plus LAE) divided by earned premium."
+   },
+   {
+    "term": "Combined ratio",
+    "meaning": "Loss ratio plus expense ratio (operating and sales costs over premium); below 100% means an underwriting profit."
+   },
+   {
+    "term": "LAE",
+    "meaning": "Loss adjustment expense: the cost of investigating and settling claims."
+   },
+   {
+    "term": "Long-tail vs short-tail",
+    "meaning": "Long-tail lines (workers' comp, liability) take years to settle claims; short-tail lines (auto damage, property) settle within months."
+   },
+   {
+    "term": "Case reserve",
+    "meaning": "The adjuster's estimate of what is still owed on a known claim."
+   },
+   {
+    "term": "IBNR",
+    "meaning": "Incurred but not reported: actuarial reserve for claims that have happened but are not yet reported or fully valued."
+   },
+   {
+    "term": "FNOL",
+    "meaning": "First notice of loss: the first report of a claim to the insurer."
+   },
+   {
+    "term": "Subrogation",
+    "meaning": "Recovering what the insurer paid on a claim from the at-fault party or that party's insurer."
+   },
+   {
+    "term": "TPA",
+    "meaning": "Third-party administrator: runs claims or policy admin for carriers or self-insured employers for a fee."
+   },
+   {
+    "term": "Independent adjuster (IA)",
+    "meaning": "Contract claims adjuster hired by carriers, especially for catastrophe surges."
+   },
+   {
+    "term": "SIU",
+    "meaning": "Special investigations unit: the insurer's in-house fraud investigators."
+   },
+   {
+    "term": "Treaty vs facultative",
+    "meaning": "Treaty reinsures a whole book automatically; facultative reinsures one risk, negotiated on its own."
+   },
+   {
+    "term": "Cedent",
+    "meaning": "The insurer that passes (cedes) risk to a reinsurer."
+   },
+   {
+    "term": "Cat model",
+    "meaning": "Simulation of thousands of synthetic disasters to estimate the range of possible losses (Moody's RMS, Verisk)."
+   },
+   {
+    "term": "PML",
+    "meaning": "Probable maximum loss: the loss size with a given small annual chance of being exceeded, e.g. 1-in-100 years (1%) or 1-in-250 years."
+   },
+   {
+    "term": "Cat bond / ILS",
+    "meaning": "Insurance-linked securities that let capital-market investors take catastrophe risk for a yield."
+   },
+   {
+    "term": "Lloyd's",
+    "meaning": "London marketplace of syndicates; a lead underwriter sets terms and followers take shares."
+   },
+   {
+    "term": "APS",
+    "meaning": "Attending physician statement: the applicant's medical records from their doctor, used in life underwriting."
+   },
+   {
+    "term": "MIB / Rx data",
+    "meaning": "MIB is a shared database of coded findings from past life and health applications; Rx data is the applicant's prescription history."
+   },
+   {
+    "term": "Accelerated underwriting",
+    "meaning": "Life underwriting that uses Rx, MIB, motor-record (MVR) and credit-based data plus rules to skip medical exams and fluid tests."
+   },
+   {
+    "term": "EOI",
+    "meaning": "Evidence of insurability: health questions needed for group cover above the guaranteed-issue amount."
+   },
+   {
+    "term": "IFRS 17",
+    "meaning": "International accounting standard for insurance contracts (2023); profit is released over the coverage period."
+   },
+   {
+    "term": "LDTI",
+    "meaning": "US GAAP 'long-duration targeted improvements' (2023) for life and annuity liability accounting."
+   },
+   {
+    "term": "Statutory accounting / RBC",
+    "meaning": "US regulator-set accounting; the risk-based capital (RBC) ratio triggers regulatory action if too low."
+   },
+   {
+    "term": "Solvency II",
+    "meaning": "EU risk-based capital, governance and reporting regime (Solvency UK in Britain); includes the ORSA (own risk and solvency assessment)."
+   },
+   {
+    "term": "MLR (medical loss ratio)",
+    "meaning": "Share of health premium spent on care and quality; the ACA sets an 80-85% floor."
+   },
+   {
+    "term": "PBM",
+    "meaning": "Pharmacy benefit manager: runs drug claims, pharmacy networks and drug pricing for health plans and workers' comp."
+   },
+   {
+    "term": "EDI clearinghouse",
+    "meaning": "Network that routes standard electronic claim and payment files (X12 837/835) between healthcare providers and payers."
+   },
+   {
+    "term": "Prior authorization",
+    "meaning": "Payer approval required before certain treatments, procedures or drugs are covered."
+   },
+   {
+    "term": "Payment integrity",
+    "meaning": "Pre- and post-payment checks (coding edits, coordination of benefits (COB), audits) that catch wrong or fraudulent health claims."
+   },
+   {
+    "term": "Risk adjustment",
+    "meaning": "Adjusts health plan revenue for how sick members are, using diagnosis (HCC) codes: government payments in Medicare Advantage, transfers between plans in the ACA."
+   },
+   {
+    "term": "Stars / HEDIS",
+    "meaning": "Medicare Advantage star ratings and the HEDIS quality measures behind many plan scores; higher Stars earn bonus payments."
+   },
+   {
+    "term": "Premium audit",
+    "meaning": "Check after the policy term of actual payroll or sales to settle final commercial premium (e.g. workers' comp)."
+   }
+  ],
+  "where_ai_lands_first": [
+   "Document intake / IDP (claim forms, applications, remittances, paper health claims). Why: high-volume, semi-structured documents with clear savings from cutting manual keying; LLMs now extend it to messy submissions. Maturity: widely adopted.",
+   "Claims fraud scoring and network analytics (P&C, workers' comp, health). Why: labelled historical data, and every fraudulent dollar stopped is profit; 80% of insurers surveyed used predictive fraud models by 2021. Maturity: widely adopted.",
+   "Risk scoring for pricing (telematics, aerial-imagery roof and wildfire scores, life mortality scores, ML-built rating plans). Why: sensor, image and bureau data that moves loss ratios directly; slowed by regulator approval and fairness testing. Maturity: widely adopted at large carriers.",
+   "Auto photo damage assessment. Why: millions of past claim photos and a data-rich estimating ecosystem. Photo-based estimates were 26.4% of US repairable auto inspections in 2025 (CCC), but many are still written by human appraisers from photos. Maturity: AI damage triage widely adopted; touchless (fully automated) estimates early adoption.",
+   "Contact centre: call routing, speech analytics, call summaries and agent assist. Why: huge volumes and measurable cost per contact. Maturity: routing and analytics widely adopted; GenAI summaries and assist early adoption; autonomous voice agents still pilots.",
+   "Health payer clinical review: risk-adjustment chart coding and prior-authorization automation. Why: huge record volumes, regulatory deadlines and coding accuracy worth billions. AHIP reports 68% of electronic PA approvals now happen in real time, mostly through rules-based automation rather than AI. Maturity: risk-adjustment NLP widely adopted; AI-driven PA early adoption.",
+   "Medical record summarization (life underwriting APS, disability and workers' comp claims). Why: hundreds of pages of PDFs read by costly nurses and underwriters; a natural task for LLMs. Maturity: early adoption, going mainstream (Munich Re/Clareto, LexisNexis, DigitalOwl, EvolutionIQ).",
+   "Commercial / E&S submission intake and underwriting triage. Why: floods of emails, SOVs and loss runs with low bind rates (AIG's Lexington bound ~2% of ~300k submissions in 2024); AIG reports ~55% faster quoting with its LLM underwriting assistant. Maturity: early adoption.",
+   "Agency back office: commission reconciliation, policy checking, service emails. Why: repetitive PDF and spreadsheet matching across hundreds of carrier formats at thin-margin agencies. Maturity: early adoption (Applied, Vertafore and Ascend launched tools in 2025).",
+   "End-to-end agentic claims (agentic FNOL, adjuster copilots, straight-through settlement). Why: claims are the biggest cost, but coverage and payment decisions need audit trails and human sign-off. Bain found 78% of P&C insurers use GenAI in claims but only 4% at scale. Maturity: pilot/emerging."
+  ],
+  "sources": [
+   "Big 'I' 2026 Market Share Report (independent agency share of US P&C premium)",
+   "Bain & Company 2025 GenAI-in-claims survey (via Insurance Business / Risk & Insurance)",
+   "Coalition Against Insurance Fraud / SAS State of Insurance Fraud Technology Study (2022)",
+   "CCC Crash Course 2026 (via Repairer Driven News)",
+   "Gen Re 2025 U.S. Individual Life Next Gen Underwriting Survey",
+   "NAIC Health AI/ML Survey (May 2025)",
+   "AHIP prior-authorization pledge and 2026 progress update",
+   "Aon and AM Best / Guy Carpenter reinsurance capital reports (2026); Artemis cat bond data (Jan 2026)",
+   "AIG company disclosures on Lexington submissions and Underwriting Assist (2025-26)",
+   "Applied Systems, Vertafore and Ascend 2025 commission-reconciliation launches",
+   "Celent GenAI adoption surveys (cited by Hyland, 2025)",
+   "Insurance Journal (Oct 2025): Bold Penguin acquires SquareRisk (confirms Bold Penguin still active)",
+   "Insurance Insider coverage of PPL's Next Gen placing platform (confirms PPL still operating alongside Whitespace)"
+  ]
+ }
 }

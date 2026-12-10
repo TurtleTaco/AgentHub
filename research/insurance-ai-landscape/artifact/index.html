@@ -209,6 +209,16 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
 #domDetail .chip { white-space: normal; }
 .more-row { display: flex; justify-content: center; padding-top: 10px; }
 #loadStatus { margin: 0 0 12px; }
+.tk-ev { color: var(--muted); }
+.vc { list-style: none; margin: 14px 0 18px; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 900px) { .vc { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .vc { grid-template-columns: minmax(0, 1fr); } }
+.vc-step { border: 1px solid var(--line); background: var(--surface-2); border-radius: var(--radius); padding: 10px 12px; display: grid; gap: 6px; align-content: start; }
+.vc-n { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-family: var(--font-mono); font-size: 12px; }
+.vc-step b { font-family: var(--font-display); font-size: 15px; line-height: 1.2; }
+.vc-step p { margin: 0; font-size: 13px; color: var(--muted); }
+.vc-step .chips { gap: 4px; }
+.vc-step .chip { white-space: normal; text-align: left; padding: 2px 8px; font-size: 12px; line-height: 1.35; }
 </style>
 </head>
 <body>
@@ -349,6 +359,7 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
     <div class="section">
       <h2>How the value chain fits together</h2>
       <p class="sub" id="vcOverview"></p>
+      <ol class="vc" id="vcSteps" aria-label="Value chain steps"></ol>
       <div class="grid-2">
         <div><div class="group-label">Lines of business</div><div class="table-wrap"><table><thead><tr><th>Line</th><th>Covers</th><th>How the workflow differs</th></tr></thead><tbody id="lobBody"></tbody></table></div></div>
         <div><div class="group-label">Who buys the software</div><div class="table-wrap"><table><thead><tr><th>Buyer</th><th>Role in market</th><th>What they buy</th></tr></thead><tbody id="buyerBody"></tbody></table></div></div>
@@ -456,7 +467,7 @@ const sortByRaised = (a, b) => scale(b) - scale(a) || a.name.localeCompare(b.nam
     [fmtM(indep.reduce((a, c) => a + (c.total_raised_usd_m || 0), 0)), 'Disclosed VC funding'],
   ];
   $('#kpis').innerHTML = kpis.map(k => `<div class="kpi"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join('');
-  $('#takeaways').innerHTML = (DATA.takeaways || []).map((t, i) => `<li><span class="b">${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span></li>`).join('');
+  $('#takeaways').innerHTML = (DATA.takeaways || []).map((t, i) => `<li><span class="b">${String(i + 1).padStart(2, '0')}</span><span>${typeof t === 'string' ? esc(t) : `<b>${esc(t.title)}</b> <span class="tk-ev">${esc(t.evidence)}</span>`}</span></li>`).join('');
   const drows = DATA.domains.map(d => ({ label: d.short || d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: `${d.count}` })).sort((a, b) => b.total - a.total);
   barRows($('#domainBars'), drows, { onClick: r => { pendingDomain = r.id; location.hash = 'map'; } });
   barRows($('#kindBars'), s.by_kind.filter(r => r[1]).map(r => ({ label: kindName(r[0]), value: r[1], color: r[0] === 'ai_native' ? 'var(--ai)' : undefined })));
@@ -738,13 +749,17 @@ function ensureDomains() {
   if (domainsReady) return; domainsReady = true;
   const X = DATA.industry;
   $('#vcOverview').textContent = X.cross.value_chain_overview || '';
-  $('#lobBody').innerHTML = (X.cross.lines_of_business || []).map(l => `<tr class="static"><td><b>${esc(l.name)}</b></td><td>${esc(l.what_it_covers)}</td><td>${esc(l.how_workflows_differ)}</td></tr>`).join('');
+  const indName = id => (X.domains.find(d => d.id === id) || {}).name || id;
+  $('#vcSteps').innerHTML = (X.cross.value_chain_steps || []).map((st, i) => `<li class="vc-step"><span class="vc-n">${i + 1}</span><b>${esc(String(st.name).replace(/^\d+\.\s*/, ''))}</b><p>${esc(st.plain)}</p><div class="chips">${(st.domains || []).map(id => `<button type="button" class="chip btn" data-dom="${esc(id)}">${esc(indName(id))}</button>`).join('')}</div></li>`).join('');
+  $('#vcSteps').querySelectorAll('[data-dom]').forEach(b => b.addEventListener('click', () => { renderDomain(b.dataset.dom); $('#domDetail').scrollIntoView({ behavior: 'smooth', block: 'start' }); }));
+  $('#lobBody').innerHTML = (X.cross.lines_of_business || []).map(l => `<tr class="static"><td><b>${esc(l.name)}</b></td><td>${esc(l.what_it_covers)}</td><td>${esc(l.how_workflows_differ)}${(l.typical_core_vendors || []).length ? `<div class="chips" style="margin-top:6px">${vendorChips(l.typical_core_vendors)}</div>` : ''}</td></tr>`).join('');
+  $('#lobBody').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
   $('#buyerBody').innerHTML = (X.cross.buyer_types || []).map(b => `<tr class="static"><td><b>${esc(b.name)}</b></td><td>${esc(b.role_in_market)}</td><td>${esc(b.what_they_buy)}</td></tr>`).join('');
   $('#domNav').innerHTML = X.domains.map((d, i) => `<button type="button" data-id="${d.id}"><span class="k">${String(i + 1).padStart(2, '0')}</span><span>${esc(d.name)}</span></button>`).join('');
   $('#domNav').querySelectorAll('button').forEach(b => b.addEventListener('click', () => renderDomain(b.dataset.id)));
-  $('#horizBody').innerHTML = (X.cross.horizontal_tools || []).map(t => `<tr class="static"><td><b>${esc(t.tool_type)}</b></td><td><div class="chips">${vendorChips(t.example_vendors)}</div></td><td style="color:var(--muted);font-size:12px">${esc((t.used_in_domains || []).join(', '))}</td><td>${t.is_ai ? '<span class="pill ai">AI</span>' : '<span class="pill">non-AI</span>'}</td></tr>`).join('');
+  $('#horizBody').innerHTML = (X.cross.horizontal_tools || []).map(t => `<tr class="static"><td><b>${esc(t.tool_type)}</b></td><td><div class="chips">${vendorChips(t.example_vendors)}</div></td><td style="color:var(--muted);font-size:12px">${esc((t.used_in_domains || []).map(indName).join(', '))}</td><td>${t.is_ai ? '<span class="pill ai">AI</span>' : '<span class="pill">non-AI</span>'}</td></tr>`).join('');
   $('#horizBody').querySelectorAll('[data-cid]').forEach(el => el.addEventListener('click', () => openDrawer(el.dataset.cid)));
-  $('#aiFirst').innerHTML = (X.cross.where_ai_lands_first || []).map(s => `<li>${esc(s)}</li>`).join('');
+  $('#aiFirst').innerHTML = (X.cross.where_ai_lands_first || []).map(s => { const m = String(s).match(/^(.*?)\.?\s+Why:\s*(.*?)\s*(?:Maturity:\s*(.*?)\.?)?$/); return m ? `<li><b>${esc(m[1])}</b>${m[3] ? ` <span class="pill ${/wide|mature|mainstream/i.test(m[3]) ? 'ai' : ''}">${esc(m[3])}</span>` : ''}<br><span class="tk-ev">${esc(m[2])}</span></li>` : `<li>${esc(s)}</li>`; }).join('');
   $('#glossary').innerHTML = (X.cross.glossary || []).map(g => `<div><dt>${esc(g.term)}</dt><dd>${esc(g.meaning)}</dd></div>`).join('');
   renderDomain(X.domains[0].id);
 }

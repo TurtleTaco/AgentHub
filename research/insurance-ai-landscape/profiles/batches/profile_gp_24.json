@@ -1,0 +1,1218 @@
+{
+ "searches_used": 2,
+ "fetches_used": 5,
+ "profiles": [
+  {
+   "cid": "c2420",
+   "name": "Wardlaw Claims Service",
+   "website": "https://www.wardlawclaims.com",
+   "status": "active",
+   "hq_city": "Waco",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private, independent",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Independent field and desk adjusting, catastrophe response and claims outsourcing for P&C insurers, MGAs and self-insureds.",
+   "problem": "Insurers lack in-house adjusting capacity for daily volume swings and catastrophe surges; Wardlaw supplies licensed adjusters and managed claim handling on demand.",
+   "differentiators": "Long-established Texas independent adjusting firm combining daily claims, CAT deployment and desk/outsourced handling, so carriers use one adjusting partner.",
+   "unique_angle": "Texas IA firm covering daily, CAT and desk claims handling.",
+   "ai_approach": "None material; people-based adjusting using standard claims and estimating software.",
+   "delivery": "Managed service (field adjusters, CAT teams, desk adjusting/claims outsourcing)",
+   "integrations": [
+    "Carrier claims systems",
+    "Property estimating software (e.g. Xactimate)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Daily Claims Adjusting",
+     "description": "Field adjusting of residential, commercial property and auto claims for carriers and MGAs.",
+     "capabilities": [
+      "Field inspections",
+      "Scope and estimate writing",
+      "Coverage and claim reporting"
+     ]
+    },
+    {
+     "name": "Catastrophe Response",
+     "description": "Deployable CAT adjuster teams for hurricanes, hail, wind and other catastrophe events.",
+     "capabilities": [
+      "Rapid storm deployment",
+      "Surge adjuster staffing",
+      "CAT team management"
+     ]
+    },
+    {
+     "name": "Desk Adjusting and Claims Outsourcing",
+     "description": "Remote desk handling and outsourced management of claim files on behalf of insurers.",
+     "capabilities": [
+      "Desk adjusting",
+      "File management",
+      "Outsourced claims handling"
+     ]
+    },
+    {
+     "name": "Large and Complex Loss",
+     "description": "Handling of large commercial and complex property losses.",
+     "capabilities": [
+      "Commercial property losses",
+      "Complex claim investigation"
+     ]
+    }
+   ],
+   "primary_category": "claims_tpa_adjusting_services",
+   "categories": [
+    "claims_tpa_adjusting_services"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.wardlawclaims.com"
+   ],
+   "notes": "The company website could not be reached from this session (network blocked), so this profile relies on batch data and background knowledge. Founding year, headcount and ownership are unverified. Service-line names are generic descriptions, not confirmed brand names."
+  },
+  {
+   "cid": "c2424",
+   "name": "Weather Source",
+   "website": "https://weathersource.com",
+   "status": "acquired",
+   "parent": "Pelmorex Corp.",
+   "hq_city": "Manchester",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Pelmorex Corp. (parent of The Weather Network)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Hyper-local historical, current and forecast weather and climatology data (OnPoint) for claims validation, underwriting and risk analytics.",
+   "problem": "Adjusters and underwriters cannot easily confirm the weather at a specific address and date; OnPoint supplies gridded hyper-local weather to check claims and price weather exposure.",
+   "differentiators": "Gridded, gap-filled hyper-local weather history and forecasts delivered by API and cloud data marketplaces, so analysts can join it directly to policy and claims data.",
+   "unique_angle": "Weather data shared natively in cloud data marketplaces for analytics joins.",
+   "ai_approach": "Statistical and ML weather-data processing and gap-filling; no AI decisioning sold to insurers.",
+   "delivery": "API, bulk data feeds, cloud data-marketplace shares (Snowflake, AWS Data Exchange), web tools",
+   "integrations": [
+    "Snowflake Marketplace",
+    "AWS Data Exchange",
+    "REST API"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "OnPoint Weather",
+     "description": "Hyper-local historical and current weather data on a global grid, queryable by location and time.",
+     "capabilities": [
+      "Hourly and daily weather history",
+      "Gridded, gap-filled data",
+      "Address-level lookup for claims validation"
+     ]
+    },
+    {
+     "name": "OnPoint Forecast",
+     "description": "Short- and medium-range hyper-local weather forecasts.",
+     "capabilities": [
+      "Location-level forecasts",
+      "Event-preparedness inputs"
+     ]
+    },
+    {
+     "name": "OnPoint Climatology",
+     "description": "Long-term weather normals and climatology for risk analysis.",
+     "capabilities": [
+      "Historical averages and normals",
+      "Peril-frequency baselines for underwriting"
+     ]
+    },
+    {
+     "name": "OnPoint API and data shares",
+     "description": "Programmatic and data-marketplace access to Weather Source datasets.",
+     "capabilities": [
+      "REST API",
+      "Snowflake data sharing",
+      "Bulk delivery"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "text": "Acquired by Pelmorex Corp., the Canadian parent of The Weather Network (acquisition date not confirmed in this session)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://weathersource.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). Product names (OnPoint suite) and the Snowflake/AWS distribution come from background knowledge. The Pelmorex ownership comes from batch data; the deal date is unverified. Founding year and headcount are unknown."
+  },
+  {
+   "cid": "c2423",
+   "name": "Web Connectivity Limited (WCL)",
+   "website": "https://www.webconnectivity.com",
+   "status": "acquired",
+   "parent": "Zywave",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Zywave (per batch data; unverified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "ACORD messaging gateway, mappings and integration services that connect London market insurers, brokers and MGAs to Velonetic/Blueprint Two.",
+   "problem": "London market firms must exchange ACORD-standard messages with central market services (Velonetic, Blueprint Two CDR) without rebuilding legacy systems; WCL translates and routes the messages.",
+   "differentiators": "Specialist ACORD messaging hub with ready-made ACORD4ALL mappings and long London market experience, which cuts integration cost and time for Blueprint Two adoption.",
+   "unique_angle": "Plug-in ACORD messaging hub for London market Blueprint Two compliance.",
+   "ai_approach": "None; rules-based message mapping, transformation and routing.",
+   "delivery": "Hosted/SaaS messaging gateway plus integration services",
+   "integrations": [
+    "Velonetic London market services",
+    "Lloyd's Blueprint Two Core Data Record (CDR)",
+    "ACORD GRLC messaging standards",
+    "Insurer and broker policy administration systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "London market (global)"
+   ],
+   "products": [
+    {
+     "name": "WCL ACORD Messaging Gateway",
+     "description": "Hub that sends, receives and routes ACORD messages between market participants and central services.",
+     "capabilities": [
+      "Message routing",
+      "Validation against ACORD standards",
+      "Monitoring and audit trail"
+     ]
+    },
+    {
+     "name": "ACORD4ALL",
+     "description": "Library of pre-built mappings between ACORD standards and firms' internal systems.",
+     "capabilities": [
+      "Pre-built ACORD mappings",
+      "Data transformation",
+      "Faster onboarding to market services"
+     ]
+    },
+    {
+     "name": "Blueprint Two / Velonetic connectivity",
+     "description": "Integration that lets insurers and brokers submit Core Data Record and other messages to Velonetic for Blueprint Two.",
+     "capabilities": [
+      "CDR submission",
+      "Velonetic integration",
+      "Legacy system bridging"
+     ]
+    },
+    {
+     "name": "Integration services",
+     "description": "Consultancy and implementation support for ACORD messaging projects.",
+     "capabilities": [
+      "Mapping projects",
+      "Testing and onboarding"
+     ]
+    }
+   ],
+   "primary_category": "distribution_connectivity_apis",
+   "categories": [
+    "distribution_connectivity_apis"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "text": "Acquired by Zywave (per batch data; deal date and terms not confirmed in this session)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.webconnectivity.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). The Zywave ownership comes from batch data and was not confirmed. Product names other than ACORD4ALL are descriptive. Alias: WCL."
+  },
+  {
+   "cid": "c2425",
+   "name": "Webline",
+   "website": "https://www.webline.co.uk",
+   "status": "active",
+   "parent": "Capita",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Owned by Capita (per batch data; unverified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Protection quote-and-apply portal that lets UK financial advisers compare and submit term, critical illness and income protection applications to insurers.",
+   "problem": "Advisers otherwise re-key client data into each insurer's system; Webline gives them one comparison and application journey across the protection panel.",
+   "differentiators": "Long-running adviser-facing protection exchange that combines multi-insurer comparison with direct application submission to panel insurers.",
+   "unique_angle": "Adviser-side multi-insurer protection exchange for the UK market.",
+   "ai_approach": "None; rules-based quote comparison and application routing.",
+   "delivery": "Web portal (SaaS) with insurer integrations",
+   "integrations": [
+    "UK protection insurer quote and new-business interfaces",
+    "Adviser CRM/back-office systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom"
+   ],
+   "products": [
+    {
+     "name": "Webline Protection Quote & Apply",
+     "description": "Multi-insurer comparison and online application for individual protection products.",
+     "capabilities": [
+      "Comparative quoting for term, critical illness and income protection",
+      "Online application submission to insurers",
+      "Underwriting question sets",
+      "Case tracking"
+     ]
+    }
+   ],
+   "primary_category": "life_new_business_distribution",
+   "categories": [
+    "life_new_business_distribution"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.webline.co.uk"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). The Capita ownership comes from batch data and is unverified. HQ city is unknown. Competes with Iress The Exchange and UnderwriteMe."
+  },
+  {
+   "cid": "c2427",
+   "name": "WeGoLook",
+   "website": "https://wegolook.com",
+   "status": "acquired",
+   "parent": "Crawford & Company",
+   "hq_city": "Oklahoma City",
+   "hq_country": "United States",
+   "founded": 2010,
+   "founders": [
+    "Robin Smith"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Majority stake acquired by Crawford & Company (2017)",
+   "investors": [
+    "Crawford & Company"
+   ],
+   "kind": "it_services",
+   "focus": "On-demand gig-worker field inspections, photo and document capture, and verification for insurance claims and underwriting.",
+   "problem": "Sending staff adjusters to check simple claims or risks is slow and costly; WeGoLook sends nearby vetted 'Lookers' for fast, low-cost field verification.",
+   "differentiators": "Large crowdsourced nationwide network of vetted field workers backed by Crawford, with fast turnaround on low-complexity inspections and document retrieval.",
+   "unique_angle": "Gig-economy inspector network owned by a major claims TPA.",
+   "ai_approach": "Limited; app-guided capture workflows and dispatch logic, no core AI decisioning.",
+   "delivery": "Managed service via mobile field-worker network, web ordering portal and API",
+   "integrations": [
+    "Crawford & Company claims operations",
+    "Carrier claims systems via API"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Claims Field Inspections",
+     "description": "On-demand inspections of vehicles, property and equipment with photo and video capture for claims.",
+     "capabilities": [
+      "Auto and property damage photos",
+      "Equipment and inventory checks",
+      "Rapid dispatch of local field workers"
+     ]
+    },
+    {
+     "name": "Underwriting and Risk Inspections",
+     "description": "Pre-bind and renewal inspections of properties and businesses for underwriting.",
+     "capabilities": [
+      "Exterior and interior property surveys",
+      "Small commercial risk checks"
+     ]
+    },
+    {
+     "name": "Document Retrieval and Verification",
+     "description": "Field collection of records, signatures and identity/asset verification.",
+     "capabilities": [
+      "Records pickup",
+      "Signature collection",
+      "Asset and existence verification"
+     ]
+    }
+   ],
+   "primary_category": "claims_tpa_adjusting_services",
+   "categories": [
+    "claims_tpa_adjusting_services",
+    "inspection_loss_control"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2017-01",
+     "text": "Crawford & Company acquired a majority (about 85%) stake in WeGoLook."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://wegolook.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). The 2017 Crawford majority acquisition and founder Robin Smith come from background knowledge. It is unclear whether WeGoLook still runs as a separate brand or has been folded into Crawford's platform-solutions offering."
+  },
+  {
+   "cid": "c2428",
+   "name": "Wellthie",
+   "website": "https://www.wellthie.com",
+   "status": "active",
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private, venture-backed (round details unverified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Quoting, proposal and enrollment software for small-group and individual health and benefits, sold to carriers and brokers.",
+   "problem": "Brokers and carriers selling small-group and individual health plans rely on manual quoting and paper enrollment; Wellthie moves shopping, quoting and enrollment online.",
+   "differentiators": "Carrier-brandable small-business and individual platform that combines plan recommendation, proposal generation and online enrollment in one broker workflow.",
+   "unique_angle": "White-label small-group quoting and enrollment platform for health carriers.",
+   "ai_approach": "Rules-based plan recommendation; no material AI.",
+   "delivery": "SaaS (white-label carrier and broker portals)",
+   "integrations": [
+    "Health carrier rating and enrollment systems",
+    "Plan and rate data feeds"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Wellthie Small Business Platform",
+     "description": "Quoting, proposal and enrollment workflow for small-group health and ancillary benefits.",
+     "capabilities": [
+      "Multi-plan quoting",
+      "Proposal generation",
+      "Online employee enrollment",
+      "Plan recommendation"
+     ]
+    },
+    {
+     "name": "Wellthie Individual",
+     "description": "Individual and family health plan shopping and enrollment for brokers.",
+     "capabilities": [
+      "Plan comparison",
+      "Subsidy estimates",
+      "Online application"
+     ]
+    },
+    {
+     "name": "Carrier-branded broker portals",
+     "description": "White-label versions of the platform deployed by health carriers for their broker channel.",
+     "capabilities": [
+      "Carrier branding",
+      "Broker self-service quoting"
+     ]
+    }
+   ],
+   "primary_category": "group_quoting_underwriting_renewal",
+   "categories": [
+    "group_quoting_underwriting_renewal",
+    "benefits_admin_enrollment"
+   ],
+   "buyers": [
+    "health_payer",
+    "broker_agency"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.wellthie.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). Founders, founding year, funding and named carrier customers could not be verified, so they are left empty. Product names are partly descriptive."
+  },
+  {
+   "cid": "c2432",
+   "name": "Wink, Inc.",
+   "website": "https://www.winkintel.com",
+   "status": "active",
+   "hq_country": "United States",
+   "founders": [
+    "Sheryl J. Moore"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Annuity and life product specifications, comparisons and quarterly sales reporting for carriers, IMOs and distributors.",
+   "problem": "Carriers and distributors lack consistent data on competitors' annuity and life products and on sales; Wink compiles product specifications and industry sales rankings.",
+   "differentiators": "Widely cited quarterly indexed annuity and life sales survey plus detailed product-feature databases, led by industry analyst Sheryl Moore.",
+   "unique_angle": "Widely cited source for indexed annuity and IUL sales rankings.",
+   "ai_approach": "None; curated product database and survey-based sales reporting.",
+   "delivery": "Subscription web databases and reports",
+   "integrations": [
+    "Carrier product and sales data submissions"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "AnnuitySpecs",
+     "description": "Database of annuity product features, rates and specifications for comparison.",
+     "capabilities": [
+      "Indexed, fixed and variable annuity specs",
+      "Product comparison",
+      "Competitive rate tracking"
+     ]
+    },
+    {
+     "name": "LifeSpecs",
+     "description": "Database of life insurance product specifications, including indexed and universal life.",
+     "capabilities": [
+      "Life product feature comparison",
+      "Competitive product tracking"
+     ]
+    },
+    {
+     "name": "Wink's Sales & Market Report",
+     "description": "Quarterly survey-based report of annuity and life sales by carrier and product.",
+     "capabilities": [
+      "Carrier sales rankings",
+      "Top-product rankings",
+      "Market share by product type"
+     ]
+    }
+   ],
+   "primary_category": "life_new_business_distribution",
+   "categories": [
+    "life_new_business_distribution"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "broker_agency"
+   ],
+   "lines": [
+    "annuities_retirement",
+    "life"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.winkintel.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). Products and founder come from background knowledge. The company is believed to be Iowa-based (HQ city unconfirmed). Category fit is approximate: this is competitive product intelligence used by carriers and distributors, with no exact category in the ontology. Related entity: Moore Market Intelligence."
+  },
+  {
+   "cid": "c2433",
+   "name": "WINT Water Intelligence",
+   "website": "https://wint.ai",
+   "status": "active",
+   "hq_country": "Israel",
+   "founders": [
+    "Alon Geva"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Series D+",
+   "stage_raw": "Series D (2025)",
+   "total_raised_usd_m": 86,
+   "total_raised_text": "$86M+ (disclosed Series B, C and D only)",
+   "last_round": {
+    "type": "Series D",
+    "amount_usd_m": 36,
+    "date": "2025",
+    "leads": [
+     "LIP Ventures",
+     "Inven Capital"
+    ]
+   },
+   "investors": [
+    "Insight Partners",
+    "Inven Capital",
+    "LIP Ventures"
+   ],
+   "kind": "ai_native",
+   "focus": "AI water-leak detection and automatic shutoff for commercial buildings and construction sites, offered through insurers such as HSB.",
+   "problem": "Water damage drives many commercial property and builders-risk claims; WINT spots abnormal flow and shuts off water before losses grow.",
+   "differentiators": "ML on flow data learns each building's normal patterns to catch leaks and waste, with automatic shutoff and an HSB-backed performance warranty.",
+   "unique_angle": "Insurer-backed warranty on AI water shutoff for construction sites.",
+   "ai_approach": "Machine-learning anomaly detection on IoT water-flow data, triggering automatic valve shutoff.",
+   "delivery": "IoT hardware plus SaaS dashboard; also distributed through insurer partnerships",
+   "integrations": [
+    "Building management systems",
+    "HSB (Munich Re) insurance and warranty programs"
+   ],
+   "customers_named": [
+    "HSB (Munich Re)"
+   ],
+   "geographies": [
+    "United States",
+    "Europe",
+    "Israel"
+   ],
+   "products": [
+    {
+     "name": "WINT for Construction",
+     "description": "Leak detection and automatic shutoff for buildings under construction, linked to builders-risk programs.",
+     "capabilities": [
+      "Real-time flow monitoring",
+      "AI leak detection",
+      "Automatic water shutoff",
+      "HSB-backed performance warranty"
+     ]
+    },
+    {
+     "name": "WINT for Commercial Buildings",
+     "description": "Water management for occupied commercial and industrial buildings to prevent damage and cut waste.",
+     "capabilities": [
+      "Leak and anomaly detection",
+      "Water-waste analytics",
+      "Remote valve control"
+     ]
+    },
+    {
+     "name": "WINT Dashboard",
+     "description": "Cloud dashboard with alerts and analytics across a building portfolio.",
+     "capabilities": [
+      "Portfolio alerts",
+      "Consumption analytics",
+      "Sustainability reporting"
+     ]
+    }
+   ],
+   "primary_category": "inspection_loss_control",
+   "categories": [
+    "inspection_loss_control"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Raised a $36M Series D co-led by LIP Ventures and Inven Capital to scale AI water intelligence; the company reports 73% fewer water claims on protected sites.",
+     "url": "https://ventureburn.com/wint-raises-36m-ai-water-intelligence/"
+    },
+    {
+     "date": "2023",
+     "text": "Raised a $35M Series C co-led by Inven Capital and Insight Partners.",
+     "url": "https://en.globes.co.il/en/article-1001454766"
+    },
+    {
+     "date": "2022",
+     "text": "Raised a $15M Series B led by Insight Partners.",
+     "url": "https://www.insightpartners.com/?p=6914"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://ventureburn.com/wint-raises-36m-ai-water-intelligence/",
+    "https://en.globes.co.il/en/article-1001454766",
+    "https://www.insightpartners.com/?p=6914",
+    "https://dealroom.co/news/149717-wint-raises-36m-series-d-to-scale-ai-water-intelligence/",
+    "https://wint.ai"
+   ],
+   "notes": "Funding comes from search-result snippets. The total covers only the disclosed Series B to D rounds, so it understates total funding. The exact Series D month is unconfirmed. Founder (Alon Geva, CEO) is from background knowledge. HQ city is unconfirmed. Main end customers are building owners and contractors; insurers are a channel through the HSB partnership."
+  },
+  {
+   "cid": "c2438",
+   "name": "Xtract360",
+   "website": "https://www.xtract360.com",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (amount and date undisclosed)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Digital FNOL and telematics-based accident reconstruction for commercial auto/motor insurers and fleets.",
+   "problem": "Motor claims start with slow, inaccurate paper or phone accident reports; Xtract rebuilds incidents from telematics, weather and map data at FNOL so liability can be decided faster.",
+   "differentiators": "Works with any telematics device, combining that data with weather and mapping to reconstruct accidents visually; has a multiyear licensing deal with AXA XL.",
+   "unique_angle": "Visual accident reconstruction from any telematics provider at FNOL.",
+   "ai_approach": "ML and data fusion over telematics, weather and mapping data to reconstruct accidents, plus guided digital FNOL.",
+   "delivery": "SaaS platform and fleet driver app; listed on Geotab Marketplace",
+   "integrations": [
+    "Geotab",
+    "Telematics providers (device-agnostic)",
+    "Weather and mapping data",
+    "Carrier claims systems"
+   ],
+   "customers_named": [
+    "AXA XL"
+   ],
+   "geographies": [
+    "United Kingdom",
+    "Ireland",
+    "United States",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Xtract Digital FNOL",
+     "description": "Guided digital accident reporting that replaces paper forms and phone FNOL.",
+     "capabilities": [
+      "Driver app incident capture",
+      "Photo and statement collection",
+      "Instant claim notification to insurer"
+     ]
+    },
+    {
+     "name": "Xtract Accident Reconstruction",
+     "description": "Rebuilds the accident from telematics, weather and map data for liability assessment.",
+     "capabilities": [
+      "Telematics data fusion",
+      "Weather and road context",
+      "Visual incident replay",
+      "Liability support"
+     ]
+    },
+    {
+     "name": "Xtract for Fleets",
+     "description": "Incident management for commercial fleets that integrates with fleet telematics.",
+     "capabilities": [
+      "Fleet incident timeline",
+      "Geotab integration",
+      "Claims handoff to insurer"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake",
+    "telematics_connected_mobility"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2020-11",
+     "text": "AXA XL signed a multiyear partnership and licensing agreement with Xtract to digitise commercial auto claims, starting with its Environmental unit.",
+     "url": "https://www.claimsjournal.com/news/national/2020/11/17/300493.htm"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.xtract360.com/",
+    "https://xtract360.com/insurance",
+    "https://www.claimsjournal.com/news/national/2020/11/17/300493.htm",
+    "https://iireporter.com/axa-xl-selects-xtract-to-digitize-commercial-auto-claims/",
+    "https://insights.munich-startup.de/companies/xtract360",
+    "https://marketplace.geotab.com/partner/xtract360/"
+   ],
+   "notes": "Facts come from search-result snippets. The Munich Startup profile calls it an Irish insurtech but gives London as HQ and founding location. Brand is used as 'Xtract'. Founding year and funding amount are unknown. AXA XL-cited results, such as 43% shorter FNOL calls, are vendor-presented figures."
+  },
+  {
+   "cid": "c2443",
+   "name": "Zhibao Technology Inc.",
+   "website": "https://www.zhibao-tech.com",
+   "status": "active",
+   "hq_city": "Shanghai",
+   "hq_country": "China",
+   "founders": [
+    "Botao Ma"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Public",
+   "stage_raw": "Public (Nasdaq: ZBAO, IPO April 2024)",
+   "last_round": {
+    "type": "IPO",
+    "amount_usd_m": 10,
+    "date": "2024-04"
+   },
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Digital insurance brokerage and 2B2C embedded-insurance platform that connects Chinese insurers to enterprise channel partners' customers.",
+   "problem": "Insurers struggle to reach end customers through non-insurance businesses; Zhibao co-designs embedded products and distributes them through partners' digital channels.",
+   "differentiators": "2B2C model: co-designs custom insurance products with insurers and embeds them in enterprise partners' ecosystems, backed by licensed brokerage subsidiaries.",
+   "unique_angle": "Nasdaq-listed Chinese 2B2C embedded-insurance brokerage.",
+   "ai_approach": "Digital distribution platform; no material AI disclosed.",
+   "delivery": "Digital platform and APIs plus licensed brokerage services",
+   "integrations": [
+    "Insurer product systems",
+    "Enterprise partner apps and digital channels"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "China"
+   ],
+   "products": [
+    {
+     "name": "2B2C Digital Embedded Insurance Platform",
+     "description": "Platform that embeds custom insurance products into enterprise partners' digital channels for their customers and employees.",
+     "capabilities": [
+      "Product co-design with insurers",
+      "Embedded distribution via partner channels",
+      "Policy servicing and claims assistance"
+     ]
+    },
+    {
+     "name": "Sunshine Insurance Brokers",
+     "description": "Licensed insurance brokerage subsidiary that places business with insurers.",
+     "capabilities": [
+      "Licensed brokerage",
+      "Insurer placement",
+      "Commission-based distribution"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "health_medical",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2024-04",
+     "text": "Listed on Nasdaq (ZBAO) through an IPO of 2.5M Class A shares at $4.00, raising about $10M gross."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.zhibao-tech.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). IPO details, founder/CEO Botao Ma and the Sunshine Insurance Brokers subsidiary come from background knowledge. Scope doubt: this is a licensed brokerage that earns commissions from insurers rather than a pure software vendor; it is kept because its platform is offered as embedded-distribution infrastructure."
+  },
+  {
+   "cid": "c2444",
+   "name": "zizzl health",
+   "website": "https://www.zizzlhealth.com",
+   "status": "active",
+   "hq_city": "Portland",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "ICHRA and defined-contribution health benefits administration, enrollment and premium reimbursement for employers and benefits brokers.",
+   "problem": "Employers moving to ICHRA face compliance, enrollment and reimbursement complexity; zizzl administers allowances, individual-market enrollment and premium payments.",
+   "differentiators": "End-to-end ICHRA platform combining plan shopping, enrollment and premium reimbursement/payment, sold mainly through benefits brokers.",
+   "unique_angle": "Broker-channel ICHRA administration with built-in premium payment.",
+   "ai_approach": "None material; rules-based eligibility, affordability and reimbursement logic.",
+   "delivery": "SaaS platform with administration services",
+   "integrations": [
+    "Individual-market health carriers",
+    "Payroll systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ICHRA administration",
+     "description": "Design and compliance administration of employer ICHRA allowances.",
+     "capabilities": [
+      "Allowance class design",
+      "Affordability compliance",
+      "Employer reporting"
+     ]
+    },
+    {
+     "name": "Individual plan shopping and enrollment",
+     "description": "Employee shopping and enrollment in individual-market health plans.",
+     "capabilities": [
+      "Plan comparison",
+      "Carrier enrollment"
+     ]
+    },
+    {
+     "name": "Premium reimbursement and payment",
+     "description": "Reimbursement or direct payment of employee premiums from employer allowances.",
+     "capabilities": [
+      "Premium payments to carriers",
+      "Reimbursement processing",
+      "Payroll integration"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "broker_agency"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.zizzlhealth.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). Founders, founding year and funding are unknown. Product names are descriptive. Oregon location assumed from batch data (Portland). Alias: zizzl."
+  },
+  {
+   "cid": "c1842",
+   "name": "123Seguro",
+   "website": "https://www.123seguro.com",
+   "status": "active",
+   "hq_city": "Buenos Aires",
+   "hq_country": "Argentina",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private, venture-backed (round details unverified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Online insurance comparison and brokerage, plus a B2B2C embedded-insurance platform and APIs for banks, retailers and insurers in Latin America.",
+   "problem": "Latin American insurers have weak digital reach; 123Seguro sells their policies online and embeds them in partners' digital channels.",
+   "differentiators": "Pairs a consumer comparison brokerage with a white-label embedded platform and APIs for banks, retailers and fintechs.",
+   "unique_angle": "LatAm comparison broker reusing its stack as embedded-insurance infrastructure.",
+   "ai_approach": "Digital comparison and quoting; no material AI disclosed.",
+   "delivery": "Consumer web/app marketplace; APIs and white-label B2B2C platform",
+   "integrations": [
+    "Insurer quoting and issuance systems",
+    "Partner bank, retail and fintech channels"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Argentina",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "123Seguro marketplace",
+     "description": "Consumer comparison and online purchase of insurance from multiple insurers.",
+     "capabilities": [
+      "Auto and motorcycle quote comparison",
+      "Home and life cover",
+      "Online purchase and servicing"
+     ]
+    },
+    {
+     "name": "123Seguro B2B2C / embedded platform",
+     "description": "White-label journeys and APIs that let banks, retailers and other brands sell insurance to their customers.",
+     "capabilities": [
+      "Insurance APIs",
+      "White-label quote-and-buy",
+      "Multi-insurer product catalog"
+     ]
+    }
+   ],
+   "primary_category": "lead_gen_consumer_marketplaces",
+   "categories": [
+    "lead_gen_consumer_marketplaces",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.123seguro.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). Founding year, founders, funding and exact country footprint are unverified. Scope doubt: primarily a digital broker; included for its B2B2C embedded platform."
+  },
+  {
+   "cid": "c1849",
+   "name": "Acrisure Re",
+   "website": "https://www.acrisurere.com",
+   "status": "active",
+   "parent": "Acrisure",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Subsidiary of Acrisure (formerly Beach & Associates / Beach Group)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Reinsurance broking, catastrophe and actuarial analytics, capital advisory and program design for insurers and MGAs.",
+   "problem": "Insurers and MGAs need reinsurance capacity, optimised structures and cat-model insight; Acrisure Re places programs and gives analytics-driven structuring advice.",
+   "differentiators": "Mid-size reinsurance broker (ex-Beach) with in-house cat and actuarial analytics, backed by Acrisure's capital and distribution network, focused on regional carriers and MGAs.",
+   "unique_angle": "Ex-Beach reinsurance broker inside Acrisure's tech-led brokerage group.",
+   "ai_approach": "Actuarial and catastrophe-modelling analytics; no specific AI product disclosed.",
+   "delivery": "Advisory and broking services",
+   "integrations": [
+    "Vendor catastrophe models",
+    "Reinsurance markets (London, Bermuda, US)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "United States",
+    "Bermuda",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Treaty and Facultative Reinsurance Broking",
+     "description": "Design and placement of property, casualty and specialty reinsurance programs.",
+     "capabilities": [
+      "Treaty placement",
+      "Facultative placement",
+      "Market access in London, Bermuda and US"
+     ]
+    },
+    {
+     "name": "Analytics (catastrophe and actuarial)",
+     "description": "Cat modelling, actuarial analysis and portfolio optimisation behind reinsurance buying decisions.",
+     "capabilities": [
+      "Catastrophe modelling",
+      "Actuarial pricing and reserving support",
+      "Reinsurance structure optimisation"
+     ]
+    },
+    {
+     "name": "Capital Advisory",
+     "description": "Advice on capital, alternative capital and risk-transfer structures.",
+     "capabilities": [
+      "Capital modelling support",
+      "Alternative capital and ILS structures"
+     ]
+    },
+    {
+     "name": "MGA and Program Solutions",
+     "description": "Program design and capacity sourcing for MGAs and program administrators.",
+     "capabilities": [
+      "Program structuring",
+      "Capacity sourcing"
+     ]
+    }
+   ],
+   "primary_category": "actuarial_consulting_advisory",
+   "categories": [
+    "actuarial_consulting_advisory",
+    "ils_captives_alternative_capital"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "text": "Beach & Associates (Beach Group), acquired by Acrisure, was rebranded as Acrisure Re (date not confirmed in this session)."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.acrisurere.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). HQ conflict: batch data gives Grand Rapids (the Acrisure parent HQ), but the predecessor Beach & Associates was London-based, so London is used here (unverified). Scope doubt: this is a reinsurance broker; tagged for its analytics and advisory, which the ontology places under actuarial and risk consulting. Service-line names are descriptive."
+  },
+  {
+   "cid": "c1859",
+   "name": "Agency Height",
+   "website": "https://agencyheight.com",
+   "status": "active",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Insurance agent directory listings, agency website building and lead/digital marketing services for independent agencies.",
+   "problem": "Independent agencies lack online visibility and leads; Agency Height lists them in a consumer-facing directory and builds their marketing websites.",
+   "differentiators": "Bundles a consumer-facing agent directory with done-for-you agency websites and marketing for small independent agencies.",
+   "unique_angle": "Directory-plus-website bundle for small independent agencies.",
+   "ai_approach": "None material.",
+   "delivery": "Web directory, website builder (SaaS) and marketing services",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Insurance Agent Directory",
+     "description": "Consumer-facing directory where shoppers find local insurance agents.",
+     "capabilities": [
+      "Agency listings",
+      "Local search visibility",
+      "Consumer inquiries"
+     ]
+    },
+    {
+     "name": "Agency Website Builder",
+     "description": "Templated websites for insurance agencies.",
+     "capabilities": [
+      "Insurance website templates",
+      "Quote request forms",
+      "SEO basics"
+     ]
+    },
+    {
+     "name": "Lead and digital marketing services",
+     "description": "Marketing services that generate leads for agencies.",
+     "capabilities": [
+      "Lead generation",
+      "Online marketing"
+     ]
+    }
+   ],
+   "primary_category": "lead_gen_consumer_marketplaces",
+   "categories": [
+    "lead_gen_consumer_marketplaces"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://agencyheight.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). Very little public information exists; the profile is mostly derived from the batch one-liner. Founding, size, ownership and HQ city are unknown. Lines are assumed typical personal lines."
+  },
+  {
+   "cid": "c1862",
+   "name": "Agency VA",
+   "website": "https://www.agencyva.com",
+   "status": "active",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Offshore virtual assistants for insurance agencies handling servicing, quoting, renewals and back-office tasks.",
+   "problem": "Agencies face high staffing costs and turnover in service roles; Agency VA supplies trained offshore assistants at lower cost.",
+   "differentiators": "Insurance-trained offshore staff familiar with agency management systems, comparative raters and carrier portals, placed as dedicated assistants.",
+   "unique_angle": "Dedicated insurance-trained offshore assistants for independent agencies.",
+   "ai_approach": "None; people-based staffing.",
+   "delivery": "Managed staffing service (remote virtual assistants)",
+   "integrations": [
+    "Agency management systems",
+    "Carrier portals and comparative raters"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Insurance Virtual Assistants",
+     "description": "Dedicated remote assistants who do agency servicing and back-office work.",
+     "capabilities": [
+      "Policy servicing and endorsements",
+      "Quoting and remarketing",
+      "Renewal processing",
+      "Data entry and AMS upkeep"
+     ]
+    }
+   ],
+   "primary_category": "bpo_outsourcing",
+   "categories": [
+    "bpo_outsourcing"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.agencyva.com"
+   ],
+   "notes": "The website could not be reached from this session (network blocked). The profile is mostly derived from the batch one-liner. Offshore staffing location, founding, size and HQ city are unknown."
+  }
+ ]
+}
