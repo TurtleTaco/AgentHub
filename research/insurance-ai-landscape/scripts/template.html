@@ -209,6 +209,7 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
 #domDetail .chip { white-space: normal; }
 .more-row { display: flex; justify-content: center; padding-top: 10px; }
 #loadStatus { margin: 0 0 12px; }
+.tk-ev { color: var(--muted); }
 </style>
 </head>
 <body>
@@ -456,7 +457,7 @@ const sortByRaised = (a, b) => scale(b) - scale(a) || a.name.localeCompare(b.nam
     [fmtM(indep.reduce((a, c) => a + (c.total_raised_usd_m || 0), 0)), 'Disclosed VC funding'],
   ];
   $('#kpis').innerHTML = kpis.map(k => `<div class="kpi"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join('');
-  $('#takeaways').innerHTML = (DATA.takeaways || []).map((t, i) => `<li><span class="b">${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span></li>`).join('');
+  $('#takeaways').innerHTML = (DATA.takeaways || []).map((t, i) => `<li><span class="b">${String(i + 1).padStart(2, '0')}</span><span>${typeof t === 'string' ? esc(t) : `<b>${esc(t.title)}</b> <span class="tk-ev">${esc(t.evidence)}</span>`}</span></li>`).join('');
   const drows = DATA.domains.map(d => ({ label: d.short || d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: `${d.count}` })).sort((a, b) => b.total - a.total);
   barRows($('#domainBars'), drows, { onClick: r => { pendingDomain = r.id; location.hash = 'map'; } });
   barRows($('#kindBars'), s.by_kind.filter(r => r[1]).map(r => ({ label: kindName(r[0]), value: r[1], color: r[0] === 'ai_native' ? 'var(--ai)' : undefined })));
