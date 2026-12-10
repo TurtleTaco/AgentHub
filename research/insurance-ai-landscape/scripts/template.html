@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Insurance AI Atlas</title>
+<meta name="claude:search" content="An interactive atlas of AI and core-software vendors that sell to insurers. Browse a mind map of 14 problem domains and 94 categories, see where vendors crowd or leave white space, search and filter a directory of company profiles with products and funding, and read a plain-language primer on how insurance works, domain by domain. Looks like a research dashboard with tabs, charts, a radial tree and a company drawer; a market map or landscape study.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <style>
 /* Layout: sticky top bar with tab index; each view is a single column of panels; company details open in a right-hand drawer */
 :root {
@@ -207,6 +207,8 @@ details summary { cursor: pointer; font-weight: 600; }
 .chip.wrap { white-space: normal; max-width: 100%; }
 details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
 #domDetail .chip { white-space: normal; }
+.more-row { display: flex; justify-content: center; padding-top: 10px; }
+#loadStatus { margin: 0 0 12px; }
 </style>
 </head>
 <body>
@@ -225,6 +227,7 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
 </header>
 
 <main>
+<p class="count-line" id="loadStatus" role="status">Loading company profiles…</p>
   <section class="view" id="view-overview">
     <div>
       <h2 style="font-size:20px">The insurance enterprise-software market at a glance</h2>
@@ -334,6 +337,7 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
       </div>
       <p class="count-line" id="dirCount"></p>
       <div class="table-wrap" style="max-height:72vh"><table><thead><tr><th>Company</th><th>Main focus</th><th>AI posture</th><th>HQ</th><th class="r">Founded</th><th>Stage</th><th class="r">Raised</th><th>Team</th></tr></thead><tbody id="dirBody"></tbody></table></div>
+      <div class="more-row"><button class="btn" type="button" id="dirMore" hidden>Show more</button></div>
     </div>
   </section>
 
@@ -378,8 +382,10 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
 <div class="backdrop" id="backdrop" hidden></div>
 <aside class="drawer" id="drawer" hidden aria-modal="true" role="dialog" aria-labelledby="dName"></aside>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
 <script>
-const DATA = __DATA__;
+const EMBEDDED = __DATA__;
+function atlasMain(DATA) {
 const $ = (s, el = document) => el.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const byId = new Map(DATA.companies.map(c => [c.cid, c]));
@@ -662,16 +668,19 @@ function ensureDir() {
   $('#flob').innerHTML = opt(DATA.stats.by_line.map(r => [r[0], r[0]]), 'All lines');
   $('#freg').innerHTML = opt(DATA.stats.by_region.map(r => [r[0], r[0]]), 'All regions');
   $('#fstg').innerHTML = opt(DATA.stats.by_stage.filter(r => r[1]).map(r => [r[0], r[0]]), 'All stages');
-  ['fq', 'fdom', 'fkind', 'fcus', 'flob', 'freg', 'fstg', 'fsort'].forEach(id => $('#' + id).addEventListener('input', renderDir));
+  ['fq', 'fdom', 'fkind', 'fcus', 'flob', 'freg', 'fstg', 'fsort'].forEach(id => $('#' + id).addEventListener('input', () => { dirLimit = DIR_PAGE; renderDir(); }));
+  $('#dirMore').addEventListener('click', () => { dirLimit += DIR_PAGE; renderDir(); });
   renderDir();
 }
+const DIR_PAGE = 200; let dirLimit = DIR_PAGE;
 function renderDir() {
   const q = $('#fq').value.trim().toLowerCase(), dom = $('#fdom').value, kind = $('#fkind').value, cus = $('#fcus').value, lob = $('#flob').value, reg = $('#freg').value, stg = $('#fstg').value, sort = $('#fsort').value;
   let l = DATA.companies.filter(c => (!dom || c.domains.includes(dom)) && (!kind || c.kind === kind) && (!cus || (c.buyers || []).includes(cus)) && (!lob || (c.lines || []).includes(lob)) && (!reg || c.region === reg) && (!stg || c.stage === stg) && (!q || c._s.includes(q)));
   const sorters = { name: (a, b) => a.name.localeCompare(b.name), raised: sortByRaised, founded: (a, b) => (b.founded || 0) - (a.founded || 0), breadth: (a, b) => b.categories.length - a.categories.length };
   l.sort(sorters[sort]);
-  $('#dirCount').textContent = `${l.length} of ${DATA.companies.length} companies`;
-  $('#dirBody').innerHTML = l.map(c => `<tr data-cid="${c.cid}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill acq">acq.</span>' : ''}</td>
+  $('#dirCount').textContent = `${l.length} of ${DATA.companies.length} companies` + (l.length > dirLimit ? ` · showing first ${dirLimit}` : '');
+  const more = $('#dirMore'); more.hidden = l.length <= dirLimit; more.textContent = `Show ${Math.min(DIR_PAGE, l.length - dirLimit)} more`;
+  $('#dirBody').innerHTML = l.slice(0, dirLimit).map(c => `<tr data-cid="${c.cid}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill acq">acq.</span>' : ''}</td>
     <td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${c.kind === 'ai_native' ? '<span class="pill ai">AI-native</span>' : esc(kindName(c.kind))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${c.founded || '—'}</td><td>${esc(c.stage)}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td><td class="mono">${esc(c.employees_bin)}</td></tr>`).join('');
   $('#dirBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
 }
@@ -780,5 +789,24 @@ function ensureMethod() {
 }
 
 show(location.hash.slice(1));
+}
+(async () => {
+  const st = document.getElementById('loadStatus');
+  if (EMBEDDED) { st.remove(); atlasMain(EMBEDDED); return; }
+  try {
+    const r = await fetch('atlas_data.json');
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const total = +r.headers.get('content-length') || 0, reader = r.body.getReader(), parts = [];
+    let got = 0;
+    for (;;) {
+      const { done, value } = await reader.read(); if (done) break;
+      parts.push(value); got += value.length;
+      st.textContent = `Loading company profiles: ${(got / 1048576).toFixed(1)} MB` + (total ? ` of ${(total / 1048576).toFixed(1)} MB` : ' received');
+    }
+    const buf = new Uint8Array(got); let o = 0; parts.forEach(p => { buf.set(p, o); o += p.length; });
+    const data = JSON.parse(new TextDecoder().decode(buf));
+    st.remove(); atlasMain(data);
+  } catch (e) { st.textContent = 'Could not load the company data (' + e.message + '). Reload the page to try again.'; }
+})();
 </script>
 </body></html>

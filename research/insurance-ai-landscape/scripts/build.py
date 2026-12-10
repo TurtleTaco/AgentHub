@@ -6,9 +6,9 @@ Inputs (all under research/insurance-ai-landscape/):
   ontology/ontology.json       domains -> categories, facets, tagging_rules
   domains/industry.json        {domains:[...], cross:{...}} for the Industry 101 tab
   ontology/takeaways.json      optional list of takeaway strings
-Outputs: atlas.html, profiles/companies.csv, ontology/mindmap.json, data/atlas_data.json
+Outputs: atlas.html (self-contained), artifact/index.html (fetches atlas_data.json), profiles/companies.csv, ontology/mindmap.json, data/atlas_data.json
 """
-import json, csv, re, sys, os, itertools, datetime
+import json, os, csv, re, sys, os, itertools, datetime
 from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
@@ -198,6 +198,9 @@ def main():
     payload = json.dumps(DATA, ensure_ascii=False).replace('</script', '<\\/script')
     html = tpl.replace('__DATA__', payload, 1)
     open(P('atlas.html'), 'w').write(html)
+    # artifact build: small page that fetches data/atlas_data.json (published beside it as atlas_data.json)
+    os.makedirs(P('artifact'), exist_ok=True)
+    open(P('artifact', 'index.html'), 'w').write(tpl.replace('__DATA__', 'null', 1))
     # mind map json
     mm = {'name': 'Insurance tech', 'children': [{'name': d['name'], 'id': d['id'], 'children': [{'name': c['name'], 'id': c['id'], 'children': [{'name': x['name'], 'cid': x['cid'], 'primary': x['primary'] == c['id']} for x in out if c['id'] in x['categories']]} for c in d['categories']]} for d in domains]}
     json.dump(mm, open(P('ontology', 'mindmap.json'), 'w'), ensure_ascii=False, indent=1)
