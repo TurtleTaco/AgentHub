@@ -1,0 +1,907 @@
+{
+ "id": "health_payer_ops",
+ "name": "Health insurance (payer) operations",
+ "summary": "Health insurers (\"payers\") take premiums from employers, individuals and governments (Medicare, Medicaid) and pay doctors, hospitals and pharmacies for their members' care. In practice the business is very large-scale transaction processing: billions of claims a year. Profit depends on two things: keeping medical costs in check and keeping admin costs low, because the law makes plans spend at least 80-85 cents of every premium dollar on care (the \"medical loss ratio\"; some states set higher floors for Medicaid plans). In the US, total health spending was about $4.9T in 2023 and roughly $5.3T in 2024 (CMS national health expenditure data, from background knowledge), so even small accuracy gains are worth billions.",
+ "roles": [
+  "Enrollment & eligibility specialist: loads member files, fixes eligibility errors",
+  "Provider network manager / contract negotiator: sets prices with hospitals and doctor groups",
+  "Credentialing specialist: checks providers' licenses and sanctions",
+  "Underwriter / product manager: quotes and prices employer groups and stop-loss, designs plan benefits",
+  "Benefit configuration analyst: turns plan documents into rules in the claims system",
+  "Claims examiner / processor: works 'pended' claims (claims the system could not pay automatically)",
+  "Utilization management (UM) nurse: reviews prior-authorization requests against clinical criteria",
+  "Medical director: the physician who must sign medical-necessity denials",
+  "Care manager (RN or social worker): coaches high-risk members",
+  "Risk adjustment coder (often a certified CRC): confirms diagnosis codes in medical charts",
+  "Payment integrity analyst / SIU investigator (special investigations unit, i.e. the fraud team)",
+  "Quality / Stars analyst: tracks HEDIS measures and Medicare Star Ratings",
+  "Member services representative: call center for benefits and claim status",
+  "Pharmacist / formulary manager: sits on the P&T (pharmacy and therapeutics) committee",
+  "Actuary / healthcare economist: prices premiums, prepares Medicare Advantage bids, estimates IBNR (incurred-but-not-reported claims)",
+  "Compliance officer: CMS, state and HIPAA rules"
+ ],
+ "kpis": [
+  "Medical loss ratio (MLR): share of premium spent on care. ACA minimum is 80% (individual/small group) or 85% (large group); Medicare Advantage also uses 85%",
+  "Admin cost PMPM (per member per month)",
+  "Auto-adjudication / first-pass rate: share of claims paid with no human touch",
+  "Claims turnaround and prompt-pay compliance (state deadlines for clean claims)",
+  "Claims payment accuracy / financial accuracy",
+  "Prior auth turnaround (CMS deadlines for MA, Medicaid and CHIP: 72h urgent / 7 days standard from 2026), auto-approval rate, overturn rate on appeal",
+  "Payment integrity savings and ROI (dollars avoided or recovered vs vendor fees)",
+  "Risk score (RAF) accuracy and RADV audit error rate",
+  "Medicare Star Rating (4+ stars earns bonus payments) and HEDIS quality scores",
+  "Member experience: CAHPS survey scores, NPS, call average handle time, first-call resolution",
+  "Provider directory accuracy and network adequacy",
+  "Pharmacy: drug cost PMPM, generic dispensing rate, rebate yield"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Network contracting & provider data",
+   "what_happens": "Before a plan is sold, the payer builds a 'network', meaning the doctors and hospitals members can use at contracted prices. It negotiates fee schedules (often set as a % of Medicare rates) or value-based contracts (shared savings or risk). It credentials providers (verifies licenses, board certification and sanctions, re-checked roughly every 3 years). It also maintains the provider directory members use.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Contract modeling & reimbursement pricing engines",
+     "example_vendors": [
+      "Cognizant TriZetto NetworX",
+      "HealthEdge Source (formerly Burgess)",
+      "Optum",
+      "Gainwell"
+     ]
+    },
+    {
+     "tool_type": "Credentialing & provider data management",
+     "example_vendors": [
+      "CAQH ProView",
+      "symplr",
+      "HealthStream (VerityStream / CredentialStream)",
+      "Availity"
+     ]
+    },
+    {
+     "tool_type": "Network adequacy / geo-access analysis",
+     "example_vendors": [
+      "Quest Analytics",
+      "Optum"
+     ]
+    },
+    {
+     "tool_type": "Price-transparency rate benchmarking (from public machine-readable files)",
+     "example_vendors": [
+      "Turquoise Health",
+      "Serif Health"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML provider-directory accuracy / roster data cleansing",
+     "example_vendors": [
+      "HiLabs",
+      "Veda Data Solutions",
+      "Ribbon Health (H1)",
+      "CAQH"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Automated credentialing (verification bots + ML)",
+     "example_vendors": [
+      "Medallion",
+      "Verifiable",
+      "Andros",
+      "Assured"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI contract and rate analytics (extract terms, model rate scenarios)",
+     "example_vendors": [
+      "Clarify Health",
+      "Turquoise Health",
+      "Cognizant"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Directories are often inaccurate. The No Surprises Act (2022) requires verifying them every 90 days",
+    "Provider data arrives as spreadsheets/rosters in inconsistent formats",
+    "Credentialing backlogs can delay new providers by months"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Product design, pricing, underwriting & benefit configuration",
+   "what_happens": "Product teams and actuaries design each plan (deductibles, copays, covered services, network tier, drug formulary) and price premiums from past claims plus expected cost trend. Fully insured commercial and ACA rates are filed with state regulators. Medicare Advantage plans submit a bid and plan benefit package to CMS by the first Monday in June for the following year. Medicaid plans receive state-set capitation rates certified as actuarially sound. Large employer groups are underwritten on their own claims history, while ACA individual and small-group prices may vary only by age, tobacco, area and family size. Self-funded employers buy stop-loss cover. Once plans are sold, benefit configuration analysts translate plan documents (Summary of Benefits and Coverage, Evidence of Coverage) into rules in the claims system before Jan 1, and member materials are produced.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Actuarial pricing, trend and bid models (and actuarial consultants)",
+     "example_vendors": [
+      "Milliman (Health Cost Guidelines, MedInsight)",
+      "Optum",
+      "SAS",
+      "Wakely",
+      "Oliver Wyman"
+     ]
+    },
+    {
+     "tool_type": "Group quoting, rating & broker distribution",
+     "example_vendors": [
+      "Salesforce",
+      "Ideon",
+      "Majesco"
+     ]
+    },
+    {
+     "tool_type": "Benefit configuration in the core admin system",
+     "example_vendors": [
+      "Cognizant TriZetto Facets / QNXT",
+      "HealthEdge HealthRules Payer",
+      "Epic Tapestry"
+     ]
+    },
+    {
+     "tool_type": "Member document generation (SBC, EOC, ANOC, ID cards)",
+     "example_vendors": [
+      "Messagepoint",
+      "Smart Communications",
+      "OpenText Exstream",
+      "Quadient"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML group health and stop-loss underwriting",
+     "example_vendors": [
+      "Gradient AI"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI benefit-configuration and plan-document assistants (read plan documents, draft configuration, compare plan years)",
+     "example_vendors": [
+      "Cognizant (TriZetto AI Gateway)",
+      "HealthEdge",
+      "Messagepoint"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "MA bids and commercial rate filings rely on claims data that is already 1-2 years old",
+    "Utilization and specialty/GLP-1 drug trend outran pricing in 2024-25, squeezing margins at several large insurers (background knowledge)",
+    "Hundreds of plan variants must be configured and tested before Jan 1 each year"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Enrollment, eligibility & premium billing",
+   "what_happens": "Members arrive through several channels: employer groups (EDI 834 enrollment files), ACA exchanges, Medicare Advantage (enrollment confirmed with CMS) or state Medicaid files. Ops loads and reconciles the files, issues ID cards and bills premiums. For self-funded employers, where the payer only administers the plan (ASO), it bills admin fees instead. It also answers providers' real-time eligibility checks (EDI 270/271).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Core admin processing system (CAPS: master system for members, benefits, providers, claims)",
+     "example_vendors": [
+      "Cognizant TriZetto Facets / QNXT",
+      "HealthEdge HealthRules Payer",
+      "Epic Tapestry (provider-sponsored plans)",
+      "Gainwell (state Medicaid MMIS)",
+      "Plexis / HealthAxis"
+     ]
+    },
+    {
+     "tool_type": "EDI gateways & clearinghouses",
+     "example_vendors": [
+      "Edifecs (Cotiviti)",
+      "Availity",
+      "Optum (Change Healthcare)",
+      "Smart Data Solutions"
+     ]
+    },
+    {
+     "tool_type": "Exchange / Medicare enrollment & premium billing",
+     "example_vendors": [
+      "Softheon",
+      "Convey Health Solutions",
+      "HealthEdge"
+     ]
+    },
+    {
+     "tool_type": "Broker / sales CRM",
+     "example_vendors": [
+      "Salesforce",
+      "Microsoft Dynamics 365",
+      "Pega"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Intelligent document processing (OCR + ML on paper applications and forms)",
+     "example_vendors": [
+      "Hyperscience",
+      "ABBYY",
+      "Google Document AI",
+      "Indico Data"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "ML identity resolution / master data matching (duplicate members, file discrepancies)",
+     "example_vendors": [
+      "Verato",
+      "Informatica (CLAIRE; now Salesforce)",
+      "Reltio"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI virtual assistants for eligibility and benefit questions",
+     "example_vendors": [
+      "Salesforce Agentforce",
+      "Google Cloud Contact Center AI",
+      "Microsoft (Nuance)",
+      "Amazon Connect"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Eligibility errors cascade into wrongly denied or wrongly paid claims",
+    "Retroactive terminations force claim reprocessing and clawbacks",
+    "Medicaid redeterminations (2023-24 'unwinding') caused mass churn",
+    "The July 2025 federal budget law (OBBBA) adds Medicaid work requirements and 6-monthly redeterminations for expansion adults from about the end of 2026, which means more churn (background knowledge)"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Prior authorization (PA) & utilization management (UM)",
+   "what_happens": "For costly care (MRI, surgery, specialty drugs, inpatient stays), the provider asks permission first. UM nurses check the request against medical-necessity criteria. A denial must be made by a physician or other appropriate clinician, usually a medical director. Inpatient stays get 'concurrent review' while the patient is admitted. Many plans delegate imaging, oncology and similar areas to specialty benefit managers. Under CMS rule 0057-F, MA, Medicaid and CHIP plans must decide in 72h (urgent) or 7 days (standard) and publicly report PA metrics from 2026, and FHIR prior-auth APIs (also required for exchange plans) are due from 2027. Separately, CMS's WISeR model (from Jan 2026) has tech vendors run AI-assisted prior authorization for selected services in traditional Medicare in six states.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Clinical criteria content (medical-necessity guidelines)",
+     "example_vendors": [
+      "Optum InterQual",
+      "MCG Health"
+     ]
+    },
+    {
+     "tool_type": "UM / authorization workflow platforms",
+     "example_vendors": [
+      "HealthEdge GuidingCare",
+      "ZeOmega Jiva",
+      "Zyter|TruCare",
+      "Salesforce Health Cloud",
+      "Pega",
+      "Medecision"
+     ]
+    },
+    {
+     "tool_type": "Provider portals & electronic PA (ePA) exchange",
+     "example_vendors": [
+      "Availity",
+      "Optum (Change Healthcare)",
+      "CoverMyMeds",
+      "Surescripts"
+     ]
+    },
+    {
+     "tool_type": "Outsourced specialty benefit managers",
+     "example_vendors": [
+      "Evolent",
+      "EviCore (Cigna)",
+      "Carelon (Elevance)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI PA auto-approval: reads clinical notes, matches criteria, approves; routes possible denials to clinicians",
+     "example_vendors": [
+      "Cohere Health",
+      "Availity (AuthAI)",
+      "Anterior",
+      "Humata Health",
+      "Basys.ai"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Criteria automation built into guideline tools",
+     "example_vendors": [
+      "Optum InterQual AutoReview",
+      "MCG Cite AutoAuth"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Predictive concurrent review (inpatient level-of-care / length-of-stay prediction)",
+     "example_vendors": [
+      "Xsolis",
+      "Optum"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Heavy provider burden. Faxes and phone calls are still common",
+    "Public and legal backlash over algorithmic denials (2023 suits over UnitedHealth/naviHealth nH Predict and Cigna PxDx)",
+    "States such as California (SB 1120, 2024) require a physician, not an algorithm, to make medical-necessity denials",
+    "KFF: MA insurers denied 7.7% of ~53M PA requests in 2024 (up from 6.4% in 2023). Only 11.5% of denials were appealed, but 80.7% of appeals were partly or fully overturned",
+    "CMS's WISeR model pays vendors a share of averted spending, which drew criticism and a House bill to repeal it (Nov 2025)"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Claims intake & adjudication",
+   "what_happens": "Providers submit claims (EDI 837 via a clearinghouse; paper forms are scanned and OCR'd). The claims engine checks eligibility, benefits, authorization and coding edits. It then prices the claim against the contract and computes member cost-share (deductible, copay). Clean claims pay automatically (auto-adjudication). The rest 'pend' for examiners. Payment goes to the provider with a remittance (EDI 835), and the member gets an EOB (explanation of benefits).",
+   "non_ai_tools": [
+    {
+     "tool_type": "CAPS claims engines",
+     "example_vendors": [
+      "Cognizant TriZetto Facets / QNXT",
+      "HealthEdge HealthRules Payer",
+      "Epic Tapestry",
+      "Gainwell (Medicaid MMIS)"
+     ]
+    },
+    {
+     "tool_type": "Code groupers & pricers (DRG/APC, Medicare pricers)",
+     "example_vendors": [
+      "Solventum (formerly 3M HIS)",
+      "Optum EASYGroup",
+      "HealthEdge Source"
+     ]
+    },
+    {
+     "tool_type": "Claims intake: clearinghouse and paper-to-EDI conversion",
+     "example_vendors": [
+      "Availity",
+      "Optum (Change Healthcare)",
+      "Smart Data Solutions"
+     ]
+    },
+    {
+     "tool_type": "Out-of-network repricing / cost management",
+     "example_vendors": [
+      "Claritev (formerly MultiPlan)",
+      "Zelis",
+      "Optum"
+     ]
+    },
+    {
+     "tool_type": "Provider payment & remittance",
+     "example_vendors": [
+      "Zelis",
+      "ECHO Health",
+      "InstaMed (J.P. Morgan)"
+     ]
+    },
+    {
+     "tool_type": "RPA bots (rules-based) for pended-claim rework",
+     "example_vendors": [
+      "UiPath",
+      "Automation Anywhere",
+      "Microsoft Power Automate",
+      "Blue Prism (SS&C)"
+     ]
+    },
+    {
+     "tool_type": "Claims processing BPO (outsourcing)",
+     "example_vendors": [
+      "Cognizant",
+      "Conduent",
+      "Sagility",
+      "Genpact",
+      "EXL"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML / agentic AI for pend triage and resolution (predict pend reason, route, auto-resolve)",
+     "example_vendors": [
+      "UiPath",
+      "Pega",
+      "Automation Anywhere",
+      "Cognizant"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Intelligent document processing for paper claims and attachments",
+     "example_vendors": [
+      "Smart Data Solutions",
+      "Hyperscience",
+      "ABBYY"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI examiner copilots & benefit-configuration assistants (plan docs to system rules, pend explanations)",
+     "example_vendors": [
+      "Cognizant (TriZetto AI Gateway)",
+      "HealthEdge",
+      "EXL",
+      "Sagility"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Benefit configuration mistakes cause systematic mispayments",
+    "Legacy (often mainframe) claims systems are slow to change",
+    "Prompt-pay laws impose interest penalties on late claims",
+    "The Feb 2024 Change Healthcare cyberattack disrupted claims flows nationwide",
+    "No Surprises Act independent dispute resolution (IDR) volume for out-of-network claims far exceeds forecasts, and providers win most disputes (background knowledge)"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Payment integrity & fraud, waste and abuse (FWA)",
+   "what_happens": "This step catches overpayments before payment (prepay) or recovers them afterward (postpay). Work includes code-editing rules (bundling, NCCI edits), DRG validation (checking the hospital billed the right diagnosis group), itemized bill review, and COB (coordination of benefits: which insurer pays first). It also covers subrogation (recovering costs from an at-fault third party) and fraud investigations by the SIU. Vendors are often paid a % of savings.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Rules-based claim code-editing engines",
+     "example_vendors": [
+      "Optum",
+      "Lyric (formerly ClaimsXten)",
+      "Cotiviti",
+      "Zelis"
+     ]
+    },
+    {
+     "tool_type": "Recovery services: COB, subrogation, audits (contingency fee)",
+     "example_vendors": [
+      "Gainwell (HMS)",
+      "Machinify (Rawlings, Performant)",
+      "Optum (Equian)",
+      "Cotiviti"
+     ]
+    },
+    {
+     "tool_type": "SIU case management",
+     "example_vendors": [
+      "Pega",
+      "Salesforce"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML anomaly detection for FWA (provider outliers, billing schemes)",
+     "example_vendors": [
+      "Codoxo",
+      "SAS",
+      "Shift Technology",
+      "Alivia Analytics",
+      "Optum"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "AI/NLP prepay clinical review (DRG validation, itemized bills, medical records)",
+     "example_vendors": [
+      "Machinify",
+      "Cotiviti",
+      "Alaffia Health",
+      "Codoxo",
+      "Optum"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Prepay holds and record requests anger providers",
+    "Several vendors chase the same dollars; contingency fees draw scrutiny",
+    "Fraud is estimated at about 3% (some estimates up to 10%) of US health spending (NHCAA, from background knowledge)"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Risk adjustment & quality reporting (Stars/HEDIS)",
+   "what_happens": "In Medicare Advantage (and Medicaid managed care), the government pays plans more for sicker members. In the ACA market, risk adjustment instead moves money from plans with healthier members to plans with sicker ones. In MA the payment is based on documented diagnoses grouped into HCCs (hierarchical condition categories). Plans pull medical charts, code diagnoses, run in-home health assessments and submit encounter data. CMS RADV audits (risk adjustment data validation) claw back payments for diagnoses the charts do not support. Plans also report HEDIS quality measures, which feed Medicare Star Ratings and bonus payments.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Medical record retrieval",
+     "example_vendors": [
+      "Datavant (Ciox)",
+      "Reveleer",
+      "Episource"
+     ]
+    },
+    {
+     "tool_type": "HEDIS quality-measure engines (NCQA-certified) & Stars analytics",
+     "example_vendors": [
+      "Inovalon",
+      "Cotiviti",
+      "Optum"
+     ]
+    },
+    {
+     "tool_type": "Encounter data submission to CMS/states",
+     "example_vendors": [
+      "Edifecs (Cotiviti)",
+      "Inovalon",
+      "Gainwell"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "NLP/AI-assisted coding & chart review (find and confirm HCC diagnoses)",
+     "example_vendors": [
+      "Datavant (formerly Apixio)",
+      "Episource",
+      "Reveleer",
+      "Optum",
+      "Cotiviti"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "ML 'suspecting' and care-gap prediction (likely undocumented conditions, open quality gaps)",
+     "example_vendors": [
+      "Inovalon",
+      "Cotiviti",
+      "Arcadia",
+      "Innovaccer"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "AI audit-defense / two-way review (flag unsupported codes for deletion)",
+     "example_vendors": [
+      "RAAPID",
+      "Reveleer",
+      "Datavant (formerly Apixio)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "CMS expanded RADV in May 2025 to audit every eligible MA contract each year",
+    "A federal court in Texas vacated CMS's 2023 RADV rule in Humana's lawsuit (Sept 2025), which clouds extrapolated clawbacks (background knowledge, not verified this session)",
+    "The CMS V28 risk model (phased in 2024-26) removed about 2,000 diagnosis codes from payment (background knowledge)",
+    "Chart retrieval from provider offices is slow and costly",
+    "DOJ False Claims Act scrutiny of aggressive coding"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Care management, member services & appeals",
+   "what_happens": "Models rank members by risk. Nurses and social workers then manage high-risk members: chronic disease, post-discharge transitions, maternity, behavioral health. Outreach teams close care gaps (e.g. overdue screenings). The member services call center handles benefit, claim-status and ID-card calls. A separate grievances & appeals (G&A) team handles complaints and disputed denials under strict regulatory deadlines.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Care management platforms",
+     "example_vendors": [
+      "HealthEdge GuidingCare",
+      "ZeOmega Jiva",
+      "Salesforce Health Cloud",
+      "Medecision",
+      "Innovaccer"
+     ]
+    },
+    {
+     "tool_type": "Actuarial / statistical risk groupers (case-mix and cost prediction)",
+     "example_vendors": [
+      "Johns Hopkins ACG System",
+      "Milliman (MARA)"
+     ]
+    },
+    {
+     "tool_type": "Contact center & CRM",
+     "example_vendors": [
+      "Genesys",
+      "NICE",
+      "Salesforce",
+      "Microsoft Dynamics 365"
+     ]
+    },
+    {
+     "tool_type": "Grievance & appeals workflow",
+     "example_vendors": [
+      "Pega",
+      "Salesforce",
+      "HealthEdge"
+     ]
+    },
+    {
+     "tool_type": "Digital member engagement / outreach",
+     "example_vendors": [
+      "HealthEdge Wellframe",
+      "Icario",
+      "mPulse"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML predictive risk stratification (who needs outreach, rising-risk detection)",
+     "example_vendors": [
+      "Innovaccer",
+      "Arcadia",
+      "Optum",
+      "Lightbeam Health",
+      "Health Catalyst"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI agent-assist & call summarization in member/provider call centers",
+     "example_vendors": [
+      "NICE",
+      "Genesys",
+      "Google Cloud Contact Center AI",
+      "Microsoft (Nuance)",
+      "Salesforce"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI care-manager copilots & AI voice agents for outreach",
+     "example_vendors": [
+      "Innovaccer",
+      "Hippocratic AI",
+      "Salesforce Agentforce",
+      "Microsoft"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Members are hard to reach (stale phone numbers and addresses)",
+    "Care managers spend much of their time on documentation",
+    "Low enrollment in programs blunts savings",
+    "Appeals volume rises as PA scrutiny grows"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Pharmacy benefits (PBM)",
+   "what_happens": "Most payers outsource drugs to a PBM (pharmacy benefit manager). The largest PBMs are owned by insurers: CVS Caremark (CVS/Aetna), Express Scripts (Cigna) and OptumRx (UnitedHealth); Elevance runs CarelonRx. The PBM adjudicates pharmacy claims in real time at the counter (NCPDP standard, sub-second). It manages the formulary (the covered-drug list and its cost tiers), drug PA and step therapy (try a cheaper drug first), negotiates manufacturer rebates, and runs specialty pharmacy. The Big 3 PBMs handle roughly 80% of US prescriptions (FTC interim report, July 2024, from background knowledge).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Pharmacy benefit managers",
+     "example_vendors": [
+      "CVS Caremark",
+      "Express Scripts (Evernorth)",
+      "OptumRx",
+      "CarelonRx",
+      "Prime Therapeutics",
+      "Navitus"
+     ]
+    },
+    {
+     "tool_type": "Pharmacy claims adjudication platforms",
+     "example_vendors": [
+      "Judi Health (formerly Capital Rx; Judi platform)",
+      "MedImpact",
+      "Abarca",
+      "SS&C Health (formerly DST/Argus)",
+      "Prime Therapeutics"
+     ]
+    },
+    {
+     "tool_type": "Drug data compendia & formulary tools",
+     "example_vendors": [
+      "First Databank",
+      "Medi-Span (Wolters Kluwer)",
+      "Gold Standard (Elsevier)"
+     ]
+    },
+    {
+     "tool_type": "Drug electronic prior authorization",
+     "example_vendors": [
+      "CoverMyMeds (McKesson)",
+      "Surescripts"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI drug-PA automation (auto-approve from EHR data)",
+     "example_vendors": [
+      "CoverMyMeds",
+      "Surescripts",
+      "Banjo Health",
+      "Optum"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "ML drug-spend forecasting, specialty/GLP-1 management & pharmacy FWA",
+     "example_vendors": [
+      "Archimedes",
+      "Evernorth",
+      "OptumRx",
+      "Codoxo"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Opaque rebates and spread pricing (FTC scrutiny, lawsuits)",
+    "Surging GLP-1 and specialty drug costs",
+    "Split medical vs pharmacy benefit: infused drugs are billed on medical claims",
+    "The IRA Part D redesign (2025 $2,000 out-of-pocket cap) shifted more cost to plans"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Core admin processing system (CAPS): Cognizant TriZetto Facets / QNXT, HealthEdge HealthRules Payer, Epic Tapestry (provider-sponsored plans), Gainwell / Conduent MMIS (Medicaid), plus many homegrown mainframe systems",
+  "Provider data management / credentialing database (often CAQH-fed)",
+  "UM and care management platform (e.g. HealthEdge GuidingCare, ZeOmega Jiva)",
+  "PBM pharmacy claims platform (usually at the outsourced PBM)",
+  "EDI gateway / transaction hub (e.g. Edifecs, now part of Cotiviti)",
+  "Enterprise claims data warehouse / lakehouse (Snowflake, Databricks, Teradata)",
+  "CRM / contact center (Salesforce Health Cloud, Microsoft Dynamics)",
+  "CMS-facing records: MARx enrollment, encounter data (EDS), risk-score reports"
+ ],
+ "data_inputs": [
+  "HIPAA EDI X12 transactions: 834 enrollment, 270/271 eligibility, 278 prior auth, 837 claims, 276/277 claim status, 835 remittance",
+  "NCPDP pharmacy claims",
+  "HL7 FHIR APIs: Patient Access (first required by CMS-9115-F in 2021), plus Provider Access, Payer-to-Payer and Prior Auth APIs added by CMS-0057-F (due Jan 2027)",
+  "Medical records and clinical notes (PDFs, faxes, EHR extracts)",
+  "Codes: ICD-10-CM diagnoses, CPT/HCPCS procedures, DRGs, NDC drug codes",
+  "Provider contracts, fee schedules, rosters",
+  "Clinical criteria (InterQual, MCG)",
+  "Hospital ADT feeds (admit/discharge/transfer alerts), lab results",
+  "CMS files: MARx enrollment, monthly membership reports, risk scores",
+  "Social determinants (SDOH) data, price-transparency machine-readable files"
+ ],
+ "adoption_facts": [
+  "2025, NAIC Health AI/ML survey (93 health insurers, 16 states): 84% use AI/ML in some form, and 92% use, plan or explore it. A May 2025 NAIC memo lists claims adjudication (62%) and prior authorization (29%) among use areas. Nearly one-third do not regularly test models for bias",
+  "2026, HealthEdge Payer Survey: 94% of payers are live with or actively adopting AI; 47% report widespread or departmental use. Claims processing and member engagement tie as the top uses",
+  "May 2026, Innovaccer survey of 63 health-insurer leaders: nearly 80% prefer vendor-built AI over building in-house",
+  "2026, Cotiviti/MedCity Healthcare AI Readiness Index (n=70, directional): fewer than 40% of payer/provider organizations have detailed policies governing employee use of GenAI",
+  "2026, Bain Provider & Payer Healthcare IT Survey (n=303): payer tech investment is concentrated in utilization management/care coordination, member navigation and claims processing",
+  "June 2025, AHIP pledge: major plans committed to answer 80% of electronic PA requests with complete documentation in real time by 2027. AHIP's 2026 progress update reported 68% of electronic approvals happening in real time",
+  "May 2025, CMS: RADV audits expanded to all eligible MA contracts (~550 vs ~60/yr), with coders growing from 40 to ~2,000 and technology used to flag unsupported diagnoses",
+  "Nov 2025, CMS WISeR model: six technology vendors (Cohere Health, Genzeon, Humata Health, Innovaccer, Virtix Health, Zyter) were selected to run AI-assisted prior authorization in traditional Medicare in TX, NJ, OK, OH, WA and AZ from Jan 2026. They are paid a share of averted spending, adjusted for performance",
+  "Mar 2025, Cotiviti completed its acquisition of Edifecs (reported ~$3.05B), combining payment integrity/quality analytics with EDI and interoperability",
+  "Sept 2024, Datavant acquired Apixio's risk-adjustment and value-based platform (the Apixio brand is being retired); Apixio's payment-integrity unit had gone to Machinify",
+  "Oct 2025, Machinify (New Mountain Capital) closed its ~$670M acquisition of Performant. The combined payment-integrity firm serves 75+ health plans covering 170M+ lives",
+  "Jan 2025, KFF analysis (background knowledge): MA insurers made ~50M PA determinations in 2023, denied 6.4%, and about 82% of appealed denials were overturned",
+  "KFF analysis of 2024 data: MA insurers made nearly 53M PA determinations, denied 4.1M (7.7%), 11.5% of denials were appealed and 80.7% of appeals were partly or fully overturned"
+ ],
+ "lines_of_business_notes": "Health vs other lines: health claims are high-frequency and low-severity (billions a year), priced off pre-negotiated provider contracts and mostly auto-adjudicated. P&C instead relies on adjusters for each loss; life & annuity has few claims and the work centers on underwriting and policy admin. Within health: commercial fully insured (the payer bears the risk; state-regulated). Self-funded employer/ASO (the payer acts as a TPA, third-party administrator, and bears no claim risk; ERISA-governed). ACA individual (exchange enrollment, budget-neutral risk adjustment transfers between plans). Medicare Advantage (CMS rules, annual bids, HCC risk adjustment, Star Ratings, RADV audits; the most AI-intensive segment). Medicaid managed care (state contracts, state MMIS systems, redeterminations). Links to the risk-transfer market: stop-loss insurance bought by self-funded employers, plus HMO and provider-excess reinsurance. Scope is US-centric; single-payer countries run very different operations.",
+ "sources": [
+  "https://content.naic.org/article/naic-survey-reveals-majority-health-insurers-embrace-ai",
+  "https://content.naic.org/sites/default/files/inline-files/Health%20Survey%20Memo%20to%20BDAIWG%2005092025%20-%20Final.pdf",
+  "https://www.kff.org/patient-consumer-protections/regulation-of-ai-in-prior-authorization-and-claims-review-a-look-at-federal-and-state-consumer-protections",
+  "https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/",
+  "https://healthedge.com/resources/blog/ai-in-2026-are-health-plans-and-members-aligned-on-the-future",
+  "https://innovaccer.com/resources/news/nearly-80-of-health-plans-now-prefer-vendor-built-ai-over-in-house-innovaccer-survey-finds",
+  "https://www.fiercehealthcare.com/payers/nearly-80-payers-prefer-vendor-built-ai-solutions-innovaccer",
+  "https://www.insurancebusinessmag.com/us/news/benefits/most-health-plans-use-ai-but-few-have-policies-to-govern-it-589022.aspx",
+  "https://www.bain.com/tr/insights/healthcare-it-investment-stability-and-growth-in-the-face-of-saaspocalypse-fears/",
+  "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/intelligent-payer-advantage.pdf",
+  "https://www.ey.com/en_us/insights/strategy/agentic-enterprise-antidote-to-health-insurer-model",
+  "https://www.cms.gov/files/document/fact-sheet-cms-interoperability-and-prior-authorization-final-rule-cms-0057-f.pdf",
+  "https://www.healthcaredive.com/news/cms-final-prior-authorization-rule-payer-deadline/704721/",
+  "https://www.cms.gov/priorities/innovation/files/wiser-provider-fact-sheet.pdf",
+  "https://www.techtarget.com/revcyclemanagement/feature/Meet-the-6-vendors-participating-in-the-CMS-WISeR-Model",
+  "https://www.axios.com/2025/06/23/health-insurers-simplify-pre-approvals",
+  "https://techtarget.com/healthcarepayers/news/366642461/Payers-promise-standardized-electronic-prior-auths",
+  "https://www.ajmc.com/view/faq-prior-authorization-reform-will-changes-go-far-enough-by-2027-",
+  "https://www.cms.gov/newsroom/press-releases/cms-rolls-out-aggressive-strategy-enhance-and-accelerate-medicare-advantage-audits",
+  "https://ascopost.com/articles/2025/07-july/medicare-advantage-audits-are-expanding/",
+  "https://www.towardshealthcare.com/insights/us-healthcare-payers-core-administrative-processing-solutions-market-sizing",
+  "https://www.fiercehealthcare.com/health-tech/machinify-closes-670m-acquisition-performant-healthcare-broaden-its-reach",
+  "https://www.fiercehealthcare.com/health-tech/new-mountain-capital-acquire-ai-company-machinify-form-5b-medical-payments-powerhouse",
+  "https://www.cotiviti.com/press-release/cotiviti-completes-acquisition-of-edifecs",
+  "https://app.mergerlinks.com/transactions/2024-09-10-apixio-ai-powered-connected-care-platform",
+  "https://businesswire.com/news/home/20250306073605/en/Datavant-Unveils-Enhanced-Clinical-Insights-Platform-to-Transform-Data-Intelligence-for-Payers-and-Providers",
+  "https://www.fiercehealthcare.com/payers/judi-health-rebrands-pbm-arm-judi-rx-unveils-judi-care-unit",
+  "NOTE: Page fetches were blocked by this session's network allowlist (content.naic.org and healthedge.com did not resolve), so per the sandbox guidance no further fetches were attempted. Figures above come from the summaries returned by 7 web searches, not from reading the full pages.",
+  "NOTE (review pass): 4 further web searches confirmed the Datavant-Apixio deal, Cotiviti-Edifecs completion, the Capital Rx to Judi Health rebrand, KFF 2024 prior-auth figures and the WISeR vendor list. WebFetch spot-checks were blocked (healthcaredive.com, cms.gov and healthaxisgroup.com not on the allowlist).",
+  "NOTE (background knowledge, not fetched this session): $4.9T US health spend 2023 and ~$5.3T 2024 (CMS NHE); MLR thresholds (ACA); KFF Jan 2025 MA prior-auth denial/appeal stats; FTC July 2024 PBM interim report (~80% Big-3 share); NHCAA fraud estimate; CMS V28 code removals; IRA Part D $2,000 cap; Sept 2025 court vacatur of the 2023 RADV rule; OBBBA Medicaid work requirements; H1-Ribbon Health and Salesforce-Informatica deals; most vendor-to-category mappings and maturity labels are analyst judgment."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps (overall sequence)",
+    "problem": "Important missing step: product design, actuarial pricing / rate filing (including Medicare Advantage bids due to CMS on the first Monday in June), group underwriting / stop-loss, and benefit configuration. Without it the explainer jumps from network building to enrollment, and benefit configuration (a role and a step-4 pain point) has no home.",
+    "fix": "Inserted a new step 2 'Product design, pricing, underwriting & benefit configuration' with its own tools, AI entrants (Gradient AI; GenAI benefit-configuration assistants) and pain points. Renumbered the later steps 3-9 and added an Underwriter role."
+   },
+   {
+    "where": "steps[Risk adjustment].ai_tools (coding; audit defense)",
+    "problem": "Defunct brand. Datavant bought Apixio's risk-adjustment / value-based business in Sept 2024 and is retiring the Apixio brand (its payment-integrity unit went to Machinify). The audit-defense list also counted 'Apixio' and 'Datavant' as two separate vendors.",
+    "fix": "Changed to 'Datavant (formerly Apixio)' and merged the duplicate."
+   },
+   {
+    "where": "steps[PBM].non_ai_tools (adjudication platforms)",
+    "problem": "Renamed vendor. Capital Rx rebranded as Judi Health (announced Sept 2025; its PBM arm is Judi Rx as of 2026). A major pharmacy claims processor, SS&C Health (formerly DST/Argus), was missing.",
+    "fix": "Changed to 'Judi Health (formerly Capital Rx)' and added SS&C Health. Also added CarelonRx and noted that the Big 3 PBMs are owned by insurers."
+   },
+   {
+    "where": "steps[Claims].ai_tools (RPA bots + ML)",
+    "problem": "Non-AI tool labelled as AI. RPA bots run fixed rules, not models.",
+    "fix": "Moved RPA to non_ai_tools. Replaced the AI entry with 'ML / agentic AI for pend triage and resolution' (early adoption)."
+   },
+   {
+    "where": "steps[Care management].ai_tools (predictive risk stratification)",
+    "problem": "Johns Hopkins ACG and Milliman MARA are statistical case-mix and actuarial risk groupers, not AI/ML products.",
+    "fix": "Moved them to a non-AI 'Actuarial / statistical risk groupers' entry. The AI entry now lists ML vendors (Innovaccer, Arcadia, Optum, Lightbeam Health, Health Catalyst)."
+   },
+   {
+    "where": "steps[Risk adjustment].what_happens",
+    "problem": "Says the government pays ACA plans more for sicker members. ACA risk adjustment is budget-neutral: it moves money between plans in a state market.",
+    "fix": "Reworded: in MA (and Medicaid managed care) the government pays more for sicker members; in the ACA market, risk adjustment transfers money from plans with healthier members to plans with sicker ones."
+   },
+   {
+    "where": "steps[PA].what_happens and KPIs",
+    "problem": "The CMS-0057-F 72h / 7-day decision deadlines apply to MA, Medicaid and CHIP. They do not apply to commercial or exchange plans. The text implied they apply to all plans.",
+    "fix": "Scoped the deadlines to MA, Medicaid and CHIP. Added public PA-metrics reporting (from 2026)."
+   },
+   {
+    "where": "steps[PA] / adoption_facts (KFF stats)",
+    "problem": "Outdated. KFF has published 2024 data: nearly 53M MA prior-auth requests, 7.7% denied (up from 6.4%), 11.5% of denials appealed, 80.7% of appeals partly or fully overturned.",
+    "fix": "Updated the pain point and added a 2024 adoption fact. Kept the 2023 figures for comparison."
+   },
+   {
+    "where": "steps[PA] (missing 2025-26 development)",
+    "problem": "Missing CMS's WISeR model. In Nov 2025 CMS named six tech vendors (Cohere Health, Genzeon, Humata Health, Innovaccer, Virtix Health, Zyter) to run AI-assisted prior authorization in traditional Medicare in six states from Jan 2026. Vendors are paid a share of the spending they avert.",
+    "fix": "Added WISeR to what_happens, pain points and adoption_facts. Added Humata Health to AI PA vendors and Zyter|TruCare to UM platforms."
+   },
+   {
+    "where": "steps[Network].ai_tools",
+    "problem": "Ribbon Health was acquired by H1 (2024; background knowledge).",
+    "fix": "Changed to 'Ribbon Health (H1)'."
+   },
+   {
+    "where": "steps[Network].non_ai_tools (pricing engines)",
+    "problem": "'HealthEdge' was vague. The relevant product is HealthEdge Source (formerly Burgess).",
+    "fix": "Changed to 'HealthEdge Source (formerly Burgess)'."
+   },
+   {
+    "where": "steps[Enrollment].ai_tools",
+    "problem": "Informatica was acquired by Salesforce (closed Nov 2025; background knowledge).",
+    "fix": "Changed to 'Informatica (CLAIRE; now Salesforce)'."
+   },
+   {
+    "where": "steps[Enrollment/Claims].non_ai_tools and systems_of_record (CAPS)",
+    "problem": "Epic Tapestry, a widely used CAPS for provider-sponsored and integrated plans, was missing. 'Optum' was listed as a CAPS claims engine, which is a doubtful placement because UnitedHealth's claims platforms are mostly in-house.",
+    "fix": "Added Epic Tapestry and dropped Optum from the CAPS claims-engine list."
+   },
+   {
+    "where": "steps[Claims].non_ai_tools",
+    "problem": "Missing tool category: code groupers and pricers (DRG/APC, Medicare pricers), which every claims engine relies on.",
+    "fix": "Added 'Code groupers & pricers' (Solventum (formerly 3M HIS), Optum EASYGroup, HealthEdge Source)."
+   },
+   {
+    "where": "steps[Claims].pain_points",
+    "problem": "Missing a major claims-ops burden: No Surprises Act independent dispute resolution (IDR) volume, where providers win most disputes.",
+    "fix": "Added a pain point (background knowledge)."
+   },
+   {
+    "where": "steps[Enrollment].pain_points",
+    "problem": "Missing upcoming eligibility churn. The July 2025 budget law (OBBBA) adds Medicaid work requirements and 6-monthly redeterminations for expansion adults, starting around the end of 2026.",
+    "fix": "Added a pain point (background knowledge)."
+   },
+   {
+    "where": "steps[Risk adjustment].pain_points",
+    "problem": "Missing the RADV legal setback. A federal court in Texas vacated CMS's 2023 RADV rule in Humana's lawsuit (Sept 2025). This affects extrapolated clawbacks.",
+    "fix": "Added as a background-knowledge pain point. It is flagged as not verified this session."
+   },
+   {
+    "where": "summary",
+    "problem": "'80-88 cents' overstates the federal floors, which are 80% or 85% (some states set higher Medicaid floors). The spending figure could also add the latest NHE year.",
+    "fix": "Reworded to 'at least 80-85 cents'. Added ~$5.3T for 2024 (background knowledge)."
+   },
+   {
+    "where": "data_inputs",
+    "problem": "The Patient Access FHIR API was first required by CMS-9115-F (2021), not by CMS-0057-F.",
+    "fix": "Clarified that 0057-F adds the Provider Access, Payer-to-Payer and Prior Auth APIs by Jan 2027."
+   },
+   {
+    "where": "lines_of_business_notes",
+    "problem": "Stop-loss for self-funded employers is insurance bought by the employer, not reinsurance.",
+    "fix": "Reworded to 'stop-loss insurance for self-funded employers plus HMO/provider-excess reinsurance'."
+   }
+  ]
+ }
+}

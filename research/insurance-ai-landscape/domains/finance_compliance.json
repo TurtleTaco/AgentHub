@@ -1,0 +1,820 @@
+{
+ "id": "finance_compliance",
+ "name": "Finance, actuarial reserving, risk & compliance",
+ "summary": "This is the insurer's back office. It estimates how much the company will owe on claims and policies it has already sold (reserves, usually the largest liability on the balance sheet), closes the books, plans and forecasts results, and reports the same results under several accounting rulebooks (IFRS 17, US GAAP, statutory). It also shows regulators it holds enough capital, keeps the company inside consumer-protection law, and proves its numbers to internal and external auditors. It matters because a 1-2% change in reserve estimates can swing reported profit sharply, and capital ratios decide whether a regulator lets the insurer keep writing business.",
+ "roles": [
+  "CFO (chief financial officer) and Controller: own the close and the external reports",
+  "Chief Actuary / Appointed Actuary: in the US, signs the annual Statement of Actuarial Opinion (SAO) saying reserves are adequate (P&C); life insurers file an actuarial opinion and memorandum",
+  "Reserving actuaries (P&C) and valuation actuaries (life): build reserve estimates",
+  "Financial / statutory reporting accountants: prepare GAAP, IFRS 17 and NAIC filings",
+  "FP&A (financial planning and analysis) team: plans, forecasts and variance analysis",
+  "Investment accountants and ALM (asset-liability management) team",
+  "Tax analysts: premium tax and income tax provision",
+  "CRO (chief risk officer) and ERM (enterprise risk management) team: capital models and ORSA",
+  "Chief Compliance Officer and market-conduct / regulatory compliance analysts",
+  "Model risk management (MRM) / model validation team, AI governance lead",
+  "SOX / internal-controls team and internal audit, plus outside auditors and consulting actuaries (Big 4, Milliman, WTW, Oliver Wyman)"
+ ],
+ "kpis": [
+  "Prior-year reserve development: how much past reserve estimates had to be raised (adverse) or released (favorable)",
+  "Days to close (time to finish the monthly or quarterly books)",
+  "Loss ratio / combined ratio (P&C): claims plus expenses as a % of earned premium",
+  "CSM (contractual service margin) balance and release: unearned profit under IFRS 17",
+  "Capital ratios: NAIC RBC (risk-based capital) ratio in the US, SCR coverage ratio under Solvency II (EU) / Solvency UK",
+  "Forecast accuracy: actual results versus plan and latest forecast",
+  "Filing timeliness and accuracy: late filings, restatements, audit adjustments",
+  "Internal-control deficiencies (SOX / NAIC Model Audit Rule material weaknesses and significant deficiencies)",
+  "Regulatory findings and fines from market-conduct exams; NAIC complaint index",
+  "Model validation backlog and the number of models flagged high-risk",
+  "Finance cost as % of premium; net investment yield"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Gather and reconcile source data",
+   "what_happens": "Finance and actuarial teams pull data from operational systems into a warehouse and an insurance subledger (a detailed accounting book that sits below the general ledger). The data covers written and earned premium (written is what was charged; earned is the share of the coverage period already elapsed), claim payments, case reserves (the adjuster's estimate for each open claim), reinsurance cessions (risk passed to reinsurers) and expenses. The totals are then reconciled back to the source systems.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Insurance accounting subledger",
+     "example_vendors": [
+      "Aptitude Software (Accounting Hub / Fynapse)",
+      "SAP FPSL (Financial Products Subledger)",
+      "Oracle Financial Services insurance accounting",
+      "FIS Insurance Accounting Suite"
+     ]
+    },
+    {
+     "tool_type": "Data warehouse / lakehouse and ETL (extract-transform-load)",
+     "example_vendors": [
+      "Snowflake",
+      "Databricks",
+      "Microsoft Azure / Fabric",
+      "Informatica (now part of Salesforce)"
+     ]
+    },
+    {
+     "tool_type": "Spreadsheets, end-user computing and self-service data prep",
+     "example_vendors": [
+      "Microsoft Excel",
+      "Alteryx"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML data-quality and anomaly detection on finance feeds",
+     "example_vendors": [
+      "Informatica CLAIRE (Informatica now part of Salesforce)",
+      "Databricks",
+      "Ataccama",
+      "Anomalo"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Intelligent document processing (IDP) for bordereaux (periodic spreadsheet reports from MGAs/coverholders and cedants)",
+     "example_vendors": [
+      "Cytora (acquired by Applied Systems, 2025)",
+      "Hyperscience",
+      "Instabase",
+      "Sirion (formerly Eigen Technologies, acquired 2024)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Dozens of legacy policy systems left over from acquisitions",
+    "Actuarial and accounting data sit at different levels of detail",
+    "Manual Excel bridges between systems",
+    "Third-party and reinsurance data arrive late and messy"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Actuarial reserving and valuation",
+   "what_happens": "In P&C, actuaries arrange claims into loss development triangles (a grid of how each accident year's claims grow over time). Methods such as chain-ladder and Bornhuetter-Ferguson then estimate IBNR (incurred but not reported: claims that have happened but are not yet known or fully valued). Health insurers set IBNR mainly with completion factors. In life and annuity, cash-flow projection models value future obligations using mortality, lapse and interest-rate assumptions. US life companies also follow principle-based reserving: VM-20 for life insurance, VM-21 for variable annuities, and VM-22 for non-variable annuities (effective 2026 with a phase-in to 2029). A reserving committee picks the booked figure. Each year the appointed actuary signs the SAO (P&C) or the actuarial opinion and memorandum (life).",
+   "non_ai_tools": [
+    {
+     "tool_type": "P&C reserving software",
+     "example_vendors": [
+      "WTW ResQ",
+      "Arius (Akur8, acquired from Milliman 2024)",
+      "Insureware ICRFS-Plus",
+      "LCP InsurSight",
+      "open-source chainladder (Python/R)"
+     ]
+    },
+    {
+     "tool_type": "Life/annuity actuarial projection platforms",
+     "example_vendors": [
+      "Moody's AXIS",
+      "FIS Prophet",
+      "WTW RiskAgility FM",
+      "Milliman MG-ALFA / Integrate",
+      "Aon PathWise",
+      "Slope Software"
+     ]
+    },
+    {
+     "tool_type": "Distributed computing for model runs",
+     "example_vendors": [
+      "Microsoft Azure",
+      "AWS",
+      "Milliman Integrate cloud"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Machine-learning-assisted reserving (auto method selection, early warning of reserve deterioration)",
+     "example_vendors": [
+      "WTW ResQ Machine-led Reserving (launched late 2024)",
+      "LCP InsurSight",
+      "Akur8 (combining Arius reserving with its ML pricing engine)",
+      "DataRobot"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "GenAI coding and documentation copilots for actuarial models",
+     "example_vendors": [
+      "Microsoft 365 Copilot",
+      "GitHub Copilot",
+      "ChatGPT Enterprise"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Model runs take hours to days, which squeezes close timelines",
+    "Heavy judgment in assumption-setting is hard to audit",
+    "Long-tail lines (liability, workers' comp) take years to settle",
+    "ML reserving is still treated as experimental by many actuaries (CAS, 2025)"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Investment accounting and ALM",
+   "what_happens": "Insurers invest the float (premium held until claims are paid). Investment accountants record holdings, income and credit-loss allowances (CECL in US GAAP, the current expected credit loss model). They also prepare NAIC Schedule D (the bond listing in the statutory statement) and track NAIC designations (credit grades that drive capital charges). The ALM team checks that asset cash flows match liability cash flows across economic scenarios.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Insurance investment accounting platforms",
+     "example_vendors": [
+      "Clearwater Analytics",
+      "SS&C (Singularity / PAM)",
+      "BlackRock Aladdin",
+      "SimCorp (Deutsche Börse)",
+      "FIS Investment Accounting Manager"
+     ]
+    },
+    {
+     "tool_type": "Economic scenario generators (ESG) and ALM models",
+     "example_vendors": [
+      "Moody's Scenario Generator",
+      "Conning GEMS",
+      "Ortec Finance",
+      "Milliman",
+      "WTW"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI copilots inside investment platforms (portfolio Q&A, reporting)",
+     "example_vendors": [
+      "BlackRock Aladdin Copilot",
+      "Clearwater (CWAN GenAI)"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Document extraction for private and alternative investments (capital calls, statements)",
+     "example_vendors": [
+      "Canoe Intelligence",
+      "Clearwater",
+      "Instabase"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Growing private-credit allocations are hard to price and to classify for capital",
+    "Holdings must be reported under several bases (GAAP, statutory, IFRS 9)",
+    "Investment data has to be reconciled with custodians and outside managers"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Financial close and consolidation",
+   "what_happens": "Each month or quarter, accountants post reserve, investment and reinsurance journal entries, reconcile balance-sheet accounts, eliminate intercompany balances and consolidate many legal entities. They then produce management reports with explanations for variances against plan. Reinsurance accounting (ceded premium, recoveries) is a large sub-process of its own.",
+   "non_ai_tools": [
+    {
+     "tool_type": "ERP / general ledger",
+     "example_vendors": [
+      "SAP S/4HANA",
+      "Oracle Fusion Cloud ERP",
+      "Workday Financials",
+      "Microsoft Dynamics 365"
+     ]
+    },
+    {
+     "tool_type": "Close management and account reconciliation",
+     "example_vendors": [
+      "BlackLine",
+      "Trintech (Cadency)",
+      "FloQast",
+      "Oracle ARCS"
+     ]
+    },
+    {
+     "tool_type": "Consolidation and CPM (corporate performance management)",
+     "example_vendors": [
+      "OneStream",
+      "Oracle FCCS",
+      "CCH Tagetik (Wolters Kluwer)",
+      "SAP S/4HANA Group Reporting"
+     ]
+    },
+    {
+     "tool_type": "Reinsurance administration and accounting",
+     "example_vendors": [
+      "SAP FS-RI",
+      "Sapiens ReinsurancePro"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI transaction matching and anomaly flagging in reconciliations",
+     "example_vendors": [
+      "BlackLine",
+      "Trintech",
+      "FloQast",
+      "Oracle"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI finance assistants and agents (variance commentary, journal-entry prep)",
+     "example_vendors": [
+      "Microsoft 365 Copilot finance agents (formerly Copilot for Finance)",
+      "SAP Joule",
+      "Oracle AI agents",
+      "Workday Illuminate agents"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "AI invoice capture and AP (accounts payable) automation",
+     "example_vendors": [
+      "Coupa",
+      "Basware",
+      "SAP Concur",
+      "Tipalti"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Close waits on actuarial results (reserves are the last big number)",
+    "Many manual top-side adjustments and Excel reconciliations",
+    "Many legal entities and currencies",
+    "SOX (Sarbanes-Oxley) controls documentation load"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Planning, forecasting and performance management",
+   "what_happens": "The FP&A team builds the annual plan and rolling forecasts of premium, losses, expenses, reinsurance cost, investment income and capital. It compares closed actuals with plan and forecast and explains the gaps to management and the board. The plan feeds capital planning, ORSA projections, rating-agency discussions and reinsurance and catastrophe budgets.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Planning, budgeting and forecasting (CPM / FP&A) platforms",
+     "example_vendors": [
+      "Anaplan",
+      "Workday Adaptive Planning",
+      "Oracle EPM Planning",
+      "OneStream",
+      "Board"
+     ]
+    },
+    {
+     "tool_type": "Spreadsheets and BI dashboards",
+     "example_vendors": [
+      "Microsoft Excel",
+      "Microsoft Power BI",
+      "Tableau"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML forecasting and GenAI planning assistants (driver-based forecasts, scenario Q&A, variance narratives)",
+     "example_vendors": [
+      "Anaplan PlanIQ / CoPlanner",
+      "OneStream SensibleAI",
+      "Workday Illuminate",
+      "Pigment"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Plans are often built bottom-up in spreadsheets by line and region",
+    "Loss-ratio and reserve assumptions in the plan drift away from the actuarial view",
+    "Catastrophe and reserve volatility make forecasts unreliable",
+    "Frequent reforecasts compete with the close for the same people"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Multi-GAAP reporting: IFRS 17, US GAAP LDTI, statutory",
+   "what_happens": "The same economics are reported under several rulebooks. IFRS 17 is the global standard, used in most non-US markets and effective 2023. It groups contracts into portfolios, profitability groups and annual cohorts and tracks the CSM, the unearned profit released over time. US insurers report under US GAAP instead. LDTI (long-duration targeted improvements, a US GAAP update for life and annuity) took effect in 2023 for SEC filers other than smaller reporting companies, and in 2025 for all others. P&C and other short-duration writers publish US GAAP claims-development disclosures (ASU 2015-09). US statutory accounting (SAP) is a conservative basis used by state regulators. Teams then produce disclosures, the 10-K and the annual report.",
+   "non_ai_tools": [
+    {
+     "tool_type": "IFRS 17 / LDTI calculation and reporting engines",
+     "example_vendors": [
+      "SAP FPSL",
+      "Moody's RiskIntegrity IFRS 17",
+      "SAS Solution for IFRS 17 / LDTI",
+      "Oracle IFRS 17",
+      "FIS Prophet (IFRS 17 / LDTI calculations)",
+      "WTW Unify",
+      "Aptitude"
+     ]
+    },
+    {
+     "tool_type": "Disclosure management and financial reporting",
+     "example_vendors": [
+      "Workiva",
+      "Donnelley Financial (ActiveDisclosure)",
+      "CCH Tagetik",
+      "insightsoftware (Certent)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI drafting and tie-out of disclosures and narrative reports",
+     "example_vendors": [
+      "Workiva AI",
+      "Donnelley Financial",
+      "Microsoft 365 Copilot"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Three or more sets of books for one business",
+    "IFRS 17 projects took years and large budgets; the actuarial-to-finance handoff is still fragile",
+    "Results are hard to explain to investors (CSM, cohorts)",
+    "The audit trail must run from model output to the journal entry"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Capital, solvency and regulatory financial filings",
+   "what_happens": "In the US, insurers file NAIC quarterly and annual statements (standard regulatory financial statements sent to the NAIC and each state). They calculate RBC, submit an ORSA (own risk and solvency assessment: a self-assessment of risk and capital), and groups file the NAIC Group Capital Calculation. In the EU, Solvency II requires an SCR (solvency capital requirement) under the standard formula or an approved internal model. It also requires QRTs (quantitative reporting templates) filed in XBRL (a machine-readable reporting format) and a public SFCR (solvency and financial condition report). Since end-2024 the UK runs its own version, Solvency UK. Other regimes include Bermuda's BSCR, Japan's new economic-value solvency ratio (from fiscal 2025) and the IAIS Insurance Capital Standard for internationally active groups (adopted Dec 2024). Capital models also feed reinsurance purchasing and rating agencies (e.g., AM Best BCAR).",
+   "non_ai_tools": [
+    {
+     "tool_type": "NAIC statutory statement software (NAIC-approved vendors)",
+     "example_vendors": [
+      "Sovos Statutory Reporting (formerly Wings; Sovos also absorbed Booke & Company)",
+      "Financial Software Innovations (FSI)",
+      "AM Best"
+     ]
+    },
+    {
+     "tool_type": "Solvency II / Solvency UK QRT and XBRL reporting",
+     "example_vendors": [
+      "Regnology (formerly BearingPoint RegTech; Abacus)",
+      "Nasdaq AxiomSL",
+      "Milliman VEGA",
+      "SAS Solution for Solvency II",
+      "Broadridge",
+      "Workiva"
+     ]
+    },
+    {
+     "tool_type": "Economic capital and catastrophe models",
+     "example_vendors": [
+      "WTW Igloo",
+      "Aon ReMetrica",
+      "Moody's (incl. RMS cat models)",
+      "Verisk Extreme Event Solutions (formerly AIR Worldwide)",
+      "Karen Clark & Company (KCC)",
+      "Milliman"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI regulatory Q&A and drafting of ORSA/SFCR narratives",
+     "example_vendors": [
+      "Microsoft 365 Copilot",
+      "Workiva AI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Hundreds of templates with strict validation rules and deadlines",
+    "Internal models need regulator approval and ongoing validation",
+    "Each country adds its own templates",
+    "Capital figures depend on long chains of actuarial runs"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Premium tax and income tax",
+   "what_happens": "Insurers pay state premium tax, a tax on premiums written, commonly around 1.5-3% with outliers above and below. In many states it replaces state corporate income tax; in others it comes on top. Tax teams file in every state, pay quarterly estimates and compute retaliatory tax: if an out-of-state insurer's home state would tax a comparable insurer more heavily, the host state charges the difference. They also handle guaranty-fund assessments and fire-marshal and municipal taxes. Surplus lines taxes are usually remitted by the surplus lines broker. The income tax provision is computed during the quarterly close, before external reports are final. It follows insurance-specific rules such as discounted loss reserves for tax, plus newer regimes: the US 15% corporate alternative minimum tax (from 2023), the OECD Pillar Two global minimum tax (from 2024) and Bermuda's 15% corporate income tax (from 2025).",
+   "non_ai_tools": [
+    {
+     "tool_type": "Premium tax compliance software",
+     "example_vendors": [
+      "Sovos (premium tax)",
+      "TriTech Premium Pro",
+      "NAIC OPTins (filing portal)"
+     ]
+    },
+    {
+     "tool_type": "Income tax provision and returns",
+     "example_vendors": [
+      "CSC Corptax for Insurance",
+      "Thomson Reuters ONESOURCE / GoSystem Tax RS",
+      "Wolters Kluwer CCH",
+      "insightsoftware Longview Tax"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI tax research and memo assistants",
+     "example_vendors": [
+      "Thomson Reuters CoCounsel",
+      "Bloomberg Tax AI",
+      "Wolters Kluwer CCH AnswerConnect",
+      "Blue J"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "50+ jurisdictions with different forms, rates and credits",
+    "Retaliatory tax math is complex",
+    "Many municipal taxes (e.g., Kentucky, Louisiana)",
+    "Data must tie to the statutory statement",
+    "Pillar Two and Bermuda CIT add new global-minimum-tax data and calculations"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Regulatory compliance and market conduct",
+   "what_happens": "Market conduct means how the insurer treats consumers. Compliance teams handle rate and form filings through SERFF (the NAIC's electronic filing system), producer (agent) licensing and appointments, and advertising review. They also handle complaints, claims-timeliness rules, annuity suitability and best-interest rules (NAIC Model #275), privacy and cybersecurity rules (e.g., NY DFS Part 500), and sanctions/AML screening (anti-money laundering, mainly for life and annuity). They answer state market-conduct exams and file the MCAS (Market Conduct Annual Statement).",
+   "non_ai_tools": [
+    {
+     "tool_type": "GRC (governance, risk and compliance) platforms",
+     "example_vendors": [
+      "Archer",
+      "ServiceNow IRM",
+      "MetricStream",
+      "IBM OpenPages",
+      "Diligent"
+     ]
+    },
+    {
+     "tool_type": "Producer licensing and compliance",
+     "example_vendors": [
+      "Vertafore Sircon",
+      "AgentSync",
+      "NIPR (National Insurance Producer Registry)"
+     ]
+    },
+    {
+     "tool_type": "Regulatory filing systems",
+     "example_vendors": [
+      "SERFF (NAIC)",
+      "NAIC MCAS portal"
+     ]
+    },
+    {
+     "tool_type": "Sanctions / AML screening",
+     "example_vendors": [
+      "LexisNexis Bridger",
+      "LSEG World-Check",
+      "Dow Jones Risk & Compliance",
+      "Moody's"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI regulatory change management / horizon scanning",
+     "example_vendors": [
+      "CUBE",
+      "Compliance.ai (Archer)",
+      "Ascent RegTech",
+      "Thomson Reuters Regulatory Intelligence"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI review of marketing and customer communications",
+     "example_vendors": [
+      "Saifr",
+      "Red Oak",
+      "Smarsh"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "ML name matching and entity resolution for sanctions/AML",
+     "example_vendors": [
+      "LexisNexis Risk Solutions",
+      "Quantexa",
+      "Moody's"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Rules differ by state; regulatory change never stops",
+    "Exam data requests are manual and slow to answer",
+    "Complaint data is scattered across channels",
+    "Licensing errors lead to fines"
+   ]
+  },
+  {
+   "n": 10,
+   "name": "Model risk management and AI governance",
+   "what_happens": "Teams keep an inventory of every model (actuarial, pricing, capital, AI). Each gets independent validation, change control (SOX for models that feed the financial statements) and documentation. AI governance has been added on top. The NAIC Model Bulletin (Dec 2023) asks insurers for a written AI program and oversight of third-party vendors. Colorado's SB21-169 regulations require testing of life insurers' use of external consumer data for unfair discrimination and are being extended to auto and health. NY DFS issued Circular Letter 7 in 2024. The EU AI Act treats life and health pricing and risk-assessment AI as high-risk. A May 2026 provisional EU 'Digital Omnibus' deal moves those obligations from Aug 2026 to Dec 2027.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Model inventory and model risk management (MRM) platforms",
+     "example_vendors": [
+      "SAS Model Risk Management",
+      "IBM OpenPages MRG",
+      "ServiceNow",
+      "Archer",
+      "Yields.io (Chiron)"
+     ]
+    },
+    {
+     "tool_type": "Model version control and governed actuarial environments",
+     "example_vendors": [
+      "Git / GitHub",
+      "Milliman Integrate",
+      "WTW Unify",
+      "FIS Prophet"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI governance platforms (software for governing AI: inventory, risk tiering, automated monitoring, audit evidence)",
+     "example_vendors": [
+      "Monitaur",
+      "Credo AI",
+      "IBM watsonx.governance",
+      "ModelOp",
+      "Holistic AI",
+      "ValidMind"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Bias / unfair-discrimination testing tools",
+     "example_vendors": [
+      "Solas AI",
+      "Monitaur",
+      "Holistic AI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Model inventories are incomplete; EUC (end-user computing) spreadsheets behave like hidden models",
+    "Vendor AI is a black box but still must be governed",
+    "Rules differ across states and countries",
+    "Validation capacity cannot keep up with the number of new GenAI use cases"
+   ]
+  },
+  {
+   "n": 11,
+   "name": "Internal controls (SOX / NAIC MAR), internal and external audit",
+   "what_happens": "SEC-registered insurers test and certify internal control over financial reporting under SOX 404. The NAIC Model Audit Rule (MAR) requires audited statutory statements and audit committees, plus a management report on internal controls for insurers with roughly US$500m+ of premium. The controls team documents and tests key controls each year. Internal audit reviews processes, and the external auditor (usually a Big 4 firm, with its own actuaries) audits the financial statements. Reserves are typically the top critical audit matter.",
+   "non_ai_tools": [
+    {
+     "tool_type": "SOX / controls management and audit management platforms",
+     "example_vendors": [
+      "AuditBoard",
+      "Workiva",
+      "Archer",
+      "ServiceNow IRM",
+      "Diligent (HighBond)"
+     ]
+    },
+    {
+     "tool_type": "Audit evidence and data analytics",
+     "example_vendors": [
+      "DataSnipper",
+      "Microsoft Excel",
+      "Alteryx"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI-assisted controls testing, evidence matching and audit workpaper drafting",
+     "example_vendors": [
+      "AuditBoard AI",
+      "DataSnipper",
+      "Workiva AI",
+      "Big 4 GenAI audit platforms (KPMG Clara, EY Helix / EY.ai, Deloitte Omnia, PwC Aura)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Control testing still relies on manual sampling and screenshots",
+    "Evidence is spread across many systems and spreadsheets",
+    "Reserve and model controls are judgment-heavy and hard to test",
+    "Two overlapping regimes (SOX and MAR) for many US groups"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "General ledger / ERP (SAP S/4HANA, Oracle Fusion, Workday)",
+  "Insurance accounting subledger (Aptitude, SAP FPSL, Oracle, FIS)",
+  "Actuarial modeling platforms (Moody's AXIS, FIS Prophet, WTW ResQ/RiskAgility, Arius)",
+  "Investment accounting system (Clearwater, SS&C, BlackRock Aladdin, SimCorp)",
+  "Planning / CPM platform (Anaplan, Workday Adaptive Planning, OneStream)",
+  "Statutory statement software plus NAIC electronic filing (Sovos, FSI)",
+  "IFRS 17 / LDTI engine and disclosure platform (SAP FPSL, Moody's, SAS, Workiva)",
+  "GRC platform, SOX controls platform and model inventory (Archer, ServiceNow, MetricStream, AuditBoard)",
+  "SERFF for rate and form filings",
+  "Finance data warehouse (Snowflake, Databricks)"
+ ],
+ "data_inputs": [
+  "Premium written and earned, by policy and line, from policy administration systems",
+  "Claim payments, case reserves and claim counts (the raw material for loss triangles)",
+  "Reinsurance treaties, cessions, recoveries and cedant bordereaux",
+  "Actuarial assumptions: mortality, morbidity, lapse, expenses, discount rates",
+  "Economic scenarios and market data (yield curves, spreads, equity paths)",
+  "Investment holdings, transactions and custodian statements",
+  "GL trial balances, expense allocations, intercompany data",
+  "Plans, budgets and forecasts by line, region and legal entity",
+  "Regulatory templates and taxonomies (NAIC annual statement blanks, EIOPA XBRL taxonomy)",
+  "Complaints, licensing, filing and exam data for market conduct",
+  "Model inventory metadata, validation results, AI use-case registers",
+  "Control matrices, test results and audit evidence"
+ ],
+ "adoption_facts": [
+  "2025, Gartner: 59% of CFOs and senior finance leaders (cross-industry, n=183) say their teams use AI; knowledge management (49%) and AP automation (37%) lead the use cases.",
+  "2025, NAIC: 84% of health insurers (93 companies surveyed Nov 2024-Jan 2025) use AI/ML in some capacity; nearly one-third do not regularly test models for bias.",
+  "2025, Quarles / S&P Global / Fenwick: about 24 US jurisdictions had adopted the NAIC Model Bulletin on insurers' use of AI systems (issued Dec 2023), with more added late 2025 (e.g., Hawaii, Dec 2025).",
+  "Early 2025, IFoA GenAI Working Party: Microsoft Copilot is the main GenAI tool allowed in actuarial workplaces, cited by 63% of UK actuarial respondents.",
+  "2025, KPMG Canada GenAI survey: insurers lead financial services in advanced GenAI adoption; 30% report full integration across core operations.",
+  "2026, Grant Thornton AI Impact Survey: 38% of insurance leaders named finance and accounting as the function most in need of more AI focus.",
+  "Late 2024, WTW: launched ResQ Machine-led Reserving. A 2025 CAS (Casualty Actuarial Society) article still described ML reserving as experimental but gaining adopters.",
+  "Spring 2026, SOA Member AI Survey (964 actuaries): reported AI adoption among actuaries rose substantially compared with the inaugural Summer 2025 survey.",
+  "Vendor consolidation: Akur8 bought the Arius reserving software from Milliman (Sept 2024) to combine ML pricing and reserving; Sirion bought IDP vendor Eigen Technologies (June 2024); Applied Systems bought GenAI intake vendor Cytora (Sept 2025).",
+  "7 May 2026, EU: Parliament and Council reached a provisional Digital Omnibus deal delaying AI Act obligations for stand-alone (Annex III) high-risk systems, which include life/health insurance pricing and risk assessment, from 2 Aug 2026 to 2 Dec 2027 (formal adoption to be confirmed).",
+  "Regulatory timelines (author knowledge, not separately sourced): IFRS 17 effective Jan 2023; LDTI effective 2023 for SEC filers other than smaller reporting companies and 2025 for others; NY DFS Circular Letter 7 on AI in underwriting and pricing issued July 2024; Solvency UK replaced Solvency II in the UK from 31 Dec 2024; VM-22 principle-based reserving for non-variable annuities effective 2026 with a three-year phase-in."
+ ],
+ "lines_of_business_notes": "P&C personal: short-tail, high-volume lines; reserves come mostly from triangles, so ML reserving and automation fit best. P&C commercial/specialty: long-tail lines (liability, workers' comp, E&S) with volatile reserves and a lot of judgment; Lloyd's/London market adds its own reporting and depends heavily on bordereaux. Life & annuity: the heaviest actuarial modeling (AXIS/Prophet, VM-20/21/22); hardest hit by LDTI and IFRS 17; ALM, investment accounting (private credit), annuity best-interest rules and AML/sanctions matter most. Health: very short-tail claims, with IBNR set by completion factors; ACA MLR (medical loss ratio) rebate reporting and NAIC health statement blanks; the highest reported AI use in NAIC surveys. Reinsurance: reserves depend on lagged cedant data; heavy Solvency II/Solvency UK, Bermuda BSCR and collateral reporting; Bermuda's 15% corporate income tax (from 2025) reshapes tax work; IFRS 17 treats reinsurance held separately; capital and cat models are central.",
+ "sources": [
+  "https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025",
+  "https://content.naic.org/article/naic-survey-reveals-majority-health-insurers-embrace-ai",
+  "https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf",
+  "https://www.quarles.com/newsroom/publications/nearly-half-of-states-have-now-adopted-naic-model-bulletin-on-insurers-use-of-ai",
+  "https://www.fenwick.com/insights/publications/tracking-the-evolution-of-ai-insurance-regulation",
+  "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/10/naic-membership-divided-on-developing-ai-model-law-disclosure-standard-93800064",
+  "https://ifoagenai.substack.com/p/generative-ai-in-the-actuarial-profession",
+  "https://www.soa.org/resources/research-reports/2025/ai-member-survey-summer-2025/",
+  "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf",
+  "https://kpmg.com/ca/en/insights/2026/02/generative-ai-adoption-in-canadian-financial-services.html",
+  "https://grantthornton.com/insights/articles/insurance/2026/insurance-cfos-are-your-finance-workflows-ai-ready",
+  "https://www.pwc.com/gx/en/industries/financial-services/insurance/insurance-finance-reinvented.html",
+  "https://library.ey.com/story/ey-2026-global-insurance-cfo-study/page/1",
+  "https://www.bcg.com/publications/2023/ifrs-17-requires-new-data-technology-strategies",
+  "https://www.fisglobal.com/-/media/fisglobal/files/PDF/brochure/FIS-Insurance-Accounting-Suite-Brochure.pdf",
+  "https://www.oracle.com/financial-services/analytics/ifrs-17/ifrs-17-leader",
+  "https://wtwco.com/en-us/solutions/products/resq-machine-led-reserving",
+  "https://www.lcp.com/us/insurance-consulting/insursight",
+  "https://ar.casact.org/the-ai-moment-in-insurance-how-actuaries-are-grappling-with-the-future/",
+  "https://www.risk.net/asset-management/insurance/2434406/best-regulatory-reporting-software-bearingpoint",
+  "https://ae.milliman.com/Products/VEGA",
+  "https://www.broadridge.com/campaign/a-comprehensive-and-flexible-solution-for-solvency-ii-reporting",
+  "https://sovos.com/taxapedia/solutions/statutory-reporting-insurance/",
+  "https://content.naic.org/industry_filing_participation_vendors.htm",
+  "https://content.naic.org/industry/optins",
+  "https://tritechsoft.com/?p=5628",
+  "https://corptax.com/insurance/",
+  "https://www.reinsurancene.ws/akur8-enhances-its-actuarial-capabilities-through-arius-acquisition/",
+  "https://www.globenewswire.com/news-release/2025/09/09/3147130/27604/en/Applied-Systems-Acquires-Cytora.html",
+  "https://techcrunch.com/2024/06/06/sirion-now-valued-around-1b-acquires-eigen-in-enterprise-ai-tooling-consolidation-play/",
+  "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+  "https://www.hoganlovells.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+  "Method note: page fetches (WebFetch) were blocked in this environment, both in the original draft and in this review (e.g., soa.org, bcg.com, substack.com, wtwco.com, naic.org, gartner.com could not be reached). Facts therefore come from search-result summaries of the URLs above. The review confirmed four things by search: Sovos Statutory Reporting is the former Wings, the Akur8/Arius deal (Sept 2024), the Applied/Cytora (Sept 2025) and Sirion/Eigen (June 2024) deals, and the May 2026 EU AI Act omnibus deal. Process descriptions, most vendor names, vendor renames not listed above (e.g., Regnology, Verisk Extreme Event Solutions, Informatica/Salesforce) and regulatory dates not tied to a URL come from general industry knowledge and are unsourced. The ResQ Machine-led Reserving launch date and the 2025-2026 survey statistics were not re-verified."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[6] (Capital, solvency) what_happens",
+    "problem": "Says 'In the EU and UK, Solvency II requires...'. The UK replaced Solvency II with Solvency UK under PRA rules that took effect 31 Dec 2024. Other capital regimes and the US group capital calculation are also left out.",
+    "fix": "Reworded to 'Solvency II in the EU and its successor Solvency UK'. Added the NAIC Group Capital Calculation, the IAIS ICS (adopted Dec 2024) and Japan's new economic-value solvency ratio."
+   },
+   {
+    "where": "steps[6] non_ai_tools Solvency QRT/XBRL reporting",
+    "problem": "'BearingPoint Abacus' uses a retired name. BearingPoint's RegTech unit was carved out in 2020 and now trades as Regnology, which sells the Abacus product line. A widely used Solvency II reporting vendor (Nasdaq AxiomSL) was also missing.",
+    "fix": "Changed to 'Regnology (formerly BearingPoint RegTech; Abacus)' and added 'Nasdaq AxiomSL'."
+   },
+   {
+    "where": "steps[0] ai_tools IDP for bordereaux",
+    "problem": "Eigen Technologies was bought by Sirion (June 2024) and no longer exists on its own. Cytora was bought by Applied Systems (Sept 2025).",
+    "fix": "Changed to 'Sirion (formerly Eigen Technologies)' and 'Cytora (Applied Systems)'."
+   },
+   {
+    "where": "steps[0] ai_tools data quality",
+    "problem": "Informatica is now owned by Salesforce. I am fairly confident the deal closed in late 2025, but I did not re-check it in this review.",
+    "fix": "Changed to 'Informatica CLAIRE (Informatica now part of Salesforce)'."
+   },
+   {
+    "where": "steps[6] non_ai_tools NAIC statutory statement software",
+    "problem": "'Booke & Company' appears as a separate vendor. Sovos's own material describes Booke's on-premise statement product (TCP) as its earlier offering, before it bought Wings, so Booke is now part of Sovos.",
+    "fix": "Merged into 'Sovos Statutory Reporting (formerly Wings; also absorbed Booke & Company)'. Kept FSI and AM Best."
+   },
+   {
+    "where": "steps[6] non_ai_tools economic capital and cat models",
+    "problem": "The AIR Worldwide brand was retired in 2022 (now Verisk Extreme Event Solutions). Widely used vendors were missing: KCC for catastrophe models and Aon ReMetrica for capital models.",
+    "fix": "Changed to 'Verisk Extreme Event Solutions (formerly AIR Worldwide)'. Added 'Karen Clark & Company (KCC)' and 'Aon ReMetrica'."
+   },
+   {
+    "where": "steps[6] ai_tools GenAI ORSA/SFCR drafting",
+    "problem": "CUBE is a regulatory-change and horizon-scanning tool, not an ORSA/SFCR drafting tool. It already appears correctly in the compliance step.",
+    "fix": "Removed CUBE from this step."
+   },
+   {
+    "where": "steps[3] non_ai_tools Consolidation and CPM",
+    "problem": "Anaplan is a planning/FP&A platform, not a consolidation engine.",
+    "fix": "Moved Anaplan to the new planning step and added 'SAP S/4HANA Group Reporting' for consolidation."
+   },
+   {
+    "where": "steps[3] ai_tools GenAI finance assistants",
+    "problem": "Microsoft Copilot for Finance was folded into Microsoft 365 Copilot as a role-based finance agent in 2025. Workday's AI brand is Illuminate.",
+    "fix": "Changed to 'Microsoft 365 Copilot finance agents (formerly Copilot for Finance)' and 'Workday Illuminate agents'."
+   },
+   {
+    "where": "steps (missing step)",
+    "problem": "Planning and forecasting (FP&A: annual plan, rolling forecasts, actual-versus-plan analysis, capital planning that feeds ORSA) was missing. The text mentions 'variances against plan' but never explains the process.",
+    "fix": "Inserted step 5 'Planning, forecasting and performance management' with tools (Anaplan, Workday Adaptive Planning, Oracle EPM, OneStream, Board) and AI tools (Anaplan PlanIQ, OneStream SensibleAI, Pigment, Workday)."
+   },
+   {
+    "where": "steps (missing step)",
+    "problem": "Internal controls and audit were missing as a step. That covers SOX 404 for SEC registrants, the NAIC Model Audit Rule (management report on internal controls for insurers with US$500m+ premium, audited statutory statements), external audit of reserves by actuarial specialists, and internal audit. The roles and KPIs mention auditors, but no step describes the work.",
+    "fix": "Inserted final step 11 'Internal controls (SOX / NAIC MAR), internal and external audit' with controls platforms and AI audit tools (AuditBoard, Workiva, DataSnipper, Big 4 GenAI audit platforms)."
+   },
+   {
+    "where": "steps[7] (Tax) what_happens",
+    "problem": "Four problems: (1) 'roughly 2-3% in most states' is too narrow, since rates commonly run about 1.5-3% with outliers on both sides; (2) surplus lines taxes are normally paid by the surplus lines broker, not the insurer, and guaranty-fund assessments were left out; (3) the US 15% corporate minimum tax (CAMT), the OECD Pillar Two global minimum tax and Bermuda's 15% corporate income tax (from 2025) were missing; (4) it should say the income tax provision is computed during the close, before external reports are final.",
+    "fix": "Rewrote what_happens to fix all four. Added Blue J as a GenAI tax research tool."
+   },
+   {
+    "where": "steps[5] (Multi-GAAP) what_happens and tools",
+    "problem": "'LDTI ... 2023 for large SEC filers' is imprecise: it applied in 2023 to SEC filers except smaller reporting companies. The step doesn't say IFRS 17 is not used by US insurers, and omits the US GAAP short-duration loss-development disclosures for P&C. Two major IFRS 17 engines were missing: SAP FPSL and FIS Prophet.",
+    "fix": "Corrected the LDTI wording, clarified where IFRS 17 applies, and added the short-duration disclosures (ASU 2015-09) and SAP FPSL / FIS Prophet."
+   },
+   {
+    "where": "steps[1] (Reserving)",
+    "problem": "Names only VM-20, leaving out VM-21 (variable annuities) and VM-22 (fixed annuities, effective 2026 with a phase-in). For life insurers the annual opinion is the actuarial opinion and memorandum, not the P&C-style SAO. Widely used tools were missing: Insureware ICRFS-Plus and Aon PathWise.",
+    "fix": "Added VM-21/VM-22, the life opinion wording and health completion factors. Added ICRFS-Plus and Aon PathWise."
+   },
+   {
+    "where": "steps[2] (Investment accounting and ALM)",
+    "problem": "SimCorp, widely used by European insurers for investment accounting, was missing. Ortec Finance was missing from the scenario-generator vendors.",
+    "fix": "Added 'SimCorp (Deutsche Börse)' and 'Ortec Finance'."
+   },
+   {
+    "where": "steps[9] (MRM / AI governance) what_happens",
+    "problem": "The EU AI Act timing is out of date. On 7 May 2026, EU lawmakers reached a provisional Digital Omnibus deal moving stand-alone (Annex III) high-risk obligations, which include life/health pricing AI, from 2 Aug 2026 to 2 Dec 2027. Colorado is extending its rules beyond life insurance. ValidMind, an AI-native model-validation entrant, was missing.",
+    "fix": "Updated the timeline, noting that formal adoption still needs checking. Mentioned Colorado's extension and added ValidMind."
+   },
+   {
+    "where": "steps[8] (Compliance) what_happens",
+    "problem": "Annuity sales suitability / best-interest rules (NAIC Model #275, adopted by almost all states) were missing. They are a major market-conduct workload for life and annuity carriers.",
+    "fix": "Added them to what_happens."
+   },
+   {
+    "where": "roles / kpis / systems_of_record / summary",
+    "problem": "These did not cover the new planning and controls work, and the SCR ratio line ignored Solvency UK.",
+    "fix": "Added FP&A and SOX/controls roles, forecast-accuracy and control-deficiency KPIs, planning and controls systems of record, and 'Solvency II / Solvency UK'."
+   },
+   {
+    "where": "adoption_facts / sources",
+    "problem": "Neither the vendor consolidation of 2024-2025 nor the EU AI Act delay was recorded. The ResQ Machine-led Reserving launch date ('late 2024') and the 2025-2026 survey figures could not be re-verified in this review because fetches were blocked.",
+    "fix": "Added sourced facts on Akur8/Arius (Sept 2024), Applied/Cytora (Sept 2025) and the EU Digital Omnibus (May 2026), plus their sources. Updated the method note."
+   }
+  ]
+ }
+}

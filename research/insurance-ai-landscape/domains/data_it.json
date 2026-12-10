@@ -1,0 +1,821 @@
+{
+ "id": "data_it",
+ "name": "Data, technology & operations platforms",
+ "summary": "This is the insurer's back office and machine room: the core systems, data platforms, integrations, automation and outsourced staff that issue policies, collect premium (the price of cover), pay claims and report to regulators. Insurers mostly process data and paper, so this spending is a big part of the expense ratio (non-claim costs, roughly 25-30% of premium in P&C, the property and casualty lines). Gartner forecast global insurance IT spending at about $228-231B in 2025 (the figure differs between forecast editions). Many carriers (insurance companies) still run core systems that are decades old, so modernisation, cloud, data and GenAI programmes take most of the budget.",
+ "roles": [
+  "CIO / CTO: owns the IT budget, architecture and vendor strategy",
+  "Chief Data & Analytics Officer (CDAO), and increasingly a Chief AI Officer",
+  "Enterprise architect: maps the application estate and plans what to retire",
+  "Core platform product owner / configuration analyst: sets up products, rates and rules in the policy, billing and claims systems",
+  "Integration / API engineer",
+  "Data engineer and BI (business intelligence) developer",
+  "Data scientist / ML engineer (works with actuaries, the statisticians who price risk and set reserves)",
+  "Cloud / platform engineer and SRE (site reliability engineer)",
+  "Automation CoE (centre of excellence) lead and RPA developer",
+  "Operations manager: policy servicing, claims admin, premium accounting",
+  "Vendor / sourcing manager: manages SIs (systems integrators) and BPO contracts",
+  "CISO and model-risk / AI governance officer",
+  "BPO delivery lead, often offshore at a provider"
+ ],
+ "kpis": [
+  "IT spend as % of premium (roughly 3-4% for many carriers; author's estimate, not sourced)",
+  "Run vs change ratio: share of IT budget spent on keeping the lights on vs new capability",
+  "Expense ratio: non-claim costs divided by premium",
+  "Straight-through processing (STP) rate: share of transactions finished with no human touch",
+  "Speed to market: weeks to launch or change a product or rate",
+  "Cost per policy / cost per claim handled",
+  "Document touchless rate and field-extraction accuracy",
+  "Data quality scores and days to close monthly or statutory reporting",
+  "% of workloads on cloud / SaaS; number of legacy systems decommissioned",
+  "System availability and MTTR (mean time to restore after an outage)",
+  "Automation hours saved / FTE (full-time-equivalent) capacity released",
+  "BPO SLA (service level agreement) adherence and cost per transaction",
+  "GenAI use cases in production and measured value delivered"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Plan: strategy, budget and sourcing",
+   "what_happens": "Leadership sets the IT budget and splits it between 'run' (keep systems alive) and 'change' (new capability). They then decide to build, buy (packaged/SaaS) or outsource. Analyst firms and sourcing advisors shape vendor shortlists and contract terms.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Enterprise architecture / application portfolio management",
+     "example_vendors": [
+      "SAP LeanIX",
+      "Ardoq",
+      "ServiceNow SPM",
+      "Bizzdesign"
+     ]
+    },
+    {
+     "tool_type": "Insurance-tech research and vendor evaluation",
+     "example_vendors": [
+      "Celent",
+      "Datos Insights",
+      "Gartner",
+      "Forrester"
+     ]
+    },
+    {
+     "tool_type": "Sourcing / outsourcing advisory",
+     "example_vendors": [
+      "ISG",
+      "Everest Group",
+      "Avasant",
+      "Deloitte"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI-assisted portfolio and architecture analysis (summarises the app estate, flags redundancy)",
+     "example_vendors": [
+      "SAP LeanIX AI",
+      "ServiceNow Now Assist",
+      "Ardoq AI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Tech debt eats most of the budget",
+    "Dozens of overlapping systems left over from M&A",
+    "Hard to prove AI ROI (IBM 2026: only 12% of insurers see high returns)"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Capture: ingest and digitise documents and data",
+   "what_happens": "Paper, PDFs, emails and spreadsheets arrive. Examples: broker submissions (requests for commercial cover), ACORD forms (industry-standard insurance forms), loss runs (a client's claims history), medical records, claim photos and repair invoices. Capture tools digitise them. IDP (intelligent document processing) then classifies each document and extracts its fields, and humans review items the model is unsure about. Outbound documents (policies, letters) come from CCM tools.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Enterprise content management (ECM): stores documents linked to a policy or claim",
+     "example_vendors": [
+      "Hyland OnBase",
+      "OpenText",
+      "IBM FileNet",
+      "Box"
+     ]
+    },
+    {
+     "tool_type": "Capture / OCR / digital mailroom",
+     "example_vendors": [
+      "Tungsten Automation (ex-Kofax)",
+      "ABBYY",
+      "Iron Mountain"
+     ]
+    },
+    {
+     "tool_type": "Customer communications management (CCM): generates policy documents and letters",
+     "example_vendors": [
+      "Smart Communications",
+      "Quadient Inspire",
+      "OpenText Exstream",
+      "Messagepoint"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML-based IDP: classification and extraction",
+     "example_vendors": [
+      "Hyperscience",
+      "Indico Data",
+      "ABBYY Vantage",
+      "Instabase"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "LLM document understanding: summarising claim files and medical records, extracting from messy submissions",
+     "example_vendors": [
+      "Wisedocs",
+      "Roots Automation",
+      "Cytora",
+      "Amazon Bedrock Data Automation",
+      "Google Document AI",
+      "Microsoft Azure AI Content Understanding"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Endless broker-specific formats, poor scans, handwriting",
+    "Accuracy thresholds still force human review",
+    "Compliance worries (49% of claims professionals cite regulatory risk; Wisedocs/ALM 2025)",
+    "Extracted data often never flows back into core systems"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Transact: run the core systems",
+   "what_happens": "The 'core' is the transaction backbone. The policy administration system (PAS) quotes, issues, endorses (changes mid-term) and renews policies. The rating engine computes premium, billing invoices and collects it, and the claims system records and pays losses. Analysts configure products and rules for each state or country.",
+   "non_ai_tools": [
+    {
+     "tool_type": "P&C core suites (policy, billing, claims)",
+     "example_vendors": [
+      "Guidewire",
+      "Duck Creek",
+      "Sapiens",
+      "Majesco",
+      "Insurity",
+      "OneShield"
+     ]
+    },
+    {
+     "tool_type": "Cloud-native / API-first core, popular with MGAs (managing general agents) and new products",
+     "example_vendors": [
+      "Socotra",
+      "EIS",
+      "BriteCore",
+      "Instanda"
+     ]
+    },
+    {
+     "tool_type": "Life & annuity policy admin",
+     "example_vendors": [
+      "Sapiens ALIS",
+      "FIS Compass",
+      "Oracle OIPA",
+      "DXC Assure",
+      "Equisoft"
+     ]
+    },
+    {
+     "tool_type": "Health payer core (claims adjudication: deciding what a health claim pays)",
+     "example_vendors": [
+      "Cognizant TriZetto (Facets, QNXT)",
+      "HealthEdge",
+      "Oracle Health Insurance"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI copilots and AI features built into core suites (summaries, next-best-action, rule authoring)",
+     "example_vendors": [
+      "Guidewire",
+      "Duck Creek",
+      "Sapiens",
+      "Majesco",
+      "BriteCore"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Legacy on-premise cores still dominate: 71-79% of insurers rely mainly on them (Majesco survey, vendor-sponsored). Mainframe/COBOL is still common, especially in life",
+    "Product or rate changes take months",
+    "Several PAS per insurer after acquisitions",
+    "Costly upgrades and vendor lock-in"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Connect: integration and APIs",
+   "what_happens": "Core systems exchange data with agent and broker portals, comparison sites, payment providers, reinsurers (insurers' insurers) and regulators. They also pull third-party data such as vehicle history, property attributes and credit-based insurance scores. Links are APIs, event streams, nightly batch files and industry standards (ACORD messages; HIPAA X12 EDI in health).",
+   "non_ai_tools": [
+    {
+     "tool_type": "API management and iPaaS (integration platform as a service)",
+     "example_vendors": [
+      "MuleSoft (Salesforce)",
+      "Boomi",
+      "Microsoft Azure Integration Services",
+      "Google Apigee",
+      "IBM webMethods"
+     ]
+    },
+    {
+     "tool_type": "Event streaming / messaging",
+     "example_vendors": [
+      "Confluent (Kafka; IBM since 2026)",
+      "IBM MQ",
+      "AWS EventBridge/Kinesis"
+     ]
+    },
+    {
+     "tool_type": "Insurance data exchange and third-party data providers",
+     "example_vendors": [
+      "Verisk",
+      "LexisNexis Risk Solutions",
+      "Cotality (ex-CoreLogic)",
+      "Ivans"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI-assisted integration building (field mapping, API and flow generation)",
+     "example_vendors": [
+      "MuleSoft (Agentforce/Einstein)",
+      "Boomi AI",
+      "Workato AI"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "Agent connectivity: MCP (Model Context Protocol) servers and AI gateways that let LLM agents call insurer systems and data",
+     "example_vendors": [
+      "MCP (open standard created by Anthropic; Linux Foundation Agentic AI Foundation since Dec 2025)",
+      "Kong AI Gateway",
+      "Azure API Management AI gateway",
+      "Verisk (data exposed to AI platforms)"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Point-to-point 'spaghetti' integrations",
+    "Overnight batch delays",
+    "Each new distribution partner needs custom work",
+    "Data standards differ between partners"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Automate: RPA, low-code and workflow",
+   "what_happens": "Where systems don't talk, staff re-key data between screens ('swivel-chair' work). An automation CoE builds RPA bots (software that mimics clicks and keystrokes), BPM/workflow (business process management that routes tasks) and low-code apps. These chase documents, move data and handle exceptions.",
+   "non_ai_tools": [
+    {
+     "tool_type": "RPA (robotic process automation)",
+     "example_vendors": [
+      "UiPath",
+      "Automation Anywhere",
+      "Microsoft Power Automate",
+      "SS&C Blue Prism"
+     ]
+    },
+    {
+     "tool_type": "Low-code / BPM / case management",
+     "example_vendors": [
+      "Pega",
+      "Appian",
+      "ServiceNow",
+      "Unqork",
+      "OutSystems"
+     ]
+    },
+    {
+     "tool_type": "Process and task mining (finds automation candidates from system logs)",
+     "example_vendors": [
+      "Celonis",
+      "SAP Signavio",
+      "UiPath Process Mining"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Agentic automation: LLM agents that plan and act across systems, with human sign-off",
+     "example_vendors": [
+      "UiPath Agentic Automation",
+      "Pega GenAI/Agentic",
+      "Microsoft Copilot Studio",
+      "ServiceNow AI Agents",
+      "Automation Anywhere"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Bots break when screens change",
+    "Bot sprawl and maintenance cost",
+    "Automates broken processes instead of fixing them",
+    "Regulated decisions still need accountable human review (ISG 2026)"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Analyse: data platform, reporting and analytics",
+   "what_happens": "Policy, claims, billing and external data are copied into a central warehouse or lakehouse (data lake plus warehouse) and modelled. The data then feeds management dashboards, actuarial pricing and reserving, and statutory reporting: NAIC statements in the US, Solvency II in the EU/UK and IFRS 17 accounting. It also trains predictive models.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Cloud data warehouse / lakehouse",
+     "example_vendors": [
+      "Snowflake",
+      "Databricks",
+      "Microsoft Fabric",
+      "Google BigQuery",
+      "Amazon Redshift"
+     ]
+    },
+    {
+     "tool_type": "Data integration, quality, master data and governance",
+     "example_vendors": [
+      "Informatica (Salesforce)",
+      "Fivetran and dbt Labs (merger announced Oct 2025)",
+      "Collibra",
+      "Alation",
+      "Reltio"
+     ]
+    },
+    {
+     "tool_type": "Insurance-specific data products from core vendors",
+     "example_vendors": [
+      "Guidewire Data Platform",
+      "Duck Creek Clarity",
+      "Sapiens DataPlatform"
+     ]
+    },
+    {
+     "tool_type": "Actuarial modelling and IFRS 17 / Solvency II calculation engines",
+     "example_vendors": [
+      "FIS Prophet",
+      "Moody's AXIS / RiskIntegrity",
+      "WTW (RiskAgility FM, ResQ, Radar)",
+      "Milliman (Integrate, Arius)"
+     ]
+    },
+    {
+     "tool_type": "BI and regulatory / IFRS 17 reporting",
+     "example_vendors": [
+      "Microsoft Power BI",
+      "Tableau",
+      "Qlik",
+      "SAP FPSL",
+      "Workiva"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Predictive ML / data-science platforms for pricing, fraud and retention models",
+     "example_vendors": [
+      "SAS",
+      "Databricks",
+      "DataRobot",
+      "H2O.ai",
+      "Amazon SageMaker AI"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Natural-language 'ask your data' BI copilots",
+     "example_vendors": [
+      "Power BI / Fabric Copilot",
+      "Snowflake Cortex",
+      "Databricks Genie",
+      "ThoughtSpot"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Data scattered across many legacy systems",
+    "Conflicting definitions (what counts as a 'policy')",
+    "Slow month-end and statutory close",
+    "Poor data quality blocks AI"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Apply AI: enterprise GenAI platform and governance",
+   "what_happens": "Insurers build a central, governed GenAI platform. It gives secure LLM access, RAG (retrieval-augmented generation: the model looks up policy wordings or guidelines before answering), agent frameworks, guardrails, logging and model-risk review. Employee assistants usually come first, then domain apps such as submission triage and claim summaries.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Model risk management / GRC (governance, risk, compliance)",
+     "example_vendors": [
+      "ServiceNow IRM",
+      "Archer",
+      "IBM OpenPages",
+      "ValidMind"
+     ]
+    },
+    {
+     "tool_type": "Data governance, privacy and access control",
+     "example_vendors": [
+      "Microsoft Purview",
+      "Collibra",
+      "OneTrust",
+      "BigID"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Foundation-model platforms (cloud LLM access)",
+     "example_vendors": [
+      "Microsoft Foundry (incl. Azure OpenAI)",
+      "Amazon Bedrock",
+      "Google Vertex AI",
+      "Anthropic Claude",
+      "OpenAI"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "Employee GenAI assistants",
+     "example_vendors": [
+      "Microsoft 365 Copilot",
+      "ChatGPT Enterprise",
+      "Claude",
+      "Google Gemini Enterprise"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Insurer 'AI hubs' and agent platforms built with partners",
+     "example_vendors": [
+      "Palantir AIP (AIG)",
+      "Publicis Sapient (AXA AI hub)",
+      "EXL EXLerate.AI",
+      "Accenture"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "AI governance / monitoring tools",
+     "example_vendors": [
+      "IBM watsonx.governance",
+      "Credo AI",
+      "Monitaur",
+      "Holistic AI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Pilots rarely scale (Bain 2025: 78% use GenAI, 4% scaled)",
+    "Regulation: EU AI Act treats life/health pricing and underwriting AI as high-risk; many US states adopted the NAIC AI bulletin",
+    "Hallucination, explainability, inference cost",
+    "Data readiness"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Modernise: core replacement, cloud migration, legacy code",
+   "what_happens": "Multi-year programmes replace or re-platform legacy core and data systems. The main moves are switching to SaaS core (vendor-hosted, continuously updated), moving data centres to public cloud, converting mainframe COBOL, migrating decades of policy data and retiring old systems. An SI usually leads.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Hyperscale public cloud",
+     "example_vendors": [
+      "AWS",
+      "Microsoft Azure",
+      "Google Cloud",
+      "Oracle Cloud",
+      "IBM Cloud"
+     ]
+    },
+    {
+     "tool_type": "Systems integrators / IT services",
+     "example_vendors": [
+      "Accenture",
+      "Capgemini",
+      "Cognizant",
+      "TCS",
+      "Infosys"
+     ]
+    },
+    {
+     "tool_type": "Insurance-specialist SIs and Big Four core-implementation practices",
+     "example_vendors": [
+      "ValueMomentum",
+      "Coforge",
+      "Sollers Consulting",
+      "EY",
+      "Deloitte"
+     ]
+    },
+    {
+     "tool_type": "Mainframe and legacy platforms",
+     "example_vendors": [
+      "IBM Z",
+      "Kyndryl",
+      "Rocket Software (incl. ex-Micro Focus COBOL tools)",
+      "Broadcom Mainframe Software",
+      "BMC"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "GenAI coding assistants for developers",
+     "example_vendors": [
+      "GitHub Copilot",
+      "Amazon Q Developer",
+      "Claude Code",
+      "Cursor",
+      "OpenAI Codex"
+     ],
+     "maturity": "widely adopted"
+    },
+    {
+     "tool_type": "GenAI legacy-code understanding and conversion (e.g. COBOL to Java, auto-documentation)",
+     "example_vendors": [
+      "AWS Transform",
+      "IBM watsonx Code Assistant for Z",
+      "Mechanical Orchard",
+      "Accenture accelerators"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Core replacements run 3-7+ years and often overrun (author's knowledge)",
+    "Paying for old and new systems in parallel",
+    "Converting decades of policy data",
+    "Scarce COBOL skills"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Run and outsource: IT operations, security and BPO",
+   "what_happens": "IT keeps systems up and secure through incident management, monitoring, patching and cyber defence. In-house or outsourced BPO (business process outsourcing) teams, often offshore, handle policy servicing, claims admin, premium accounting and contact centres under SLAs. Life insurers often outsource closed blocks (old policies no longer sold) to TPAs (third-party administrators).",
+   "non_ai_tools": [
+    {
+     "tool_type": "IT service management (ITSM)",
+     "example_vendors": [
+      "ServiceNow",
+      "BMC Helix",
+      "Atlassian Jira Service Management"
+     ]
+    },
+    {
+     "tool_type": "Observability and security operations",
+     "example_vendors": [
+      "Datadog",
+      "Dynatrace",
+      "Splunk (Cisco)",
+      "CrowdStrike",
+      "Palo Alto Networks"
+     ]
+    },
+    {
+     "tool_type": "Insurance BPO / ITO providers",
+     "example_vendors": [
+      "EXL",
+      "Genpact",
+      "WNS (Capgemini)",
+      "Cognizant",
+      "Infosys BPM",
+      "ReSource Pro"
+     ]
+    },
+    {
+     "tool_type": "Life & annuity TPAs / closed-block administrators",
+     "example_vendors": [
+      "Infosys McCamish",
+      "Zinnia",
+      "DXC",
+      "Andesa",
+      "Diligenta (TCS)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AIOps: anomaly detection and incident triage",
+     "example_vendors": [
+      "Dynatrace Davis AI",
+      "ServiceNow Now Assist",
+      "Splunk ITSI",
+      "BigPanda",
+      "PagerDuty"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI-led BPO platforms run by providers for claims and policy operations",
+     "example_vendors": [
+      "EXL EXLerate.AI",
+      "Cognizant Automated Insurance Operations",
+      "WNS SKENSE",
+      "Genpact"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Contact-centre AI: agent assist and voicebots",
+     "example_vendors": [
+      "Genesys",
+      "NICE",
+      "Google Cloud Customer Engagement Suite (ex-CCAI)",
+      "Five9",
+      "Parloa",
+      "OpenAI Realtime API (e.g. Travelers claim assistant)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Legacy outages and ransomware risk",
+    "Know-how locked inside vendor staff",
+    "AI erodes the labour-arbitrage BPO model; pricing shifting to outcome-based",
+    "Customer-facing AI less mature (EIOPA 2026: 36% of GenAI use cases)"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Policy administration system (PAS): the master record of each policy, its coverages and changes",
+  "Rating engine / rate tables",
+  "Billing and premium accounting",
+  "Claims management system",
+  "Health: payer core / claims adjudication platform; Life: policy admin, often on a mainframe",
+  "Reinsurance administration (e.g. SAP FS-RI, Sapiens ReinsurancePro)",
+  "Enterprise content management (document repository)",
+  "Data warehouse / lakehouse (the 'single source' for reporting)",
+  "General ledger / ERP (SAP, Oracle, Workday)",
+  "CRM and agent/broker portals (e.g. Salesforce, Microsoft Dynamics)",
+  "Master data management (customer/party, product)",
+  "ITSM CMDB (configuration management database of IT assets)"
+ ],
+ "data_inputs": [
+  "Broker submissions and applications (ACORD forms, emails, PDFs, spreadsheets)",
+  "Loss runs and schedules of values (lists of insured properties and their values)",
+  "Bordereaux: periodic spreadsheets of policies and claims sent by MGAs and coverholders",
+  "Claim documents, photos, repair estimates, medical records and bills",
+  "Third-party data: motor vehicle records, credit-based insurance scores, property data (Verisk, LexisNexis, Cotality)",
+  "Telematics and IoT data (driving behaviour, sensors)",
+  "Health EDI transactions (X12 837 claims, 835 remittances)",
+  "Transactional policy, billing and claims records from core systems",
+  "Reference content: policy forms, rate filings, underwriting guidelines",
+  "IT logs, tickets and monitoring telemetry"
+ ],
+ "adoption_facts": [
+  "Gartner (2025): global insurance IT spending forecast to rise 7.9% in 2025 to $227.7B; a later 1Q25 update (May 2025) projected +8.8% to $230.7B (figures differ by forecast edition).",
+  "Gartner (2025): public cloud's share of insurers' cloud addressable market forecast to grow from 59% in 2025 to 72% in 2029.",
+  "Celent (2025, North America P&C): up to 60% of insurers planned 2025 data investments, including reporting and GenAI.",
+  "Celent (2026 outlook): insurers expected to see the largest IT budget rises among financial institutions, +13.8% life and +12.9% P&C.",
+  "Majesco survey (2025, vendor-sponsored): 71-79% of insurers still rely mainly on legacy on-premise core; only 24-30% use core cloud solutions.",
+  "Guidewire FY2025 results (Sept 2025): total ARR (subscription and support, not cloud-only) passed $1B, at $1,041M, up 19% in constant currency; 19 core cloud deals in Q4, including Liberty Mutual moving ClaimCenter to the cloud and making a ten-year commitment to PolicyCenter on Guidewire Cloud.",
+  "Bain & Company (2025): 78% of 81 P&C insurers use GenAI in some form, but only 4% have scaled it across the organisation.",
+  "EIOPA survey (Feb 2026): 64% of insurers' GenAI use cases are internal (document analysis, coding assistants, data extraction, decision support); 36% customer-facing and less mature.",
+  "Moody's (2026): about two-thirds of 58 North American insurers had multiple AI applications in production; 75% of P&C insurers/reinsurers use AI in production in operations.",
+  "IBM Institute for Business Value (2026): 89% of insurers with >$10B premium have production AI vs 49% of those under $5B; only 12% report high returns.",
+  "Allianz signed a global partnership with Anthropic (Jan 2026); AIG is building multi-agent underwriting with Palantir and Anthropic; Travelers launched an agentic AI voice claim assistant built with OpenAI for auto first notice of loss (Feb 2026); Zurich rolled an internal GenAI assistant out to 50,000+ employees (various press, 2025-2026).",
+  "Insurance BPO market estimated at about $6.9-7.8B in 2025 (Global Market Insights: $7.5B), with P&C about 41-44% of it; Cognizant launched an AI-driven Automated Insurance Operations platform in April 2025."
+ ],
+ "lines_of_business_notes": "P&C personal (home, auto): high-volume and standardised. Furthest along on SaaS core, APIs, STP and contact-centre AI. P&C commercial/specialty: document-heavy (submissions, bordereaux, SOVs), so IDP and GenAI extraction pay off most. The London market is digitising through Lloyd's Blueprint Two and its Core Data Record. Life & annuity: policies last decades and often sit on mainframe admin systems. Closed blocks are frequently outsourced to TPAs, and legacy-code conversion matters most here. Health: very high claim volumes over X12 EDI; payer cores such as Facets and HealthEdge; HIPAA privacy rules; heavy BPO and clearinghouse use (Availity, Optum). Reinsurance: few, large data exchanges (bordereaux, ACORD messages, catastrophe-model data) and smaller IT estates (SAP FS-RI, Sapiens). Data ingestion and analytics matter more there than front-office systems.",
+ "sources": [
+  "https://www.gartner.com/en/documents/6065363 (Gartner insurance IT spending forecast abstracts; figures as reported in search summaries; a later 1Q25 update abstract gives +8.8% to $230.7B)",
+  "https://datos-insights.com/blog/property-casualty-insurer-it-budget-priorities-2025/",
+  "https://www.celent.com/insights/it-spending-in-pc-insurance-2025-asia-pacific-edition",
+  "https://finance.yahoo.com/sectors/technology/articles/financial-institutions-face-rising-budgets-114857620.html (Celent 2026 IT budgets)",
+  "https://www.forrester.com/blogs/predictions-2025-insurance",
+  "https://www.majesco.com/blog/state-of-core-solutions-transition/",
+  "https://www.businesswire.com/news/home/20250515038158/en/Insurers-Flock-to-Guidewire-Cloud-for-Core-Modernization (ISG)",
+  "https://www.gartner.com/en/documents/6965066 (Gartner MQ SaaS P&C core platforms, NA, 2025)",
+  "https://www.sec.gov/Archives/edgar/data/1528396/000152839625000213/gwreex991earningsrelease73.htm (Guidewire FY2025)",
+  "https://www.guidewire.com/about/press-center/press-releases/20250904/guidewire-announces-fourth-quarter-and-fiscal-year-2025-financial-results (Guidewire FY2025: total ARR $1,041M)",
+  "https://www.fool.com/data-news/2025/09/05/guidewire-cloud-arr-tops-1-billion (headline says 'cloud ARR'; the company figure is total ARR)",
+  "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
+  "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Launches-Industry-Leading-Agentic-AI-Claim-Assistant-Developed-with-OpenAI/default.aspx",
+  "https://www.insurancebusinessmag.com/asia/news/breaking-news/most-pandc-insurers-still-dabbling-in-generative-ai-bain-and-company-560263.aspx (Bain)",
+  "https://www.dlapiper.com/en/insights/publications/law-in-tech/2026/eiopa-survey-on-genai-and-insurance",
+  "https://www.insurancebusinessmag.com/us/news/technology/ai-now-mainstream-at-north-american-insurers-but-few-can-prove-the-payoff-moodys-593989.aspx",
+  "https://riskandinsurance.com/only-12-of-insurers-are-cashing-in-on-a-i-but-they-are-pulling-far-ahead/ (IBM IBV)",
+  "https://www.deloitte.com/content/websites/us/en/insights/industry/financial-services/scaling-gen-ai-insurance.html",
+  "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-genai-in-insurance-spring-2025-survey-summary-and-findings.pdf",
+  "https://www.ciodive.com/news/allianz-anthropic-global-partnership-insurance/809250/",
+  "https://emarketer.com/content/openai-deal-travelers-customer-service-modernization",
+  "https://insurancetimes.co.uk/news/zurich-well-positioned-with-launch-of-updated-ai-platform/1451394.article",
+  "https://www.reinsurancene.ws/axa-partners-with-publicis-sapient-to-deploy-standardised-global-ai-hub-at-scale/",
+  "https://www.reinsurancene.ws/verisk-expands-insurance-intelligence-access-across-ai-platforms/",
+  "https://www.carriermanagement.com/features/2025/04/30/293453.htm (IDP in underwriting)",
+  "https://www.claimsjournal.com/thought-leadership/wisedocs/2026/04/27/337130.htm (Wisedocs/ALM claims AI survey)",
+  "https://www.gminsights.com/industry-analysis/insurance-bpo-market",
+  "https://www.mordorintelligence.com/industry-reports/insurance-bpo-services-industry",
+  "https://avasant.com/?p=156752 (Avasant P&C BPT RadarView 2025)",
+  "Method note: the original author used all 7 web searches. WebFetch could not reach the publisher hosts (DNS blocked for insurancebusinessmag.com, majesco.com, riskandinsurance.com), so figures come from search-result summaries, not full reports, and should be re-checked against the originals. Vendor-to-tool-type mappings, IT spend % of premium, run/change ratios, programme durations and corporate events (Kofax renamed Tungsten Automation, WNS acquired by Capgemini in 2025, CoreLogic renamed Cotality) come from the author's own knowledge and are unsourced here. Reviewer pass: 4 web searches confirmed the Gartner forecast editions, IBM's Confluent acquisition closing (Mar 2026), the Guidewire FY2025 ARR definition and the Travelers/OpenAI claim assistant (Feb 2026). WebFetch to sec.gov and emarketer.com was DNS-blocked. These further corrections come from reviewer knowledge, not checked in this pass: Rocket Software's 2024 purchase of OpenText's Micro Focus mainframe/COBOL business, MCP's move to the Linux Foundation (Dec 2025), Salesforce-Informatica (closed Nov 2025), the Fivetran-dbt Labs merger announcement (Oct 2025), and the added vendors."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "adoption_facts[5] (Guidewire FY2025)",
+    "problem": "Says Guidewire's 'cloud ARR passed $1B'. Guidewire's own Q4 FY2025 release reports total ARR, meaning subscription and support including term licences, of $1,041M, up 19% in constant currency. It is not cloud-only ARR; the 'Cloud ARR tops $1B' wording comes from a Motley Fool headline. The Liberty Mutual deal was a ten-year commitment to PolicyCenter on Guidewire Cloud, plus moving its on-prem ClaimCenter to the cloud.",
+    "fix": "Restated as total ARR passing $1B ($1,041M), 19 core cloud deals in Q4, and the Liberty Mutual details. Added the Guidewire press release as a source."
+   },
+   {
+    "where": "summary; adoption_facts[0] (Gartner)",
+    "problem": "$227.7B (+7.9%) comes from one Gartner forecast edition. A later 1Q25 update (May 2025) projects +8.8% to $230.7B, so the single $228B figure looks more certain than it is.",
+    "fix": "Summary now says about $228-231B. The adoption fact gives both editions."
+   },
+   {
+    "where": "steps[7] (Modernise) non_ai_tools 'Mainframe and legacy platforms'",
+    "problem": "'OpenText (Micro Focus)' is placed wrongly. In May 2024 OpenText sold its Application Modernization & Connectivity business (the Micro Focus COBOL, Enterprise Server and mainframe tooling) to Rocket Software. The list also leaves out the big mainframe software vendors.",
+    "fix": "Removed OpenText. Rocket Software is now noted as owning the ex-Micro Focus COBOL tools, and Broadcom Mainframe Software and BMC are added."
+   },
+   {
+    "where": "steps[3] (Connect) non_ai_tools 'Event streaming'",
+    "problem": "Confluent is listed as independent. IBM completed its roughly $11B acquisition of Confluent on 17 March 2026.",
+    "fix": "Changed to 'Confluent (Kafka; IBM since 2026)'."
+   },
+   {
+    "where": "steps[3] (Connect) ai_tools 'Agent connectivity'",
+    "problem": "'Anthropic MCP' is out of date on governance. In Dec 2025 Anthropic donated MCP to the Linux Foundation's Agentic AI Foundation. Anthropic created it but no longer owns it.",
+    "fix": "Relabelled as 'MCP (open standard created by Anthropic; Linux Foundation Agentic AI Foundation since Dec 2025)'."
+   },
+   {
+    "where": "steps[5] (Analyse) non_ai_tools 'Data integration, quality and governance'",
+    "problem": "Informatica is listed without its owner. Salesforce completed the acquisition in Nov 2025. Fivetran and dbt Labs announced a merger in Oct 2025, so they are no longer separate peers. Reviewer's own knowledge, not verified in this pass.",
+    "fix": "Changed to 'Informatica (Salesforce)' and 'Fivetran and dbt Labs (merger announced Oct 2025)', with MDM vendor Reltio added. MDM appears in systems_of_record but no step listed a vendor for it."
+   },
+   {
+    "where": "steps[2] (Transact) pain_points[0]",
+    "problem": "Treats 'on legacy on-prem core' (the Majesco 71-79% figure) as the same thing as 'mainframe/COBOL'. Many legacy on-prem cores are Java or .NET packages, not mainframe.",
+    "fix": "Separated the two: legacy on-prem cores still dominate (Majesco figure), and mainframe/COBOL is still common, especially in life."
+   },
+   {
+    "where": "steps[2] (Transact) non_ai_tools 'Cloud-native / API-first core'",
+    "problem": "OneShield is an older mid-market Java suite, not really a cloud-native, API-first MGA platform. Instanda, a widely used no-code SaaS core for MGAs, is missing.",
+    "fix": "Moved OneShield to the P&C core suites row and added Instanda to the cloud-native row."
+   },
+   {
+    "where": "steps[2] (Transact) non_ai_tools 'Life & annuity policy admin'",
+    "problem": "Leaves out Oracle OIPA, one of the most common L&A policy admin platforms.",
+    "fix": "Added Oracle OIPA."
+   },
+   {
+    "where": "steps[8] (Run and outsource) non_ai_tools 'Life & annuity TPAs / closed-block administrators'",
+    "problem": "Equisoft is mainly a PAS software vendor, not a major TPA. Zinnia, a major US L&A TPA and platform, and Diligenta (TCS), the largest UK closed-book administrator, are missing.",
+    "fix": "Equisoft stays in the PAS row. The TPA row is now Infosys McCamish, Zinnia, DXC, Andesa, Diligenta (TCS)."
+   },
+   {
+    "where": "steps[8] (Run and outsource) non_ai_tools 'Insurance BPO / ITO providers'",
+    "problem": "Leaves out ReSource Pro, a large US insurance-operations BPO specialist.",
+    "fix": "Added ReSource Pro."
+   },
+   {
+    "where": "steps[7] (Modernise) non_ai_tools 'Insurance-specialist SIs'",
+    "problem": "EY and Deloitte are Big Four consultancies with insurance practices, not insurance-specialist SIs. Sollers Consulting, a European insurance-only SI, is missing.",
+    "fix": "Relabelled the row as 'Insurance-specialist SIs and Big Four core-implementation practices' and added Sollers Consulting."
+   },
+   {
+    "where": "steps[5] (Analyse) non_ai_tools",
+    "problem": "The step says data feeds actuarial pricing, reserving and IFRS 17 / Solvency II, but lists no actuarial or regulatory calculation engines. These are a core, widely adopted part of the estate.",
+    "fix": "Added a row 'Actuarial modelling and IFRS 17 / Solvency II calculation engines': FIS Prophet, Moody's AXIS / RiskIntegrity, WTW (RiskAgility FM, ResQ, Radar), Milliman (Integrate, Arius)."
+   },
+   {
+    "where": "steps[1] (Capture) ai_tools 'LLM document understanding'",
+    "problem": "Leaves out the insurance-specific GenAI document and submission-intake entrants of 2023-2026.",
+    "fix": "Added Roots Automation (insurance AI agents / InsurGPT) and Cytora (submission and risk digitisation)."
+   },
+   {
+    "where": "steps[8] (Run and outsource) ai_tools 'Contact-centre AI'",
+    "problem": "'Google Cloud CCAI' was rebranded as Google's Customer Engagement Suite. The row also has no newer AI voice-agent vendors, even though Travelers' 2026 claim assistant is exactly this kind of tool.",
+    "fix": "Renamed to 'Google Cloud Customer Engagement Suite (ex-CCAI)'. Added Parloa and 'OpenAI Realtime API (e.g. Travelers claim assistant)'."
+   },
+   {
+    "where": "steps[6] (Apply AI) ai_tools 'Foundation-model platforms'",
+    "problem": "Azure AI Foundry was renamed Microsoft Foundry in Nov 2025. Calling cloud LLM access 'early adoption' also undersells it, given the explainer's own figures: Bain 78% of P&C insurers using GenAI, Moody's two-thirds with multiple AI applications in production.",
+    "fix": "Renamed to 'Microsoft Foundry (incl. Azure OpenAI)' and set maturity to 'widely adopted'."
+   },
+   {
+    "where": "steps[5] (Analyse) vendor names",
+    "problem": "Minor naming errors: 'AWS Redshift' should be 'Amazon Redshift', and 'AWS SageMaker' was renamed 'Amazon SageMaker AI' in Dec 2024.",
+    "fix": "Corrected both names."
+   },
+   {
+    "where": "adoption_facts[10] (Travelers)",
+    "problem": "No error. Verified: Travelers announced its agentic AI Claim Assistant, built with OpenAI, in Feb 2026. It is a voice agent that handles first notice of loss (FNOL) for auto property-damage claims. The fact just lacked the specifics.",
+    "fix": "Added the date and voice-FNOL detail, plus the Travelers press release as a source."
+   },
+   {
+    "where": "steps[7] (Modernise) ai_tools 'GenAI coding assistants'",
+    "problem": "OpenAI Codex, widely used in 2025-26, is missing.",
+    "fix": "Added OpenAI Codex."
+   }
+  ]
+ }
+}

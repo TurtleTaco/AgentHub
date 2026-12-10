@@ -1,0 +1,747 @@
+{
+ "id": "reinsurance_capital",
+ "name": "Reinsurance, catastrophe modelling & capital",
+ "summary": "Reinsurance is insurance for insurance companies. An insurer (the \"cedent\") pays reinsurers, or capital-market investors through cat bonds, to take part of its risk, so one hurricane or earthquake cannot wipe out its capital. To decide how much to buy, it uses catastrophe models (simulations of tens of thousands of synthetic disasters) and capital models (simulations of the whole balance sheet). Brokers and AM Best put global reinsurance capital at about $650-785bn at end-2025, and roughly a sixth to a fifth of that is \"alternative\" capital from investors. It decides how much property cover primary insurers can write in disaster-prone places, and how they meet solvency rules and keep their credit ratings.",
+ "roles": [
+  "Head of outwards (ceded) reinsurance / reinsurance buyer: designs and buys the insurer's reinsurance programme",
+  "Reinsurance broker (Aon, Guy Carpenter, Gallagher Re, Howden Re): runs the analytics, markets the deal, places shares with reinsurers",
+  "Reinsurance underwriter (at the reinsurer): prices and accepts treaty or facultative risk",
+  "Catastrophe modeller / exposure manager: runs cat models and tracks how much is insured in any one area (accumulations)",
+  "Pricing actuary: experience rating and treaty pricing",
+  "Capital modelling actuary and CRO (chief risk officer): economic and regulatory capital, risk appetite, ORSA",
+  "Reinsurance technical accountant: works out cessions, statements, settlements and collateral",
+  "Claims recoveries specialist: collects money owed by reinsurers after losses",
+  "ILS structurer / portfolio manager (insurance-linked securities): builds cat bonds or invests in them",
+  "Model validation / model risk manager: independent checks on cat and capital models"
+ ],
+ "kpis": [
+  "PML (probable maximum loss) at a return period, e.g. the 1-in-100 or 1-in-250-year loss",
+  "AAL (average annual loss): the expected yearly cat loss",
+  "TVaR (tail value at risk): average loss in the worst x% of simulated years",
+  "Solvency ratio (e.g. Solvency II coverage = own funds / SCR) and rating-agency capital adequacy (AM Best BCAR)",
+  "Cost of reinsurance: margin paid above modelled expected loss; rate on line = premium / limit",
+  "Capital relief per $ of reinsurance spend; net vs gross combined ratio volatility",
+  "Ceded premium ratio (share of premium paid away to reinsurers)",
+  "Recoveries collected, days to collect, reinsurance bad debt and counterparty credit exposure",
+  "Data quality score of exposure data; model run time",
+  "Cat bond spread (or multiple) over expected loss; issuance cost"
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "name": "Exposure data capture and cleansing",
+   "what_happens": "The cedent pulls every insured location and policy from its policy systems and MGAs (managing general agents, outside firms that underwrite for it). For commercial property this arrives as SOVs (schedules of values: spreadsheets of buildings with address, value, construction and occupancy). The team geocodes the data, fills gaps and converts it to model formats (Moody's EDM, Oasis OED). Every later number depends on this data.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Exposure data management and geocoding",
+     "example_vendors": [
+      "Moody's RMS (Risk Modeler / ExposureIQ)",
+      "Verisk Touchstone",
+      "Precisely (geocoding)",
+      "Insurity SpatialKey"
+     ]
+    },
+    {
+     "tool_type": "Data integration / ETL and spreadsheets",
+     "example_vendors": [
+      "Microsoft Excel",
+      "Alteryx",
+      "Quantemplate",
+      "Snowflake"
+     ]
+    },
+    {
+     "tool_type": "Exposure data standards",
+     "example_vendors": [
+      "Oasis OED (Open Exposure Data)",
+      "ACORD",
+      "Moody's EDM format"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI cleansing, mapping and enrichment of SOVs and exposure data",
+     "example_vendors": [
+      "Archipelago",
+      "Moody's Risk Data Refinery",
+      "Supercede",
+      "Cytora"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "Computer vision that reads property attributes (roof, construction) from aerial and satellite images",
+     "example_vendors": [
+      "CAPE Analytics (Moody's)",
+      "ZestyAI",
+      "Nearmap (incl. Betterview)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Messy, inconsistent spreadsheets from brokers and MGAs",
+    "Missing construction, roof and year-built fields inflate model uncertainty",
+    "Weeks of manual mapping before each renewal",
+    "Different formats for Moody's vs Verisk models"
+   ]
+  },
+  {
+   "n": 2,
+   "name": "Catastrophe modelling and accumulation management",
+   "what_happens": "Cat modellers run vendor models (software that simulates 10,000+ synthetic years of hurricanes, earthquakes, floods and so on, and for cyber, of systemic cyber events) against the portfolio. The output is an EP curve (exceedance probability: the chance that annual losses exceed $X), the AAL and the PML. The firm evaluates and validates the models, then adjusts the results into its own 'view of risk'. Exposure managers check accumulations (total insured value in one zone) against limits.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Vendor probabilistic catastrophe models",
+     "example_vendors": [
+      "Moody's RMS",
+      "Verisk (formerly AIR)",
+      "Karen Clark & Co",
+      "Cotality (formerly CoreLogic)",
+      "KatRisk",
+      "JBA Risk Management (flood)",
+      "Fathom (flood, Swiss Re)",
+      "CyberCube (cyber)"
+     ]
+    },
+    {
+     "tool_type": "Open / multi-model platforms",
+     "example_vendors": [
+      "Oasis Loss Modelling Framework",
+      "Moody's Intelligent Risk Platform",
+      "Verisk Synergy Studio (launched June 2026)",
+      "Nasdaq Risk Modelling for Catastrophes",
+      "Aon Impact Forecasting"
+     ]
+    },
+    {
+     "tool_type": "Accumulation mapping and GIS",
+     "example_vendors": [
+      "Insurity SpatialKey",
+      "Moody's ExposureIQ",
+      "Esri ArcGIS",
+      "Verisk Touchstone Re"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML-based hazard and peril models (wildfire, convective storm, cyclone, flood)",
+     "example_vendors": [
+      "Reask",
+      "Kettle",
+      "ZestyAI",
+      "Jupiter Intelligence"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "GenAI assistants and agent interfaces (e.g. MCP servers) on cat-model platforms",
+     "example_vendors": [
+      "Moody's Intelligent Risk Platform"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Vendor models disagree, sometimes by multiples",
+    "Compute cost and long run times",
+    "Secondary perils (wildfire, hail/convective storm, flood) are under-modelled but now drive big losses",
+    "Model version changes shift capital overnight",
+    "Climate trend not captured in historical-baseline models"
+   ]
+  },
+  {
+   "n": 3,
+   "name": "Capital modelling and risk appetite",
+   "what_happens": "Actuaries feed cat EP curves, reserve risk, market risk and credit risk into an economic capital model (a Monte Carlo simulation of the whole balance sheet). It produces required capital under Solvency II SCR (solvency capital requirement, EU), NAIC RBC (US risk-based capital), BSCR (Bermuda) and rating-agency models. The board sets the risk appetite (e.g. 'a 1-in-200 loss must stay under X% of capital'), and that sets how much reinsurance to buy. In practice this step and step 4 run in a loop: each candidate structure is run back through the cat and capital models to measure its capital relief.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Economic capital / DFA (dynamic financial analysis) platforms",
+     "example_vendors": [
+      "WTW Igloo",
+      "Aon ReMetrica",
+      "Guy Carpenter MetaRisk",
+      "Moody's RiskIntegrity",
+      "Milliman Integrate",
+      "SAS Insurance Capital Management"
+     ]
+    },
+    {
+     "tool_type": "Economic scenario generators (simulated interest rates, inflation, markets)",
+     "example_vendors": [
+      "Moody's Scenario Generator",
+      "Conning GEMS",
+      "Ortec Finance"
+     ]
+    },
+    {
+     "tool_type": "Life actuarial projection engines",
+     "example_vendors": [
+      "FIS Prophet",
+      "Moody's AXIS",
+      "WTW RiskAgility FM",
+      "Milliman MG-ALFA"
+     ]
+    },
+    {
+     "tool_type": "Regulatory and rating-agency capital frameworks",
+     "example_vendors": [
+      "AM Best BCAR",
+      "S&P Global Ratings capital model",
+      "Solvency II standard formula",
+      "NAIC RBC",
+      "Bermuda BSCR (BMA)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML proxy models to speed up nested stochastic capital runs",
+     "example_vendors": [
+      "Moody's",
+      "Milliman",
+      "WTW"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "GenAI drafting of ORSA (Own Risk and Solvency Assessment), board and regulator narratives",
+     "example_vendors": [
+      "Microsoft 365 Copilot",
+      "ChatGPT Enterprise (OpenAI)",
+      "Claude (Anthropic)",
+      "Workiva AI"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Runs take hours or days, too slow for what-if questions",
+    "Regulator approval and validation of internal models is heavy",
+    "Cat model and capital model outputs are hard to reconcile",
+    "Many different regimes (Solvency II, RBC, BSCR, rating agencies) to satisfy at once"
+   ]
+  },
+  {
+   "n": 4,
+   "name": "Programme design, structuring and pricing",
+   "what_happens": "Buyer and broker analysts test structures. Quota share is proportional: cede a fixed % of premium and losses. Excess of loss (XL), per risk or per cat event, is non-proportional: the reinsurer pays above a retention up to a limit, sold in layers. Aggregate stop-loss caps total annual losses. They weigh cost (rate on line, margin over expected loss) against capital relief and earnings stability, often with optimisation tools that search for an efficient frontier of structures. Reinsurer actuaries price the same layers from the other side.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Treaty structuring and pricing analytics",
+     "example_vendors": [
+      "Verisk Analyze Re",
+      "Moody's RMS TreatyIQ",
+      "hyperexponential (hx Renew)",
+      "Guy Carpenter MetaRisk",
+      "Aon ReMetrica"
+     ]
+    },
+    {
+     "tool_type": "Reinsurance optimisation / efficient-frontier analysis (classical optimisation, not AI)",
+     "example_vendors": [
+      "Aon ReMetrica (optimiser)",
+      "Guy Carpenter MetaRisk",
+      "Verisk Analyze Re",
+      "Moody's RMS TreatyIQ"
+     ]
+    },
+    {
+     "tool_type": "Actuarial experience rating and reserving",
+     "example_vendors": [
+      "Microsoft Excel",
+      "WTW ResQ",
+      "Arius (Akur8, formerly Milliman)",
+      "R / Python"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "ML loss-trend and experience models deployed inside pricing platforms",
+     "example_vendors": [
+      "hyperexponential"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Heavy use of Excel, with slow turnaround on scenarios",
+    "Broker analytics can be opaque to the buyer",
+    "Hard to price casualty 'social inflation' (rising jury awards) and secondary perils",
+    "Too many structure combinations to test by hand"
+   ]
+  },
+  {
+   "n": 5,
+   "name": "Marketing and placement (treaty and facultative)",
+   "what_happens": "The broker packages a submission and sends it to the market. A lead reinsurer quotes price and terms. The broker then sets firm order terms (FOTs), which the cedent authorises, and reinsurers write their shares ('lines'). If lines add up to more than 100%, each is 'signed down' pro rata. The cedent's reinsurance security committee checks each reinsurer's rating and may require collateral. Treaties cover a whole book automatically and renew on fixed dates: 1/1 (Europe and global), 4/1 (Japan), 6/1 (Florida), 7/1 (US, Australia). Reinsurers buy their own protection (retrocession) on the same calendar. Facultative cover is for a single large risk (e.g. a refinery) and is negotiated deal by deal.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Electronic placement and contract platforms",
+     "example_vendors": [
+      "Whitespace",
+      "PPL (Lloyd's market)",
+      "Supercede",
+      "Tremor (algorithmic smart-market placement)"
+     ]
+    },
+    {
+     "tool_type": "Broker analytics and submission portals",
+     "example_vendors": [
+      "Aon",
+      "Guy Carpenter",
+      "Gallagher Re",
+      "Howden Re"
+     ]
+    },
+    {
+     "tool_type": "Market intelligence and counterparty ratings",
+     "example_vendors": [
+      "Artemis",
+      "Reinsurance News",
+      "Guy Carpenter Rate-on-Line Index",
+      "AM Best ratings"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI ingestion, triage and summarisation of submissions (reinsurer side)",
+     "example_vendors": [
+      "Supercede",
+      "Nomad Data (Doc Chat)",
+      "V7 Go",
+      "Cytora"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "General GenAI assistants for renewal memos and market reports",
+     "example_vendors": [
+      "Microsoft 365 Copilot",
+      "ChatGPT Enterprise (OpenAI)",
+      "Claude (Anthropic)"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Renewal crunch: thousands of deals land in a few weeks",
+    "Reinsurers receive submissions in inconsistent formats, as PDFs and email",
+    "Capacity squeeze and price swings in hard markets",
+    "Facultative placement is still slow and manual"
+   ]
+  },
+  {
+   "n": 6,
+   "name": "Alternative capital and ILS execution",
+   "what_happens": "Alongside or instead of reinsurers, the cedent passes risk to investors through ILS (insurance-linked securities). Types: cat bonds (bonds that lose principal if a defined disaster happens); collateralised reinsurance; sidecars (investor vehicles that share a reinsurer's book); and ILWs (industry loss warranties, which pay on total industry loss). A cat bond is issued by an SPV (special purpose vehicle, usually in Bermuda, Cayman, Ireland or Singapore), either as a Rule 144A security sold to institutional investors or as a smaller private deal. A deal needs a structurer, a modelling agent for the risk analysis, a trigger (indemnity, industry index or parametric) and a collateral trust.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Modelling and calculation agents",
+     "example_vendors": [
+      "Verisk",
+      "Moody's RMS",
+      "Karen Clark & Co"
+     ]
+    },
+    {
+     "tool_type": "Industry loss indices for index triggers",
+     "example_vendors": [
+      "Verisk PCS (Property Claim Services)",
+      "PERILS AG"
+     ]
+    },
+    {
+     "tool_type": "Structuring and distribution desks",
+     "example_vendors": [
+      "Aon Securities",
+      "GC Securities (Guy Carpenter)",
+      "Swiss Re Capital Markets",
+      "Gallagher Securities"
+     ]
+    },
+    {
+     "tool_type": "Market data and deal tracking",
+     "example_vendors": [
+      "Artemis Deal Directory",
+      "Lane Financial",
+      "Bloomberg"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "Parametric trigger design using ML hazard models and satellite data",
+     "example_vendors": [
+      "Reask",
+      "ICEYE",
+      "Floodbase",
+      "Descartes Underwriting"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "GenAI review of offering circulars and deal documents",
+     "example_vendors": [
+      "Harvey",
+      "Luminance",
+      "Nomad Data"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "High fixed issuance and legal costs",
+    "Basis risk: index or parametric payouts may not match actual losses",
+    "Bottleneck at modelling agents",
+    "Collateral trapped for months after an event"
+   ]
+  },
+  {
+   "n": 7,
+   "name": "Binding, contract wording and booking",
+   "what_happens": "Agreed terms go into a slip or contract (in London, the MRC, or Market Reform Contract). Key clauses: the hours clause (how long one 'event' lasts), reinstatements (restoring used limit for extra premium) and exclusions (cyber, communicable disease). Contract-certainty rules require all terms to be agreed before inception, with full documentation issued promptly afterwards. The deal is then booked into the reinsurance admin system.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Standard wordings and clause libraries",
+     "example_vendors": [
+      "Lloyd's Market Association (LMA) clauses",
+      "BRMA clauses (US)",
+      "Whitespace / PPL MRC templates"
+     ]
+    },
+    {
+     "tool_type": "Document management and e-signature",
+     "example_vendors": [
+      "iManage",
+      "DocuSign",
+      "Microsoft SharePoint"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "LLM contract review and clause comparison (year-on-year wording drift, coverage gaps)",
+     "example_vendors": [
+      "Nomad Data (Doc Chat)",
+      "Sirion (Eigen Technologies)",
+      "Luminance",
+      "Microsoft 365 Copilot"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Wording ambiguities only surface after a big loss, which leads to disputes",
+    "Clauses drift year to year without anyone noticing",
+    "Manual re-keying from slip to admin system",
+    "Late signing and documentation"
+   ]
+  },
+  {
+   "n": 8,
+   "name": "Reinsurance administration and accounting",
+   "what_happens": "Technical accountants work out cessions (which policies and claims fall into which treaty) and issue statements. They process bordereaux (periodic premium and claim listings, usually spreadsheets), settle balances and track reinsurer credit ratings and collateral (trust funds, letters of credit), which in the US determines statutory credit for reinsurance (Schedule F). They also report under IFRS 17, US GAAP and statutory rules. The admin system connects policy, claims and the general ledger.",
+   "non_ai_tools": [
+    {
+     "tool_type": "P&C reinsurance administration systems",
+     "example_vendors": [
+      "SAP FS-RI",
+      "Sapiens ReinsurancePro / ReinsuranceMaster",
+      "Verisk Specialty Business Solutions (ex-Sequel)",
+      "Duck Creek Reinsurance Management",
+      "Guidewire"
+     ]
+    },
+    {
+     "tool_type": "Life reinsurance administration",
+     "example_vendors": [
+      "TAI",
+      "Sapiens",
+      "SAP FS-RI"
+     ]
+    },
+    {
+     "tool_type": "Accounting messaging and market settlement",
+     "example_vendors": [
+      "ACORD / Ruschlikon standards",
+      "Velonetic (London market processing)",
+      "Whitespace"
+     ]
+    },
+    {
+     "tool_type": "General ledger, IFRS 17 sub-ledger and RPA (robotic process automation)",
+     "example_vendors": [
+      "SAP",
+      "Oracle",
+      "Aptitude Software",
+      "UiPath"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI extraction and validation of bordereaux and technical accounts against treaty terms",
+     "example_vendors": [
+      "Nomad Data",
+      "AI Insurance",
+      "V7 Go",
+      "Quantemplate"
+     ],
+     "maturity": "early adoption"
+    }
+   ],
+   "pain_points": [
+    "Bordereaux arrive in dozens of formats",
+    "Reconciliation breaks between cedent, broker and reinsurer",
+    "Legacy or mainframe admin systems and spreadsheet workarounds",
+    "IFRS 17 complexity",
+    "Disputed or unpaid recoverables"
+   ]
+  },
+  {
+   "n": 9,
+   "name": "Event response, claims and recoveries",
+   "what_happens": "Before and after a disaster, modellers produce early loss estimates from forecast tracks, vendor event response and industry loss indices, while satellite and aerial imagery maps the damage. Claims teams add up losses per event, notify reinsurers and collect recoveries. What they learn feeds model calibration, the next renewal and capital, which takes the loop back to step 1.",
+   "non_ai_tools": [
+    {
+     "tool_type": "Industry loss and event-response estimates",
+     "example_vendors": [
+      "Verisk PCS",
+      "PERILS AG",
+      "Karen Clark & Co",
+      "Moody's RMS Event Response",
+      "Verisk ALERT"
+     ]
+    },
+    {
+     "tool_type": "Claims systems",
+     "example_vendors": [
+      "Guidewire ClaimCenter",
+      "Duck Creek Claims",
+      "Sapiens"
+     ]
+    },
+    {
+     "tool_type": "Aerial and satellite imagery",
+     "example_vendors": [
+      "Nearmap",
+      "Vexcel",
+      "EagleView",
+      "Vantor (formerly Maxar Intelligence)"
+     ]
+    }
+   ],
+   "ai_tools": [
+    {
+     "tool_type": "AI damage assessment from satellite and aerial imagery",
+     "example_vendors": [
+      "ICEYE",
+      "McKenzie Intelligence Services",
+      "CAPE Analytics (Moody's)",
+      "Nearmap AI"
+     ],
+     "maturity": "early adoption"
+    },
+    {
+     "tool_type": "AI weather-forecast models used for pre-landfall loss estimates and live cat trading",
+     "example_vendors": [
+      "Google DeepMind (Weather Lab cyclone model)",
+      "ECMWF AIFS"
+     ],
+     "maturity": "pilot/emerging"
+    },
+    {
+     "tool_type": "AI matching of claims to treaties to find missed recoveries",
+     "example_vendors": [
+      "Nomad Data",
+      "AI Insurance"
+     ],
+     "maturity": "pilot/emerging"
+    }
+   ],
+   "pain_points": [
+    "Early estimates are highly uncertain",
+    "Event-definition (hours clause) disputes",
+    "Loss creep: estimates keep rising for months",
+    "Slow collections and reinsurer credit risk"
+   ]
+  }
+ ],
+ "systems_of_record": [
+  "Reinsurance administration system (SAP FS-RI, Sapiens, Verisk SBS / Sequel, Duck Creek, TAI for life)",
+  "Policy and claims administration (Guidewire, Duck Creek, Sapiens)",
+  "Cat-model platform and exposure databases (Moody's Intelligent Risk Platform / RiskLink EDM, Verisk Touchstone / Synergy Studio, Oasis)",
+  "Economic capital model (WTW Igloo, Aon ReMetrica, Guy Carpenter MetaRisk, Moody's RiskIntegrity)",
+  "General ledger and IFRS 17 sub-ledger (SAP, Oracle)",
+  "Electronic placement and contract record (Whitespace, PPL MRC)",
+  "Collateral trust accounts and ILS deal documents (trustee banks)"
+ ],
+ "data_inputs": [
+  "SOVs (schedules of values) and policy-level exposure data",
+  "Loss history and loss development triangles",
+  "Premium and claims bordereaux",
+  "Vendor cat-model event sets and hazard data",
+  "Economic scenario generator outputs (rates, inflation, markets)",
+  "Reinsurance market pricing and rate-on-line data",
+  "Counterparty credit ratings (AM Best, S&P)",
+  "Industry loss indices (PCS, PERILS) and post-event satellite footprints",
+  "Treaty wordings, slips and endorsements",
+  "Regulatory and rating-agency capital rules"
+ ],
+ "adoption_facts": [
+  "2025: a record $25.6bn of cat bonds issued across 122 deals, and the outstanding cat bond market ended the year at a record $61.3bn (Artemis, Jan 2026). Swiss Re counts $24.7bn of 2025 issuance.",
+  "End-2025: global reinsurer capital hit a record $785bn, with alternative (ILS) capital at $136bn, up 18% (Aon, 2026).",
+  "End-2025: dedicated reinsurance capital rose from $607bn to $663bn, and alternative capital is near 20% of the total (AM Best and Guy Carpenter, 2026).",
+  "Oct 2025: in a survey of 220+ P&C executives, 41% rated stochastic cat models the most accurate risk-prediction tool vs 20% for AI; 61% said the industry is not adapting fast enough to climate risk (ZestyAI).",
+  "Nov 2024: about 1 in 4 insurers use AI for severe convective storm risk and 18% for wildfire (ZestyAI survey).",
+  "2025: about two-thirds of 347 European insurers surveyed use generative AI, mostly still in pilots (EIOPA market-wide study, as summarised by WTW, Apr 2026).",
+  "2025: AI/ML use grew vs 2023 among 49 EMEA insurers, but GenAI/LLMs are mostly in anti-money-laundering and customer-experience models, not core risk or capital models (Deloitte EMEA Model Risk Management survey).",
+  "Dec 2024: Moody's Intelligent Risk Platform grew from 250 to 350+ customers; in 2025 it added access to 300+ Oasis models alongside 400+ Moody's RMS models (Moody's, vendor claim).",
+  "Jun 2026: Verisk made Synergy Studio, its new cloud-native cat-modelling platform, available from 15 June 2026 (previewed in Mar 2026 as bringing together 110+ cat models). Its re-engineered US hurricane model is available only on Synergy Studio, and clients are migrating in phases (Verisk press release; actuary.info).",
+  "Sep 2024: Akur8 bought Milliman's Arius P&C reserving software (about 150 clients and 1,500+ users), combining pricing and reserving on one platform (Reinsurance News).",
+  "Vendor claim: more than 90% of the top-ceding North American life insurers use TAI for life reinsurance administration (SourceForge listing, undated).",
+  "2025: reinsurance software market estimated at $3.8bn, growing about 9.6% a year to 2034 (single research firm, cited by Guideflow; treat as an estimate)."
+ ],
+ "lines_of_business_notes": "P&C personal: property cat risk dominates (Florida hurricane, California wildfire). Mostly cat XL bought at the 6/1 and 1/1 renewals, plus state backstops (e.g. the Florida Hurricane Catastrophe Fund); the largest users of cat bonds. P&C commercial/specialty: per-risk XL plus facultative for large single risks (energy, aviation, marine), often placed at Lloyd's. Cyber is a growing treaty and cat-bond class, modelled with specialist cyber cat models. Casualty quota shares are long-tail (claims paid over many years) and exposed to social inflation. SOV data quality is the main headache. Life & annuity: mortality/longevity reinsurance (YRT = yearly renewable term, coinsurance) and asset-intensive deals, often via Bermuda vehicles. Admin runs on TAI or SAP; capital on Prophet or AXIS; cat models matter little apart from pandemic. Health: smaller; mainly HMO/provider excess-of-loss reinsurance and reinsurance of the carriers that write medical stop-loss for self-funded employer plans (the stop-loss policy itself is primary insurance). Reinsurance: reinsurers run the same cat and capital models from the selling side, buy retrocession (reinsurance for reinsurers), sponsor sidecars and manage third-party ILS funds. (Line-of-business detail draws on general domain knowledge, unsourced.)",
+ "sources": [
+  "https://www.artemis.bm/news/catastrophe-bond-market-records-that-were-broken-in-2025/",
+  "https://www.artemis.bm/news/catastrophe-bond-market-records-2025/",
+  "https://www.artemis.bm/news/alternative-ils-reinsurance-capital-grew-18-to-136bn-in-2025-aon/",
+  "https://www.reinsurancene.ws/new-highs-for-traditional-alternative-takes-global-reinsurer-capital-to-record-785bn-aon/",
+  "https://www.reinsurancene.ws/reinsurance-capital-hit-record-663bn-in-2025-as-cat-risk-budgets-fall-am-best-and-guy-carpenter/",
+  "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/alternative-capital-nears-20-of-global-reinsurance-guy-carpenter-says-575050.aspx",
+  "https://www.ajg.com/gallagherre/news-and-insights/reinsurance-market-report-results-for-full-year-2025/",
+  "https://www.reinsurancene.ws/most-insurance-leaders-say-industry-isnt-adapting-fast-enough-to-climate-risk-zestyai/",
+  "https://www.reinsurancene.ws/ai-adoption-in-insurance-grows-amid-rising-extreme-weather-risks-zestyai/",
+  "https://www.wtwco.com/en-cm/insights/2026/04/the-impact-of-generative-ai-on-insurance-analytics-8-perspectives-from-eiopas-market-wide-study",
+  "https://www.deloitte.com/content/dam/assets-zone2/dk/en/docs/generic/2025/2025-emea-model-risk-management-insurers.pdf",
+  "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/ai-adoption-soars-in-reinsurance--but-governance-still-lags-553565.aspx",
+  "https://www.genevaassociation.org/sites/default/files/2025-10/gen_ai_report_0110.pdf",
+  "https://www.moodys.com/web/en/us/insights/insurance/enhancing-model-choice-operational-efficiency-with-moodys-intelligent-risk-platform-oasis-saas.html",
+  "https://www.moodys.com/web/en/us/insights/insurance/reflecting-on-2024-key-successes-moodys-intelligent-risk-platform.html",
+  "https://www.moodys.com/web/en/us/insights/insurance/the-next-chapter-of-insurance-risk-analytics-building-an-intent-driven-platform-for-the-agentic-era.html",
+  "https://actuary.info/insights/verisk-synergy-studio-cat-modeling-cloud",
+  "https://www.verisk.com/company/newsroom/verisk-redefines-u.s.-hurricane-risk-modeling-with-reengineered-tropical-cyclone-model-delivered-on-its-new-synergy-studio-platform/",
+  "https://www.reinsurancene.ws/akur8-enhances-its-actuarial-capabilities-through-arius-acquisition/",
+  "https://www.businesswire.com/news/home/20251001760322/en/Vantor-Rebrands-from-Maxar-Intelligence-Unveils-AI-Powered-Platform",
+  "https://www.verisk.com/newsroom/verisk-names-tim-rayner-president-of-specialty-business-solutions/",
+  "https://www.guideflow.com/blog/reinsurance-software",
+  "https://sourceforge.net/software/product/TAI",
+  "https://www.sourceforge.net/software/product/Verisk-Sequel",
+  "https://sourceforge.net/software/product/TreatyIQ/",
+  "https://www.v7labs.com/blog/best-reinsurance-software-automation-platforms",
+  "https://www.nomad-data.com/doc-chat/automated-treaty-review-using-ai-to-analyze-facultative-and-treaty-reinsurance-contracts-in-minutes-reinsurance-analyst-c8cdb",
+  "https://aiinsurance.io/use-cases/reinsurance-software",
+  "https://web3.arxiv.org/pdf/2511.08082",
+  "https://milliman.com/en-gb/insurance/capital-management",
+  "https://www.sas.com/en_ie/software/solution-for-solvency-ii.html",
+  "https://www.celent.com/insights/374437282",
+  "NOTE: the session's network policy blocked page fetches for en.wikipedia.org, artemis.bm, insurancebusinessmag.com and v7labs.com, so no full pages were read. The facts above come from the 7 web-search result summaries. Process steps, jargon definitions, the treaty renewal calendar and many vendor examples (e.g. SAP FS-RI, Igloo, ReMetrica, Reask, Kettle, Archipelago, ICEYE, Whitespace, Velonetic) come from the author's own domain knowledge and are not tied to a source here.",
+  "REVIEWER NOTE: the Akur8/Arius, Maxar-to-Vantor and Verisk Synergy Studio launch corrections were confirmed by web search (Sep 2024, Oct 2025 and Jun 2026 respectively). Search also found no sign that Verisk has sold Specialty Business Solutions (ex-Sequel). The reviewer's page fetches were blocked (actuary.info and vendor sites). These additions come from reviewer domain knowledge and are not tied to a source here: Betterview as part of Nearmap; CyberCube, Tremor and Descartes Underwriting; ECMWF AIFS and Google DeepMind's cyclone model; Guy Carpenter MetaRisk as a DFA platform; and the FOT/signing-down, SPV and Schedule F wording."
+ ],
+ "review": {
+  "verdict": "minor_issues",
+  "issues": [
+   {
+    "where": "steps[3].non_ai_tools (Actuarial experience rating and reserving)",
+    "problem": "Renamed vendor. Milliman sold its Arius P&C reserving software to Akur8 in September 2024, so it is no longer a Milliman product.",
+    "fix": "Replaced 'Milliman Arius' with 'Arius (Akur8, formerly Milliman)'."
+   },
+   {
+    "where": "steps[8].non_ai_tools (Aerial and satellite imagery)",
+    "problem": "Renamed vendor. Maxar Intelligence became Vantor in October 2025 (Maxar Space Systems became Lanteris).",
+    "fix": "Replaced 'Maxar' with 'Vantor (formerly Maxar Intelligence)'."
+   },
+   {
+    "where": "steps[1].ai_tools (GenAI assistants) and adoption_facts",
+    "problem": "This is out of date and also mislabelled. Verisk Synergy Studio went live on 15 June 2026; it is no longer 'launching 2026'. Verisk sells it as a cloud-native cat-model platform, not a GenAI assistant, and the sources do not confirm any GenAI or MCP features. Listing it under AI tools calls a non-AI platform AI.",
+    "fix": "Moved Synergy Studio to the non-AI multi-model platforms list as 'launched June 2026'. Rewrote the adoption fact to give the June 2026 launch and note that the re-engineered US hurricane model is only available there. Left only Moody's IRP in the GenAI/agent entry."
+   },
+   {
+    "where": "steps[3].ai_tools (Algorithmic search for the best structure)",
+    "problem": "A non-AI tool called AI. Reinsurance structure optimisers (efficient frontier, genetic or grid search in ReMetrica, MetaRisk, Analyze Re, TreatyIQ) are classical optimisation. They have been standard broker analytics for 15+ years and are not AI.",
+    "fix": "Moved them to a new non-AI tool type, 'Reinsurance optimisation / efficient-frontier analysis', and added Guy Carpenter MetaRisk."
+   },
+   {
+    "where": "steps[3].ai_tools (ML loss-trend models)",
+    "problem": "Vendor in the wrong place. Akur8 is an ML rating tool for primary insurers (personal and commercial lines tariffs). It is not a treaty-pricing tool.",
+    "fix": "Removed Akur8 from treaty-pricing AI. Akur8 now appears correctly as the owner of Arius in reserving."
+   },
+   {
+    "where": "steps[1].ai_tools (ML-based hazard models)",
+    "problem": "Fathom (Swiss Re) builds mainly physics-based hydrodynamic flood models, so calling it an 'ML-based' model entrant is a stretch. Separately, JBA Risk Management is a flood model vendor, not an open or multi-model platform.",
+    "fix": "Moved Fathom and JBA into 'Vendor probabilistic catastrophe models' as flood specialists."
+   },
+   {
+    "where": "steps[1].non_ai_tools (Vendor probabilistic catastrophe models)",
+    "problem": "Important omission: cyber catastrophe modelling. Cyber is now a major treaty and cat-bond peril, and CyberCube is the widely used specialist cyber accumulation model.",
+    "fix": "Added 'CyberCube (cyber)' and mentioned cyber in the step description."
+   },
+   {
+    "where": "steps[0].ai_tools (Computer vision)",
+    "problem": "Betterview is listed as a standalone vendor next to Nearmap, but Nearmap has acquired it.",
+    "fix": "Merged the two into 'Nearmap (incl. Betterview)'."
+   },
+   {
+    "where": "steps[4].what_happens",
+    "problem": "Wrong sequence and terminology. 'Firm order terms' are the terms the broker sets and the cedent authorises after the lead quotes. They are not the act of followers signing to 100%. The step also leaves out signing down when a placement is oversubscribed, the cedent's security committee approving reinsurers and setting collateral, and retrocession.",
+    "fix": "Rewrote the step: lead quote, then FOTs, then reinsurers write lines, then signing down if over 100%. Added the security-committee check and a note on retro."
+   },
+   {
+    "where": "steps[4].non_ai_tools (Electronic placement)",
+    "problem": "Missing placement platform. Tremor's algorithmic 'smart-market' reinsurance placement is a notable non-broker-led channel.",
+    "fix": "Added 'Tremor (algorithmic smart-market placement)'."
+   },
+   {
+    "where": "steps[5].what_happens",
+    "problem": "The step lists the deal parties but leaves out the issuing SPV (special purpose vehicle, usually in Bermuda, Cayman, Ireland or Singapore) and the Rule 144A / private cat bond distinction.",
+    "fix": "Added the SPV and the 144A vs private cat bond point."
+   },
+   {
+    "where": "steps[5].ai_tools (Parametric trigger design)",
+    "problem": "Leaves out Descartes Underwriting, the best-known AI- and satellite-driven parametric underwriter.",
+    "fix": "Added 'Descartes Underwriting'."
+   },
+   {
+    "where": "steps[2].non_ai_tools",
+    "problem": "Guy Carpenter MetaRisk is a widely used DFA/capital platform but is missing here. Bermuda BSCR is named in the step text but missing from the frameworks list.",
+    "fix": "Added MetaRisk to the economic capital platforms and 'Bermuda BSCR (BMA)' to the frameworks."
+   },
+   {
+    "where": "steps[8].ai_tools",
+    "problem": "Missing 2023-2026 AI entrants that event-response teams and ILS traders now watch before landfall: ECMWF's operational AIFS (operational since 2025) and Google DeepMind's cyclone model (Weather Lab, 2025).",
+    "fix": "Added the tool type 'AI weather-forecast models used for pre-landfall loss estimates and live cat trading' (pilot/emerging)."
+   },
+   {
+    "where": "steps[3].what_happens",
+    "problem": "Sequencing. Capital modelling (step 3) and structuring (step 4) are a loop, not a straight line: each candidate structure goes back through the cat and capital models.",
+    "fix": "Added a sentence saying the steps are iterative."
+   },
+   {
+    "where": "steps[6].what_happens",
+    "problem": "Overstated. London contract certainty requires all terms to be agreed before inception, with full documentation issued promptly afterwards. It does not strictly require the final wording at inception.",
+    "fix": "Reworded."
+   },
+   {
+    "where": "steps[7].what_happens",
+    "problem": "Leaves out US statutory credit for reinsurance (Schedule F) and the collateral forms involved (trust funds, letters of credit), which drive much of the technical accountant's collateral work.",
+    "fix": "Added them in one clause."
+   },
+   {
+    "where": "summary",
+    "problem": "AM Best is a rating agency, not a broker. 'Roughly a fifth' overstates Aon's figure: $136bn / $785bn is about 17%.",
+    "fix": "Changed to 'Brokers and AM Best' and 'roughly a sixth to a fifth'."
+   },
+   {
+    "where": "lines_of_business_notes (Health)",
+    "problem": "Medical stop-loss for self-funded employer plans is legally primary insurance, because employers are not insurers. The reinsurance is HMO/provider excess and reinsurance of the stop-loss carriers.",
+    "fix": "Reworded."
+   }
+  ]
+ }
+}
