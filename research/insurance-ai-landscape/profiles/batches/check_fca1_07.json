@@ -1,0 +1,328 @@
+{
+ "checks": [
+  {
+   "cid": "c0106",
+   "name": "Coventry Workers' Comp Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts check out: Coventry WC was sold by Aetna to the Mitchell/Genex group owned by Stone Point and KKR, and is now part of Enlyte. The HQ is Downers Grove, IL (First Health legacy). The category matches the ontology example. Founding year and headcount for the brand on its own are still unknown.",
+     "source": "own knowledge; ontology medical_bill_review_casualty_networks examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0107",
+   "name": "CoverGo",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2017, Hong Kong origin, and a no-code core for health, life and P&C insurers are all consistent with known facts. The 2026 Series B1 initial close (Betatron) and the cumulative total could not be checked within the search budget.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0108",
+   "name": "Crawford & Company",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_tpa_adjusting_services",
+      "property_claims_estimating",
+      "injury_medical_management"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories, and this profile had three. absence_disability_leave was dropped. Contractor Connection (managed repair) and Broadspire medical/case management are the more material offerings for insurers. Separately, the alias 'Crawford Technologies' appears to be an unrelated Toronto document-accessibility company and should not be merged here.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ Peachtree Corners GA, founded 1941, and NYSE CRD.A/CRD.B are well-established public-company facts.",
+     "source": "own knowledge (Crawford 10-K)"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0109",
+   "name": "Cresta",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 282,
+     "reason": "Coverage of the Salesforce deal reports that Cresta raised $282M from investors before the sale, not $270M.",
+     "source": "https://www.cmswire.com/contact-center/salesforce-adds-cresta-to-the-cart-in-its-2026-cx-shopping-spree-01/"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "$282M (reported at Salesforce acquisition, Nov 2026)",
+     "reason": "Aligned with the updated total.",
+     "source": "https://www.cmswire.com/contact-center/salesforce-adds-cresta-to-the-cart-in-its-2026-cx-shopping-spree-01/"
+    },
+    {
+     "field": "kind",
+     "new_value": "horizontal_enterprise",
+     "reason": "Cresta is a cross-industry contact-centre AI vendor; its named customers include Marriott, Comcast and Alaska Airlines, and insurance is one vertical among many. Under the ontology, horizontal_enterprise covers cross-industry CCaaS and conversational AI vendors with insurer deployments, and tagging rule 6 gives horizontal CCaaS vendors ai_posture = horizontal_enterprise.",
+     "source": "ontology facets ai_posture + tagging_rules[5]; https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founding year, funding history, Series D details and the pending Salesforce acquisition (announced 2026-11-02) are all verified. Status stays active until the deal closes, expected in Salesforce's fiscal Q1 2028.",
+     "source": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-11-02",
+     "text": "Salesforce signed a definitive agreement to acquire Cresta (terms undisclosed), planning to integrate it with Service Cloud. Closing is expected in Salesforce's fiscal Q1 2028, subject to regulatory approvals.",
+     "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta"
+    }
+   ]
+  },
+  {
+   "cid": "c0110",
+   "name": "CRIF S.p.A.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Bologna HQ, founded 1988, about 6,500+ staff, and private founder control are solid. Which insurance product line is largest (fraud vs credit-based consumer data) is still uncertain, so the primary category is moderate confidence.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0111",
+   "name": "CT InsureTech (formerly Charles Taylor InsureTech)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "mga_delegated_authority_admin",
+      "agency_broker_management",
+      "it_services_si"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories, and this profile had three. regional_midmarket_core was dropped: London-market underwriting-to-policy admin is already covered by mga_delegated_authority_admin's includes. Broking software and modernisation/managed services remain as distinct offerings.",
+     "source": "ontology tagging_rules[0]; mga_delegated_authority_admin includes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "The DDM bordereaux utility and London-market focus are well established. The Nov 2026 Vencora (Volaris/Constellation) acquisition could not be checked within the search budget.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0112",
+   "name": "CyberCube",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "Filled gap: CyberCube had roughly 200-300 staff across San Francisco, London and Tallinn after its 2022 Series C. LinkedIn-style bin 201-500.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2015 inside Symantec, SF HQ, and the $180M Series C led by Spark Capital (2022) are solid. The cumulative total (~$220-250M) and current headcount are approximate.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0113",
+   "name": "Cytora",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: Applied Systems announced the acquisition on 2025-09-09 (terms undisclosed). Cambridge Enterprise says Cytora was founded in 2012 as a University of Cambridge startup, so the founding year is correct. One Cambridge source dates a £25M (~$32M) Series B to 2019 rather than 2021, so the Series B year in total_raised_text may be off.",
+     "source": "https://www.globenewswire.com/news-release/2025/09/09/3147130/27604/en/Applied-Systems-Acquires-Cytora.html; https://www.enterprise.cam.ac.uk/?p=36564"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-09-09",
+     "text": "Applied Systems acquired Cytora (terms undisclosed) to combine its agency, carrier and MGA software with Cytora's AI risk-digitisation platform.",
+     "url": "https://www.globenewswire.com/news-release/2025/09/09/3147130/27604/en/Applied-Systems-Acquires-Cytora.html"
+    }
+   ]
+  },
+  {
+   "cid": "c0114",
+   "name": "Dane Street",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: Quad-C Management announced its investment on 2026-03-31 (terms undisclosed). The release is datelined Palm Beach Gardens, FL. CEO is Greg Powers and the founder is Will Fulton. Founding year and headcount are still unknown.",
+     "source": "https://www.businesswire.com/news/home/20260331485261/en; https://site.danestreet.com/2026/03/31/quad-c-management-announces-investment-in-dane-street/"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-03-31",
+     "text": "Quad-C Management made a private equity investment in Dane Street (terms undisclosed) to expand clinical and technology capabilities and pursue acquisitions. Management led by CEO Greg Powers stays in place.",
+     "url": "https://www.businesswire.com/news/home/20260331485261/en"
+    }
+   ]
+  },
+  {
+   "cid": "c0115",
+   "name": "Deutsche Automobil Treuhand GmbH (DAT Group)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ostfildern HQ, founded 1931, owned by VDA/VDIK/ZDK, and SilverDAT repair-cost/valuation data are well-established facts. The category fits the auto_damage_ai_estimating includes (repair-cost databases, valuation).",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0116",
+   "name": "Datamatics Global Services Ltd",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "bpo_outsourcing",
+      "it_services_si",
+      "process_automation_lowcode_rules"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories, and this profile had three. Kept IT services (Datamatics' largest segment) and the flagship TruBot RPA/intelligent-automation platform. document_ai_idp_horizontal (TruCap+) was dropped as the least material for the insurer-facing profile.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Mumbai HQ, founded 1975, NSE/BSE listing and 10,000+ staff are well-established facts.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0117",
+   "name": "Datavant",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_data_exchange_clearinghouses",
+      "risk_adjustment_quality",
+      "life_underwriting_evidence_automation"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories, and this profile had three. Kept payer chart retrieval for risk adjustment/HEDIS and APS retrieval for life underwriting, the largest insurer-facing retrieval lines. injury_medical_management (insurance and legal record retrieval for claims) was dropped as the smallest.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2017 (Roivant spinout), the 2021 Ciox merger at a $7B valuation, and New Mountain majority ownership are solid. HQ city and current headcount are unverified.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "Datavant acquired real-world-evidence analytics company Aetion.",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "cid": "c0118",
+   "name": "Davies Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_tpa_adjusting_services",
+      "bpo_outsourcing",
+      "it_services_si"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories, and this profile had three. ils_captives_alternative_capital (captive management) was dropped as a minor offering next to customer/policy outsourcing and consulting & technology.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, BC Partners majority since 2021 with HGGC as minority holder, 8,000+ staff, and the claims-led service mix are well established.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0119",
+   "name": "DEKRA SE",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Stuttgart HQ, founded 1925, owned by DEKRA e.V., about 48,000 employees, and vehicle appraisal plus claims services for motor insurers are well-established facts.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0120",
+   "name": "Deloitte Touche Tohmatsu Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "DTTL is a London-registered UK company limited by guarantee, founded 1845, with about 460,000+ people (FY2024). Tagging as it_services_si primary with actuarial advisory secondary follows tagging rule 7.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  }
+ ],
+ "searches_used": 3
+}

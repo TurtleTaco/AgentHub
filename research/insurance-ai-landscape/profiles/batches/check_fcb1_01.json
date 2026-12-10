@@ -1,0 +1,340 @@
+{
+ "checks": [
+  {
+   "cid": "c1916",
+   "name": "AutoRek",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "horizontal_enterprise",
+     "reason": "AutoRek sells reconciliation and financial-control software across banking, payments, asset management and insurance (SEP portfolio description). That makes it a cross-industry financial-services vendor with an insurance vertical, not an insurance-specific non_ai vendor.",
+     "source": "https://sep.co.uk/portfolio/autorek"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Several sources confirm the Glasgow HQ, the SEP growth-equity investment in 2021 (reported dates conflict: Mar or Aug 2021) and the insurance products (bordereaux, cash allocation, IBA reconciliation).",
+     "source": "https://www.sep.co.uk/sep-invests-in-autorek"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1917",
+   "name": "Axco Insurance Information Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "The London HQ, the 1964 founding and the regulatory and market intelligence focus (regulatory_change_grc) fit well-known facts. Ownership and headcount could not be verified: axcoinfo.com was unreachable from this session."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1918",
+   "name": "Ayesa",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "name",
+     "new_value": "Ayesa Digital",
+     "reason": "Ayesa's technology and IT-services arm (which includes the former Ibermatica insurance practice) was carved out and sold as Ayesa Digital. The engineering arm stays with the Ayesa group, so the insurer-facing vendor is now Ayesa Digital.",
+     "source": "https://www.ayesa.com/en/press/consortium-comprising-indar-kartera-bbk-foundation-the-basque-government-and-teknei-acquires-ayesa-digital"
+    },
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "Shareholders A&M Capital Europe and the Manzanares family agreed on 31 Dec 2025 to sell Ayesa Digital to a Basque consortium for EUR 480M. Closing was reported in March 2026.",
+     "source": "https://orain.eus/en/current-events/economics/2026/03/31/the-basque-consortium-closes-the-purchase-of-ayesa-digital/"
+    },
+    {
+     "field": "parent",
+     "new_value": "Basque consortium: Indar Kartera (Kutxabank), BBK Foundation, Basque Government (Finkatuz) and Teknei",
+     "reason": "Buyers of Ayesa Digital, per the Ayesa press release of 31 Dec 2025.",
+     "source": "https://www.ayesa.com/en/press/consortium-comprising-indar-kartera-bbk-foundation-the-basque-government-and-teknei-acquires-ayesa-digital"
+    },
+    {
+     "field": "stage",
+     "new_value": "Subsidiary/Acquired",
+     "reason": "Now owned by the Basque investor consortium. The previous 'founder-family controlled' note was also wrong: A&M Capital Europe was a controlling PE shareholder before the sale (it backed Ayesa's purchase of Ibermatica from ProA Capital).",
+     "source": "https://www.pehub.com/am-capital-europe-backed-ayesa-inks-deal-to-buy-ibermatica-from-proa-capital/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Ayesa Digital sold by A&M Capital Europe and the Manzanares family to a Basque consortium (Indar Kartera, BBK Foundation, Basque Government via Finkatuz, Teknei) for EUR 480M; agreement 31 Dec 2025, closing reported Mar 2026. Future HQ to move to Zamudio or San Sebastian. Formerly PE-backed by A&M Capital Europe.",
+     "reason": "Replaces the unverified 'founder-family controlled' note.",
+     "source": "https://www.ondavasca.com/el-gobierno-vasco-cierra-la-compra-de-la-tecnologica-ayesa-por-480-millones/"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition",
+      "date": "2026-03",
+      "leads": [
+       "Indar Kartera",
+       "BBK Foundation",
+       "Basque Government (Finkatuz)",
+       "Teknei"
+      ]
+     },
+     "reason": "filled gap: carve-out acquisition of Ayesa Digital for EUR 480M (agreement Dec 2025, closing reported Mar 2026).",
+     "source": "https://orain.eus/en/current-events/economics/2026/03/31/the-basque-consortium-closes-the-purchase-of-ayesa-digital/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership change confirmed by several sources. The HQ is still listed as Seville, but the consortium plans to move it to the Basque Country (Zamudio or San Sebastian; not yet decided). The Ayesa Digital headcount was not verified: 10001+ may cover the whole former group, and Ayesa Digital alone had EUR 580M of 2025 revenue."
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-12-31",
+     "text": "A&M Capital Europe and the Manzanares family agree to sell Ayesa Digital to a Basque consortium (Indar Kartera, BBK Foundation, Basque Government, Teknei) for EUR 480M.",
+     "url": "https://www.ayesa.com/en/press/consortium-comprising-indar-kartera-bbk-foundation-the-basque-government-and-teknei-acquires-ayesa-digital"
+    },
+    {
+     "date": "2026-03-31",
+     "text": "Basque consortium closes the purchase of Ayesa Digital; Inigo Ucin named non-executive chairman and Manuel Baraza CEO.",
+     "url": "https://orain.eus/en/current-events/economics/2026/03/31/the-basque-consortium-closes-the-purchase-of-ayesa-digital/"
+    },
+    {
+     "date": "2026",
+     "text": "Ayesa Digital reports 2025 business volume of EUR 580M, up 9% year on year.",
+     "url": "https://forbes.es/economia/909511/ayesa-digital-cierra-2025-con-un-volumen-de-negocio-de-580-millones-un-9-mas/"
+    }
+   ]
+  },
+  {
+   "cid": "c1919",
+   "name": "Badri Management Consultancy",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Dubai-based actuarial, IFRS 17 and ERM consultancy serving GCC, Asian and African insurers; the actuarial_consulting_advisory primary and it_services posture are correct. Founding year, headcount and ownership could not be verified (the site was unreachable from this session)."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1921",
+   "name": "Baringa Partners",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, founded 2000, 1001-5000 staff and management-consulting posture (it_services_si primary, with actuarial and climate-scenario secondaries) match well-known facts. Stage stays Unknown because the history of outside minority investment (Bridgepoint Development Capital from 2016) was not re-verified."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1922",
+   "name": "Barnett Waddingham",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "The actuarial consulting category, London HQ, 1988 founding and 1001-5000 headcount fit known facts. The Howden acquisition (reported 2024) could not be re-verified this pass, so status/parent are left as in the profile. Once confirmed, set status to 'acquired' to match the dataset convention for Subsidiary/Acquired profiles."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1927",
+   "name": "BELFOR Property Restoration",
+   "verdict": "out_of_scope",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "out_of_scope",
+     "reason": "BELFOR is a disaster-restoration and remediation contractor paid through insurer preferred-vendor programmes; it does not license technology to insurers. The ontology's tagging rules explicitly exclude remediation contractors unless they license technology, and property_claims_estimating covers managed repair networks and software, not the contractors themselves."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1931",
+   "name": "Benner",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Blumenau HQ and the health-plan operator core (Benner Saude) map correctly to payer_core_admin_enrollment. Founding year, headcount and ownership were not verifiable from this session."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1937",
+   "name": "Binah.ai",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2016 in Israel; Series B of USD 13.5M led by Maverick Ventures Israel is consistent with known reporting. The exact round date (2020 vs 2021) and current headcount could not be re-verified. The category (camera-based vitals and wellness scoring for life and health underwriting) is correct."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1938",
+   "name": "BIPROGY Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "BIPROGY (renamed from Nihon Unisys in April 2022) is TSE Prime-listed (8056), founded 1958, Tokyo HQ, with a consolidated workforce of roughly 8,000. All profile fields check out."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1939",
+   "name": "BITMARCK",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Essen HQ, ownership by statutory health insurers, the 21c|ng core and the payer_core_admin_enrollment category are correct. The it_services posture is borderline: BITMARCK's main offering is its own 21c|ng core product plus operations, so non_ai would also fit. Founding year not verified."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1942",
+   "name": "BlackRock, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "NYSE: BLK, New York, founded 1988, 10001+ staff. Aladdin, eFront and Preqin are sold to insurer general accounts; investment accounting and portfolio systems sit in financial_regulatory_reporting per the ontology includes."
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-03",
+     "text": "BlackRock completes its ~USD 3.2bn acquisition of private-markets data provider Preqin, to be integrated with Aladdin and eFront."
+    },
+    {
+     "date": "2025-07",
+     "text": "BlackRock completes its ~USD 12bn acquisition of HPS Investment Partners, expanding the private-credit offering sold to insurance general accounts."
+    }
+   ]
+  },
+  {
+   "cid": "c1945",
+   "name": "Bloom Insurance Agency, LLC",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1951",
+   "name": "The Bank of New York Mellon Corporation (BNY)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "NYSE: BK, founded 1784, New York, 10001+ staff. Eagle investment accounting fits financial_regulatory_reporting, and reinsurance collateral trusts fit the ils_captives_alternative_capital collateral-management include."
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c1953",
+   "name": "boost.ai",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "Automation Anywhere announced on 7 Oct 2026 a definitive agreement to acquire boost.ai from Nordic Capital. Some trackers give completion around Nov 2026 (closing not confirmed from a primary source).",
+     "source": "https://www.startupsacquired.com/deals/automation-anywhere-acquires-boost-ai"
+    },
+    {
+     "field": "parent",
+     "new_value": "Automation Anywhere",
+     "reason": "Acquirer per the October 2026 definitive agreement.",
+     "source": "https://www.startupsacquired.com/deals/automation-anywhere-acquires-boost-ai"
+    },
+    {
+     "field": "stage",
+     "new_value": "Subsidiary/Acquired",
+     "reason": "Being acquired by Automation Anywhere (2026). Before that it was majority PE-backed by Nordic Capital (growth equity, Mar 2021), not 'Unknown'.",
+     "source": "https://www.nordiccapital.com/portfolio-cases/investments/boostai/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquisition by Automation Anywhere from Nordic Capital (definitive agreement announced Oct 2026); previously Nordic Capital growth equity (Mar 2021) and Alliance Venture seed (Feb 2018). 2025 revenue reported at ~EUR 25M.",
+     "reason": "Replaces 'VC-backed (round details not verified)'.",
+     "source": "https://app.dealroom.co/companies/boost_ai"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 35,
+     "reason": "filled gap (approximate): NOK 40M seed from Alliance Venture (2018, ~USD 5M) plus ~EUR 25M Nordic Capital growth equity (2021, figure from Nordic Capital's portfolio listing, not confirmed in a primary press release). Excludes Innovation Norway and Research Council grants.",
+     "source": "https://www.nordiccapital.com/portfolio-cases/investments/boostai/"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "~USD 35M: NOK 40M seed (Alliance Venture, 2018) + ~EUR 25M growth equity (Nordic Capital, 2021); trackers vary (Tracxn ~USD 5M disclosed)",
+     "reason": "filled gap: disclosed equity summary with the source conflict noted.",
+     "source": "https://app.dealroom.co/companies/boost_ai"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition",
+      "date": "2026-10",
+      "leads": [
+       "Automation Anywhere"
+      ]
+     },
+     "reason": "filled gap: definitive agreement for Automation Anywhere to acquire boost.ai from Nordic Capital. The prior equity round was Nordic Capital growth equity, 2021-03.",
+     "source": "https://www.startupsacquired.com/deals/automation-anywhere-acquires-boost-ai"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Sandnes HQ, 2016 founding, horizontal conversational-AI posture and the ownership history are confirmed by several trackers."
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-10-07",
+     "text": "Automation Anywhere signs a definitive agreement to acquire Norwegian conversational and voice AI vendor boost.ai from Nordic Capital (2025 revenue reported at ~EUR 25M).",
+     "url": "https://www.startupsacquired.com/deals/automation-anywhere-acquires-boost-ai"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

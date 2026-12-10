@@ -1,0 +1,373 @@
+{
+ "checks": [
+  {
+   "cid": "c0001",
+   "name": "AAIS (American Association of Insurance Services)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "filings_premium_tax_compliance",
+     "reason": "Ontology filings_premium_tax_compliance explicitly includes 'advisory organisations supplying forms and loss costs with state filings, statistical agents' and lists AAIS as a named example; AAIS's core job is bureau forms/loss costs/statistical reporting filed with states, rating execution is secondary",
+     "source": "ontology.json filings_premium_tax_compliance includes/examples"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "filings_premium_tax_compliance",
+      "rating_product_configuration"
+     ],
+     "reason": "Reorder so primary leads; bureau loss costs executed in rating engines kept as secondary",
+     "source": "ontology.json"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1936, Lisle IL, member-owned advisory org are well-established facts",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0002",
+   "name": "Abarca Health",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts (San Juan PR, PBM with Darwin adjudication platform, health-plan buyers) solid; the 2026 LucyRx/Healthcare Revolution Partners combination in stage_raw and the employee bin could not be verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0003",
+   "name": "ABBYY",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Austin TX HQ, 1989 founding, Marlin Equity 2021 majority investment and horizontal IDP tagging are correct; employee bin (501-1000 vs 1001-5000) not verifiable within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0004",
+   "name": "Accenture",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Dublin HQ, NYSE: ACN, ~779k employees (FY2025), ALIP ownership and it_services posture all correct",
+     "source": "general knowledge; Accenture FY2025 annual report"
+    }
+   ]
+  },
+  {
+   "cid": "c0005",
+   "name": "Acturis",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agency_broker_management",
+      "regional_midmarket_core",
+      "broker_agent_ai_sales_automation"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; profile had three. Dropped comparative_rating_quote_bind because e-trading/quoting is a feature of the broker platform, whereas ICE InsureTech (regional core) and Broker Buddha (broker sales automation) are distinct named products",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, 2000 founding, Astorg majority ownership (2019) and acquisitions of ICE InsureTech, NIS, Broker Buddha, Policy Works consistent with known record",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0006",
+   "name": "Adacta",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ljubljana HQ, 1989 founding, Volpi Capital 2021 investment and AdInsure life/non-life core are consistent with known facts",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0007",
+   "name": "Adcubum",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "St. Gallen",
+     "reason": "Adcubum AG is headquartered in St. Gallen, not Zurich; Helsana's acquisition release and TA Associates' release describe it as the St. Gallen software provider",
+     "source": "https://www.helsana.ch/en/helsana-group/media-publications/communications/helsana-aquires-adcubum.html"
+    },
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "Acquired by Helsana Group (via Helsana Beteiligungen AG) from majority owner TA Associates; announced July 2025, closed 9 Sept 2025; Adcubum continues as an independent subsidiary",
+     "source": "https://www.ta.com/news/ta-completes-sale-of-adcubum-ag-to-helsana/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Helsana Group (Helsana Beteiligungen AG) from TA Associates (majority owner since Dec 2021); announced July 2025, closed Sept 2025; terms undisclosed",
+     "reason": "Adds closing date and TA's investment date from TA release",
+     "source": "https://www.ta.com/news/ta-completes-sale-of-adcubum-ag-to-helsana/"
+    },
+    {
+     "field": "primary_category",
+     "new_value": "payer_core_admin_enrollment",
+     "reason": "Tagging rule 5 tags a core suite once by line; Helsana describes Adcubum as a software provider for health and accident insurers and SYRIUS is the de facto core of Swiss health insurers (the profile's own unique_angle), so the health-payer core category is the main problem solved; regional_midmarket_core kept as secondary for its P&C edition",
+     "source": "ontology.json tagging_rules[4]; Helsana press release"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_core_admin_enrollment",
+      "regional_midmarket_core"
+     ],
+     "reason": "Reorder to match corrected primary",
+     "source": "ontology.json"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ, ownership and acquisition verified against Helsana and TA Associates releases",
+     "source": "https://www.helsana.ch/en/helsana-group/media-publications/communications/helsana-aquires-adcubum.html"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-07",
+     "text": "Helsana Group agrees to acquire Adcubum AG from majority owner TA Associates; Adcubum remains an independent company with its management in place; price undisclosed",
+     "url": "https://www.helsana.ch/en/helsana-group/media-publications/communications/helsana-aquires-adcubum.html"
+    },
+    {
+     "date": "2025-09",
+     "text": "Helsana completes the Adcubum acquisition (closed 9 September 2025) and installs a new, largely independent board",
+     "url": "https://www.netzwoche.ch/news/2025-07-14/helsana-uebernimmt-die-softwareanbieterin-adcubum"
+    }
+   ]
+  },
+  {
+   "cid": "c0008",
+   "name": "ADDACTIS Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "reserving_capital_modelling",
+      "financial_regulatory_reporting",
+      "actuarial_consulting_advisory"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondaries; profile had three. Kept Solvency II/IFRS 17 reporting software and the large actuarial consulting arm as the material secondary offerings; dropped pricing_profitability_analytics (addactis Pricing is the smaller line)",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product set and founding (1993) consistent with known facts; HQ city (Lyon vs Paris) and current ownership could not be verified (site unreachable, search budget exhausted)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0009",
+   "name": "adesso insurance solutions GmbH",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "la_policy_admin",
+      "payer_core_admin_enrollment",
+      "regional_midmarket_core"
+     ],
+     "reason": "Tagging rule 1 caps secondaries at two and rule 5 says billing/collection modules of a core suite are not tagged separately; dropped billing_payments_disbursements (in|sure Collphir is part of the in|sure Ecosphere suite) and kept the life (PSLife), health and P&C core editions",
+     "source": "ontology.json tagging_rules[0], tagging_rules[4]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Parent adesso SE and in|sure product set are correct; HQ city (Aachen vs Dortmund) and founding year of the GmbH could not be verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0010",
+   "name": "Adobe",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "San Jose HQ, 1982 founding, NASDAQ: ADBE, ~30k employees and horizontal CCM/e-sign tagging are correct",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0011",
+   "name": "AdvantageGo",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "Sapiens",
+     "reason": "Coforge divested AdvantageGo to Sapiens: share purchase agreement signed late April 2025 (Coforge UK sold 100% of Coforge Advantage Go Ltd to Sapiens UK Ltd). Sapiens itself was subsequently taken private by Advent International (deal announced Aug 2025)",
+     "source": "https://news.coforge.com/newsroom/press-release/coforge-divests-advantagego-to-sapiens"
+    },
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "Acquired by Sapiens from Coforge in 2025",
+     "source": "https://sapiens.com/newsroom/sapiens-acquires-advantagego-to-expand-global-pc-platform-with-cutting-edge-underwriting-workbench-risk-management-capabilities/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Sapiens from Coforge (April 2025, base consideration GBP 43M); formerly NIIT Insurance Technologies / Coforge business unit, brand launched 2017",
+     "reason": "Profile still described it as a Coforge business unit",
+     "source": "https://www.reinsurancene.ws/advantagego-acquired-by-sapiens-for-43m/"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition",
+      "amount_usd_m": 57,
+      "date": "2025-04",
+      "leads": [
+       "Sapiens"
+      ]
+     },
+     "reason": "GBP 43M base consideration (approx. USD 57M) paid by Sapiens UK Ltd",
+     "source": "https://www.businesstoday.in/markets/stocks/story/coforge-announces-divestment-of-advantagego-to-sapiens-474152-2025-04-30"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ownership change verified via Sapiens and Coforge releases",
+     "source": "https://news.coforge.com/newsroom/press-release/coforge-divests-advantagego-to-sapiens"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-04",
+     "text": "Sapiens agrees to acquire AdvantageGo from Coforge for GBP 43M to expand its global P&C platform with underwriting workbench, exposure/risk management and London-market capabilities; Coforge cites resolving channel conflict with P&C partners",
+     "url": "https://sapiens.com/newsroom/sapiens-acquires-advantagego-to-expand-global-pc-platform-with-cutting-edge-underwriting-workbench-risk-management-capabilities/"
+    }
+   ]
+  },
+  {
+   "cid": "c0012",
+   "name": "Advantmed",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Risk adjustment/HEDIS focus, health-payer buyer and 2005 founding consistent with known facts; HQ city (Santa Ana vs Irvine, CA) and headcount not verifiable within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0013",
+   "name": "AgencyBloc",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Cedar Falls IA HQ, 2008 founding and Resurgens Technology Partners 2021 investment consistent with known record; product names (Radius CRM) not verified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0014",
+   "name": "Agenium",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "Main Capital Partners (investor)",
+     "reason": "Main Capital Partners' investment in Agenium is confirmed (Main Capital press item 'Main Capital Partners steigt bei Insurtech-Plattform Agenium ein und expandiert in den US-Markt'); profile marked it unconfirmed",
+     "source": "https://www.startbase.com/news/main-capital-partners-steigt-bei-insurtech-plattform-agenium-ein-und-expandiert-in-den-us-markt/"
+    },
+    {
+     "field": "stage",
+     "new_value": "Growth/PE",
+     "reason": "filled gap: PE-backed by Main Capital Partners, a software-focused private equity firm",
+     "source": "https://main.nl/?p=14677"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "PE-backed by Main Capital Partners (investment tied to US expansion); company formerly known as MRS; HQ 219 N. Milwaukee St, Milwaukee WI; serves 20+ carriers with 50,000+ platform users",
+     "reason": "Replaces 'not confirmed' note with confirmed investor and predecessor name",
+     "source": "https://app.dealroom.co/companies/agenium; https://www.cbinsights.com/investor/agenium"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ (Milwaukee), business and investor confirmed; founding year unclear (CB Insights says 2023, likely the rebrand from predecessor MRS) so left blank; headcount unknown",
+     "source": "https://www.cbinsights.com/investor/agenium"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-04",
+     "text": "Celent names Agenium a 'Luminary' (top ranking) in its North America life new business and underwriting systems report",
+     "url": "https://finanzen.net/nachricht/aktien/celent-names-agenium-as-luminary-for-new-business-and-underwriting-systems-in-north-america-14385258"
+    }
+   ]
+  },
+  {
+   "cid": "c0015",
+   "name": "AgentSync",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series B extension",
+      "amount_usd_m": 50,
+      "date": "2022-01",
+      "leads": [
+       "Valor Equity Partners",
+       "Craft Ventures"
+      ]
+     },
+     "reason": "The $50M Series B extension at a $1.2B valuation was announced in January 2022, not October 2024; no later priced round is known",
+     "source": "TechCrunch, Jan 2022 ('AgentSync raises $50M at a $1.2B valuation'); general knowledge"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series B ($75M, Oct 2021) plus $50M Series B extension at $1.2B valuation (Jan 2022)",
+     "reason": "Correct extension date",
+     "source": "TechCrunch, Jan 2022"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Denver HQ, 2018 founding, ~$161M total raised and $1.2B valuation are well documented",
+     "source": "general knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

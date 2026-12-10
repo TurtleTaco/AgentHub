@@ -1,0 +1,389 @@
+{
+ "checks": [
+  {
+   "cid": "c0016",
+   "name": "Agero",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts are solid: Medford MA, founded 1972 as Cross Country Motor Club, subsidiary of The Cross Country Group, white-label roadside and accident management for insurers and OEMs. DATA ISSUE (aliases field cannot be corrected through this schema): the aliases 'Otonomo' and 'Urgently' are wrong. Otonomo merged into Urgently (Urgent.ly) in Nov 2023, and Urgently Inc. (NASDAQ: ULY) is a separate roadside-assistance competitor, not an Agero brand. Remove both aliases.",
+     "source": "general knowledge; Urgently/Otonomo merger closed Nov 2023"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0017",
+   "name": "Akur8",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Paris HQ, founded 2018, $120M Series C Sep 2024 (One Peak lead) and Arius reserving acquisition from Milliman are consistent with public reporting; tagging pricing primary with reserving secondary fits ontology (Akur8 is the pricing example; Arius is the reserving example).",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0018",
+   "name": "Alacrity Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "Lender group led by Antares Capital, Blue Owl and KKR (first-lien lenders ~90%); Goldman Sachs Asset Management (~10%)",
+     "reason": "Stale ownership. In a debt-for-equity restructuring completed in early 2025, first-lien lenders (Antares, Blue Owl, KKR and others) converted about half their ~$1B unitranche into ~90% of the equity, junior lender GSAM got ~10%, and BlackRock LTPC's equity (~$560M+) was wiped out.",
+     "source": "https://www.bloomberg.com/news/articles/2025-01-08/private-lenders-set-to-take-over-alacrity-in-debt-restructuring ; https://www.businesswire.com/news/home/20250303047508/en/Alacrity-Solutions-Successfully-Completes-Strategic-Transaction-to-Strengthen-Financial-Foundation-for-Continued-Industry-Leadership"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Lender-owned after March 2025 debt-for-equity restructuring and $175M capital transaction (BlackRock LTPC equity wiped out); previously Kohlberg majority 2019 and BlackRock LTPC majority Feb 2023",
+     "reason": "Ownership changed in 2025; previous stage_raw describes BlackRock as current owner.",
+     "source": "https://www.businesswire.com/news/home/20250303047508/en/Alacrity-Solutions-Successfully-Completes-Strategic-Transaction-to-Strengthen-Financial-Foundation-for-Continued-Industry-Leadership"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Debt-for-equity restructuring with ~$175M new capital",
+      "date": "2025-03",
+      "leads": [
+       "Antares Capital",
+       "Blue Owl",
+       "KKR"
+      ]
+     },
+     "reason": "Most recent capital event is the March 2025 lender takeover and recapitalisation, not the Feb 2023 BlackRock buyout.",
+     "source": "https://www.businesswire.com/news/home/20250303047508/en/Alacrity-Solutions-Successfully-Completes-Strategic-Transaction-to-Strengthen-Financial-Foundation-for-Continued-Industry-Leadership"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership now corrected; founded 1976 likely refers to a predecessor firm and was not verified (fetches to company sites are blocked in this session).",
+     "source": ""
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-03",
+     "text": "Alacrity Solutions completed a recapitalisation in which first-lien lenders (Antares, Blue Owl, KKR) took ~90% ownership and GSAM ~10%, with a $175M capital transaction; BlackRock LTPC's equity was wiped out.",
+     "url": "https://www.businesswire.com/news/home/20250303047508/en/Alacrity-Solutions-Successfully-Completes-Strategic-Transaction-to-Strengthen-Financial-Foundation-for-Continued-Industry-Leadership"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0019",
+   "name": "Alegeus",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Waltham MA HQ, Vista Equity ownership since 2018 (bought from Lightyear) and the CDH/HSA/FSA white-label platform tagging are solid. The 'founded 2012' value is doubtful: Alegeus traces to Evolution Benefits / Fiserv Health's consumer-directed business and was renamed Alegeus around 2009-2010. I could not verify a better year, so it is left unchanged.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0020",
+   "name": "Alight Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "benefits_admin_enrollment",
+      "absence_disability_leave",
+      "pensions_retirement_admin"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Drop bpo_outsourcing: benefits-administration outsourcing is already covered by the ben-admin primary ('the enrollment system of record is ben-admin, whatever else it bundles'). Leave (ReedGroup) and retirement administration are distinct material products.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Lincolnshire IL, formed 2017 from Aon Hewitt carve-out, NYSE: ALIT via Foley Trasimene SPAC Jul 2021; payroll business sold to H.I.G. 2024 leaving ~10k staff.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0021",
+   "name": "AM Best (A.M. Best Company, Inc.)",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Oldwick NJ, founded 1899, privately held insurance rating agency; core facts solid. No ontology category fits a rating agency well, so financial_regulatory_reporting (statutory data via BestLink) is kept as the best available primary.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0022",
+   "name": "Amazon Web Services (AWS)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "integration_cloud_infrastructure",
+      "contact_center_agent_assist",
+      "agentic_ai_digital_workforce"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Drop conversational_voice_ai_agents: Lex and Connect AI agents ship inside the Amazon Connect CCaaS product (contact_center_agent_assist). Keep Bedrock/AgentCore under agentic_ai_digital_workforce ('LLM orchestration and model hosting positioned for insurance').",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Hyperscaler cloud and AI services are genuinely line-agnostic. The line_of_business facet says to leave it empty in that case.",
+     "source": "ontology facets.line_of_business"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Seattle, launched 2006, Amazon subsidiary, 10001+; solid.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0023",
+   "name": "Amelia (a SoundHound AI company; formerly IPsoft)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "horizontal_enterprise",
+     "reason": "Amelia sells conversational and agentic AI across industries (banking, IT/HR service desks, healthcare, insurance). The ai_posture facet explicitly puts cross-industry conversational AI vendors with an insurance vertical under horizontal_enterprise, and tagging rule 6 gives such vendors their functional category plus horizontal_enterprise.",
+     "source": "ontology facets.ai_posture; tagging_rules[5]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "IPsoft founded 1998 in New York, rebranded Amelia 2020, acquired by SoundHound AI Aug 2024 (~$80M); solid.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0024",
+   "name": "Ant Group (Ant Insurance)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "lead_gen_consumer_marketplaces",
+      "embedded_insurance_iaas",
+      "auto_damage_ai_estimating"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Keep the super-app marketplace (primary), embedded e-commerce covers, and Dingsunbao motor damage AI licensed to insurers. Drop claims_decision_document_ai: 'smart health claims' is a weaker, less distinct insurer-facing product.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Hangzhou, Ant Financial formed 2014, Alibaba ~33%, 2018 $14B Series C, 2023 buyback at ~$78.5B; solid.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0025",
+   "name": "Anterior",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage",
+     "new_value": "Series B",
+     "reason": "Confirmed: the Feb 2026 $40M round is reported as a Series B (CB Insights dates it 2026-02-12). Total funding is ~$64M (CB Insights: $63.2M over four rounds).",
+     "source": "https://www.axios.com/pro/health-tech-deals/2026/02/12/exclusive-anterior-raises-40m-for-health-plan-ai ; https://www.healthcareittoday.com/2026/02/16/anterior-closes-40-million-to-accelerate-health-plan-ai-adoption-bringing-total-funding-to-64-million/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series B $40M (Feb 2026) after $20M Series A (Jun 2024, NEA); total ~$64M",
+     "reason": "Series label now confirmed.",
+     "source": "https://www.fiercehealthcare.com/ai-and-machine-learning/payer-ai-company-anterior-banks-40m-funding-round"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series B",
+      "amount_usd_m": 40,
+      "date": "2026-02",
+      "leads": [
+       "New Enterprise Associates"
+      ]
+     },
+     "reason": "Filled gap: round type confirmed. NEA is reported as lead, with Sequoia, Blue Lion Global and Neo participating (lead attribution comes from a secondary directory, so medium confidence).",
+     "source": "https://websets.exa.ai/websets/directory/anterior-funding"
+    },
+    {
+     "field": "valuation_usd_m",
+     "new_value": null,
+     "reason": "No public source discloses a valuation. A $95M valuation would imply ~42% dilution on a $40M Series B, which is implausible. Remove the unsupported value.",
+     "source": "search of 2026 funding coverage (Axios, Fierce Healthcare, Healthcare IT Today) shows no valuation"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "Filled gap (estimate): a Series B company with several health-plan deployments and $64M raised. Medium confidence.",
+     "source": "inference from funding coverage"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding and HQ (New York) confirmed; founding year (company began as Co:Helm, likely 2022-2023) not verified.",
+     "source": "https://www.cbinsights.com/company/co-helm/financials"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-02",
+     "text": "Anterior raised a $40M Series B to scale clinician-supervised AI for health-plan prior authorization (total funding ~$64M); also expanding into payment integrity and risk adjustment.",
+     "url": "https://www.fiercehealthcare.com/ai-and-machine-learning/payer-ai-company-anterior-banks-40m-funding-round"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0026",
+   "name": "ANVA",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1975,
+     "reason": "Filled gap: ANVA's own site lists 'Founded in: 1975' (and a '50 years' anniversary page). HQ Amersfoort (Stadsring 201) confirmed, with a second office in Bergen op Zoom (Faster Forward).",
+     "source": "https://www.anva.nl/en/about-anva/about-anva ; https://www.anva.nl/en/25-reasons/anva-offers-stability-and-innovation-for-50-years"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ and founding confirmed; ownership remains unconfirmed.",
+     "source": "https://www.anva.nl/en/about-anva/about-anva"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0027",
+   "name": "Appian Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "process_automation_lowcode_rules",
+      "underwriting_workbench_decisioning",
+      "claims_systems_fnol_intake"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Drop document_ai_idp_horizontal: Appian IDP is a feature of the low-code platform, not a separately sold product. Rule 6 keeps Appian primary in process_automation_lowcode_rules. Connected Underwriting Workbench (a low-code workbench is explicitly included) and Connected Claims are the two named insurance solutions.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "McLean VA, founded 1999, NASDAQ: APPN IPO May 2017, $37.5M pre-IPO from NEA (2014); solid.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0028",
+   "name": "Applied Systems, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agency_broker_management",
+      "comparative_rating_quote_bind",
+      "distribution_connectivity_apis"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. The core businesses are Epic/TAM (AMS), EZLynx/Tarmika (comparative rating) and Ivans (carrier-agency connectivity). Drop submission_intake_ai: Cytora is a recent bolt-on that is likely profiled under its own entry, so keeping it here would double-count.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "University Park IL, founded 1983, Hellman & Friedman majority with JMI and CPP Investments; solid.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "Applied Systems acquired Cytora, the AI risk-digitisation/submission-intake platform, extending Applied into carrier-side underwriting intake.",
+     "url": ""
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0029",
+   "name": "Aptitude Software",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "London HQ, LSE: APTD listing, Microgen renamed 2019, and the IFRS 17 subledger/Fynapse tagging are solid. Founded year and headcount not verified (company-site fetches are blocked in this session).",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0030",
+   "name": "Arbol Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "parametric_platforms",
+      "climate_hazard_data_analytics",
+      "ils_captives_alternative_capital"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Drop crop_agri_microinsurance: Arbol's agri covers are part of its parametric platform, the parametric_platforms category explicitly includes 'parametric climate and agri platforms', and crop_agri is reserved for agri-only platforms.",
+     "source": "ontology tagging_rules; parametric_platforms includes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "New York, founded 2018, $60M Series B Apr 2024 led by Giant Ventures and Opera Tech Ventures; solid.",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  }
+ ],
+ "searches_used": 3
+}

@@ -1,0 +1,1363 @@
+{
+ "profiles": [
+  {
+   "cid": "c1943",
+   "name": "Blackshark.ai",
+   "website": "https://blackshark.ai",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Graz",
+   "hq_country": "Austria",
+   "founded": 2020,
+   "founders": [
+    "Michael Putz"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Series A",
+   "stage_raw": "Series A extension (Nov 2023)",
+   "total_raised_usd_m": 35,
+   "total_raised_text": "~$35M (Series A total EUR 32.2M incl. EUR 13.8M Nov-2023 extension)",
+   "last_round": {
+    "type": "Series A extension",
+    "amount_usd_m": 15,
+    "date": "2023-11",
+    "leads": []
+   },
+   "investors": [
+    "M12 (Microsoft)",
+    "Point72 Ventures",
+    "Maxar Technologies",
+    "In-Q-Tel"
+   ],
+   "kind": "ai_native",
+   "focus": "AI-extracted global building footprints, heights and roof attributes plus 3D digital twins from satellite and aerial imagery for property risk.",
+   "problem": "Insurers lack consistent, current building-level geometry and attributes worldwide, so exposure data is incomplete, geocoded poorly and stale outside mature markets.",
+   "differentiators": "Planet-scale semantic segmentation pipeline proven in Microsoft Flight Simulator; produces vector footprints, heights and 3D models at continent scale on Azure.",
+   "unique_angle": "Gaming-born replica-Earth engine repurposed for global building exposure data.",
+   "ai_approach": "Computer vision and deep-learning semantic segmentation over satellite/aerial imagery; automated 3D reconstruction.",
+   "delivery": "SaaS platform, data licensing (vector datasets), APIs/SDK",
+   "integrations": [
+    "Microsoft Azure",
+    "Maxar and other satellite/aerial imagery providers",
+    "GIS tools (vector exports)",
+    "3D engines / globe SDKs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "Europe",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "ORCA",
+     "description": "Geospatial AI platform that turns raw satellite and aerial imagery into labelled vector features such as building footprints, roads and vegetation.",
+     "capabilities": [
+      "Semantic segmentation of imagery",
+      "Building footprint extraction",
+      "Change detection over time",
+      "Large-scale cloud processing"
+     ]
+    },
+    {
+     "name": "SYNTH3D",
+     "description": "Photorealistic 3D digital twin of the Earth generated from 2D imagery and building footprints.",
+     "capabilities": [
+      "Building height and roof-shape estimation",
+      "Global 3D city models",
+      "Streaming 3D tiles"
+     ]
+    },
+    {
+     "name": "Globe SDK",
+     "description": "Developer kit for embedding a streaming 3D globe with Blackshark data in applications.",
+     "capabilities": [
+      "3D visualisation",
+      "Custom data overlays",
+      "Simulation and digital-twin apps"
+     ]
+    },
+    {
+     "name": "Building footprints & attributes for insurance",
+     "description": "Global building-level dataset marketed for property risk, exposure and insurance analytics.",
+     "capabilities": [
+      "Footprint and height per building",
+      "Roof attributes",
+      "Exposure enrichment of portfolios",
+      "Coverage of data-poor regions"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2023-11",
+     "text": "Extended Series A with EUR 13.8M (Series A total EUR 32.2M, reported as ~$35M).",
+     "url": "https://www.eu-startups.com/2023/11/graz-based-blackshark-ai-extends-series-a-with-an-extra-e13-8-million-to-expand-3d-mapping-technology/"
+    },
+    {
+     "date": "2021-09",
+     "text": "Raised $20M Series A led by Microsoft's M12 and Point72 Ventures.",
+     "url": "https://nordic9.com/news/blackshark-announced-20m-funding-round-led-by-microsofts-venture-fund-m12-and-point72-ventures/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.eu-startups.com/2023/11/graz-based-blackshark-ai-extends-series-a-with-an-extra-e13-8-million-to-expand-3d-mapping-technology/",
+    "https://www.eenewseurope.com/en/blackshark-ai-raises-35m-for-3d-digital-twin-tech/",
+    "https://nordic9.com/news/blackshark-announced-20m-funding-round-led-by-microsofts-venture-fund-m12-and-point72-ventures/",
+    "https://www.cbinsights.com/company/blacksharkai"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Funding confirmed via search (sources disagree: $35M extension vs EUR 13.8M extension; total used ~$35M). In-Q-Tel investor and product names (ORCA, SYNTH3D, Globe) from memory. Insurance is one vertical among defence/GEOINT, mapping and simulation; no insurer customers publicly confirmed."
+  },
+  {
+   "cid": "c1954",
+   "name": "Botminds AI",
+   "website": "https://www.botminds.ai",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; funding not disclosed",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI document-understanding platform with surplus lines filing, affidavit, premium tax and stamping-fee compliance automation for brokers and insurers.",
+   "problem": "Surplus lines brokers and wholesalers manually extract policy data, prepare state filings and affidavits and calculate taxes and stamping fees, causing errors, late filings and penalties.",
+   "differentiators": "Combines a general document-AI platform with pre-built surplus lines compliance workflows covering state-by-state filing, tax and stamping-fee rules.",
+   "unique_angle": "Document AI pointed at the niche surplus lines tax and filing chore.",
+   "ai_approach": "NLP and ML document understanding (classification, extraction, validation); likely LLM-assisted extraction.",
+   "delivery": "SaaS platform; managed automation services",
+   "integrations": [
+    "Agency/broker management systems (unverified)",
+    "State surplus lines stamping offices and filing portals (unverified)",
+    "Email and document repositories"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "India"
+   ],
+   "products": [
+    {
+     "name": "Botminds Document AI Platform",
+     "description": "Platform that classifies, extracts and validates data from unstructured insurance and financial documents.",
+     "capabilities": [
+      "Document classification",
+      "Field and table extraction",
+      "Human-in-the-loop validation",
+      "Workflow automation"
+     ]
+    },
+    {
+     "name": "Surplus Lines Compliance Automation",
+     "description": "Automates surplus lines filings, affidavits, premium tax and stamping-fee calculation for E&S placements.",
+     "capabilities": [
+      "Policy data extraction from binders and dec pages",
+      "State filing preparation",
+      "Affidavit generation",
+      "Tax and stamping-fee calculation",
+      "Filing status tracking"
+     ]
+    }
+   ],
+   "primary_category": "filings_premium_tax_compliance",
+   "categories": [
+    "filings_premium_tax_compliance",
+    "document_ai_idp_horizontal"
+   ],
+   "buyers": [
+    "broker_agency",
+    "mga_mgu",
+    "carrier_pc"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.botminds.ai"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Founding year, founders, size and funding unknown; product names generic. Primary tagged to surplus lines/premium tax compliance per one-liner; underlying platform is horizontal IDP."
+  },
+  {
+   "cid": "c1957",
+   "name": "Brightflag",
+   "website": "https://brightflag.com",
+   "status": "acquired",
+   "parent": "Wolters Kluwer",
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "founded": 2014,
+   "founders": [
+    "Ian Nolan"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Wolters Kluwer (2025, ~EUR 425M); last raise Series B (Dec 2020)",
+   "total_raised_usd_m": 38,
+   "total_raised_text": "~$38M",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 28,
+    "date": "2020-12",
+    "leads": [
+     "One Peak Partners"
+    ]
+   },
+   "valuation_usd_m": 482,
+   "investors": [
+    "One Peak Partners",
+    "Sands Capital Ventures"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "AI-powered legal e-billing, invoice review, matter management and legal spend analytics for in-house legal departments.",
+   "problem": "Legal departments, including insurer claims-legal teams, overpay outside counsel because invoice review is manual and spend and matter data are fragmented.",
+   "differentiators": "AI reads every invoice line item to flag non-compliant billing; unified matter and spend data; now combined with Wolters Kluwer ELM (TyMetrix, Passport).",
+   "unique_angle": "AI line-item invoice review now inside Wolters Kluwer's ELM portfolio.",
+   "ai_approach": "ML/NLP classification of legal invoice line items and work types; GenAI assistant features for legal ops.",
+   "delivery": "SaaS",
+   "integrations": [
+    "ERP and AP systems (e.g., SAP, Oracle, NetSuite)",
+    "Microsoft 365 / Outlook",
+    "Law-firm e-billing (LEDES)",
+    "Wolters Kluwer ELM Solutions products"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Brightflag e-Billing & AI Invoice Review",
+     "description": "Electronic legal billing with AI review of every invoice line against billing guidelines.",
+     "capabilities": [
+      "LEDES invoice intake",
+      "AI line-item classification",
+      "Billing guideline enforcement",
+      "Automated adjustments and approvals"
+     ]
+    },
+    {
+     "name": "Matter Management",
+     "description": "System of record for legal matters, documents, budgets and outside counsel.",
+     "capabilities": [
+      "Matter intake and tracking",
+      "Budgets and accruals",
+      "Outside counsel management",
+      "Document storage"
+     ]
+    },
+    {
+     "name": "Spend Analytics & Reporting",
+     "description": "Dashboards benchmarking legal spend by firm, matter type and timekeeper.",
+     "capabilities": [
+      "Spend dashboards",
+      "Rate and timekeeper analytics",
+      "Forecasting and accruals"
+     ]
+    },
+    {
+     "name": "Legal Intake & Workflow (ex-Joinder)",
+     "description": "Legal request intake and workflow automation added through the 2021 Joinder acquisition.",
+     "capabilities": [
+      "Request intake",
+      "Workflow routing",
+      "Collaboration with business units"
+     ]
+    }
+   ],
+   "primary_category": "subrogation_litigation_legal_spend",
+   "categories": [
+    "subrogation_litigation_legal_spend"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Wolters Kluwer agreed to acquire Brightflag for about EUR 425M (~$460-480M), adding it to its legal-spend/ELM business.",
+     "url": "https://www.law360.com/pulse/amp/articles/2346453"
+    },
+    {
+     "date": "2021-11",
+     "text": "Acquired Joinder, an Orrick in-house legal-ops tech spin-off.",
+     "url": "https://www.law.com/legaltechnews/2021/11/03/brightflag-acquires-orrick-spin-off-joinder-eyeing-end-to-end-legal-ops-capability/"
+    },
+    {
+     "date": "2020-12",
+     "text": "Raised $28M Series B led by One Peak Partners with Sands Capital Ventures.",
+     "url": "https://www.businesswire.com/news/home/20201209005163/en/Brightflag-Raises-28M-to-Give-Enterprises-Greater-Control-Over-Legal-Work"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.law360.com/pulse/amp/articles/2346453",
+    "https://www.williamblair.com/News/Brightflag-and-Wolters-Kluwer-Transaction",
+    "https://sacra.com/c/brightflag/",
+    "https://www.businesswire.com/news/home/20201209005163/en/Brightflag-Raises-28M-to-Give-Enterprises-Greater-Control-Over-Legal-Work",
+    "https://www.law.com/legaltechnews/2021/11/03/brightflag-acquires-orrick-spin-off-joinder-eyeing-end-to-end-legal-ops-capability/"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Status updated to acquired (Wolters Kluwer, 2025; sources differ on announce/close dates, May-June 2025 per CB Insights/Sacra). valuation_usd_m = acquisition price (~EUR 425M). Scope borderline: sells to corporate legal departments; insurer claims-legal adoption not confirmed, though parent's ELM unit (TyMetrix/Passport) serves insurer claims litigation. Employee bin estimated."
+  },
+  {
+   "cid": "c1960",
+   "name": "BrokerLift",
+   "website": "https://www.brokerlift.com",
+   "status": "unknown",
+   "parent": null,
+   "hq_city": "Toronto",
+   "hq_country": "Canada",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; funding not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "White-label digital quote-and-bind storefront and e-commerce platform for insurance brokers, agents and insurers.",
+   "problem": "Brokers and smaller insurers cannot offer consumers an online quote-and-buy experience without costly custom development and carrier integrations.",
+   "differentiators": "Turnkey broker-branded online storefront combining quoting, binding and payment in one e-commerce flow aimed at the Canadian broker channel.",
+   "unique_angle": "Broker-branded e-commerce storefront rather than a carrier-direct portal.",
+   "ai_approach": "None material identified.",
+   "delivery": "SaaS (white-label web storefront)",
+   "integrations": [
+    "Carrier rating engines (unverified)",
+    "Broker management systems (unverified)",
+    "Online payment processing"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "BrokerLift Digital Storefront",
+     "description": "Broker-branded website where consumers obtain quotes and bind cover online.",
+     "capabilities": [
+      "Online quoting",
+      "Online bind",
+      "Payment capture",
+      "Broker branding"
+     ]
+    },
+    {
+     "name": "BrokerLift E-commerce Platform for Insurers",
+     "description": "Configurable online sales flow for insurers and MGAs to sell direct or via brokers.",
+     "capabilities": [
+      "Product configuration for online sale",
+      "Lead capture",
+      "Policy document delivery"
+     ]
+    }
+   ],
+   "primary_category": "comparative_rating_quote_bind",
+   "categories": [
+    "comparative_rating_quote_bind",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.brokerlift.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Company could not be verified; status unknown (may be inactive). Product names are descriptive placeholders based on the one-liner; lines assumed (Canadian personal lines)."
+  },
+  {
+   "cid": "c1963",
+   "name": "BuildZoom",
+   "website": "https://www.buildzoom.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2012,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed (Y Combinator alum); round details unverified",
+   "investors": [
+    "Y Combinator"
+   ],
+   "kind": "non_ai",
+   "focus": "Nationwide building-permit and contractor database licensed for property history, renovation and underwriting insight, alongside a contractor marketplace.",
+   "problem": "Insurers lack reliable data on a property's renovations, roof replacements and construction history, leading to mispriced risk and inaccurate replacement-cost estimates.",
+   "differentiators": "Large aggregated US building-permit dataset normalised across thousands of jurisdictions, linked to contractor licensing and performance data.",
+   "unique_angle": "Permit history built as by-product of a contractor marketplace.",
+   "ai_approach": "Limited; data normalisation and classification of permit records, no material AI marketed.",
+   "delivery": "Data licensing / API; consumer marketplace website",
+   "integrations": [
+    "Municipal permit sources",
+    "Contractor licensing databases",
+    "Insurer underwriting and property data platforms (API)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "BuildZoom Permit Data",
+     "description": "Licensed building-permit history data on US properties for insurers, lenders and analysts.",
+     "capabilities": [
+      "Permit history by address",
+      "Renovation and roof-work detection",
+      "Construction activity trends",
+      "API and bulk delivery"
+     ]
+    },
+    {
+     "name": "Contractor Marketplace",
+     "description": "Platform matching property owners with vetted licensed contractors for remodelling projects.",
+     "capabilities": [
+      "Contractor matching",
+      "Bid management",
+      "Project support"
+     ]
+    },
+    {
+     "name": "Contractor Profiles & BuildZoom Score",
+     "description": "Ratings of contractors based on licensing, permits and history.",
+     "capabilities": [
+      "License verification",
+      "Permit-based performance scoring",
+      "Reviews"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.buildzoom.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Mainly a contractor marketplace; insurance is a data-licensing side line. Founders, size and funding totals not confirmed (YC W13 alum from memory)."
+  },
+  {
+   "cid": "c1965",
+   "name": "C3.ai, Inc.",
+   "website": "https://c3.ai",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Redwood City",
+   "hq_country": "United States",
+   "founded": 2009,
+   "founders": [
+    "Thomas M. Siebel"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Public",
+   "stage_raw": "Public (NYSE: AI) since Dec 2020 IPO",
+   "total_raised_text": "IPO Dec 2020 raised ~$651M; pre-IPO private funding not summed",
+   "last_round": {
+    "type": "IPO",
+    "amount_usd_m": 651,
+    "date": "2020-12",
+    "leads": []
+   },
+   "investors": [
+    "TPG",
+    "Breyer Capital",
+    "Sutter Hill Ventures",
+    "Baker Hughes"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Enterprise AI application platform and pre-built AI apps, including financial-services fraud, AML and risk models, plus GenAI/agentic search.",
+   "problem": "Large financial institutions struggle to build, deploy and govern production AI across siloed data for fraud, compliance and risk use cases.",
+   "differentiators": "Model-driven platform with dozens of pre-built enterprise AI apps, strong hyperscaler partnerships and large defence/industrial deployments.",
+   "unique_angle": "Siebel-founded enterprise AI app factory; insurance is a minor vertical.",
+   "ai_approach": "Predictive ML apps on a model-driven platform; GenAI retrieval and agentic process automation.",
+   "delivery": "SaaS on AWS, Azure, Google Cloud; on-prem/hybrid",
+   "integrations": [
+    "Microsoft Azure",
+    "AWS",
+    "Google Cloud",
+    "SAP",
+    "Salesforce",
+    "Enterprise data lakes"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "C3 AI Platform",
+     "description": "Model-driven platform for developing, deploying and operating enterprise AI applications.",
+     "capabilities": [
+      "Unified data model",
+      "ML lifecycle management",
+      "Application development tooling",
+      "Multi-cloud deployment"
+     ]
+    },
+    {
+     "name": "C3 Generative AI",
+     "description": "Enterprise GenAI search and assistant over corporate documents and data.",
+     "capabilities": [
+      "Retrieval-augmented answers",
+      "Source traceability",
+      "Access controls"
+     ]
+    },
+    {
+     "name": "C3 AI Agentic Process Automation",
+     "description": "Agentic AI to automate multi-step enterprise workflows.",
+     "capabilities": [
+      "Workflow agents",
+      "Integration with enterprise systems",
+      "Human review"
+     ]
+    },
+    {
+     "name": "C3 AI Anti-Money Laundering",
+     "description": "AI application to detect suspicious transactions and reduce AML false positives.",
+     "capabilities": [
+      "Transaction monitoring",
+      "Risk scoring",
+      "Alert prioritisation"
+     ]
+    },
+    {
+     "name": "C3 AI Financial Services applications",
+     "description": "Pre-built AI apps for financial institutions such as lending, cash management and customer analytics.",
+     "capabilities": [
+      "Credit risk scoring",
+      "Customer churn and engagement",
+      "Cash forecasting"
+     ]
+    }
+   ],
+   "primary_category": "agentic_ai_digital_workforce",
+   "categories": [
+    "agentic_ai_digital_workforce",
+    "sanctions_aml_screening",
+    "data_platforms_analytics_bi"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "commercial_pc",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2025-09",
+     "text": "Stephen Ehikian named CEO, succeeding founder Tom Siebel, who stepped back for health reasons."
+    },
+    {
+     "date": "2025-11",
+     "text": "Reported to be exploring a potential sale following the leadership change and revenue decline."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://c3.ai",
+    "https://en.wikipedia.org/wiki/C3.ai"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Well-known public company; facts from memory. Insurance is a minor vertical with no insurer reference customers recalled; scope borderline. Founded 2009 as C3 Energy. Tagged agentic_ai_digital_workforce as a multi-function AI platform."
+  },
+  {
+   "cid": "c1969",
+   "name": "Canoe Intelligence",
+   "website": "https://canoeintelligence.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [
+    "Jason Thomas"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed; round details unverified",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI collection, extraction and validation of alternative-investment documents (capital calls, distributions, statements) for insurers' investment operations.",
+   "problem": "Insurer investment teams and allocators manually download and key data from thousands of private-fund documents, delaying accounting, cash planning and reporting.",
+   "differentiators": "Purpose-built for alternatives: automated portal retrieval, ML extraction with validation, and feeds into portfolio accounting and investment systems.",
+   "unique_angle": "Alternatives document automation for insurance general-account investment ops.",
+   "ai_approach": "ML and NLP document classification and extraction with automated validation rules; GenAI features likely.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Fund administrator / GP investor portals",
+    "Portfolio accounting and investment systems (e.g., Addepar, Clearwater; unverified)",
+    "Data warehouses"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Document Collection",
+     "description": "Automated retrieval of documents from GP and fund-administrator portals and email.",
+     "capabilities": [
+      "Portal credential management",
+      "Automated downloads",
+      "Document classification"
+     ]
+    },
+    {
+     "name": "Data Extraction & Validation",
+     "description": "ML extraction of capital calls, distributions, statements and tax documents into structured data.",
+     "capabilities": [
+      "Field extraction",
+      "Validation checks",
+      "Exception workflows",
+      "Audit trail"
+     ]
+    },
+    {
+     "name": "Cash Flow & Notifications",
+     "description": "Tracking of upcoming capital calls and distributions for liquidity planning.",
+     "capabilities": [
+      "Capital call alerts",
+      "Cash flow forecasting inputs"
+     ]
+    },
+    {
+     "name": "Analytics & Reporting",
+     "description": "Portfolio-level analytics on private-market holdings built from extracted data.",
+     "capabilities": [
+      "Performance metrics",
+      "Exposure analytics",
+      "Data feeds to downstream systems"
+     ]
+    }
+   ],
+   "primary_category": "financial_regulatory_reporting",
+   "categories": [
+    "financial_regulatory_reporting"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://canoeintelligence.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Funding history not confirmed (a large 2024-25 growth round is recalled but unverified, so numeric fields left empty). Founder name from memory. Main buyers are wealth managers, family offices and institutional allocators; insurers are one segment. Tagged to investment accounting/portfolio systems for insurers."
+  },
+  {
+   "cid": "c1970",
+   "name": "Capella Space",
+   "website": "https://www.capellaspace.com",
+   "status": "acquired",
+   "parent": "IonQ",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2016,
+   "founders": [
+    "Payam Banazadeh",
+    "William Woods"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by IonQ (announced May 2025, closed Jul 2025); prior Series C (2021)",
+   "total_raised_usd_m": 250,
+   "total_raised_text": "~$250M (reported, pre-acquisition)",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 97,
+    "date": "2021-09",
+    "leads": [
+     "Fine Structure Ventures"
+    ]
+   },
+   "investors": [
+    "DCVC",
+    "Spark Capital",
+    "Pitango",
+    "Promus Ventures",
+    "Fine Structure Ventures",
+    "NightDragon"
+   ],
+   "kind": "non_ai",
+   "focus": "Commercial synthetic aperture radar (SAR) satellite imagery and tasking for all-weather, day-night flood and damage monitoring.",
+   "problem": "Optical imagery is blocked by cloud and darkness during hurricanes and floods, delaying insurers' event footprints, claims triage and exposure estimates.",
+   "differentiators": "High-resolution (sub-0.5 m) SAR constellation with rapid self-service tasking via API; sees through cloud, smoke and night.",
+   "unique_angle": "All-weather radar imagery for flood footprints when optical satellites are blind.",
+   "ai_approach": "Imagery provider; change detection and analytics, little AI in the insurance offer.",
+   "delivery": "Satellite imagery data, tasking API and web console",
+   "integrations": [
+    "Capella Console / API",
+    "AWS Open Data",
+    "GIS and analytics partners",
+    "Cat modelling and event-response platforms (via partners)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Capella SAR Constellation",
+     "description": "Fleet of high-resolution SAR satellites (Whitney and Acadia generations) imaging any location regardless of weather or light.",
+     "capabilities": [
+      "Sub-0.5 m spotlight imagery",
+      "Day/night, all-weather capture",
+      "Frequent revisit"
+     ]
+    },
+    {
+     "name": "Capella Console & API",
+     "description": "Self-service platform to task satellites, search the archive and download imagery.",
+     "capabilities": [
+      "Automated tasking",
+      "Archive search",
+      "API delivery",
+      "Order management"
+     ]
+    },
+    {
+     "name": "Analytics & derived products",
+     "description": "SAR-derived analytics such as flood extent and change detection for event monitoring.",
+     "capabilities": [
+      "Flood extent mapping",
+      "Change detection",
+      "Damage assessment support"
+     ]
+    },
+    {
+     "name": "Open Data Program",
+     "description": "Free SAR imagery for disasters and research.",
+     "capabilities": [
+      "Disaster response data",
+      "Research access"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery",
+    "climate_hazard_data_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025-07",
+     "text": "IonQ completed its acquisition of Capella Space (announced May 2025) to build space-based quantum networking."
+    },
+    {
+     "date": "2021-09",
+     "text": "Raised $97M Series C to expand its SAR constellation."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.capellaspace.com",
+    "https://en.wikipedia.org/wiki/Capella_Space"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Acquisition by IonQ well known; funding totals and investor list from memory (moderate confidence). Primary market is defence/government; insurance use (flood/damage monitoring) is minor."
+  },
+  {
+   "cid": "c1972",
+   "name": "CaptivateIQ",
+   "website": "https://www.captivateiq.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2017,
+   "founders": [
+    "Mike Lin",
+    "Hubie Chen",
+    "Tim Ou"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series C",
+   "stage_raw": "Series C (Jan 2022)",
+   "total_raised_usd_m": 164,
+   "total_raised_text": "~$164M",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 100,
+    "date": "2022-01",
+    "leads": [
+     "ICONIQ Growth"
+    ]
+   },
+   "valuation_usd_m": 1250,
+   "investors": [
+    "ICONIQ Growth",
+    "Accel",
+    "Sequoia Capital",
+    "Y Combinator"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Incentive compensation management platform for calculating, reporting and planning sales commissions, usable for insurance producer commissions.",
+   "problem": "Commission calculation in spreadsheets is slow and error-prone, causing payout disputes, finance close delays and producer mistrust.",
+   "differentiators": "Spreadsheet-like no-code SmartGrid modelling for complex plans, fast calculation at scale, and integrated planning and reporting.",
+   "unique_angle": "Spreadsheet-native ICM; insurance use not confirmed.",
+   "ai_approach": "Mostly rules-based calculation; some AI assistants for insights and plan building.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "NetSuite",
+    "Workday",
+    "Snowflake",
+    "Payroll systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "APAC"
+   ],
+   "products": [
+    {
+     "name": "CaptivateIQ ICM",
+     "description": "No-code incentive compensation platform for designing plans and calculating commissions.",
+     "capabilities": [
+      "SmartGrid plan modelling",
+      "Commission calculations",
+      "Approvals and disputes",
+      "Audit trail"
+     ]
+    },
+    {
+     "name": "Commission Statements & Reporting",
+     "description": "Payee-facing statements and dashboards on earnings and attainment.",
+     "capabilities": [
+      "Real-time statements",
+      "Attainment dashboards",
+      "Finance reporting and accruals"
+     ]
+    },
+    {
+     "name": "Planning",
+     "description": "Territory, quota and capacity planning connected to compensation.",
+     "capabilities": [
+      "Quota setting",
+      "Territory design",
+      "Scenario modelling"
+     ]
+    }
+   ],
+   "primary_category": "producer_licensing_compensation",
+   "categories": [
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2022-01",
+     "text": "Raised $100M Series C led by ICONIQ Growth at a $1.25B valuation."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.captivateiq.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Funding facts from memory (well publicised). Horizontal sales-commission vendor; insurance brokerage/carrier adoption not confirmed, so scope borderline. Lines are nominal."
+  },
+  {
+   "cid": "c1975",
+   "name": "Case Anyplace",
+   "website": "https://www.caseanyplace.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": null,
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; funding not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Cloud case-management software for medical, vocational and telephonic case managers and IME vendors serving workers' comp and casualty payers.",
+   "problem": "Case-management firms juggle notes, time, billing and payer reports in spreadsheets and legacy tools, slowing reporting to adjusters and losing billable time.",
+   "differentiators": "Purpose-built for casualty case managers: combines case notes, time capture, invoicing and payer-ready reports in one cloud tool.",
+   "unique_angle": "Back-office software for the vendors that run WC nurse case management.",
+   "ai_approach": "None material identified.",
+   "delivery": "SaaS (web and mobile)",
+   "integrations": [
+    "Accounting/invoicing tools (unverified)",
+    "Payer and TPA reporting portals (unverified)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Case Anyplace Case Management",
+     "description": "Cloud system for medical, vocational and telephonic case managers to manage files and report to payers.",
+     "capabilities": [
+      "Case notes and diaries",
+      "Time and mileage capture",
+      "Report templates for adjusters",
+      "Document storage"
+     ]
+    },
+    {
+     "name": "Billing & Invoicing",
+     "description": "Invoicing of case-management services to carriers and TPAs.",
+     "capabilities": [
+      "Time-to-invoice",
+      "Payer billing rules",
+      "Receivables tracking"
+     ]
+    },
+    {
+     "name": "IME Vendor Management",
+     "description": "Scheduling and tracking of independent medical exams for IME vendors.",
+     "capabilities": [
+      "Exam scheduling",
+      "Report tracking",
+      "Client portals"
+     ]
+    }
+   ],
+   "primary_category": "injury_medical_management",
+   "categories": [
+    "injury_medical_management"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "workers_comp",
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.caseanyplace.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. HQ city, founding, size and funding unknown; product names descriptive. Buyer is mainly case-management and IME vendors serving WC payers (closest buyer facet tpa_adjuster)."
+  },
+  {
+   "cid": "c1976",
+   "name": "Caterina Technologies",
+   "website": "https://www.caterina.tech",
+   "status": "active",
+   "parent": "Siena Capital Group",
+   "hq_city": null,
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Portfolio company of Siena Capital Group",
+   "investors": [
+    "Siena Capital Group"
+   ],
+   "kind": "non_ai",
+   "focus": "ILS market infrastructure and daily catastrophe-bond pricing intelligence for investors and (re)insurers.",
+   "problem": "Cat bonds and ILS trade infrequently over the counter with opaque, broker-quoted marks, making daily valuation, risk and liquidity decisions hard.",
+   "differentiators": "Quantitative, independent daily pricing of cat bonds combined with market-infrastructure tooling for the ILS ecosystem.",
+   "unique_angle": "Independent daily marks for an illiquid cat bond market.",
+   "ai_approach": "Quantitative/statistical pricing models; no material AI claims.",
+   "delivery": "Data feeds and SaaS analytics",
+   "integrations": [
+    "ILS fund administration and NAV systems (unverified)",
+    "Cat bond market data sources",
+    "Broker quotes"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Bermuda",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Cat Bond Pricing Intelligence",
+     "description": "Daily model-based pricing and valuation marks for catastrophe bonds.",
+     "capabilities": [
+      "Daily price marks",
+      "Spread and yield analytics",
+      "Historical price series"
+     ]
+    },
+    {
+     "name": "ILS Market Infrastructure",
+     "description": "Technology infrastructure supporting issuance, trading and data flows in the ILS market.",
+     "capabilities": [
+      "Market data aggregation",
+      "Portfolio analytics",
+      "Trading workflow support"
+     ]
+    }
+   ],
+   "primary_category": "ils_captives_alternative_capital",
+   "categories": [
+    "ils_captives_alternative_capital"
+   ],
+   "buyers": [
+    "reinsurer",
+    "carrier_pc"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.caterina.tech"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Very limited public information; founding, size and HQ city unknown. Stage set to Subsidiary/Acquired because batch lists Siena Capital Group as parent/portfolio owner; could instead be an early-stage startup backed by that group."
+  },
+  {
+   "cid": "c1978",
+   "name": "Ceptinel",
+   "website": "https://www.ceptinel.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Santiago",
+   "hq_country": "Chile",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; funding not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Real-time continuous compliance monitoring and fraud/risk control platform for banks and insurers in Latin America.",
+   "problem": "Insurers and banks detect control breaches, internal fraud and regulatory non-compliance late through sample-based audits, exposing them to losses and sanctions.",
+   "differentiators": "Continuous 100%-transaction monitoring with configurable risk and compliance rules, built for Latin American regulation and Spanish-speaking teams.",
+   "unique_angle": "Continuous control monitoring regtech built in and for Latin America.",
+   "ai_approach": "Rules and analytics engine for anomaly detection; limited AI claims.",
+   "delivery": "SaaS / cloud platform",
+   "integrations": [
+    "Core banking and insurance systems",
+    "ERP systems",
+    "Transaction databases"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Chile",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Ceptinel Continuous Monitoring",
+     "description": "Real-time monitoring of transactions and processes against compliance and control rules.",
+     "capabilities": [
+      "Rule-based alerts",
+      "Continuous control testing",
+      "Dashboards for compliance and audit"
+     ]
+    },
+    {
+     "name": "Ceptinel Fraud & Risk Controls",
+     "description": "Detection of internal and transactional fraud patterns with case follow-up.",
+     "capabilities": [
+      "Anomaly detection",
+      "Alert triage",
+      "Case tracking"
+     ]
+    }
+   ],
+   "primary_category": "regulatory_change_grc",
+   "categories": [
+    "regulatory_change_grc",
+    "siu_investigation_tools"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.ceptinel.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Founding year, size and funding unknown; product names descriptive. Primary set to GRC/compliance automation; fraud monitoring tagged as cross-industry fraud platform (siu_investigation_tools). Lines nominal."
+  },
+  {
+   "cid": "c1980",
+   "name": "ChartSwap",
+   "website": "https://www.chartswap.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": null,
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; funding not disclosed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Secure electronic medical-record request and exchange network connecting insurers, law firms and record retrievers with healthcare providers.",
+   "problem": "Requesting medical records for claims, litigation and underwriting by fax and mail is slow, opaque and costly, delaying claim decisions and settlements.",
+   "differentiators": "Two-sided network: requesters submit and pay for requests online while providers fulfil them digitally with status tracking and HIPAA-compliant delivery.",
+   "unique_angle": "Two-sided record-request network serving both requesters and providers.",
+   "ai_approach": "None material identified.",
+   "delivery": "SaaS / web network",
+   "integrations": [
+    "Provider release-of-information workflows",
+    "Electronic payment",
+    "Requester case systems (unverified)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ChartSwap Requester Platform",
+     "description": "Online submission, payment and tracking of medical record requests.",
+     "capabilities": [
+      "Electronic request submission",
+      "Authorization upload",
+      "Online payment of fees",
+      "Status tracking"
+     ]
+    },
+    {
+     "name": "ChartSwap Provider Portal",
+     "description": "Tools for providers and release-of-information teams to receive and fulfil requests digitally.",
+     "capabilities": [
+      "Request queue",
+      "Secure record delivery",
+      "Fee collection"
+     ]
+    }
+   ],
+   "primary_category": "injury_medical_management",
+   "categories": [
+    "injury_medical_management",
+    "life_underwriting_evidence_automation"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "workers_comp",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.chartswap.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. HQ, founding, size and funding unknown. Tagged injury_medical_management because one-liner names law firms (litigation) and insurers; life underwriting APS retrieval as secondary."
+  },
+  {
+   "cid": "c1985",
+   "name": "Citalid",
+   "website": "https://www.citalid.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "founded": 2017,
+   "founders": [
+    "Maxime Cartan"
+   ],
+   "employees_bin": "11-50",
+   "stage": "Unknown",
+   "stage_raw": "Private; seed-stage funding (amounts unverified)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Cyber risk quantification combining threat intelligence and financial modelling for corporates, cyber insurers and brokers.",
+   "problem": "Insurers, brokers and risk managers cannot translate cyber threats and security posture into credible loss estimates for limits, pricing and security investment.",
+   "differentiators": "Proprietary threat-intelligence database of attacker groups feeds FAIR-style financial loss models, linking likely attackers to scenario losses.",
+   "unique_angle": "Threat-actor intelligence driving cyber loss quantification.",
+   "ai_approach": "Threat-intelligence data plus probabilistic/statistical loss modelling; ML for scenario likelihood.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Security tooling and vulnerability data (unverified)",
+    "Threat-intelligence feeds",
+    "GRC platforms (unverified)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "France",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Citalid Cyber Risk Quantification Platform",
+     "description": "Quantifies cyber risk in financial terms using threat intelligence and the organisation's security posture.",
+     "capabilities": [
+      "Scenario-based loss estimates",
+      "Threat-actor likelihood modelling",
+      "Security control assessment",
+      "Board-level reporting"
+     ]
+    },
+    {
+     "name": "Security Investment Prioritisation",
+     "description": "Simulates risk reduction from security measures to rank investments.",
+     "capabilities": [
+      "Return-on-security simulation",
+      "Remediation roadmaps"
+     ]
+    },
+    {
+     "name": "Cyber Insurance Module",
+     "description": "Supports sizing of cyber cover and underwriting dialogue between insureds, brokers and insurers.",
+     "capabilities": [
+      "Limit and retention sizing",
+      "Risk transfer analysis",
+      "Underwriting data sharing"
+     ]
+    }
+   ],
+   "primary_category": "cyber_risk_assessment",
+   "categories": [
+    "cyber_risk_assessment"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "cyber"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.citalid.com"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Founding year and CEO from memory; funding amounts not confirmed. Main buyers are corporates (CISOs, risk managers); insurers and brokers secondary."
+  },
+  {
+   "cid": "c1986",
+   "name": "Claim Technology",
+   "website": "https://www.claimtechnology.co.uk",
+   "status": "unknown",
+   "parent": null,
+   "hq_city": null,
+   "hq_country": "United Kingdom",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Unknown",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "No-code digital claims and FNOL platform for UK insurers, MGAs and TPAs (claimed).",
+   "problem": "Insurers, MGAs and TPAs rely on phone and email claims intake and manual handling, slowing settlement and raising cost per claim.",
+   "differentiators": "No-code configuration of digital claims journeys, reportedly targeted at UK MGAs and TPAs; unverified.",
+   "unique_angle": "Unverified UK no-code FNOL vendor.",
+   "ai_approach": "None verified.",
+   "delivery": "SaaS (claimed)",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom"
+   ],
+   "products": [
+    {
+     "name": "Digital Claims / FNOL Platform",
+     "description": "No-code platform for digital first notice of loss and claims workflow.",
+     "capabilities": [
+      "Configurable FNOL journeys",
+      "Claims workflow",
+      "Document and photo upload",
+      "Claimant communications"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "mga_mgu",
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.claimtechnology.co.uk"
+   ],
+   "notes": "All website fetches failed in this session (DNS/network block: blackshark.ai, botminds.ai, brokerlift.com tried, then stopped); profile built from knowledge plus 2 web searches. Existence and activity could not be verified; status unknown. Possible confusion with other 'claim tech' brands; treat as unconfirmed."
+  }
+ ],
+ "searches_used": 2,
+ "fetches_used": 3
+}

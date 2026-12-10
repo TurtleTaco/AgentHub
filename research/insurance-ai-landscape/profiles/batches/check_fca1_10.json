@@ -1,0 +1,377 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c0251",
+   "name": "Lyric (formerly ClaimsXten)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts confirmed (TPG carve-out of ClaimsXten from Change Healthcare, 2022; renamed Lyric; Lyric42 platform; Best in KLAS 2025 pre-payment accuracy). HQ city could not be confirmed (2025 releases datelined Philadelphia; no explicit HQ), so left blank.",
+     "source": "https://lyric.ai/news/lyric-earn-best-in-klas-for-pre-payment-accuracy-and-integrity-solutions"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "ClaimShark (post-pay audit/recovery tools)",
+     "description": "Payment-integrity platform acquired from iSpace in April 2025, being folded into Lyric42 for post-payment audit and recovery workflows.",
+     "capabilities": [
+      "post-pay audit",
+      "recovery workflow",
+      "payment integrity"
+     ]
+    },
+    {
+     "name": "Studio42",
+     "description": "Payment-integrity command centre announced on the June 2025 innovation roadmap.",
+     "capabilities": [
+      "payment integrity analytics",
+      "edit/rule management"
+     ]
+    },
+    {
+     "name": "Lyric Replay",
+     "description": "Tool for audit teams to replay claims against edits and policy changes (June 2025 roadmap).",
+     "capabilities": [
+      "claims re-processing simulation",
+      "audit"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-02",
+     "text": "Lyric wins 2025 Best in KLAS for Pre-Payment Accuracy and Integrity (ClaimsXten).",
+     "url": "https://lyric.ai/news/lyric-earn-best-in-klas-for-pre-payment-accuracy-and-integrity-solutions"
+    },
+    {
+     "date": "2025-04",
+     "text": "Lyric acquires ClaimShark (from iSpace) to expand Lyric42 platform and post-pay capabilities.",
+     "url": "https://www.healthcareittoday.com/2025/05/23/lyric-acquires-claimshark-to-expand-platform-value-and-power-next-gen-ai-applications/"
+    },
+    {
+     "date": "2025-06",
+     "text": "Lyric unveils innovation roadmap including Studio42 and Lyric Replay.",
+     "url": "https://www.businesswire.com/news/home/20250617345974/en/Lyric-Unveils-Game-Changing-Innovation-Roadmap-Boldly-Advancing-the-Future-of-Payment-Accuracy"
+    },
+    {
+     "date": "2025-12",
+     "text": "Lyric partners with Codoxo on AI-driven payment accuracy for health plans; Lyric42 expanded with expert (coding) review in real-time claims workflows.",
+     "url": "https://www.digitaltransactions.net/lyric-ai-teams-up-with-codoxo-to-boost-payment-accuracy-via-ai-for-health-plan-payers"
+    }
+   ]
+  },
+  {
+   "cid": "c0252",
+   "name": "Machinify",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payment_integrity_fwa",
+      "prior_auth_utilization_management"
+     ],
+     "reason": "New Mountain combined Machinify with The Rawlings Group, Varis and only Apixio's Payment Integrity business; Apixio's risk-adjustment business was not part of Machinify, so risk_adjustment_quality is not a material Machinify offering.",
+     "source": "https://www.fiercehealthcare.com/health-tech/machinify-closes-670m-acquisition-performant-healthcare-broaden-its-reach"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition of Performant Healthcare (Nasdaq: PHLT) by Machinify - not an equity round",
+      "amount_usd_m": 670,
+      "date": "2025-10",
+      "leads": [
+       "Machinify (New Mountain Capital-backed)"
+      ]
+     },
+     "reason": "The $670M is the price Machinify paid to take Performant Healthcare private (closed 2025-10-21), not financing raised by Machinify; relabelled so it is not read as equity funding.",
+     "source": "https://www.businesswire.com/news/home/20251021569768/en/machinify-completes-acquisition-of-performant-healthcare-accelerating-intelligent-healthcare-payments/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ Dallas confirmed (Dallas Innovates: 'Dallas-based Machinify'; release datelined Dallas and Palo Alto); New Mountain ownership, roll-up composition and Performant deal confirmed.",
+     "source": "https://dallasinnovates.com/dallas-based-machinify-closes-670m-acquisition-of-nasdaq-listed-performant-healthcare/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-10",
+     "text": "Machinify completes ~$670M acquisition of Performant Healthcare (Nasdaq: PHLT), adding government-program payment-integrity clients; Performant CEO Simeon Kohl joins Machinify leadership (Machinify CEO David Pierre).",
+     "url": "https://www.businesswire.com/news/home/20251021569768/en/machinify-completes-acquisition-of-performant-healthcare-accelerating-intelligent-healthcare-payments/"
+    }
+   ]
+  },
+  {
+   "cid": "c0253",
+   "name": "Majesco",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "valuation_usd_m",
+     "new_value": 594,
+     "reason": "Thoma Bravo's take-private of Majesco (announced July 2020, closed Sept 2020) was $16.33 per share in cash, about $594M equity value, not $729M.",
+     "source": "Majesco/Thoma Bravo merger announcement, July 20, 2020 (Business Wire; Insurance Journal 'Thoma Bravo to acquire Majesco for $594M')"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "PE buyout (take-private)",
+      "amount_usd_m": 594,
+      "date": "2020-09",
+      "leads": [
+       "Thoma Bravo"
+      ]
+     },
+     "reason": "Deal value corrected to ~$594M ($16.33/share).",
+     "source": "Majesco/Thoma Bravo merger announcement, July 2020"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Taken private by Thoma Bravo (announced July 2020, closed Sept 2020, ~$594M at $16.33/share); formerly NASDAQ: MJCO",
+     "reason": "Deal value corrected.",
+     "source": "Majesco/Thoma Bravo merger announcement, July 2020"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "n/a (formerly public; Thoma Bravo take-private ~$594M in 2020)",
+     "reason": "Deal value corrected.",
+     "source": "Majesco/Thoma Bravo merger announcement, July 2020"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Name, HQ (Morristown NJ), ownership, product set and categories check out.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0254",
+   "name": "ManageMy",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2018,
+     "reason": "filled gap: founded 2018 by insurance-industry insiders (co-founders Stephen Collins, Sean O'Connor, Gino Maccio, Sean Rowley); UK origin (Esher) with global HQ now in Charlotte, NC.",
+     "source": "https://iireporter.com/managemy-raises-45m-to-expand-ai-platform/ ; https://www.cbinsights.com/company/managemy"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 45,
+     "reason": "filled gap: Feb 11, 2026 release says ManageMy raised $45M in total, including a $20M Series B co-led by Ventura Capital and OCVC (BNF Capital and strategic insurance leaders participating); split of the remaining $25M not disclosed.",
+     "source": "https://tools.prnewswire.com/en-us/live/20813/release/20260211EN85268"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding, founding and HQ confirmed; headcount still unknown.",
+     "source": "https://tools.prnewswire.com/en-us/live/20813/release/20260211EN85268"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-02",
+     "text": "ManageMy raises $45M (incl. $20M Series B co-led by Ventura Capital and OCVC) to expand agentic AI workflows and underwriting automation and grow in North America.",
+     "url": "https://tools.prnewswire.com/en-us/live/20813/release/20260211EN85268"
+    }
+   ]
+  },
+  {
+   "cid": "c0255",
+   "name": "MCG Health",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Hearst Health ownership (acquired from Milliman 2012), Seattle HQ, care guidelines/UM focus and ODG (workers' comp guidelines) all consistent; categories appropriate.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0256",
+   "name": "MedeAnalytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 1994, Richardson TX HQ and payer analytics focus consistent; current PE ownership status (Thoma Bravo since 2015) could not be re-verified as of 2026.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0257",
+   "name": "Medecision",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1988, acquired by HCSC in 2008, Dallas-area HQ, Aerial care/UM platform for health plans: all consistent.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0258",
+   "name": "Medi Assist Healthcare Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "payer_core_admin_enrollment",
+     "reason": "Medi Assist is a health insurance TPA administering claims and members on its MAtrix platform; ontology tagging rule 7 and the claims_tpa_adjusting_services excludes route health TPAs with a platform to health_payer_ops.payer_core_admin_enrollment, not to clearinghouses.",
+     "source": "ontology tagging_rules[6]; category payer_core_admin_enrollment includes 'TPA and self-funded administration platforms'"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_core_admin_enrollment",
+      "payer_data_exchange_clearinghouses",
+      "payment_integrity_fwa"
+     ],
+     "reason": "Reordered so the TPA/admin category is primary.",
+     "source": "ontology tagging_rules[6]"
+    },
+    {
+     "field": "kind",
+     "new_value": "it_services",
+     "reason": "Per tagging rule 7, TPAs and other people-based administrators take ai_posture = it_services; Medi Assist mainly sells TPA services, with MAtrix as the platform behind them.",
+     "source": "ontology tagging_rules[6]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Listed on NSE/BSE since January 2024 (OFS about INR 1,172 crore), founded 2000, Bengaluru HQ: all consistent.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0259",
+   "name": "MediaAlpha",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "MediaAlpha's 10-K filings report roughly 130-160 full-time employees (ad-tech exchange with a small headcount relative to revenue), below the 201-500 bin.",
+     "source": "MediaAlpha Form 10-K (FY2023/FY2024), Human Capital section"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "NYSE: MAX (IPO Oct 2020), Los Angeles HQ, founded 2011, insurance customer-acquisition exchange: all consistent.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-08",
+     "text": "MediaAlpha agrees to pay $45M to settle FTC charges that it used deceptive ads and lead-generation practices for health insurance consumers.",
+     "url": "https://www.ftc.gov/news-events/news/press-releases"
+    }
+   ]
+  },
+  {
+   "cid": "c0260",
+   "name": "MedRisk",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "King of Prussia HQ, CVC majority ownership, and the $240M acquisition of Conduent's Casualty Claims Solutions (StrataCare/Strataware bill review, announced Sept 2024) all consistent; categories fit medical_bill_review_casualty_networks.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0261",
+   "name": "Messagepoint",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Toronto HQ, CCM focus, MARCIE AI and Sefas suite consistent; the 'Ecrion' alias looks doubtful (Ecrion was acquired by MHC Software in 2018) and should be re-checked; headcount may now exceed 51-200 after adding Sefas.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0262",
+   "name": "MHK",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Tampa HQ, Hearst Health ownership and integrated UM/CM/appeals/pharmacy platform consistent; founding year, headcount and acquisition date not verified (sites could not be fetched).",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0263",
+   "name": "MIB Group, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "life_underwriting_evidence_automation"
+     ],
+     "reason": "fraud_data_consortia explicitly excludes life evidence consortia, which go to life_annuity.life_underwriting_evidence_automation. MIB's Checking Service (anti-misrepresentation) is part of its underwriting data utility, not a separate fraud bureau.",
+     "source": "ontology fraud_data_consortia.excludes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1902, Braintree MA, member-owned by life and health insurers: all consistent.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0264",
+   "name": "Microsoft Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Redmond",
+     "reason": "Normalise the city field: the state belongs with the country context, not in hq_city.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Well-known public company facts (NASDAQ: MSFT, founded 1975, about 228,000 employees at June 2025).",
+     "source": "Microsoft FY2025 10-K"
+    }
+   ]
+  },
+  {
+   "cid": "c0265",
+   "name": "Milliman, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Seattle HQ, founded 1947, principal-owned private firm with about 6,000 staff; consulting-led with Arius, Integrate, IntelliScript and MedInsight software: all consistent.",
+     "source": "own knowledge"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "checks": [
+  {
+   "cid": "c0156",
+   "name": "ExamWorks",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "it_services",
+     "reason": "Tagging rule 7: people-based vendors such as casualty medical services (IME, peer review, UR delivered by physician panels) are tagged by what the people do and all take ai_posture = it_services; ExamWorks sells services, not a software product.",
+     "source": "ontology.json tagging_rules[6]"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Secondary buyout (majority stake)",
+      "date": "2021-06",
+      "leads": [
+       "CVC Capital Partners"
+      ]
+     },
+     "reason": "CVC Capital Partners VIII announced its definitive agreement to acquire a majority interest on 22 June 2021, with Leonard Green & Partners and GIC keeping significant stakes. The profile's 2021-11 does not match the announcement date; the closing date was not checked.",
+     "source": "https://www.cvc.com/media/news/2021/2021-06-22-cvc-capital-partners-viii-to-invest-in-examworks/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founding (2008), Atlanta HQ, LGP 2016 take-private and CVC 2021 majority deal confirmed.",
+     "source": "CVC / PR Newswire release 2021-06-22"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Bill review",
+     "description": "Medical bill review services for casualty claims, listed among ExamWorks' core services in the 2021 CVC deal announcement.",
+     "capabilities": [
+      "bill review",
+      "cost containment"
+     ]
+    },
+    {
+     "name": "Case management",
+     "description": "Nurse and medical case management for injured claimants in workers' comp and liability claims.",
+     "capabilities": [
+      "nurse case management",
+      "return to work"
+     ]
+    }
+   ]
+  },
+  {
+   "cid": "c0157",
+   "name": "EXL (ExlService Holdings, Inc.)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "bpo_outsourcing",
+      "subrogation_litigation_legal_spend",
+      "la_policy_admin"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories and the profile had three. Kept the two separately sold, named offerings: subrogation services, where EXL is a major P&C recovery outsourcer, and LifePRO, a life and annuity PAS sold as software. Dropped claims_decision_document_ai because EXL's claims AI (EXL Insurance LLM, EXLerate.AI) spans claims and underwriting and is mostly delivered inside its operations services.",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1999, New York HQ, Nasdaq EXLS IPO Oct 2006 and about 60k employees are well documented.",
+     "source": "EXL 10-K / public filings (own knowledge)"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "EXL Payment Integrity",
+     "description": "Pre-pay and post-pay claim review, clinical chart validation and recovery services for health payers; one of EXL's largest healthcare offerings.",
+     "capabilities": [
+      "payment integrity",
+      "claims audit",
+      "recovery"
+     ]
+    }
+   ]
+  },
+  {
+   "cid": "c0158",
+   "name": "Experian plc",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Demerger listing (LSE)",
+      "date": "2006-10",
+      "leads": []
+     },
+     "reason": "filled gap: Experian demerged from GUS and listed on the London Stock Exchange in October 2006.",
+     "source": "Experian plc corporate history (own knowledge)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Dublin corporate HQ, 1996 formation, LSE: EXPN listing and about 25k employees are well established.",
+     "source": "Experian plc annual report (own knowledge)"
+    }
+   ]
+  },
+  {
+   "cid": "c0159",
+   "name": "expert.ai S.p.A.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "horizontal_enterprise",
+     "reason": "expert.ai is a cross-industry NLP and IDP platform vendor (publishing, defence and intelligence, banking, insurance) whose primary category here is document_ai_idp_horizontal. Tagging rule 6 and the facet definition give horizontal IDP and conversational-AI vendors with an insurance vertical ai_posture = horizontal_enterprise, not ai_native.",
+     "source": "ontology.json tagging_rules[5]; facets.ai_posture.horizontal_enterprise"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "IPO (AIM Italia, now Euronext Growth Milan)",
+      "date": "2014-02",
+      "leads": []
+     },
+     "reason": "filled gap: listed on AIM Italia as Expert System in February 2014.",
+     "source": "Own knowledge (Borsa Italiana listing history)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts (Modena, 1989, public on EGM) are solid. Ownership and product changes in 2025-2026 could not be checked: the company site was unreachable and the search found no recent news. The 'EidenAI Suite' product name is unconfirmed.",
+     "source": "WebSearch 2026-12 (no results)"
+    }
+   ]
+  },
+  {
+   "cid": "c0160",
+   "name": "Fadata",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage",
+     "new_value": "Growth/PE",
+     "reason": "filled gap: The Riverside Company and Charles Taylor acquired a majority stake in Fadata (reported Dec 2015). Fadata is PE-backed, so 'Unknown' is no longer right.",
+     "source": "https://www.cbinsights.com/company/fadata ; https://app.dealroom.co/companies/fadata"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "PE-backed: majority stake acquired by The Riverside Company and Charles Taylor (Dec 2015); current cap table after Charles Taylor's 2020 take-private not confirmed",
+     "reason": "filled gap: two independent databases agree on the Riverside / Charles Taylor majority investment.",
+     "source": "https://www.cbinsights.com/company/fadata"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Majority stake acquisition (PE + strategic)",
+      "date": "2015-12",
+      "leads": [
+       "The Riverside Company",
+       "Charles Taylor"
+      ]
+     },
+     "reason": "filled gap: majority stake deal dated December 2015 in a deal database.",
+     "source": "https://www.cbinsights.com/investor/fadata"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 1990 (Sofia origin) and INSIS product line are solid. The Munich HQ comes from a company database (largest delivery centre is in Sofia, Bulgaria), and current ownership is not confirmed by an official source.",
+     "source": "https://app.dealroom.co/companies/fadata"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

@@ -1,0 +1,261 @@
+{
+ "checks": [
+  {
+   "cid": "c0326",
+   "name": "Placing Platform Limited (PPL)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Industry-owned not-for-profit London market placing utility, PPL Next Gen product, London HQ and category all match known facts. The 2013 founding year and the 11-50 headcount were not verified: placingplatformlimited.com could not be reached from this session."
+    }
+   ]
+  },
+  {
+   "cid": "c0327",
+   "name": "Planck",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "AI-native SMB commercial risk data vendor (founded 2016, Israel/US) now owned by Applied Systems: consistent with known facts. The exact acquisition month (Jul 2024), the $70M+ raised and the 'Submission AI / underwriting copilot' product name were not verified (company pages could not be fetched)."
+    }
+   ]
+  },
+  {
+   "cid": "c0328",
+   "name": "PlanSource",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Orlando ben-admin vendor in Vista Equity's portfolio; category, buyers and lines fit the ontology (enrollment system of record = benefits_admin_enrollment). The founding year is still missing: about 1997 is likely but was not verified, so the gap was left open."
+    }
+   ]
+  },
+  {
+   "cid": "c0329",
+   "name": "PLEXIS Healthcare Systems",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Medford, Oregon",
+     "reason": "Recent (2025-2026) PLEXIS press releases are datelined Medford, Oregon. Ashland, about 15 miles away in the same southern-Oregon area, looks like an older address.",
+     "source": "https://www.einpresswire.com/article/904548334/plexis-highlights-expanded-revenue-reconciliation-capabilities-to-help-payers-improve-financial-accuracy-and-visibility"
+    },
+    {
+     "field": "buyers",
+     "new_value": [
+      "health_payer"
+     ],
+     "reason": "Customers are health plans, Medicare Advantage/Medicaid/D-SNP/PACE plans and health TPAs. The ontology puts health TPAs under health_payer. tpa_adjuster is defined for P&C claims administrators, adjusters and self-insureds, so it does not fit.",
+     "source": "https://www.newswire.com/news/medicare-special-needs-plan-increases-scalability-with-plexis-21730523"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Privately held; no disclosed outside funding. Has provided core admin processing for 'almost 30 years' (2026 company release), which suggests mid-to-late 1990s origins",
+     "reason": "Adds the company's own tenure statement. No funding or investor information was found.",
+     "source": "https://journalofcyberpolicy.com/?p=316718"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product, segment and location are confirmed by 2026 press releases. The founding year, headcount and ownership are still unknown."
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Orion",
+     "description": "Operational workspace launched alongside Quantum Choice that gives health-plan and TPA operations teams workflow visibility and control across the claims lifecycle.",
+     "capabilities": [
+      "claims workflow visibility",
+      "operational queue management",
+      "revenue reconciliation"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026",
+     "text": "PLEXIS announced AI development inside its Quantum Choice core admin platform. It also promoted Quantum Choice and the new Orion workspace for Medicare Advantage, Medicaid and D-SNP administration, along with expanded revenue-reconciliation and claims-automation capabilities.",
+     "url": "https://journalofcyberpolicy.com/?p=316718"
+    }
+   ]
+  },
+  {
+   "cid": "c0330",
+   "name": "Poetic",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agentic_ai_digital_workforce",
+      "underwriting_workbench_decisioning"
+     ],
+     "reason": "Poetic sells one platform that covers several functions (underwriting, compliance investigations, fraud checks), so agentic_ai_digital_workforce is right as primary under the cross-functional AI rule. Tagging rule 1 allows secondaries only for distinct products. Underwriting is kept as the one secondary because it is the insurance use case Poetic leads with (AIG reported as a user). regulatory_change_grc is dropped: compliance is a feature of the same platform and mostly aimed at banks.",
+     "source": "https://www.insurtechinsights.com/50m-openai-backed-poetic-emerges-from-stealth-to-automate-insurance-underwriting-and-compliance/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "$50M at a $500M valuation (Jun 2026), led by Kleiner Perkins with OpenAI, Founders Fund, First Harmonic and Genius Ventures. The company calls it a Series A; Dealroom calls it a seed. Founded by Markie Wagner (ex-Google/Waymo ML, founder of Delphi Labs); reportedly formerly named Forge",
+     "reason": "Adds the co-investors, the founder and the former name from launch coverage",
+     "source": "https://dealroom.co/news/134326-poetic-raises-50m-seed-led-by-kleiner-perkins-with-openai-and-founders-f/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding, investors and focus are confirmed by several outlets. The website, HQ city, founding year and headcount were not found."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-06",
+     "text": "Poetic came out of stealth with $50M at a $500M valuation, led by Kleiner Perkins with OpenAI, Founders Fund, First Harmonic and Genius Ventures. It automates insurance underwriting, compliance and fraud-check procedures, claims more than 99% accuracy on an underwriting process, and cited AIG as a user.",
+     "url": "https://www.insurtechinsights.com/50m-openai-backed-poetic-emerges-from-stealth-to-automate-insurance-underwriting-and-compliance/"
+    }
+   ]
+  },
+  {
+   "cid": "c0331",
+   "name": "Polaris UK Ltd",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Insurer-owned UK GI e-trading standards body (founded 1993, London), with ProductWriter and imarket: consistent with known facts and with the ontology's own examples for distribution_connectivity_apis. The 'polarisPLUS' product label and the headcount were not verified (polaris-uk.co.uk could not be reached)."
+    }
+   ]
+  },
+  {
+   "cid": "c0332",
+   "name": "Portima",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: Portima, the Belgian broker-software and data-exchange cooperative, has around 100-150 staff by public company descriptions (knowledge, medium confidence)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Cooperative status, Brussels HQ and the BRIO broker management system match known facts. The founding year (early 1990s) was not verified."
+    }
+   ]
+  },
+  {
+   "cid": "c0333",
+   "name": "Praedicat",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Casualty/emerging-liability analytics firm spun out of RAND (founded 2012, Culver City), acquired by Moody's in 2024: consistent with known facts, and it is an ontology example for esg_emerging_risk_intelligence. Total equity raised is still unclear because sources conflict."
+    }
+   ]
+  },
+  {
+   "cid": "c0334",
+   "name": "Precisely",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ex-Syncsort (founded 1968), Burlington MA HQ, Clearlake/TA ownership, roughly 2,500 staff and the EngageOne CCM plus location/property data lines are all well established. Tagging as a horizontal enterprise vendor with its functional categories follows tagging rule 6."
+    }
+   ]
+  },
+  {
+   "cid": "c0335",
+   "name": "Premium Credit Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "UK premium finance lender (est. 1989, Leatherhead), TDR Capital-backed, and in the ontology's premium_finance examples. Headcount is still unknown (several hundred staff; the bin was not verified)."
+    }
+   ]
+  },
+  {
+   "cid": "c0336",
+   "name": "Pro Global",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "London-based delegated-authority, bordereaux and run-off services provider (formerly Pro Insurance Solutions). Category mix and it_services posture fit tagging rule 7. Ownership, headcount and founding year were not verified (company site unreachable)."
+    }
+   ]
+  },
+  {
+   "cid": "c0337",
+   "name": "Publicis Sapient",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Sapient was founded in 1990, Publicis acquired it for about $3.7B (announced Nov 2014, closed Feb 2015), it is based in Boston with about 20,000 staff, and it is an IT services/SI firm. All well established."
+    }
+   ]
+  },
+  {
+   "cid": "c0338",
+   "name": "PwC (PricewaterhouseCoopers)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_approx",
+     "new_value": 364000,
+     "reason": "PwC's FY2025 global annual review reported about 364,000 people, down from about 370,000 in FY2024. The bin (10001+) is unchanged.",
+     "source": "PwC Global Annual Review 2025"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "PwC was formed by merger in 1998 and is coordinated from London as a partnership network. The SI, actuarial and AI-assurance categories fit tagging rule 7."
+    }
+   ]
+  },
+  {
+   "cid": "c0339",
+   "name": "Qantev",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: Qantev had about 50 staff before its 2024 €30M Series B and has grown since, so 51-200 by LinkedIn-style bins (knowledge, medium confidence)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Paris AI health/life claims-automation vendor (founded 2019) with a €30M Series B led by Blossom Capital in Oct 2024: consistent with known facts. Headcount is estimated."
+    }
+   ]
+  },
+  {
+   "cid": "c0340",
+   "name": "Qover",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Brussels embedded-insurance orchestrator (founded 2016) and an ontology example for embedded_insurance_iaas. The Series C amount and date (2023) and the ~$70M equity total were not independently verified."
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

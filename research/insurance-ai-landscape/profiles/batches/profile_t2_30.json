@@ -1,0 +1,1420 @@
+{
+ "searches_used": 3,
+ "fetches_used": 6,
+ "profiles": [
+  {
+   "cid": "c0919",
+   "name": "Jooycar",
+   "website": "https://www.jooycar.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Santiago",
+   "hq_country": "Chile",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed startup; rounds not verified",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "White-label connected-car telematics and usage-based insurance platform, driver apps and driving-data analytics for auto insurers and fleets",
+   "problem": "Auto insurers in Latin America lack driving-behaviour data to price by usage, reward safe drivers and detect crashes; Jooycar supplies turnkey UBI programs without in-house telematics builds",
+   "differentiators": "LatAm-born turnkey UBI stack (device or smartphone data, app, scoring, insurer dashboard) adapted to regional pay-per-km products, now extending into the US",
+   "unique_angle": "Rare Latin American-origin telematics/UBI platform serving insurers across the region",
+   "ai_approach": "ML driving-behaviour scoring and crash detection on connected-car and smartphone sensor data; no notable GenAI",
+   "delivery": "SaaS platform with white-label mobile app, plug-in IoT devices and APIs",
+   "integrations": [
+    "OBD-II / plug-in telematics devices",
+    "Smartphone sensors (iOS/Android)",
+    "Insurer pricing and policy administration systems via API",
+    "Assistance and claims/FNOL workflows"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Latin America",
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Jooycar UBI platform",
+     "description": "White-label telematics platform that lets insurers run pay-per-km and pay-how-you-drive auto programs.",
+     "capabilities": [
+      "Driving-behaviour scoring",
+      "Mileage/usage data for rating",
+      "Insurer portfolio dashboard and analytics",
+      "Program onboarding and device logistics"
+     ]
+    },
+    {
+     "name": "Jooycar driver app",
+     "description": "Branded mobile app giving policyholders trip data, driving feedback and rewards.",
+     "capabilities": [
+      "Trip logging and driving feedback",
+      "Gamification and safe-driving rewards",
+      "Vehicle location and alerts",
+      "Assistance requests"
+     ]
+    },
+    {
+     "name": "Connected-car device and crash detection",
+     "description": "Plug-in device and data service collecting vehicle data and detecting collisions for faster assistance and FNOL.",
+     "capabilities": [
+      "OBD/GPS vehicle data capture",
+      "Crash detection alerts",
+      "Vehicle health notifications"
+     ]
+    }
+   ],
+   "primary_category": "telematics_connected_mobility",
+   "categories": [
+    "telematics_connected_mobility"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.jooycar.com"
+   ],
+   "notes": "Product names are descriptive, not confirmed brand names. Founding year (reportedly mid-2010s), founders and funding could not be verified, so left empty. Kind kept ai_native per batch (ML driving scores); arguably a telematics data platform. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0920",
+   "name": "Jopari Solutions",
+   "website": "https://www.jopari.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Concord",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; ownership and funding not verified",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Clearinghouse connecting medical providers and P&C payers for workers' comp and auto medical e-billing, attachments and electronic payments",
+   "problem": "Paper medical bills, attachments and checks slow workers' comp and auto claims and create state e-billing compliance risk; Jopari digitises bill intake, attachments and payment end to end",
+   "differentiators": "Payer-and-provider network built specifically for casualty medical, supporting state e-billing mandates, attachment exchange and EFT/ERA alongside payers' bill review vendors",
+   "unique_angle": "Casualty-only medical e-billing and ePayment clearinghouse rather than a health-payer EDI network",
+   "ai_approach": "None material; rules-based EDI validation, routing and electronic remittance",
+   "delivery": "Managed clearinghouse/EDI network with web portals and APIs",
+   "integrations": [
+    "Payer bill review systems and vendors",
+    "Claims administration systems",
+    "Provider billing systems and healthcare clearinghouses",
+    "ANSI X12 837/835/275 EDI transactions",
+    "State workers' compensation e-billing rules",
+    "Banking/EFT networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Bill submission (e-billing) connectivity",
+     "description": "Clearinghouse service that receives provider medical bills electronically and routes validated bills to P&C payers and bill review vendors.",
+     "capabilities": [
+      "837 e-bill intake and validation",
+      "Routing to payers and bill review vendors",
+      "State e-billing compliance",
+      "Acknowledgements and status tracking"
+     ]
+    },
+    {
+     "name": "Attachment exchange",
+     "description": "Electronic delivery of medical records and supporting documentation linked to bills.",
+     "capabilities": [
+      "275/attachment transmission",
+      "Linking documents to bills",
+      "Reduced paper and fax handling"
+     ]
+    },
+    {
+     "name": "ePayment and remittance",
+     "description": "Electronic payment and remittance advice from payers to providers for casualty medical bills.",
+     "capabilities": [
+      "EFT payments to providers",
+      "835 electronic remittance advice",
+      "Payment reconciliation"
+     ]
+    },
+    {
+     "name": "Provider and payer portals",
+     "description": "Web portals for providers and payers to submit, track and manage bills and payments.",
+     "capabilities": [
+      "Bill status inquiry",
+      "Provider enrollment",
+      "Reporting"
+     ]
+    }
+   ],
+   "primary_category": "medical_bill_review_casualty_networks",
+   "categories": [
+    "medical_bill_review_casualty_networks"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "workers_comp",
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.jopari.com"
+   ],
+   "notes": "Brand names of individual modules (company uses 'Connect'-style product names) not verified, so products are labelled descriptively. Founding year, ownership and size unknown. Tagged to casualty medical bill review/e-billing per ontology (billing_payments_disbursements excludes casualty medical e-billing). WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0921",
+   "name": "Joshu",
+   "website": "https://joshuins.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Menlo Park",
+   "hq_country": "United States",
+   "founded": 2020,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (2021-01, $3.7M led by Blumberg Capital); one aggregator reports a later ~$4M Series A tranche (unverified)",
+   "total_raised_usd_m": 3.7,
+   "total_raised_text": "$3.7M confirmed seed; aggregator totals range from $3.7M to ~$11.7M",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 3.7,
+    "date": "2021-01",
+    "leads": [
+     "Blumberg Capital"
+    ]
+   },
+   "investors": [
+    "Blumberg Capital",
+    "Engineering Capital"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "No-code platform for carriers and MGAs to configure, launch and run commercial products: rating, forms, broker portals, underwriter desk",
+   "problem": "Launching or changing commercial programs normally needs long IT projects; Joshu lets product and underwriting teams configure rating, rules, forms and portals themselves and go live in weeks",
+   "differentiators": "Spreadsheet-like no-code product builder bundled with broker portal and underwriter desk; programs launched in about 45 days (Altruis); API distribution via Herald partnership",
+   "unique_angle": "Product configuration plus distribution portals in one no-code stack built for MGAs",
+   "ai_approach": "Mainly no-code rules and rating configuration; 2025 positioning as AI-native adds AI-assisted underwriting workflows (details unverified)",
+   "delivery": "Cloud SaaS (no-code) with APIs",
+   "integrations": [
+    "Herald commercial insurance API platform",
+    "Broker and agent portals",
+    "Carrier policy administration and billing systems via API",
+    "Third-party data for pre-fill"
+   ],
+   "customers_named": [
+    "Altruis",
+    "WIU"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Joshu Platform (product builder)",
+     "description": "No-code environment where carriers and MGAs define products, rating, rules, forms and workflows.",
+     "capabilities": [
+      "Spreadsheet-style rating configuration",
+      "Underwriting rules and referral triggers",
+      "Forms and document generation",
+      "Product versioning without IT"
+     ]
+    },
+    {
+     "name": "Broker / agent portal",
+     "description": "White-label distribution portal for quoting, binding and servicing.",
+     "capabilities": [
+      "Quote, bind and issue",
+      "Endorsements and renewals",
+      "API quoting through partners such as Herald"
+     ]
+    },
+    {
+     "name": "Underwriter desk",
+     "description": "Underwriting workspace for referrals, approvals and pricing decisions on submitted risks.",
+     "capabilities": [
+      "Referral queue",
+      "Pricing and terms overrides",
+      "Audit trail of decisions"
+     ]
+    },
+    {
+     "name": "Policy servicing and reporting",
+     "description": "Policy lifecycle handling and program reporting for launched products.",
+     "capabilities": [
+      "Issuance and endorsements",
+      "Renewal handling",
+      "Program and portfolio reporting"
+     ]
+    }
+   ],
+   "primary_category": "rating_product_configuration",
+   "categories": [
+    "rating_product_configuration",
+    "composable_lowcode_core"
+   ],
+   "buyers": [
+    "mga_mgu",
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "date": "2021-01",
+     "text": "Raised a $3.7M seed round led by Blumberg Capital with Engineering Capital to digitise commercial insurance.",
+     "url": "https://www.prnewswire.com/news-releases/joshu-raises-3-7-million-seed-round-to-digitize-and-modernize-commercial-insurance-301214938.html"
+    },
+    {
+     "date": "2025-04",
+     "text": "MGU Altruis modernised its underwriting operations and launched a new program on the Joshu Platform in 45 days.",
+     "url": "https://manilatimes.net/2025/04/01/tmt-newswire/globenewswire/altruis-modernizes-underwriting-operations-and-launches-new-program-on-joshu/2084571"
+    },
+    {
+     "date": "2025-08",
+     "text": "Partnership with Herald to extend carriers' and MGAs' API distribution reach using Joshu's no-code products.",
+     "url": "https://fintech.global/2025/08/11/joshu-and-herald-boost-insurer-reach-with-no-code-tech/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.prnewswire.com/news-releases/joshu-raises-3-7-million-seed-round-to-digitize-and-modernize-commercial-insurance-301214938.html",
+    "https://coverager.com/commercial-insurance-startup-joshu-raises-3-7-million/",
+    "https://fintech.global/2025/08/11/joshu-and-herald-boost-insurer-reach-with-no-code-tech/",
+    "https://manilatimes.net/2025/04/01/tmt-newswire/globenewswire/altruis-modernizes-underwriting-operations-and-launches-new-program-on-joshu/2084571",
+    "https://fintech.global/?p=115414",
+    "https://www.cbinsights.com/company/joshu/financials"
+   ],
+   "notes": "Listed as an example of rating_product_configuration in the ontology. Company may now use joshu.ai domain. Kind changed from batch non_ai to ai_enabled_incumbent because 2025 positioning is 'AI-native'; AI depth unverified. Founders not found. Funding totals conflict across aggregators; only the seed is confirmed. Product module names are descriptive. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0922",
+   "name": "Jumio",
+   "website": "https://www.jumio.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Sunnyvale",
+   "hq_country": "United States",
+   "founded": 2010,
+   "founders": [
+    "Daniel Mattes"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE growth equity (Great Hill Partners $150M, 2021); reorganised in 2016 after bankruptcy with Centana Growth Partners",
+   "total_raised_text": "Pre-2016 VC plus $150M Great Hill Partners growth investment (2021); total not verified",
+   "last_round": {
+    "type": "Growth equity",
+    "amount_usd_m": 150,
+    "date": "2021-03",
+    "leads": [
+     "Great Hill Partners"
+    ]
+   },
+   "investors": [
+    "Great Hill Partners",
+    "Centana Growth Partners",
+    "Millennium Technology Value Partners"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "AI identity verification, liveness, authentication, risk signals and AML screening that insurers embed in onboarding, servicing and claims",
+   "problem": "Insurers face identity fraud, synthetic identities and impersonation in digital onboarding and claim payouts; Jumio verifies document and person remotely and supports KYC/AML compliance",
+   "differentiators": "Broad ID document coverage across 200+ countries, certified liveness and deepfake/injection-attack defences, plus network-level identity risk signals from its large transaction base",
+   "unique_angle": "Cross-industry KYX platform with network identity intelligence, not insurance-specific",
+   "ai_approach": "Computer vision and ML for document authenticity, face match and liveness; ML risk scoring and graph-based identity intelligence",
+   "delivery": "SaaS/API with mobile and web SDKs; no-code workflow orchestration",
+   "integrations": [
+    "iOS, Android and web SDKs",
+    "REST APIs",
+    "Phone, email and address data sources",
+    "Global sanctions and PEP watchlists",
+    "Insurer onboarding and claims payment workflows"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "North America",
+    "Europe",
+    "Asia-Pacific",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Jumio Identity Verification",
+     "description": "Remote verification that a government ID is genuine and matches the person via selfie biometrics.",
+     "capabilities": [
+      "ID document capture and authenticity checks",
+      "Biometric face match",
+      "Data extraction from IDs",
+      "Global document coverage"
+     ]
+    },
+    {
+     "name": "Jumio Liveness",
+     "description": "Biometric liveness detection that defends against spoofs, deepfakes and injection attacks.",
+     "capabilities": [
+      "Passive/active liveness",
+      "Deepfake and injection-attack detection",
+      "Certified presentation-attack detection"
+     ]
+    },
+    {
+     "name": "Jumio Authentication",
+     "description": "Selfie-based re-authentication of returning users for high-risk transactions such as payouts or account changes.",
+     "capabilities": [
+      "Biometric re-verification",
+      "Account takeover prevention",
+      "Step-up authentication"
+     ]
+    },
+    {
+     "name": "Jumio Document Verification",
+     "description": "Verification and extraction of supporting documents such as proof of address and bank statements.",
+     "capabilities": [
+      "Document classification",
+      "Data extraction",
+      "Tamper checks"
+     ]
+    },
+    {
+     "name": "Jumio Risk Signals",
+     "description": "Device, email, phone, address and identity-network signals that score onboarding and transaction risk.",
+     "capabilities": [
+      "Device and behaviour risk",
+      "Email/phone risk",
+      "Synthetic identity and fraud-ring detection",
+      "Cross-customer identity intelligence"
+     ]
+    },
+    {
+     "name": "Jumio Screening and Transaction Monitoring",
+     "description": "AML/KYC compliance tools for sanctions, PEP and adverse-media screening and transaction monitoring (from Beam Solutions acquisition).",
+     "capabilities": [
+      "Sanctions and PEP screening",
+      "Adverse media",
+      "Ongoing monitoring",
+      "Transaction monitoring rules"
+     ]
+    },
+    {
+     "name": "Jumio KYX Platform (orchestration)",
+     "description": "Unified platform orchestrating identity, risk and compliance checks into configurable workflows across the customer lifecycle.",
+     "capabilities": [
+      "No-code workflow builder",
+      "Single API for multiple checks",
+      "Case management and reporting"
+     ]
+    }
+   ],
+   "primary_category": "application_identity_fraud",
+   "categories": [
+    "application_identity_fraud",
+    "sanctions_aml_screening"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2021-03",
+     "text": "Received a $150M investment led by Great Hill Partners to expand its KYX identity platform."
+    },
+    {
+     "date": "2021",
+     "text": "Acquired AML compliance start-up Beam Solutions, adding screening and transaction monitoring."
+    },
+    {
+     "date": "2022",
+     "text": "Acquired 4Stop, a KYC and anti-fraud orchestration provider."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.jumio.com",
+    "https://en.wikipedia.org/wiki/Jumio"
+   ],
+   "notes": "Horizontal cross-industry vendor (banking, crypto, gaming dominate); insurance is a marketed vertical. Listed as an example of application_identity_fraud in the ontology. Employee bin approximate (roughly 1,000 staff at peak, later layoffs); funding and investor list from memory. Product names approximate the current Jumio portfolio. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0923",
+   "name": "justInCase Technologies",
+   "website": "https://justincase-tech.com",
+   "status": "active",
+   "parent": "justInCase Holdings",
+   "hq_city": "Tokyo",
+   "hq_country": "Japan",
+   "founded": null,
+   "founders": [
+    "Kazuya Hata"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Operating subsidiary of venture-backed justInCase Holdings; group funding not verified",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "joinsure SaaS to design, sell and administer digital and embedded insurance products for Japanese insurers and non-insurance brands",
+   "problem": "Japanese insurers and brands struggle to launch small-ticket digital and embedded products on legacy systems; joinsure provides product setup, online sales and policy administration quickly",
+   "differentiators": "Built by a Japanese P2P-insurance pioneer with actuarial expertise; cloud-native stack covering sales, policy admin and claims for small-amount short-term and embedded products",
+   "unique_angle": "Japanese insurtech carrier group turning its own stack into insurance SaaS",
+   "ai_approach": "None material; rules-based product configuration and cloud administration",
+   "delivery": "Cloud SaaS with APIs and implementation support",
+   "integrations": [
+    "Partner apps and e-commerce sites for embedded sales",
+    "Payment providers",
+    "Insurer core and accounting systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Japan"
+   ],
+   "products": [
+    {
+     "name": "joinsure",
+     "description": "Insurance SaaS that lets insurers and brands configure products and run digital sales, policy administration and claims.",
+     "capabilities": [
+      "Product configuration",
+      "Online quote and application flows",
+      "Policy administration and servicing",
+      "Claims intake and handling",
+      "Billing and payments",
+      "Partner APIs for embedded sales"
+     ]
+    },
+    {
+     "name": "Insurance product development support",
+     "description": "Product design and actuarial support for companies launching new digital insurance products on joinsure.",
+     "capabilities": [
+      "Product design",
+      "Actuarial pricing support",
+      "Launch support"
+     ]
+    }
+   ],
+   "primary_category": "regional_midmarket_core",
+   "categories": [
+    "regional_midmarket_core",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "embedded_partner"
+   ],
+   "lines": [
+    "health_medical",
+    "life",
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://justincase-tech.com"
+   ],
+   "notes": "Group (justInCase) was founded around 2016 by actuary Kazuya Hata and known for P2P 'warikan' cancer insurance; the risk-bearing carrier is out of scope, only the joinsure SaaS is tagged. Founding year of the Technologies entity, group funding and lines served unverified. Tagged regional_midmarket_core (insurer tech arm selling its core to peers) with embedded as secondary. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0924",
+   "name": "JW Software",
+   "website": "https://www.jwsoftware.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "St. Louis",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; no disclosed outside funding",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "FileHandler Enterprise claims administration and RMIS software for TPAs, carriers, self-insureds, public-entity pools and risk managers",
+   "problem": "TPAs, self-insureds and pools running claims on spreadsheets or ageing systems lack compliance reporting and visibility; FileHandler centralises claims, payments, reserves and regulatory reporting",
+   "differentiators": "Configurable multi-line claims system priced for mid-market TPAs and pools, with workers' comp EDI and Medicare reporting, hosted or on-premise",
+   "unique_angle": "Long-standing mid-market claims system focused on TPAs and public-entity risk pools",
+   "ai_approach": "None material; configurable workflows, diaries and business rules",
+   "delivery": "Cloud-hosted SaaS or on-premise",
+   "integrations": [
+    "State workers' compensation EDI (FROI/SROI)",
+    "CMS Medicare Section 111 reporting",
+    "Bank check and ACH payment files",
+    "Accounting / general ledger systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "FileHandler Enterprise",
+     "description": "Configurable claims administration system for workers' comp, liability, auto and property claims.",
+     "capabilities": [
+      "Claim file, diary and task management",
+      "Reserves and payments (check/ACH)",
+      "Document management",
+      "Configurable workflows and security"
+     ]
+    },
+    {
+     "name": "FileHandler RMIS / reporting",
+     "description": "Risk management information and reporting for self-insured organisations and pools.",
+     "capabilities": [
+      "Loss runs and dashboards",
+      "Client/member reporting",
+      "Exposure and incident tracking"
+     ]
+    },
+    {
+     "name": "Regulatory reporting modules",
+     "description": "Compliance reporting built into FileHandler for workers' comp and Medicare obligations.",
+     "capabilities": [
+      "State WC EDI reporting",
+      "Medicare Section 111 reporting",
+      "Tax/1099 reporting"
+     ]
+    }
+   ],
+   "primary_category": "claims_systems_fnol_intake",
+   "categories": [
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "workers_comp",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.jwsoftware.com"
+   ],
+   "notes": "HQ city kept from batch (St. Louis area) but not verified. Module names beyond FileHandler Enterprise and specific integrations are typical for the category and from memory. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0925",
+   "name": "Kakau",
+   "website": "https://www.kakau.co",
+   "status": "active",
+   "parent": null,
+   "hq_city": "São Paulo",
+   "hq_country": "Brazil",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Not verified",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "B2B2C embedded insurance platform and APIs letting Brazilian retailers, fintechs and digital brands sell partner insurers' products",
+   "problem": "Brazilian retailers and fintechs lack licences and technology to offer insurance; Kakau packages carrier products into APIs and white-label journeys and handles issuance and servicing",
+   "differentiators": "Local Brazilian embedded stack with ready-made partner-insurer products, regulatory know-how and fast API or white-label integration",
+   "unique_angle": "Brazil-focused embedded insurance orchestration for digital brands",
+   "ai_approach": "None material disclosed",
+   "delivery": "API platform and white-label web journeys (SaaS)",
+   "integrations": [
+    "Partner insurers' systems",
+    "E-commerce checkouts and fintech apps",
+    "Local payment methods"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Brazil"
+   ],
+   "products": [
+    {
+     "name": "Kakau embedded insurance platform",
+     "description": "APIs and white-label journeys through which partners distribute insurance products from Kakau's carrier partners.",
+     "capabilities": [
+      "API and white-label checkout",
+      "Multi-insurer product catalogue",
+      "Policy issuance",
+      "Claims and customer support",
+      "Partner commission reporting"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.kakau.co"
+   ],
+   "notes": "Little verifiable information; believed to have started as a digital home-insurance brand before pivoting to B2B2C embedded distribution (memory, unverified). Founding, funding and partners unknown. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0926",
+   "name": "Kanopi",
+   "website": "https://www.kanopi.insure",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Not verified",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Embedded insurance platform letting software platforms and marketplaces offer SMB customers tailored cover from partner insurers",
+   "problem": "SMBs are under-served by traditional channels and the software platforms they use cannot easily offer cover; Kanopi embeds tailored policies into those platforms' workflows",
+   "differentiators": "Uses partner-platform data on SMB customers to pre-fill and tailor cover inside existing software, backed by partner insurer capacity",
+   "unique_angle": "Australian embedded SMB insurance distributed through vertical software platforms",
+   "ai_approach": "No material AI disclosed; data pre-fill from partner platforms",
+   "delivery": "APIs and embeddable widgets",
+   "integrations": [
+    "Vertical SaaS and marketplace platforms",
+    "Partner insurers' rating and policy systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Australia"
+   ],
+   "products": [
+    {
+     "name": "Kanopi embedded SMB insurance",
+     "description": "Embedded journey and APIs through which platforms offer business insurance tailored to their SMB users.",
+     "capabilities": [
+      "Embedded quote and bind",
+      "Pre-fill from platform data",
+      "Tailored SMB covers from partner insurers",
+      "Policy servicing"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.kanopi.insure"
+   ],
+   "notes": "Web search found no coverage of Kanopi; profile rests on the batch one-liner. Existence, founding, funding and partners unverified; possible name collisions with other 'Kanopi' businesses. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0927",
+   "name": "Kanverse.ai",
+   "website": "https://www.kanverse.ai",
+   "status": "active",
+   "parent": null,
+   "hq_city": "",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [
+    "Raj Kanaya"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Not verified",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI document processing for insurers: intake, classification, extraction and validation of ACORD forms, loss runs, claims and policy documents",
+   "problem": "Underwriting and claims teams re-key data from ACORD forms, loss runs, bills and correspondence; Kanverse automates intake and extraction with validation to cut cycle time and errors",
+   "differentiators": "Insurance-tuned IDP with pre-trained models for insurance document types, validation rules and human-in-the-loop review, aiming at zero-touch processing",
+   "unique_angle": "Insurance-specific IDP spanning both underwriting submissions and claims documents",
+   "ai_approach": "ML and GenAI/LLM document classification and extraction, confidence scoring, rules validation with human-in-the-loop",
+   "delivery": "Cloud SaaS and APIs",
+   "integrations": [
+    "Email inboxes and document repositories",
+    "Policy administration and claims systems via API",
+    "ACORD form standards",
+    "RPA/workflow tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Kanverse IDP platform",
+     "description": "Intelligent document processing platform that ingests, classifies, extracts and validates data from insurance documents.",
+     "capabilities": [
+      "Multi-channel document ingestion",
+      "Classification and splitting",
+      "Field and table extraction",
+      "Validation rules and exception queue",
+      "Human-in-the-loop review"
+     ]
+    },
+    {
+     "name": "Kanverse for underwriting submissions",
+     "description": "Pre-built extraction for ACORD forms, loss runs, SOVs and supplemental applications.",
+     "capabilities": [
+      "ACORD form extraction",
+      "Loss-run digitisation",
+      "Submission data to underwriting systems"
+     ]
+    },
+    {
+     "name": "Kanverse for claims",
+     "description": "Extraction and validation of FNOL documents, medical bills, invoices and correspondence for claims operations.",
+     "capabilities": [
+      "Claims document classification",
+      "Invoice and bill extraction",
+      "Data validation against policy/claim records"
+     ]
+    }
+   ],
+   "primary_category": "document_ai_idp_horizontal",
+   "categories": [
+    "document_ai_idp_horizontal",
+    "submission_intake_ai",
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.kanverse.ai"
+   ],
+   "notes": "One-liner names claims and underwriting, so tagged to horizontal insurance IDP per rule 3 with function-specific secondaries. Founder/CEO name from memory; HQ city (Silicon Valley area) and funding not verified. Product names descriptive. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0928",
+   "name": "Kaplan Financial Education",
+   "website": "https://www.kaplanfinancial.com",
+   "status": "active",
+   "parent": "Kaplan, Inc. (Graham Holdings Company)",
+   "hq_city": "La Crosse",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Division of Kaplan, Inc., owned by NYSE-listed Graham Holdings",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Insurance prelicensing, exam prep and continuing education courses plus enterprise training programs for agencies and carriers",
+   "problem": "Carriers and agencies need new producers licensed quickly and existing producers CE-compliant; Kaplan supplies state-approved prelicensing, exam prep and CE content at scale",
+   "differentiators": "Kaplan brand scale, state-approved courses across many states, multiple study formats and corporate partner programs with reporting for producer recruiting",
+   "unique_angle": "Education giant's licensing arm bundling insurance with securities and financial-planning licensing",
+   "ai_approach": "None material; question banks and practice exams",
+   "delivery": "Online self-paced and live online courses, classroom, enterprise learning programs",
+   "integrations": [
+    "State insurance department course approvals",
+    "Exam vendors (e.g., Pearson VUE, PSI) for licensing exams",
+    "Corporate learning reporting"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Insurance Prelicensing",
+     "description": "State-approved prelicensing courses for life, health, property and casualty and personal lines licences.",
+     "capabilities": [
+      "Self-paced online study",
+      "Live online and classroom options",
+      "State-specific content",
+      "Practice exams and question banks"
+     ]
+    },
+    {
+     "name": "Insurance Continuing Education",
+     "description": "CE courses that help licensed producers meet state renewal requirements.",
+     "capabilities": [
+      "State-approved CE credits",
+      "Ethics and annuity/LTC training",
+      "Online course delivery"
+     ]
+    },
+    {
+     "name": "Enterprise / corporate training solutions",
+     "description": "Licensing programs for carriers, agencies and financial firms recruiting and onboarding producers.",
+     "capabilities": [
+      "Bulk enrolment",
+      "Progress and pass-rate reporting",
+      "Custom study plans"
+     ]
+    },
+    {
+     "name": "Securities and financial planning licensing",
+     "description": "Exam prep for securities licences and financial planning education used by insurance-licensed advisors.",
+     "capabilities": [
+      "SIE and FINRA series exam prep",
+      "State securities exams",
+      "Financial planning education"
+     ]
+    }
+   ],
+   "primary_category": "training_knowledge_certification",
+   "categories": [
+    "training_knowledge_certification"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "health_medical",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.kaplanfinancial.com"
+   ],
+   "notes": "Parent per batch; Kaplan is owned by Graham Holdings. Traces back to Dearborn Financial education businesses acquired by Kaplan (memory). Founding year and headcount for this unit unknown. Exam vendor names illustrative of the licensing ecosystem. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0929",
+   "name": "KASKO",
+   "website": "https://www.kasko.io",
+   "status": "active",
+   "parent": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed; rounds not verified",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Modular quote-bind, policy administration and claims platform plus launch services for insurers, MGAs and embedded distribution partners",
+   "problem": "Insurers and MGAs take months to launch digital or embedded products on legacy cores; KASKO provides configurable modules and launch services to go live quickly with distribution partners",
+   "differentiators": "Modular API-first stack usable piecemeal or end to end, combined with hands-on product launch and operations services for embedded programmes in Europe",
+   "unique_angle": "Composable insurance platform sold together with product-launch services for embedded programmes",
+   "ai_approach": "None material disclosed; configuration and API orchestration",
+   "delivery": "Cloud SaaS, APIs and embeddable widgets plus launch services",
+   "integrations": [
+    "Partner checkouts and apps (embedded widgets)",
+    "Payment service providers",
+    "Insurer core, finance and reporting systems via API"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Product builder",
+     "description": "Configuration module for defining insurance products, rating and documents.",
+     "capabilities": [
+      "Product and rating configuration",
+      "Document templates",
+      "Versioning"
+     ]
+    },
+    {
+     "name": "Quote and bind / distribution",
+     "description": "Embeddable quote-and-buy journeys and APIs for partners and direct channels.",
+     "capabilities": [
+      "Embedded widgets",
+      "Distribution APIs",
+      "Partner management"
+     ]
+    },
+    {
+     "name": "Policy administration and payments",
+     "description": "Policy lifecycle and premium collection for launched products.",
+     "capabilities": [
+      "Issuance, MTAs and cancellations",
+      "Renewals",
+      "Premium collection",
+      "Bordereaux and reporting"
+     ]
+    },
+    {
+     "name": "Claims",
+     "description": "Digital claims intake and handling module for embedded and MGA products.",
+     "capabilities": [
+      "Digital FNOL",
+      "Claims workflow",
+      "Claims payments"
+     ]
+    },
+    {
+     "name": "Launch services",
+     "description": "Product launch and operational support helping insurers and brands go live.",
+     "capabilities": [
+      "Product design support",
+      "Implementation",
+      "Operational support"
+     ]
+    }
+   ],
+   "primary_category": "composable_lowcode_core",
+   "categories": [
+    "composable_lowcode_core",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "embedded_partner"
+   ],
+   "lines": [
+    "travel_pet_warranty",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.kasko.io"
+   ],
+   "notes": "Module names descriptive. Founded mid-2010s in London (memory); CEO possibly Jonas Piela (unverified, not recorded as founder). Funding and named clients unverified. Tagged composable core (one-liner leads with modular quote-bind/policy/claims) with embedded as secondary. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0930",
+   "name": "KatRisk",
+   "website": "https://www.katrisk.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Berkeley",
+   "hq_country": "United States",
+   "founded": 2012,
+   "founders": [
+    "Dag Lohmann",
+    "Stefan Eppert",
+    "Guy Morrow"
+   ],
+   "employees_bin": "11-50",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; no disclosed venture funding",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Probabilistic catastrophe models and hazard maps for flood, storm surge, cyclone, convective storm, wildfire and earthquake for (re)insurers",
+   "problem": "Insurers need credible flood and secondary-peril loss estimates to price, underwrite and buy reinsurance where incumbent models are thin; KatRisk supplies high-resolution models and single-risk scores",
+   "differentiators": "Flood-specialist modeller with high-resolution, GPU-computed hydraulic hazard; portfolio (SpatialKat) and single-risk (SoloKat) delivery; models also hosted on open platforms",
+   "unique_angle": "Independent flood-first cat modeller offering an alternative to Moody's RMS and Verisk",
+   "ai_approach": "Physics-based hydrology/hydraulics and stochastic event modelling; little or no ML",
+   "delivery": "Licensed model software, web application and API; third-party model hosting",
+   "integrations": [
+    "Oasis Loss Modelling Framework",
+    "Nasdaq Risk Modelling for Catastrophes",
+    "Insurer underwriting and exposure management systems via API"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "SpatialKat",
+     "description": "Probabilistic portfolio catastrophe models for inland flood, storm surge and tropical cyclone (US and global) used for pricing, accumulation and reinsurance.",
+     "capabilities": [
+      "Stochastic event sets",
+      "Portfolio loss metrics (AAL, EP curves)",
+      "US and global flood coverage",
+      "Reinsurance and capital inputs"
+     ]
+    },
+    {
+     "name": "SoloKat",
+     "description": "Single-location hazard and loss tool, via web or API, for underwriting individual risks.",
+     "capabilities": [
+      "Location-level flood and wind scores",
+      "Average annual loss per risk",
+      "API for underwriting workflows"
+     ]
+    },
+    {
+     "name": "Severe convective storm model",
+     "description": "Model for hail, tornado and straight-line wind losses.",
+     "capabilities": [
+      "Stochastic SCS events",
+      "Portfolio and location losses"
+     ]
+    },
+    {
+     "name": "Wildfire and earthquake models",
+     "description": "Additional peril models extending KatRisk's catalogue beyond water and wind.",
+     "capabilities": [
+      "Wildfire hazard and loss",
+      "Earthquake hazard and loss"
+     ]
+    },
+    {
+     "name": "Flood hazard maps",
+     "description": "High-resolution global and US flood hazard layers for return-period depths.",
+     "capabilities": [
+      "Return-period flood depths",
+      "Riverine and pluvial flooding",
+      "Surge layers"
+     ]
+    }
+   ],
+   "primary_category": "catastrophe_models",
+   "categories": [
+    "catastrophe_models",
+    "climate_hazard_data_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer",
+    "mga_mgu"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.katrisk.com"
+   ],
+   "notes": "Founders, founding year and hosting partners from memory (CEO Dag Lohmann, ex-RMS). Reportedly one of the models used for FEMA NFIP Risk Rating 2.0 (memory, unverified). Employee bin is an estimate for a small modelling firm. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0931",
+   "name": "Kay.ai",
+   "website": "https://www.kay.ai",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founded": null,
+   "founders": [
+    "Vishal Rohra",
+    "Achyut Joshi"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (2025-03)",
+   "total_raised_usd_m": 3.0,
+   "total_raised_text": "$3M",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 3.0,
+    "date": "2025-03",
+    "leads": [
+     "Wing VC"
+    ]
+   },
+   "investors": [
+    "Wing VC",
+    "South Park Commons",
+    "101 Weston Labs"
+   ],
+   "kind": "ai_native",
+   "focus": "Autonomous AI agents doing brokerage and MGA back-office data entry, quoting and servicing inside existing agency systems and carrier portals",
+   "problem": "Brokers and MGAs spend heavily on offshore staff re-keying data across agency systems and carrier portals; Kay automates quoting and servicing end to end without APIs",
+   "differentiators": "Agents operate existing user interfaces (no APIs, no new software), positioned to replace offshore back-office work; started with quoting and extending into servicing workflows",
+   "unique_angle": "AI agent sold as a replacement for offshore brokerage back-office labour",
+   "ai_approach": "LLM-based agentic computer-use automation across agency systems and carrier portals, with document understanding for data entry",
+   "delivery": "SaaS AI agent (digital coworker) working through existing systems",
+   "integrations": [
+    "Agency management systems",
+    "Carrier quoting portals",
+    "Email and document inboxes"
+   ],
+   "customers_named": [
+    "Johnson Insurance",
+    "The Fidella Agency",
+    "Weed Ross Insurance"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Kay autonomous back-office agent",
+     "description": "Fully autonomous AI agent (launched May 2026) that runs brokerage back-office work end to end inside the systems agencies already use.",
+     "capabilities": [
+      "Data entry into agency management systems",
+      "Policy servicing requests and endorsements",
+      "Works without APIs or new software",
+      "Replaces offshore processing work"
+     ]
+    },
+    {
+     "name": "Kay quoting automation",
+     "description": "AI coworker that gathers client data and runs quotes across carrier portals for brokers and MGAs.",
+     "capabilities": [
+      "Multi-carrier portal quoting",
+      "Submission data entry",
+      "Quote comparison output to producers"
+     ]
+    }
+   ],
+   "primary_category": "broker_agent_ai_sales_automation",
+   "categories": [
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "broker_agency",
+    "mga_mgu",
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property",
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2025-03",
+     "text": "Raised a $3M seed round led by Wing VC with South Park Commons and 101 Weston Labs to automate insurance data entry.",
+     "url": "https://www.businesswire.com/news/home/20250328107164/en"
+    },
+    {
+     "date": "2026-05",
+     "text": "Launched what it calls the first fully autonomous AI agent for insurance, replacing offshore back-office work at top US brokerages.",
+     "url": "https://www.businesswire.com/news/home/20260519133347/en/Kay.ai-Launches-First-Fully-Autonomous-AI-Agent-for-Insurance-Replacing-Offshore-Back-Office-Work-at-Top-US-Brokerages"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.businesswire.com/news/home/20250328107164/en",
+    "https://alleywatch.com/2025/03/kay-ai-insurance-automation-digital-coworker-data-entry-workflow-vishal-rohra",
+    "https://justainews.com/companies/funding-news/kay-ai-raises-3m-led-by-wing-vc-to-automate-insurance-workflows/",
+    "https://www.southparkcommons.com/companies/kay/",
+    "https://www.businesswire.com/news/home/20260519133347/en/Kay.ai-Launches-First-Fully-Autonomous-AI-Agent-for-Insurance-Replacing-Offshore-Back-Office-Work-at-Top-US-Brokerages"
+   ],
+   "notes": "HQ conflicting: Brooklyn/New York in some sources, San Francisco in press datelines. Batch angle was benefits_group; press describes P&C and general brokerage servicing, so group_benefits line kept as secondary and unverified. An aggregator's ~300 employees figure looks unreliable for a $3M seed company, so employee bin left unknown. Product names descriptive. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0932",
+   "name": "Kayna",
+   "website": "https://www.kayna.io",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Cork",
+   "hq_country": "Ireland",
+   "founded": null,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Seed (2026-03, EUR 1.5M); pre-seed EUR 1M (2023-09)",
+   "total_raised_usd_m": 2.8,
+   "total_raised_text": "EUR 2.5M (~$2.8M)",
+   "last_round": {
+    "type": "Seed",
+    "amount_usd_m": 1.7,
+    "date": "2026-03",
+    "leads": [
+     "Delta Partners"
+    ]
+   },
+   "investors": [
+    "Delta Partners",
+    "MiddleGame Ventures"
+   ],
+   "kind": "non_ai",
+   "focus": "Embedded SMB insurance infrastructure for vertical SaaS platforms, with data-driven dynamic policy reviews for insurers",
+   "problem": "Small businesses are often under- or mis-insured and vertical software platforms cannot easily offer cover; Kayna embeds SMB insurance and uses platform data to keep cover right-sized",
+   "differentiators": "Built for vertical SaaS distribution; uses operational data from host platforms to run ongoing dynamic policy reviews for insurers rather than one-off annual questionnaires",
+   "unique_angle": "Embedded SMB cover with continuous, data-driven policy reviews from host-platform data",
+   "ai_approach": "Data-driven rules and analytics on platform data; no material AI disclosed",
+   "delivery": "APIs and embedded journeys for SaaS platforms",
+   "integrations": [
+    "Vertical SaaS platforms (business management software)",
+    "Partner insurers' underwriting and policy systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Ireland",
+    "United Kingdom",
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Kayna embedded insurance platform",
+     "description": "Infrastructure that lets vertical SaaS platforms offer SMB insurance inside their software.",
+     "capabilities": [
+      "Embedded quote and bind",
+      "Pre-fill from platform data",
+      "Partner insurer products",
+      "Policy servicing"
+     ]
+    },
+    {
+     "name": "Dynamic policy reviews",
+     "description": "Ongoing review of SMB cover using host-platform data to flag under-insurance and changes in risk for insurers.",
+     "capabilities": [
+      "Continuous exposure updates",
+      "Under-insurance alerts",
+      "Mid-term adjustment prompts"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2023-09",
+     "text": "Closed a EUR 1M pre-seed round co-led by Delta Partners and MiddleGame Ventures.",
+     "url": "https://tech.eu/2023/09/20/kayna-1m-pre-seed/"
+    },
+    {
+     "date": "2026-03",
+     "text": "Raised a EUR 1.5M (~$1.7M) seed round led by Delta Partners to expand in the UK and US.",
+     "url": "https://fintech.global/2026/03/11/embedded-insurance-startup-kayna-raises-1-7m/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://tech.eu/2023/09/20/kayna-1m-pre-seed/",
+    "https://fintech.global/2026/03/11/embedded-insurance-startup-kayna-raises-1-7m/",
+    "https://www.insurancebusinessmag.com/uk/news/technology/kayna-raises-1-5m-to-embed-insurance-in-vertical-saas-568505.aspx",
+    "https://ffnews.com/newsarticle/irish-insurtech-kayna-raises-e1-5m-to-expand-in-uk-and-usa",
+    "https://coverager.com/kayna-raises-e1-million/"
+   ],
+   "notes": "HQ conflicting: batch and one outlet say Dublin, the press release and other coverage say Cork; Cork used. USD totals converted approximately. Founders and founding year not captured. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  },
+  {
+   "cid": "c0933",
+   "name": "Kayrros",
+   "website": "https://www.kayrros.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "founded": 2016,
+   "founders": [
+    "Antoine Rostand",
+    "Alexandre d'Aspremont",
+    "Jean-Michel Lasry"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed (multiple rounds); latest round not verified",
+   "investors": [
+    "Cathay Innovation"
+   ],
+   "kind": "ai_native",
+   "focus": "Satellite and geospatial AI analytics on wildfire, flood and climate exposure of assets for insurers and financial institutions",
+   "problem": "Insurers lack timely, granular views of wildfire and climate hazard at property level and of event footprints; Kayrros turns satellite imagery into risk scores and near-real-time loss footprints",
+   "differentiators": "Proprietary satellite-AI pipelines (vegetation fuel, burn scars, flood extent) at global scale, with heritage in energy and methane-emissions monitoring",
+   "unique_angle": "Energy and emissions satellite-analytics leader repurposing its stack for insurance wildfire risk",
+   "ai_approach": "Computer vision and ML on optical and radar satellite imagery combined with climate and physical models for predictive risk scoring",
+   "delivery": "SaaS platform, APIs and data feeds",
+   "integrations": [
+    "Copernicus Sentinel and commercial satellite imagery",
+    "Insurer GIS and exposure systems via API",
+    "Underwriting and cat-response workflows"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "Europe",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Kayrros Wildfire Risk",
+     "description": "Property-level wildfire risk analytics built from satellite-derived vegetation and fuel data for underwriting and portfolio management.",
+     "capabilities": [
+      "Location-level wildfire scores",
+      "Vegetation and fuel monitoring",
+      "Portfolio risk views",
+      "Mitigation and defensible-space signals"
+     ]
+    },
+    {
+     "name": "Event monitoring (wildfire and flood footprints)",
+     "description": "Near-real-time mapping of burned areas and flood extent for cat response and claims.",
+     "capabilities": [
+      "Burn-scar and flood-extent mapping",
+      "Exposed-asset identification",
+      "Post-event loss estimation inputs"
+     ]
+    },
+    {
+     "name": "Physical climate risk analytics",
+     "description": "Asset-level physical climate risk assessment for insurers, banks and investors.",
+     "capabilities": [
+      "Multi-peril hazard exposure",
+      "Asset geolocation",
+      "Climate scenario views"
+     ]
+    },
+    {
+     "name": "Emissions and nature monitoring (Methane Watch, forest carbon)",
+     "description": "Satellite monitoring of methane emissions and forest carbon used for ESG and environmental risk assessment.",
+     "capabilities": [
+      "Methane plume detection",
+      "Forest carbon and deforestation monitoring",
+      "ESG risk inputs"
+     ]
+    }
+   ],
+   "primary_category": "climate_hazard_data_analytics",
+   "categories": [
+    "climate_hazard_data_analytics",
+    "esg_emerging_risk_intelligence"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.kayrros.com"
+   ],
+   "notes": "Insurance is one of several markets (energy, commodities, ESG and governments are larger). Founders, investor and employee bin from memory; funding rounds and totals not verified so left empty. Product names partly descriptive. WebFetch failed for all hosts in this session (DNS blocked by session network policy); profile built from batch one-liner, limited web search and model knowledge."
+  }
+ ]
+}

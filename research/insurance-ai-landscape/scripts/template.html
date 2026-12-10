@@ -244,7 +244,7 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
       <p class="lede">Every company we could find selling AI or enterprise software to insurers, sorted by the job each product does. Click any bar, node or name to drill in.</p>
     </div>
     <div class="kpis" id="kpis"></div>
-    <div class="section"><h2>Key takeaways</h2><p class="sub">What stands out after profiling every company.</p><ul class="takeaways" id="takeaways"></ul></div>
+    <div class="section"><h2>Key takeaways</h2><p class="sub">What stands out across the map.</p><ul class="takeaways" id="takeaways"></ul></div>
     <div class="section">
       <h2>Where companies focus</h2>
       <p class="sub">Companies active in each workflow domain. Solid = it is their main focus. Click a domain to open it in the mind map.</p>
@@ -257,7 +257,7 @@ details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font
       <div class="section"><h2>Lines of business</h2><p class="sub">Insurance lines served</p><div class="bars" id="lineBars"></div></div>
     </div>
     <div class="grid-3">
-      <div class="section"><h2>Headquarters by region</h2><p class="sub">Companies profiled</p><div class="bars" id="regionBars"></div></div>
+      <div class="section"><h2>Headquarters by region</h2><p class="sub">All companies mapped</p><div class="bars" id="regionBars"></div></div>
       <div class="section"><h2>Funding stage</h2><p class="sub">Latest known stage</p><div class="bars" id="stageBars"></div></div>
       <div class="section"><h2>Team size</h2><p class="sub">Employees, latest estimate</p><div class="bars" id="empBars"></div></div>
     </div>
@@ -413,7 +413,7 @@ const nameIndex = new Map(DATA.companies.map(c => [c.name.toLowerCase().replace(
 (DATA.aliases || []).forEach(a => nameIndex.set(a[0].toLowerCase().replace(/[^a-z0-9]/g, ''), a[1]));
 const cidFor = name => nameIndex.get(String(name || '').toLowerCase().replace(/\s*\(.*?\)\s*/g, '').replace(/[^a-z0-9]/g, ''));
 
-$('#asof').textContent = `Snapshot ${DATA.asOf} · ${DATA.companies.length} companies · ${DATA.domains.length} domains · ${catById.size} categories`;
+$('#asof').textContent = `Snapshot ${DATA.asOf} · ${DATA.companies.length} companies (${DATA.stats.companies_profiled} profiled) · ${DATA.domains.length} domains · ${catById.size} categories`;
 
 const VIEWS = ['overview', 'map', 'overlap', 'directory', 'domains', 'method'];
 function show(v) {
@@ -458,7 +458,7 @@ const sortByRaised = (a, b) => scale(b) - scale(a) || a.name.localeCompare(b.nam
   const s = DATA.stats, C = DATA.companies;
   const indep = C.filter(c => c.status !== 'acquired' && c.stage !== 'Public');
   const kpis = [
-    [C.length, 'Companies profiled'],
+    [C.length, `Companies mapped (${DATA.stats.companies_profiled.toLocaleString()} profiled)`],
     [C.filter(c => c.kind === 'ai_native').length, 'AI-native'],
     [C.filter(c => c.kind === 'ai_enabled_incumbent' || c.kind === 'non_ai').length, 'Insurance incumbents'],
     [C.filter(c => c.kind === 'horizontal_enterprise' || c.kind === 'it_services').length, 'Horizontal & services'],
@@ -691,7 +691,7 @@ function renderDir() {
   l.sort(sorters[sort]);
   $('#dirCount').textContent = `${l.length} of ${DATA.companies.length} companies` + (l.length > dirLimit ? ` · showing first ${dirLimit}` : '');
   const more = $('#dirMore'); more.hidden = l.length <= dirLimit; more.textContent = `Show ${Math.min(DIR_PAGE, l.length - dirLimit)} more`;
-  $('#dirBody').innerHTML = l.slice(0, dirLimit).map(c => `<tr data-cid="${c.cid}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill acq">acq.</span>' : ''}</td>
+  $('#dirBody').innerHTML = l.slice(0, dirLimit).map(c => `<tr data-cid="${c.cid}"><td><button class="linkish" type="button">${esc(c.name)}</button>${c.status === 'acquired' ? ' <span class="pill acq">acq.</span>' : ''}${c.profiled === false ? ' <span class="pill low">listed only</span>' : ''}</td>
     <td><i class="dot" style="background:${domColor(c.primary_domain)}"></i> ${esc(catName(c.primary))}</td><td>${c.kind === 'ai_native' ? '<span class="pill ai">AI-native</span>' : esc(kindName(c.kind))}</td><td>${esc(c.hq_country || '—')}</td><td class="r mono">${c.founded || '—'}</td><td>${esc(c.stage)}</td><td class="r mono">${fmtM(c.total_raised_usd_m)}</td><td class="mono">${esc(c.employees_bin)}</td></tr>`).join('');
   $('#dirBody').querySelectorAll('tr').forEach(tr => tr.addEventListener('click', () => openDrawer(tr.dataset.cid)));
 }
@@ -717,13 +717,13 @@ function openDrawer(cid) {
     <div class="tag-line">${c.website ? `<a class="chip" href="${esc(c.website.startsWith('http') ? c.website : 'https://' + c.website)}" target="_blank" rel="noopener">${esc(c.website.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))} ↗</a>` : ''}
       <span class="pill ${c.kind === 'ai_native' ? 'ai' : ''}">${esc(kindName(c.kind))}</span>
       ${c.status === 'acquired' ? `<span class="pill acq">acquired${c.parent ? ' by ' + esc(c.parent) : ''}</span>` : c.parent ? `<span class="pill">part of ${esc(c.parent)}</span>` : ''}
-      ${c.confidence ? `<span class="pill ${c.confidence === 'low' ? 'low' : ''}">confidence: ${esc(c.confidence)}</span>` : ''}</div>
+      ${c.profiled === false ? '<span class="pill low">listed only: not profiled, category inferred</span>' : c.confidence ? `<span class="pill ${c.confidence === 'low' ? 'low' : ''}">confidence: ${esc(c.confidence)}</span>` : ''}</div>
     <p style="margin:0 0 6px;font-size:15px">${esc(c.focus || '')}</p>
     ${c.problem ? `<p style="margin:0 0 10px;color:var(--muted)"><b style="color:var(--ink)">Problem:</b> ${esc(c.problem)}</p>` : ''}
     ${c.unique_angle ? `<p style="margin:0 0 12px;color:var(--muted)"><b style="color:var(--ink)">Unique angle:</b> ${esc(c.unique_angle)}</p>` : ''}
     <dl class="facts">${facts.map(f => `<div><dt>${f[0]}</dt><dd>${esc(f[1])}</dd></div>`).join('')}</dl>
     <div class="dsec"><h4>Ontology</h4><div class="chips">${c.categories.map(id => `<span class="chip btn ${id === c.primary ? 'solid' : ''}" data-cat="${id}"><i class="dot" style="background:${catById.get(id)?.color}"></i>${esc(catName(id))}${id === c.primary ? ' · main' : ''}</span>`).join('')}</div></div>
-    <div class="dsec"><h4>Products (${(c.products || []).length})</h4>${(c.products || []).map(p => `<div class="prod"><div class="pn">${esc(p.name)}</div><div class="pd">${esc(p.description || '')}</div><div class="chips">${(p.capabilities || []).map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div></div>`).join('')}</div>
+    ${(c.products || []).length ? '' : '<!--'}<div class="dsec"><h4>Products (${(c.products || []).length})</h4>${(c.products || []).map(p => `<div class="prod"><div class="pn">${esc(p.name)}</div><div class="pd">${esc(p.description || '')}</div><div class="chips">${(p.capabilities || []).map(x => `<span class="chip">${esc(x)}</span>`).join('')}</div></div>`).join('')}</div>${(c.products || []).length ? '' : '-->'}
     ${list(`All capabilities (${(c.capabilities || []).length})`, c.capabilities)}
     ${list('Buyers', c.buyers)}${list('Lines of business', c.lines)}${list('Geographies', c.geographies)}${list('Delivery', c.delivery)}
     ${c.ai_approach ? `<div class="dsec"><h4>AI approach</h4><p style="margin:0">${esc(c.ai_approach)}</p></div>` : ''}

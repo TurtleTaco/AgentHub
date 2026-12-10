@@ -1,0 +1,325 @@
+{
+ "checks": [
+  {
+   "cid": "c0296",
+   "name": "One Call",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1993,
+     "reason": "filled gap: One Call traces to One Call Medical, founded 1993 (diagnostic/imaging scheduling for workers' comp), later One Call Care Management",
+     "source": "general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Jacksonville HQ, Apax ownership since 2013, Align Networks merger and WC ancillary-network tagging are consistent with the known record; post-2019/2023 recapitalisation ownership details and the employee bin could not be verified (company site unreachable from this session)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0297",
+   "name": "One Concern",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage",
+     "new_value": "Series C",
+     "reason": "Last disclosed round was a USD45M Series C in June 2021 led by SOMPO Holdings (part of a USD100M multi-year Japan expansion deal); no later round found",
+     "source": "https://techcrunch.com/2021/06/03/one-concern-sompo/ ; https://coverager.com/one-concern-raises-45-million/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "VC-backed; Series C USD45M (Jun 2021) led by SOMPO Holdings; earlier investors include NEA and SoftBank",
+     "reason": "Replace 'last disclosed round not verified' with the verified round",
+     "source": "https://techcrunch.com/2021/06/03/one-concern-sompo/"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 119,
+     "reason": "filled gap: Coverager lists total funding of USD119.16M (ZoomInfo USD118.1M; CB Insights USD132M and PitchBook USD93M differ); using the mid, most-cited figure",
+     "source": "https://coverager.com/company/one-concern/ ; https://www.zoominfo.com/financial/one-concern-inc/370812261"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series C",
+      "date": "2021-06",
+      "amount_usd_m": 45,
+      "leads": [
+       "SOMPO Holdings"
+      ]
+     },
+     "reason": "filled gap: Series C announced 3 June 2021",
+     "source": "https://techcrunch.com/2021/06/03/one-concern-sompo/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding year, funding history and product focus verified; Menlo Park HQ and 51-200 headcount after layoffs not verified",
+     "source": "web search results"
+    }
+   ]
+  },
+  {
+   "cid": "c0298",
+   "name": "One Inc",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Folsom",
+     "reason": "Normalise to city only (state belongs out of hq_city, matching other profiles); One Inc datelines its releases from Folsom, Calif.",
+     "source": "general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "ClaimsPay/PremiumPay products, P&C payments focus and Great Hill Partners backing are correct (ontology itself uses One Inc (ClaimsPay) as a billing_payments_disbursements example); founding year, investment date and headcount could not be verified (site unreachable)",
+     "source": "general knowledge; ontology.json"
+    }
+   ]
+  },
+  {
+   "cid": "c0299",
+   "name": "OneConnect Financial Technology Co., Ltd.",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Shenzhen HQ, 2015 founding, Ping An as controlling shareholder/parent and the insurance product set (smart claims, image-based auto damage, Gamma platform) are correct; the exact effective date of the Ping An take-private scheme (Nov 2025) and current headcount could not be verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0300",
+   "name": "OneShield",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": null,
+     "reason": "Bain Capital is not a parent: in Nov 2020 an investor group led by Bain Capital Credit and Pacific Lake Partners made a growth investment (terms undisclosed); OneShield remains an independent private company",
+     "source": "https://www.baincapital.com/news/oneshield-software-receives-growth-investment-led-bain-capital-credit-and-pacific-lake-partners"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Private; growth investment led by Bain Capital Credit and Pacific Lake Partners (Nov 2020, undisclosed); Cameron Parker named CEO at the same time",
+     "reason": "Correct investor name (Bain Capital Credit, with co-lead Pacific Lake Partners) and add date",
+     "source": "https://iireporter.com/oneshield-software-receives-growth-investment/"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Growth equity",
+      "date": "2020-11",
+      "leads": [
+       "Bain Capital Credit",
+       "Pacific Lake Partners"
+      ]
+     },
+     "reason": "filled gap: last disclosed financing",
+     "source": "https://www.baincapital.com/news/oneshield-software-receives-growth-investment-led-bain-capital-credit-and-pacific-lake-partners"
+    },
+    {
+     "field": "founded",
+     "new_value": 1999,
+     "reason": "filled gap: OneShield, Inc. was founded in 1999 in Massachusetts",
+     "source": "general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Marlborough MA HQ, P&C core product set and investor history now verified",
+     "source": "web search results"
+    }
+   ]
+  },
+  {
+   "cid": "c0301",
+   "name": "OneSpan Inc.",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "NASDAQ: OSPN, 1991 founding as VASCO (renamed 2018), HQ moved from Chicago to Boston (2023), OneSpan Sign e-signature and authentication products all correct; ccm_documents_esign primary is mandated by the ontology rule that e-signature always lands there",
+     "source": "general knowledge; OneSpan 10-K"
+    }
+   ]
+  },
+  {
+   "cid": "c0302",
+   "name": "Ontellus",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "injury_medical_management",
+      "siu_investigation_tools"
+     ],
+     "reason": "Drop subrogation_litigation_legal_spend: the ontology excludes medical record retrieval from that category and sends it to injury_medical_management, and Ontellus names no separate subrogation or legal-spend product. Social media/online investigations are a distinct product, so siu_investigation_tools stays",
+     "source": "ontology.json subrogation_litigation_legal_spend excludes; tagging_rules[0]"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Datavant (agreement announced Jun 2025, completed 6 Aug 2025; terms undisclosed) from Aquiline Capital Partners and The Capstreet Group; now Datavant's Legal & Insurance business unit led by former Ontellus CEO Vince Cole",
+     "reason": "Verified deal timeline and post-deal structure",
+     "source": "https://www.businesswire.com/news/home/20250806152018/en/Datavant-Completes-Acquisition-of-Ontellus"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Houston HQ, PE owners, Datavant acquisition (Aug 2025) and records-retrieval focus verified",
+     "source": "https://www.businesswire.com/news/home/20250806152018/en/Datavant-Completes-Acquisition-of-Ontellus"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-06",
+     "text": "Datavant signs agreement to acquire Ontellus from Aquiline Capital Partners and The Capstreet Group",
+     "url": "https://www.businesswire.com/news/home/20250612264589/en"
+    },
+    {
+     "date": "2025-08-06",
+     "text": "Datavant completes Ontellus acquisition, creating a fourth Legal & Insurance vertical alongside payer, provider and life sciences; former Ontellus CEO Vince Cole leads the unit",
+     "url": "https://www.businesswire.com/news/home/20250806152018/en/Datavant-Completes-Acquisition-of-Ontellus"
+    }
+   ]
+  },
+  {
+   "cid": "c0303",
+   "name": "Open GI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agency_broker_management",
+      "comparative_rating_quote_bind",
+      "embedded_insurance_iaas"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; the profile had three. Dropped regional_midmarket_core: Open GI sells broker systems, e-trading rails and insurer/MGA distribution and quote-and-buy, not a carrier policy administration core. Open Market e-trading = comparative_rating_quote_bind, and white-label digital quote-and-buy = embedded_insurance_iaas",
+     "source": "ontology.json tagging_rules[0]; regional_midmarket_core includes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "UK broker-software positioning and products are correct; the Ares Management deal details (Aug 2024), Worcester HQ, founding year and the ~305 headcount could not be verified (site unreachable)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0304",
+   "name": "OpenText Corporation",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Waterloo HQ, 1991 founding, NASDAQ/TSX: OTEX, about 22k staff, Exstream CCM primary with Capture (IDP) and AppWorks (process automation) secondaries and horizontal_enterprise posture are all correct",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0305",
+   "name": "Opta Information Intelligence",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Verisk ownership (bought from SCM Insurance Services), iClarify, replacement-cost valuation and Fire Underwriters Survey administration are correct; Markham HQ, founding year and headcount could not be verified (site unreachable)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0306",
+   "name": "Optum",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payment_integrity_fwa",
+      "payer_data_exchange_clearinghouses",
+      "medical_bill_review_casualty_networks"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; the profile had three. Kept the Change Healthcare clearinghouse (one of the largest payer products) and the Workers' Comp & Auto No-Fault PBM/network business. That business is merged into this profile through the alias 'Optum (Workers' Comp & Auto No-Fault)', so c0308 is a duplicate. Dropped self_funded_stoploss_analytics (Group Risk Analytics is a far smaller line). InterQual (prior_auth_utilization_management) is also material but would exceed the cap",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Eden Prairie HQ, 2011 brand formation, UnitedHealth parent and payer product set are correct",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0307",
+   "name": "Optum Financial",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Optum Pay provider payments, Optum Bank HSAs and ConnectYourCare heritage (acquired by Optum around 2019-2020) are correct and the tags fit payer_data_exchange_clearinghouses (payer-provider payment networks) and benefits_admin_enrollment (CDH/COBRA). Headcount is unknown, and the 'VPay' alias (VPay Payment Solutions is listed as a separate billing example in the ontology) could not be confirmed as an Optum business",
+     "source": "general knowledge; ontology.json"
+    }
+   ]
+  },
+  {
+   "cid": "c0308",
+   "name": "Optum Workers' Comp and Auto No-Fault",
+   "verdict": "duplicate",
+   "duplicate_of_cid": "c0306",
+   "corrections": []
+  },
+  {
+   "cid": "c0309",
+   "name": "Oracle Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "la_policy_admin",
+      "rating_product_configuration",
+      "payer_core_admin_enrollment"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; the profile had three. Kept Insbridge (standalone rating product with wide P&C use) and Oracle Health Insurance (payer core used by European health insurers). Dropped financial_regulatory_reporting: the IFRS 17 Analyzer is a smaller analytics add-on",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "1977 founding, NYSE: ORCL, about 162k employees (FY2025) and Austin as the registered HQ (Nashville campus planned but not yet the filed HQ) are correct",
+     "source": "general knowledge; Oracle FY2025 10-K"
+    }
+   ]
+  },
+  {
+   "cid": "c0310",
+   "name": "Origami Risk",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Chicago HQ, 2009 founding, Spectrum Equity minority growth investment (2018) and RMIS/claims/policy-admin product set are correct; the ontology names Origami Risk as a claims_systems_fnol_intake example",
+     "source": "general knowledge; ontology.json"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

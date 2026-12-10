@@ -1,0 +1,280 @@
+{
+ "checks": [
+  {
+   "cid": "c1074",
+   "name": "PerfectQuote",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1075",
+   "name": "Persivia",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Marlborough MA HQ, CareSpace platform and the population-health / quality / risk-adjustment payer positioning are consistent with known facts; founding year, headcount and ownership could not be verified (persivia.com unreachable from this session)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1076",
+   "name": "Persona",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2018 in San Francisco; Apr 2025 $200M Series D co-led by Founders Fund and Ribbit Capital at a $2B valuation, ~$417.5M total raised, all match public reporting; horizontal identity vendor tagging is correct",
+     "source": "general knowledge; Persona Series D announcement (Apr 2025)"
+    }
+   ]
+  },
+  {
+   "cid": "c1077",
+   "name": "Pharm3r",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1078",
+   "name": "Phinsys",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2010,
+     "reason": "filled gap: Lloyd's Lab alumni profile and CB Insights both give 2010 as the founding year (London)",
+     "source": "https://www.lloyds.com/insights/lloyds-lab/programmes-and-initiatives/lloyds-lab-accelerator/alumni/phinsys ; https://www.cbinsights.com/company/phinsys"
+    },
+    {
+     "field": "stage",
+     "new_value": "Bootstrapped",
+     "reason": "filled gap: no venture rounds on record; the only listed 'investor' is the equity-free Lloyd's Lab Accelerator (2019 cohort); company has grown since 2010 on customer revenue (Nephila, Ascot, Aegis London, Hamilton, Apollo, Premia deployments)",
+     "source": "https://www.cbinsights.com/company/phinsys/financials ; Lloyd's Lab alumni page"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Private; no disclosed equity funding (Lloyd's Lab Accelerator 2019 cohort only)",
+     "reason": "filled gap: more precise than 'funding not disclosed'; no acquisition found as of late 2026",
+     "source": "CB Insights; Lloyd's Lab alumni page"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "London HQ, 2010 founding, Lloyd's/London-market finance automation and reporting focus confirmed; employee bin still unknown",
+     "source": "Lloyd's Lab; Intelligent Insurer / Insurance Times customer coverage"
+    }
+   ]
+  },
+  {
+   "cid": "c1079",
+   "name": "PhotoCert",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1080",
+   "name": "Pibit.AI",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1081",
+   "name": "Picwell",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Philadelphia-based plan decision-support engine acquired by Jellyvision (ALEX) is well established; founding year, acquisition year and headcount not verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1082",
+   "name": "Pilotbird",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1083",
+   "name": "Pindrop",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series D",
+      "amount_usd_m": 90,
+      "date": "2018-12",
+      "leads": [
+       "Eight Roads Ventures",
+       "Vitruvian Partners"
+      ]
+     },
+     "reason": "last_round must record equity funding; the Jul 2024 $100M Hercules Capital facility is debt (already noted in stage_raw/total_raised_text). Last equity round was the $90M Series D (Dec 2018) led by Eight Roads Ventures and Vitruvian Partners, which with A $11M, B $35M and C $75M reconciles to the ~$212M equity total",
+     "source": "general knowledge; Pindrop Series D announcement (Dec 2018)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Atlanta HQ, 2011 founding, equity history and voice-forensics tagging all well established",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1249",
+   "name": "Sust Global",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "San Francisco HQ, 2019 founding and physical-climate-risk API/data positioning are consistent with known facts; funding detail and current status could not be verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1250",
+   "name": "Swallow",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1251",
+   "name": "Sword Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "it_services_si",
+      "financial_regulatory_reporting"
+     ],
+     "reason": "Stale: Sword Group sold Sword GRC (Active Risk Group plc, owner of Active Risk Manager) to Riskonnect; announced 28 Feb 2022, completed 21 Apr 2022. Sword no longer sells GRC software, so regulatory_change_grc must be dropped and the 'Sword GRC (Active Risk Manager)' product line removed from products",
+     "source": "https://www.businesswire.com/news/home/20220228005157/en ; https://www.marketscreener.com/quote/stock/SWORD-GROUP-SE-5125/news/Riskonnect-Inc-completed-the-acquisition-of-Active-Risk-Group-Plc-from-Sword-Group-S-E--40217267/"
+    },
+    {
+     "field": "unique_angle",
+     "new_value": "Luxembourg-based, Euronext-listed IT services group offering Solvency II data management, regulatory reporting and insurance IT projects to European insurers (GRC software arm sold to Riskonnect in 2022).",
+     "reason": "Previous angle cited 'GRC software heritage' as a current differentiator; Sword GRC was divested in 2022",
+     "source": "Riskonnect / Business Wire press release, 28 Feb 2022"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Windhof (Luxembourg) HQ, founded 2000, Euronext Paris: SWP, ~3,000+ staff and it_services posture are well established; GRC divestiture now confirmed",
+     "source": "general knowledge; Riskonnect press release"
+    }
+   ]
+  },
+  {
+   "cid": "c1252",
+   "name": "Symbo",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1253",
+   "name": "SYNETIQ",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by IAA, Inc. (2021, ~GBP 180M / ~USD 225M); IAA part of RB Global since March 2023",
+     "reason": "Currency error: IAA agreed to buy SYNETIQ for GBP 180 million (about USD 225 million), not GBP 225M",
+     "source": "IAA, Inc. announcement of SYNETIQ acquisition (2021); general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Doncaster HQ, UK salvage/green-parts business, IAA (now RB Global) ownership are well established",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1254",
+   "name": "SYSTEX Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1997,
+     "reason": "filled gap: SYSTEX Corporation (Jingcheng / 精誠資訊) was established in 1997 in Taipei",
+     "source": "general knowledge (SYSTEX corporate profile)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Taipei HQ, TWSE: 6214 listing and SI posture are solid; employee bin (1001-5000 vs 5001-10000 at group level) not verified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1255",
+   "name": "TAG Network",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1256",
+   "name": "Tailshift",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "active",
+     "reason": "The profile is keyed on the current brand (Tailshift) with the old name (Unwind Finance) recorded as an alias, so the entity itself is active; 'rebranded' describes the former Unwind Finance name, not the operating company",
+     "source": "profile aliases/products fields"
+    }
+   ]
+  },
+  {
+   "cid": "c1257",
+   "name": "Take44 (NextAgency)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "benefits_broker_agency_tools",
+      "agency_broker_management"
+     ],
+     "reason": "Commission tracking is a module of the NextAgency AMS, not a distinct product; tagging rule 1 allows secondaries only for a second distinct product, so producer_licensing_compensation is dropped. agency_broker_management kept as runner-up per tie-break rule since the AMS also serves Medicare/individual health and life agencies",
+     "source": "ontology.json tagging_rules 1 and 15"
+    }
+   ]
+  },
+  {
+   "cid": "c1258",
+   "name": "Taktile",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "process_automation_lowcode_rules",
+      "underwriting_workbench_decisioning"
+     ],
+     "reason": "Fraud rules are a use case of the same horizontal decision platform, not a separate identity-verification or application-fraud product (Taktile orchestrates third-party KYC/fraud data rather than supplying it); tagging rule 1 limits secondaries to distinct products, so application_identity_fraud is dropped",
+     "source": "ontology.json tagging_rules 1 and 6; application_identity_fraud includes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2020 in Berlin (also New York office); Series A $20M (2022, Index/Tiger) and $54M Series B (Jul 2024, Balderton) reconcile to ~$79M total",
+     "source": "general knowledge; Taktile Series B announcement (Jul 2024)"
+    }
+   ]
+  }
+ ],
+ "searches_used": 2
+}

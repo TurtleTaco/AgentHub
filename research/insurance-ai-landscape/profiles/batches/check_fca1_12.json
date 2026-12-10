@@ -1,0 +1,270 @@
+{
+ "checks": [
+  {
+   "cid": "c0281",
+   "name": "Nayya",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding year (2019), NYC HQ, the Series C ($55M, Mar 2022, ICONIQ Growth) and the employee decision-support positioning all match known facts. Nayya is also an ontology example for employee_decision_support. The cumulative total (~$106M) is an aggregator estimate and was not verified.",
+     "source": "own knowledge; ontology employee_decision_support examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0282",
+   "name": "National Council on Compensation Insurance (NCCI)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "buyers",
+     "new_value": [
+      "carrier_pc"
+     ],
+     "reason": "NCCI's affiliates and data reporters are workers' comp insurers and state funds; carriers buy its loss costs, rating and statistical services. TPAs and adjusters are not a material buyer group.",
+     "source": "own knowledge of NCCI's affiliate/statistical-agent model"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1923, Boca Raton HQ, not-for-profit rating/advisory status and product set are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0283",
+   "name": "Nearmap",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2007, Sydney HQ, Thoma Bravo take-private (completed Dec 2022, ~A$1.06B) and the Betterview acquisition (2024) are well documented"
+    }
+   ]
+  },
+  {
+   "cid": "c0284",
+   "name": "Newgen Software Technologies Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1992, NSE/BSE listing (IPO Jan 2018), headcount bin and horizontal low-code/ECM/CCM positioning are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0285",
+   "name": "NICE Ltd.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1986, Ra'anana HQ, NASDAQ/TASE listing, CXone/Actimize product lines and the 2025 Cognigy acquisition are well documented"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-07-28",
+     "text": "NICE agreed to acquire conversational and agentic AI company Cognigy for about $955M to add autonomous AI agents to CXone Mpower. The deal closed in September 2025."
+    },
+    {
+     "date": "2025-01-01",
+     "text": "Scott Russell took over from Barak Eilam as NICE CEO."
+    }
+   ]
+  },
+  {
+   "cid": "c0286",
+   "name": "nirvanaHealth",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "The RxAdvance heritage (founded 2013, Southborough MA), the 2022 rebrand and the $60M insider round match known facts. Headcount and cumulative funding are unverified, and the site (nirvanahealth.com) could not be fetched from this session."
+    }
+   ]
+  },
+  {
+   "cid": "c0287",
+   "name": "Novidea",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding confirmed: a $50M Series C led by Battery Ventures (May 2023) and $30M more from HarbourVest (Apr 2024), making the Series C $80M and total funding $120M. Founded 2009. The HQ city is still unconfirmed (novidea.com could not be fetched; search results did not state it), so hq_city stays empty.",
+     "source": "https://prnewswire.com/news-releases/novidea-raises-50-million-in-series-c-funding-led-by-battery-ventures-301812400.html ; https://ffnews.com/newsarticle/funding/novidea-secures-additional-30-million-from-harbourvest-partners-bringing-total-raised-to-120-million/"
+    }
+   ]
+  },
+  {
+   "cid": "c0288",
+   "name": "NTT DATA Group Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1988, Tokyo HQ, ~195k staff and the 2025 NTT tender offer and delisting (parent renamed NTT, Inc. in July 2025) are well documented"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-05-08",
+     "text": "NTT announced a tender offer to buy out NTT DATA Group's minority shareholders (about JPY 2.4 trillion). NTT DATA became wholly owned and was delisted from the Tokyo Stock Exchange later in 2025."
+    }
+   ]
+  },
+  {
+   "cid": "c0289",
+   "name": "Nuance Communications (Microsoft)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Burlington MA HQ, the Microsoft acquisition (closed Mar 2022, ~$19.7B incl. net debt) and the Gatekeeper/IVR products are well documented. The headcount bin reflects the pre-acquisition company and may now be overstated inside Microsoft."
+    }
+   ]
+  },
+  {
+   "cid": "c0290",
+   "name": "Nuna",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "ai_enabled_incumbent",
+     "reason": "Nuna started in 2010 as a health-data platform company (it built CMS's national Medicaid data platform) and later added ML to its value-based-care analytics. It was not founded around ML as the core product, so ai_native overstates it.",
+     "source": "ontology ai_posture facet defs; own knowledge of Nuna's history"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2010 in San Francisco, the 2018 $90M Kleiner Perkins-led round and the value-based-care payer focus are known. Headcount and later funding are unverified."
+    }
+   ]
+  },
+  {
+   "cid": "c0291",
+   "name": "O'Neil Digital Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "ccm_documents_esign",
+      "bpo_outsourcing"
+     ],
+     "reason": "Removed care_management_member_engagement. O'Neil's member ID cards, EOBs and ANOC/EOC kits are customer communications (CCM / communications outsourcing), not a separate care-management or member-engagement product. Tagging rule 1 allows secondaries only for distinct products.",
+     "source": "ontology tagging_rules[0]; ccm_documents_esign includes 'print/mail and communications outsourcing'"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Los Angeles HQ, William O'Neil + Co. ownership and the health-payer communications business match known facts. Founding year and headcount are unverified."
+    }
+   ]
+  },
+  {
+   "cid": "c0292",
+   "name": "Observe.AI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2017, SF HQ, $125M Series C (Aug 2022, SoftBank Vision Fund 2) and ~$214M total are well documented. Observe.AI is an ontology example for contact_center_agent_assist."
+    }
+   ]
+  },
+  {
+   "cid": "c0293",
+   "name": "Octo Telematics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "Renova Group (largest shareholder, ~48.55%)",
+     "reason": "Renova is no longer the majority owner. In April 2018, after US sanctions on Renova's owner and ahead of a planned IPO, Octo's chairman and CEO bought 20% from Renova, cutting its stake to 48.55%. Management (Sir John Peace, Fabio Sbianchi) and Pamplona were reported as the other holders.",
+     "source": "https://internationalfleetworld.com/octo-telematics-execs-acquire-20-percent-stake-in-company ; https://www.insurancejournal.com/news/international/2018/04/13/486453.htm"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Private; Renova Group bought Octo in 2014 (~EUR 405M from Montezemolo & Partners, Amadeus and Keensight) and cut its stake to 48.55% in 2018 via a 20% sale to management; other holders reportedly include management and Pamplona",
+     "reason": "Corrects 'majority owned by Renova since 2014'",
+     "source": "https://www.dig-in.com/news/renova-acquires-octo-telematics ; https://www.octotelematics.com/blog/octo-telematics-leadership-acquires-20-stake-from-renova-renova-ownership-below-50/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2002, Rome HQ and the UBI/telematics focus are solid. No 2025-2026 ownership update was found, and headcount is unknown."
+    }
+   ]
+  },
+  {
+   "cid": "c0294",
+   "name": "Oliver Wyman",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1984 in New York, Marsh McLennan ownership since 2003 and ~7,000 staff are well documented. Oliver Wyman is the ontology example for actuarial_consulting_advisory."
+    }
+   ]
+  },
+  {
+   "cid": "c0295",
+   "name": "omni:us",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "Coverage of the adesso deal reports headcount fell from a peak of 59 to about 45",
+     "source": "https://coverager.com/adesso-acquires-claims-automation-startup-omnius/ ; https://windsordrake.com/market-intelligence/transactions/claims-automation-startup-omni-adesso-2026"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition",
+      "date": "2026-08",
+      "leads": [
+       "adesso SE"
+      ],
+      "note": "Terms not disclosed"
+     },
+     "reason": "filled gap: the last transaction was adesso SE's acquisition (reported 14 Aug 2026; terms undisclosed)",
+     "source": "https://www.adesso.de/en/news/presse/ai-agents-for-insurers-it-service-provider-adesso-acquires-leading-ai-claims-platform-omni-us.jsp"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by adesso SE (Aug 2026, terms undisclosed); brand and products continue within the adesso Group and are being integrated into in|sure Ecosphere; previously VC-backed (~$56.5M over 8 rounds)",
+     "reason": "Adds the acquisition month and the integration plan",
+     "source": "https://omnius.com/blog/adesso-acquires-omnius-to-bring-ai-into-the-core-of-insurance/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "The adesso acquisition is confirmed by adesso's press release and trade coverage. Founded 2015 in Berlin."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-08",
+     "text": "adesso SE (Dortmund) acquired Berlin claims-AI specialist omni:us (terms undisclosed). omni:us keeps its brand inside the adesso Group, and its claims automation and Agentic Co-Pilot are being integrated step by step into adesso's in|sure Ecosphere core platform.",
+     "url": "https://www.adesso.de/en/news/presse/ai-agents-for-insurers-it-service-provider-adesso-acquires-leading-ai-claims-platform-omni-us.jsp"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

@@ -1,0 +1,311 @@
+{
+ "checks": [
+  {
+   "cid": "c0469",
+   "name": "1Fort",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "NYC-based AI platform for commercial P&C brokers (application, quote comparison, bind, premium collection) consistent with known facts; seed amount/lead and founding year not verifiable within budget (company site unreachable from this session)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0470",
+   "name": "360factors",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Predict360 GRC / regulatory-change suite is line-agnostic (sold to insurers, banks and credit unions); ontology line_of_business facet says leave empty when the product is genuinely line-agnostic; personal_auto/commercial_pc/life were arbitrary",
+     "source": "ontology.json facets.line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Predict360 product line, Kaia AI assistant and GRC tagging are correct; Texas HQ city (Austin vs Dallas) and founding year could not be verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0471",
+   "name": "360Globalnet",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Keylane (announced 2026-08-05; terms undisclosed)",
+     "reason": "Acquisition confirmed and dated: Keylane (Pollen Street-backed Dutch insurance software group) bought 360Globalnet in August 2026; team retained, brand to migrate to Keylane, product sold as 'SiteView, a Keylane product'",
+     "source": "https://www.dutchitchannel.nl/news/757090/keylane-neemt-britse-insurtech-specialist-360globalnet-over ; https://dealroom.co/news/143172-keylane-acquires-360globalnet-to-expand-insurance-claims-tech/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Status/parent confirmed by Aug 2026 press coverage; Whyteleafe (Surrey) UK base, no-code digital claims plus SiteView video evidence capture, and claims_systems_fnol_intake primary (ontology lists 360Globalnet as an example) are solid",
+     "source": "web search 2026-12; ontology.json"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-08-05",
+     "text": "Keylane acquired UK claims-tech firm 360Globalnet; SiteView no-code digital claims platform to be integrated with Keylane Axon and sold as 'SiteView, a Keylane product'; 360Globalnet brand to be phased into Keylane.",
+     "url": "https://www.dutchitchannel.nl/news/757090/keylane-neemt-britse-insurtech-specialist-360globalnet-over"
+    }
+   ]
+  },
+  {
+   "cid": "c0472",
+   "name": "4CRisk.ai",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2019,
+     "reason": "filled gap: CUBE acquisition announcement describes 4CRisk as a Silicon Valley-headquartered RegTech founded in 2019",
+     "source": "https://fintech.global/2026/02/19/cube-and-4crisk-unite-on-ai-driven-compliance/ ; PRNewswire London 2026-02-19"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series A (2022); acquired by CUBE (announced 2026-02-19, terms undisclosed)",
+     "reason": "Acquisition is confirmed, not just 'reported': CUBE (Hg-backed) announced the 4CRisk.ai acquisition on 19 Feb 2026",
+     "source": "https://coverager.com/cube-acquires-4crisk-ai/ ; https://thefintechtimes.com/cube-acquires-silicon-valleys-4crisk-to-accelerate-ai-compliance-automation/"
+    },
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Regulatory research, horizon scanning and obligation mapping are line-agnostic (and cover cyber, privacy, AI, labour and ESG rules too); ontology says leave lines empty when genuinely line-agnostic",
+     "source": "ontology.json facets.line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Status, parent, founding year and product set (SLM-based compliance mapping, Ask ARIA) confirmed by Feb 2026 acquisition coverage",
+     "source": "web search 2026-12"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-02-19",
+     "text": "CUBE, the Hg-backed London regulatory-intelligence provider, acquired 4CRisk.ai; 4CRisk staff in the US, India and UK joined CUBE; follows CUBE's Oct 2025 acquisition of Kodex AI.",
+     "url": "https://fintech.global/2026/02/19/cube-and-4crisk-unite-on-ai-driven-compliance/"
+    }
+   ]
+  },
+  {
+   "cid": "c0473",
+   "name": "7Analytics",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Bergen, Norway building-level flood/landslide risk data vendor for property insurers is correct; exact founding year and total raised differ across sources and could not be checked within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0474",
+   "name": "ABI Document Support Services",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "ExamWorks ownership and record-retrieval-for-claims/litigation tagging (injury_medical_management, per tagging rule on medical records naming claims/litigation) are correct; HQ city not verifiable within budget",
+     "source": "general knowledge; ontology.json tagging_rules"
+    }
+   ]
+  },
+  {
+   "cid": "c0475",
+   "name": "AbsenceSoft",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Golden",
+     "reason": "Normalise hq_city to the city only (state belongs in neither field); AbsenceSoft is headquartered in Golden, Colorado",
+     "source": "general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Golden CO leave/accommodation management SaaS sold to employers, carriers and TPAs is correct; founding year, funding and headcount not verifiable within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0476",
+   "name": "Accelerant Holdings",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "IPO (NYSE: ARX)",
+      "date": "2025-07"
+     },
+     "reason": "filled gap: Accelerant priced its NYSE IPO at $21/share on 23 July 2025 and began trading as ARX on 24 July 2025",
+     "source": "general knowledge (Accelerant IPO press release, July 2025)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Cayman-incorporated (Grand Cayman dateline), founded 2018, NYSE IPO July 2025, Risk Exchange model matching MGAs with capacity; ontology lists Accelerant as an mga_program_enablement example",
+     "source": "general knowledge; ontology.json"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-07-24",
+     "text": "Accelerant Holdings listed on the NYSE under ticker ARX after pricing its IPO at $21 per share."
+    }
+   ]
+  },
+  {
+   "cid": "c0477",
+   "name": "ACI Worldwide",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1975, NASDAQ: ACIW, ~3,000 staff, Speedpay biller/disbursement platform used by insurers for premium collection; horizontal_enterprise posture correct",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0478",
+   "name": "Aclaimant",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Chicago-based RMIS for incident intake, claims and safety used by insureds, brokers and TPAs; RMIS sits in claims_systems_fnol_intake per ontology; funding and founding year not verifiable within budget",
+     "source": "general knowledge; ontology.json"
+    }
+   ]
+  },
+  {
+   "cid": "c0479",
+   "name": "ACORD Solutions Group",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Commercial arm of ACORD (Pearl River, NY) selling Transcriber document-to-data and ADEPT; ontology lists 'ACORD Solutions Group (Transcriber)' as a distribution_connectivity_apis example. NOTE for merge: the alias 'Adeptia' is wrong - Adeptia is an unrelated Chicago-based integration software company and must not be merged with this profile (aliases is not a correctable field here)",
+     "source": "general knowledge; ontology.json"
+    }
+   ]
+  },
+  {
+   "cid": "c0480",
+   "name": "Acrometis",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "CLAIMExpert claims automation and casualty medical bill intake/review for WC carriers and TPAs fits medical_bill_review_casualty_networks; Berwyn PA HQ plausible but founding year/headcount not verifiable within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0481",
+   "name": "Activate Group",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0482",
+   "name": "Actuarial Resources Corporation",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Overland Park, KS actuarial consultancy with ARCVAL valuation software for life/annuity carriers is correct; founding year and headcount not verifiable within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0483",
+   "name": "Ada",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Toronto, founded 2016, $130M Series C (May 2021, Spark Capital-led, Tiger Global participating) at ~$1.2B valuation, ~$190M total raised; horizontal conversational AI agent vendor with insurance deployments",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0484",
+   "name": "Adapt Ready",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0485",
+   "name": "Adaptional",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0486",
+   "name": "Addresscloud",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "UK geocoding plus property-level peril data vendor for insurers; ontology lists Addresscloud as a climate_hazard_data_analytics example so primary is right; HQ city (Exeter) and founding year not verifiable within budget",
+     "source": "ontology.json; general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0487",
+   "name": "Advalent",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_core_admin_enrollment"
+     ],
+     "reason": "Advalent BPaaS runs on its own HxPro platform; ontology payer_core_admin_enrollment includes 'payer BPaaS where the platform is the product', while data_it.bpo_outsourcing covers only payer BPO/BPaaS 'without a proprietary platform as the product' and excludes software sold to TPAs. bpo_outsourcing secondary removed",
+     "source": "ontology.json payer_core_admin_enrollment / bpo_outsourcing includes and excludes"
+    }
+   ]
+  },
+  {
+   "cid": "c0488",
+   "name": "Advanced Medical Pricing Solutions (AMPS)",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Reference-based pricing and claim review for TPAs, self-funded plans and stop-loss carriers; RBP tools are explicitly in self_funded_stoploss_analytics includes; HQ city and ownership not verifiable within budget",
+     "source": "ontology.json; general knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 2
+}

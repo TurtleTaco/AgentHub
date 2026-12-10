@@ -1,0 +1,395 @@
+{
+ "checks": [
+  {
+   "cid": "c0770",
+   "name": "FloodFlash",
+   "verdict": "out_of_scope",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by NormanMax Insurance Holdings (agreed Feb 2025, FCA approval; completed c. Apr-May 2025)",
+     "reason": "Acquisition was agreed in February 2025 and completed in spring 2025, not c. 2024",
+     "source": "https://www.insurancejournal.com/news/international/2025/02/26/813472.htm; https://coverager.com/normanmax-acquires-floodflash/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (London, 2017, MGA/Lloyd's coverholder, NormanMax parent) confirmed by acquisition coverage",
+     "source": "https://www.insuranceage.co.uk/insurer/7956138/us-parametric-specialist-buys-floodflash"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-02",
+     "text": "NormanMax Insurance Holdings agreed to acquire FloodFlash, subject to FCA approval; FloodFlash to keep operating as an MGA and Lloyd's coverholder",
+     "url": "https://www.insurancejournal.com/news/international/2025/02/26/813472.htm"
+    },
+    {
+     "date": "2025-05",
+     "text": "NormanMax announced completion of the FloodFlash acquisition, folding its flood-sensor tech into NormanMax's parametric platform (Dealroom reports ~$20M price)",
+     "url": "https://app.dealroom.co/news/feed/normanmax-acquires-floodflash-for-20m"
+    }
+   ]
+  },
+  {
+   "cid": "c0859",
+   "name": "Independent Medical Evaluations (IME, PC / IMEI)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "low",
+     "reason": "Company identity, founding year (1986) and website could not be verified (site unreachable, no reliable knowledge); category injury_medical_management is right if the description holds",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0860",
+   "name": "Independent Statistical Service, Inc. (ISS)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Real licensed P&C statistical agent; category filings_premium_tax_compliance explicitly includes statistical agents; HQ city and founding year not independently verified",
+     "source": "ontology filings_premium_tax_compliance includes; fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0861",
+   "name": "Infinitus Systems, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2019 in San Francisco, a16z-led Series C Oct 2024 consistent with knowledge; note most revenue comes from providers, pharma hubs and specialty pharmacies rather than payers, so payer buyer tag rests on its payer-facing agents",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0862",
+   "name": "Infobip",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Horizontal CPaaS/conversational platform is genuinely line-agnostic; ontology line_of_business facet says leave empty in that case (travel_pet_warranty etc. were arbitrary)",
+     "source": "ontology facet line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2006 in Vodnjan, Croatia; One Equity Partners $200M+ growth equity 2020; ~3,000+ staff; all consistent with well-known facts",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0863",
+   "name": "Infogain Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Buyout",
+      "date": "2021",
+      "leads": [
+       "Apax Partners"
+      ]
+     },
+     "reason": "filled gap: Apax Funds acquired majority from ChrysCapital in 2021 (date missing from last_round)",
+     "source": "fact-checker knowledge; consistent with profile stage_raw"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1990, Los Gatos HQ, Apax-owned since 2021, ~5-6k employees all consistent with well-known facts",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0864",
+   "name": "informa HIS GmbH",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Wiesbaden",
+     "reason": "informa HIS GmbH's registered/consumer self-disclosure (HIS-Selbstauskunft) address is Kreuzberger Ring 68, 65205 Wiesbaden; Baden-Baden is the seat of parent informa Solutions GmbH",
+     "source": "HIS Selbstauskunft address widely published by German consumer centres (fact-checker knowledge)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Role as operator of GDV's HIS warning system is solid; ultimate group ownership (the 'SCHUFA group' note in parent) is unverified and should be treated as uncertain",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0865",
+   "name": "Infutor Data Solutions (Verisk Marketing Solutions)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2003,
+     "reason": "filled gap: Infutor was founded in 2003 (per its pre-acquisition press boilerplate)",
+     "source": "fact-checker knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verisk acquisition (~$225M, announced Dec 2021) and folding into Verisk Marketing Solutions are well documented",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0866",
+   "name": "Ingo Payments (Ingo Money, Inc.)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Alpharetta HQ, 2001 founding (Chexar heritage) and instant-payout positioning consistent with knowledge; funding undisclosed",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0867",
+   "name": "In Motion (Grupo In Motion)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "regional_midmarket_core",
+      "agency_broker_management"
+     ],
+     "reason": "la_policy_admin duplicates the same VisualTIME suite already tagged as primary; tagging rule 5 says a multi-line core is tagged once. Policysense is a distinct broker product so agency_broker_management stays",
+     "source": "ontology tagging_rules #1 and #5"
+    },
+    {
+     "field": "confidence",
+     "new_value": "low",
+     "reason": "HQ (Santiago vs Colombia, given the .com.co website), founding year and size unverified",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0868",
+   "name": "Innovaccer Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series F",
+      "amount_usd_m": 275,
+      "date": "2025-01",
+      "leads": [
+       "Kaiser Permanente",
+       "Generation Investment Management"
+      ]
+     },
+     "reason": "Series F was co-led by Kaiser Permanente and Generation Investment Management (with M12, Mubadala, Avidity, B Capital and others)",
+     "source": "Innovaccer Series F announcement, Jan 2025 (fact-checker knowledge)"
+    },
+    {
+     "field": "kind",
+     "new_value": "ai_enabled_incumbent",
+     "reason": "Founded 2014 as a healthcare data-activation/analytics platform; AI agents (Agents of Care) were added on top in 2024-25, so it is an established data vendor that added material AI rather than a company built around the model",
+     "source": "ontology ai_posture defs; fact-checker knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2014, SF HQ, ~$675M raised, 2,000+ staff all consistent; valuation_usd_m 3200 dates from the 2021 Series E (Series F valuation not disclosed)",
+     "source": "fact-checker knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-01",
+     "text": "Innovaccer raised a $275M Series F co-led by Kaiser Permanente and Generation Investment Management to expand its healthcare AI agents and pursue acquisitions"
+    }
+   ]
+  },
+  {
+   "cid": "c0869",
+   "name": "Innovative Systems, Inc. (FinScan)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Pittsburgh HQ, founded 1968, privately held, FinScan AML screening plus Enlighten data quality all consistent with knowledge",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0870",
+   "name": "Innoveo AG",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Zurich no-code insurance platform (Skye) and composable_lowcode_core primary match the ontology (Innoveo is a listed example); founding year and size unverified",
+     "source": "ontology composable_lowcode_core examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0871",
+   "name": "Innovu",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Pittsburgh benefits analytics vendor; category self_funded_stoploss_analytics and broker-first buyer fit; founding year and size unverified",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0872",
+   "name": "Inovaare Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Health-plan compliance/A&G/delegation oversight vendor; category and buyer fit; HQ and founding year not independently verified",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0873",
+   "name": "Input 1, LLC",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Billing and premium-finance software plus outsourcing vendor (listed ontology example for billing_payments_disbursements); HQ, founding and size not independently verified",
+     "source": "ontology billing_payments_disbursements examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0874",
+   "name": "InRisk Labs",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Ahmedabad",
+     "reason": "Funding coverage describes InRisk Labs as Ahmedabad-headquartered; GIFT City is where subsidiary EarthRe Insurance IFSC Ltd holds its IFSCA reinsurance licence",
+     "source": "https://yourstory.com/2026/08/insurtech-startup-inrisk-labs-raises-27-million-in-series-a"
+    },
+    {
+     "field": "founded",
+     "new_value": 2024,
+     "reason": "filled gap: directory listing gives 2024; consistent with Bessemer-led seed in Jan 2025 (single-source, medium confidence)",
+     "source": "https://dealroom.co/companies/inrisk-labs/"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "$27M+ (Series A Aug 2026 plus undisclosed Jan 2025 seed led by Bessemer)",
+     "reason": "A Bessemer-led seed round in Jan 2025 preceded the Series A; amount undisclosed",
+     "source": "https://www.bvp.com/news/why-we-invested-in-inrisk-labs"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series A (Aug 2026)",
+     "reason": "Round announced 5 Aug 2026",
+     "source": "https://dealroom.co/news/143111-inrisk-labs-raises-27m-series-a-co-led-by-bessemer-and-northpoint-capita/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Series A ($27M, Bessemer + Northpoint co-lead, Aug 2026) and EarthRe IFSC licence confirmed by multiple outlets; founding year single-source",
+     "source": "https://inc42.com/buzz/inrisk-labs-raises-27-mn-to-scale-ai-led-reinsurance-platform-earthre/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-01",
+     "text": "InRisk Labs raised a seed round led by Bessemer Venture Partners",
+     "url": "https://www.bvp.com/news/why-we-invested-in-inrisk-labs"
+    },
+    {
+     "date": "2026-08",
+     "text": "InRisk Labs raised a $27M Series A co-led by Bessemer Venture Partners and Northpoint Capital to scale its AI-led reinsurance platform EarthRe",
+     "url": "https://inc42.com/buzz/inrisk-labs-raises-27-mn-to-scale-ai-led-reinsurance-platform-earthre/"
+    },
+    {
+     "date": "2026",
+     "text": "Subsidiary EarthRe Insurance IFSC Ltd received a final reinsurance licence from IFSCA at GIFT City",
+     "url": "https://www.cxodigitalpulse.com/?p=60189"
+    }
+   ]
+  },
+  {
+   "cid": "c0875",
+   "name": "InRule Technology",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Horizontal business-rules/decisioning platform is line-agnostic; ontology says leave lines empty for genuinely line-agnostic products",
+     "source": "ontology facet line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Chicago HQ, founded 2002, horizontal rules engine (listed ontology example for process_automation_lowcode_rules); funding history unverified",
+     "source": "ontology process_automation_lowcode_rules examples; fact-checker knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0876",
+   "name": "InsCipher",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Surplus-lines tax filing software/services vendor and a listed ontology example for filings_premium_tax_compliance; HQ city, founding year and funding unverified",
+     "source": "ontology filings_premium_tax_compliance examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0877",
+   "name": "Insicon",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "low",
+     "reason": "Could not verify the company, its Stockholm HQ or its product (website unreachable, not in fact-checker knowledge); treat profile as unconfirmed",
+     "source": "fact-checker knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 2
+}

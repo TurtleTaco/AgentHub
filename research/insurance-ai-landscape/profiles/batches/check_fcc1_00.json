@@ -1,0 +1,330 @@
+{
+ "checks": [
+  {
+   "cid": "c0141",
+   "name": "Endava plc",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "IPO",
+      "date": "2018-07",
+      "leads": []
+     },
+     "reason": "filled gap: Endava listed ADSs on the NYSE (DAVA) in July 2018; no later equity round as a public company",
+     "source": "Endava NYSE IPO July 2018 (public record)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Name, HQ, founding, listing, headcount and SI positioning are well-established public facts"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0142",
+   "name": "Engineering Ingegneria Informatica S.p.A.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "PE buyout (secondary)",
+      "date": "2020",
+      "leads": [
+       "Bain Capital",
+       "NB Renaissance"
+      ]
+     },
+     "reason": "filled gap: taken private in 2016 by Apax and NB Renaissance; Bain Capital bought Apax's stake in 2020 and now co-controls with NB Renaissance (deal value undisclosed in the profile)",
+     "source": "Public reporting on the Bain Capital / NB Renaissance acquisition of Engineering (2020)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Corporate facts (Rome HQ, founded 1980, PE-owned, 10001+ staff) are solid. Could not independently verify that XLayers (reinsurance software) belongs to Engineering because fetches were blocked, so the reinsurance_administration secondary is still unconfirmed"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0143",
+   "name": "Enlyte",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Owners (Stone Point Capital and KKR), San Diego HQ, Mitchell/Genex/Coventry structure and casualty-medical primary all confirmed. The ontology also lists Enlyte as the example for medical_bill_review_casualty_networks",
+     "source": "Enlyte corporate history; Business Wire 2020 Coventry acquisition release"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "PartsTrader",
+     "description": "Collision-repair parts procurement marketplace connecting insurers, repairers and parts suppliers. Enlyte agreed to acquire it in December 2025, with closing expected in 2026 subject to approvals",
+     "capabilities": [
+      "parts procurement marketplace",
+      "auto claims supply chain"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-12",
+     "text": "Enlyte agreed to acquire PartsTrader, a collision-repair parts procurement marketplace, with closing expected in 2026 subject to regulatory approvals.",
+     "url": "https://www.privsource.com/acquisitions/deal/enlyte-to-acquire-partstrader-gaSlqN"
+    },
+    {
+     "date": "2024",
+     "text": "Enlyte carved its independent medical exam (IME) business (350+ employees) out into a separate company, Emperion, owned by Stone Point's Trident funds and former Genex leaders.",
+     "url": "https://www.biospace.com/enlyte-and-former-genex-leaders-reach-agreement-to-create-new-ime-business"
+    }
+   ]
+  },
+  {
+   "cid": "c0144",
+   "name": "Onfido (Entrust Identity Verification)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "application_identity_fraud"
+     ],
+     "reason": "Watchlist/PEP checks are a feature inside Onfido Studio and are not a distinct sanctions/AML product. The focus never mentions sanctions screening, and the tagging rules allow secondaries only for distinct products",
+     "source": "Ontology tagging_rules[0]; Onfido product structure"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "501-1000",
+     "reason": "filled gap: Onfido had roughly 500-600 staff when Entrust acquired it in 2024; its LinkedIn-style bin was 501-1000",
+     "source": "Pre-acquisition company reporting (approximate)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding (2012), London HQ, Series D ($100M, TPG Growth, April 2020) and the Entrust acquisition (closed 2024) are solid. Headcount and total raised are approximate"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0145",
+   "name": "EPAM Systems, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "IPO",
+      "date": "2012-02",
+      "leads": []
+     },
+     "reason": "filled gap: EPAM IPO'd on the NYSE in February 2012",
+     "source": "EPAM NYSE IPO February 2012 (public record)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Newtown PA HQ, 1993 founding, NYSE listing, ~61k headcount and the DIAL / AI/RUN products are well-established"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-09",
+     "text": "Balazs Fejes succeeded founder Arkadiy Dobkin as EPAM CEO, with Dobkin moving to Executive Chairman."
+    }
+   ]
+  },
+  {
+   "cid": "c0146",
+   "name": "ePayPolicy",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: ePayPolicy is a roughly 100-person Austin payments company serving 8,000-10,000+ insurance customers",
+     "source": "Company profile / LinkedIn-scale estimate"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "The LLR Partners strategic growth investment (announced 5 Aug 2025, terms undisclosed, existing investor Serent Capital participating, CEO Mark Engels continuing) is confirmed, as are the Austin HQ and the agency-payments primary (the ontology example)",
+     "source": "https://www.businesswire.com/news/home/20250805501663/en/ePayPolicy-Secures-Strategic-Investment-from-LLR-Partners"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-08-05",
+     "text": "ePayPolicy secured a strategic growth investment from LLR Partners, with existing investor Serent Capital participating; terms were not disclosed.",
+     "url": "https://www.businesswire.com/news/home/20250805501663/en/ePayPolicy-Secures-Strategic-Investment-from-LLR-Partners"
+    }
+   ]
+  },
+  {
+   "cid": "c0147",
+   "name": "Episource",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "5001-10000",
+     "reason": "filled gap: PitchBook lists about 8,000 employees as of 2025 (large offshore coding workforce)",
+     "source": "https://pitchbook.com/profiles/company/110950-57"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition",
+      "date": "2023-01",
+      "leads": [
+       "UnitedHealth Group (Optum)"
+      ]
+     },
+     "reason": "filled gap: PitchBook records the UnitedHealth Group acquisition as 1 Jan 2023, terms undisclosed. Episource now sits in Optum's risk-adjustment business, and its website forwards visitors there",
+     "source": "https://pitchbook.com/profiles/company/110950-57"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Gardena HQ, Optum ownership and risk-adjustment focus are confirmed. The exact acquisition closing date comes only from an aggregator"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-06",
+     "text": "Episource disclosed a cyberattack in which data was accessed and copied between 27 Jan and 6 Feb 2025; the HHS breach report put the number of affected individuals at about 5.4 million.",
+     "url": "https://www.cbinsights.com/investor/episource"
+    }
+   ]
+  },
+  {
+   "cid": "c0148",
+   "name": "Equifax Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Atlanta HQ, 1899 founding, NYSE listing, ~15k staff and the credit-based insurance score primary are well-established. The life_underwriting secondary rests on The Work Number for financial underwriting and is borderline but kept"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0149",
+   "name": "Equisoft Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Montreal HQ, 1994 founding and the L&A PAS plus advisor-tools positioning are solid. Lead investors of the C$125M 2023 round could not be re-verified (fetches blocked); 'Investissement Quebec' and 'Government of Quebec' probably describe the same investor (IQ acting as the government's agent)"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0150",
+   "name": "Ernst & Young Global Limited (EY)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, 1989 merger founding, partner-owned network, ~393k headcount and SI-plus-actuarial positioning are well-established"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0151",
+   "name": "Esri (Environmental Systems Research Institute, Inc.)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Redlands HQ, 1969 founding, founder-owned with no outside investors, and the ArcGIS product set are well-established. Tagging a horizontal GIS by its insurance function (exposure mapping) fits tagging_rules[5]"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0152",
+   "name": "EverQuote, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Cambridge MA HQ, 2008 founding, Nasdaq EVER IPO (June 2018) and the lead marketplace primary (the ontology example) are well-established"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0153",
+   "name": "EviCore healthcare (EviCore by Evernorth)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Formed in 2014 from the CareCore National and MedSolutions merger; Bluffton SC HQ; acquired by Express Scripts in Dec 2017 for ~$3.6B; now part of Cigna's Evernorth. Specialty UM primary is correct"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0154",
+   "name": "Evolent Health, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Arlington VA HQ, 2011 founding, NYSE EVH IPO (June 2015) and the specialty UM / Performance Suite positioning are well-established"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "Evolent sold its ACO business, Evolent Care Partners, to Privia Health (about $100M), narrowing its focus to specialty care management for health plans."
+    }
+   ]
+  },
+  {
+   "cid": "c0155",
+   "name": "EvolutionIQ",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "New York HQ, 2019 founding, and the CCC Intelligent Solutions acquisition (announced Dec 2024 at ~$730M cash plus stock, closed Jan 2025) are confirmed public facts. The claims-guidance primary with a disability secondary matches the ontology (EvolutionIQ is the claims_decision_document_ai example)"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  }
+ ],
+ "searches_used": 3
+}

@@ -1,0 +1,278 @@
+{
+ "searches_used": 2,
+ "checks": [
+  {
+   "cid": "c1670",
+   "name": "Oscar Health (+Oscar)",
+   "verdict": "out_of_scope",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "active",
+     "reason": "Oscar Health is an operating, NYSE-listed (OSCR) company, so status should not be 'unknown'.",
+     "source": "Wikipedia: Oscar Health"
+    },
+    {
+     "field": "focus",
+     "new_value": "Risk-bearing ACA/ICHRA health insurer. Its +Oscar tech-licensing business has been largely dormant since 2022: new full-service deals were paused, Health First Health Plans ended its contract, and the Cigna+Oscar small-group venture closed at the end of 2024.",
+     "reason": "+Oscar paused new full-service platform deals in 2022 after implementation problems at Health First, which then terminated (about $60M of ASO revenue lost). Oscar refocused on insurance, so it is a risk-bearing carrier without an actively sold licensed product and should not be tagged under the tagging rules.",
+     "source": "https://www.healthcaredive.com/news/oscar-health-stops-full-service-tech-deals/629566/ ; https://www.businessinsurance.com/oscar-health-to-pause-technology-platform-sales-focus-on-insurance/ ; https://beckerspayer.com/payer/oscar-health-first-health-plans-terminate-60m-partnership.html"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 1600,
+     "reason": "filled gap: about $1.6B of private equity raised before the IPO (rounds 2013-2020, including Fidelity $400M in 2016, Alphabet $375M in 2018, $225M in 2019 and $140M in 2020). This excludes the roughly $1.4B raised in the March 2021 IPO.",
+     "source": "Public funding history (Crunchbase/press), own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (founded 2012, New York HQ, NYSE IPO March 2021) are well established.",
+     "source": "Wikipedia: Oscar Health"
+    }
+   ]
+  },
+  {
+   "cid": "c1671",
+   "name": "Osprey Flight Solutions",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1672",
+   "name": "Pablow",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1673",
+   "name": "Painworth",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1674",
+   "name": "Palantir Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 3000,
+     "reason": "filled gap: Palantir raised about $3B of private equity before its September 2020 direct listing (approximate figure).",
+     "source": "Public funding history (Crunchbase/press), own knowledge"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Strategic equity (pre-listing)",
+      "amount_usd_m": 500,
+      "date": "2020-07",
+      "leads": [
+       "SOMPO Holdings"
+      ]
+     },
+     "reason": "filled gap: the last equity raise before the direct listing was SOMPO Holdings' $500M strategic investment (July 2020), which came with a Palantir-SOMPO joint venture in Japan. The direct listing itself raised no primary capital.",
+     "source": "SOMPO / Palantir press releases, July 2020"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (Denver HQ, founded 2003, public on Nasdaq: PLTR, horizontal platform) are well established.",
+     "source": "Palantir 10-K / Wikipedia"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "AIG disclosed that it uses Palantir's platform (together with Anthropic models) to ingest and triage large volumes of E&S and commercial underwriting submissions, a flagship insurance deployment of Foundry/AIP."
+    }
+   ]
+  },
+  {
+   "cid": "c1675",
+   "name": "Papaya Insurtech",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1676",
+   "name": "ParaHubXM (WeatherXM)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "website",
+     "new_value": "https://weatherxm.com",
+     "reason": "A Product Hunt listing is not a company website. ParaHubXM is a WeatherXM product, so the parent's domain should be used.",
+     "source": "WeatherXM official domain (own knowledge)"
+    },
+    {
+     "field": "hq_city",
+     "new_value": "Athens",
+     "reason": "filled gap: WeatherXM was founded by a Greek team and its operating base is in Athens (medium confidence).",
+     "source": "Own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1677",
+   "name": "Paramount Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Gurugram",
+     "reason": "filled gap: press coverage of the Finvolve round describes Paramount Services as Gurugram-based.",
+     "source": "https://india.entrepreneur.com/news-and-trends/paramount-services-raises-inr-25-cr-from-finvolve/490613"
+    },
+    {
+     "field": "founded",
+     "new_value": 2021,
+     "reason": "filled gap: founded in 2021 by insurance professionals.",
+     "source": "https://indianstartupnews.com/funding/ai-powered-claims-management-platform-paramount-raises-rs-25-crore-from-finvolve-india-accelerator-9001448"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Seed (first institutional round, CCPS)",
+      "amount_usd_m": 0.3,
+      "date": "2025-04",
+      "leads": [
+       "Finvolve (India Accelerator)"
+      ]
+     },
+     "reason": "Adds the date (April 2025). The round was INR 2.5 Cr in compulsorily convertible preference shares, the company's first institutional round.",
+     "source": "https://www.indianweb2.com/2025/04/finvolve-india-accelerator-invests-inr.html"
+    },
+    {
+     "field": "focus",
+     "new_value": "AI claims-as-a-service platform automating the motor insurance claims journey from FNOL to settlement for Indian insurers.",
+     "reason": "Sources describe an AI claims-as-a-service platform for Indian insurers and name no public-sector insurer clients, so the 'public-sector insurers' claim is unsupported. The alias 'Paramount TPA' is wrong: that is Paramount Health Services & Insurance TPA, a separate Mumbai health TPA founded in the 1990s, and should be dropped.",
+     "source": "https://startup.siliconindia.com/startup-funding/paramount-raises-rs-25-crore-for-aipowered-claims-management-nwid-49197.html"
+    },
+    {
+     "field": "unique_angle",
+     "new_value": "AI motor claims handling delivered as a managed claims-as-a-service offer to Indian insurers.",
+     "reason": "Aligns with sourced positioning and drops the unsupported public-sector targeting.",
+     "source": "https://india.entrepreneur.com/news-and-trends/paramount-services-raises-inr-25-cr-from-finvolve/490613"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Identity, HQ, founding year and round are now sourced. Website and headcount are still unknown.",
+     "source": "Press coverage, April 2025"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-04",
+     "text": "Paramount Services raised INR 2.5 Cr (~$0.3M) from Finvolve (India Accelerator) in CCPS, its first institutional round, to build out its AI claims software and expand across Indian insurers.",
+     "url": "https://india.entrepreneur.com/news-and-trends/paramount-services-raises-inr-25-cr-from-finvolve/490613"
+    }
+   ]
+  },
+  {
+   "cid": "c1678",
+   "name": "Parseur",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1679",
+   "name": "Past Post",
+   "verdict": "out_of_scope",
+   "corrections": [],
+   "_note": "Consumer legacy and end-of-life planning platform. The profile itself says insurer use is unconfirmed, and there is no evidence it sells to insurers."
+  },
+  {
+   "cid": "c1680",
+   "name": "Pathwork",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1681",
+   "name": "Pattern Insurance Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2016,
+     "reason": "filled gap: Pattern is the rebranded Setoo, the parametric and embedded insurtech founded in 2016 (medium confidence). The New York HQ is unverified, since Setoo was Paris/London-based.",
+     "source": "Own knowledge (Setoo history)"
+    }
+   ]
+  },
+  {
+   "cid": "c1682",
+   "name": "PayLink Direct",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "premium_finance",
+      "billing_payments_disbursements"
+     ],
+     "reason": "PayLink finances and bills installment plans for vehicle service contracts. It does not administer warranties or service contracts, and warranty_protection_admin covers administrators/TPAs, so that is not a material secondary offering.",
+     "source": "Ontology category definitions; profile focus"
+    }
+   ]
+  },
+  {
+   "cid": "c1683",
+   "name": "Peoples Premium Finance",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1684",
+   "name": "Performio",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1685",
+   "name": "PerformLine",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1686",
+   "name": "Phyll",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1687",
+   "name": "Pinepeak",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1688",
+   "name": "Ping An HealthKonnect (Ping An Medical and Healthcare Management)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series A",
+      "amount_usd_m": 1150,
+      "date": "2018-01",
+      "leads": [
+       "SoftBank Vision Fund"
+      ]
+     },
+     "reason": "Refines the date: the $1.15B Series A at an $8.8B valuation, led by SoftBank Vision Fund (about $400M), was announced in January 2018.",
+     "source": "SoftBank / Ping An announcements, January 2018 (own knowledge)"
+    }
+   ]
+  },
+  {
+   "cid": "c1689",
+   "name": "Pinion Insurance",
+   "verdict": "ok",
+   "corrections": []
+  }
+ ]
+}

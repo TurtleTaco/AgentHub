@@ -1,0 +1,349 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c0061",
+   "name": "cap hpi",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "501-1000",
+     "reason": "filled gap: cap hpi (combined CAP + HPI under Solera) employs several hundred staff, LinkedIn-style bin 501-1000 (estimate from own knowledge).",
+     "source": "own knowledge (LinkedIn company size)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts (Solera/Vista ownership, 2016 CAP+HPI combination, Leeds HQ, UK motor valuation/vehicle-data role) consistent with own knowledge; headcount estimated, note HPI itself dates to 1938 if a heritage founding year is preferred.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0062",
+   "name": "Capco",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1998, London HQ, acquired by Wipro for $1.45B (completed 2021), ~5,000-6,000 consultants all consistent with known facts; IT/management consulting tagging correct.",
+     "source": "own knowledge (Wipro 2021 acquisition announcement)"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0063",
+   "name": "CAPE Analytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Moody's acquisition (announced/closed Jan 2025), 2014 founding, Mountain View HQ, $44M Series C (2021, Pivot Investment Partners) and ~$75M total raised consistent with known facts.",
+     "source": "own knowledge (Moody's Jan 2025 announcement)"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-01",
+     "text": "Moody's Corporation completed its acquisition of CAPE Analytics, folding its AI property intelligence into Moody's insurance solutions (RMS) portfolio."
+    }
+   ]
+  },
+  {
+   "cid": "c0064",
+   "name": "Capgemini SE",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_approx",
+     "new_value": 405000,
+     "reason": "340,000 is the pre-WNS (end-2024) headcount; Capgemini completed its ~$3.3B acquisition of WNS (~64,000 employees) in October 2025, taking group headcount to roughly 400,000+.",
+     "source": "own knowledge (Capgemini/WNS deal announcement Jul 2025, completion Oct 2025)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company facts (Paris, 1967, Euronext CAP) solid; WNS insurance BPO now part of group.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-07",
+     "text": "Capgemini agreed to acquire WNS for about $3.3B in cash to build an agentic-AI-led business process services offering, including insurance BPO; the deal completed in October 2025."
+    }
+   ]
+  },
+  {
+   "cid": "c0065",
+   "name": "Capita plc",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1984 (CIPFA buy-out), London HQ, LSE: CPI, 10,000+ staff, life & pensions BPO and Hartlink pension software consistent with known facts.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-10",
+     "text": "UK ICO fined Capita GBP 14M over its 2023 cyber attack, which exposed personal data including members of pension schemes it administers."
+    }
+   ]
+  },
+  {
+   "cid": "c0066",
+   "name": "CAQH",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Non-profit health-plan alliance founded 2000, Washington DC, ProView/CORE/COB Smart products consistent with known facts; category mapping (credentialing primary, COB as payment integrity, CORE/Index as data exchange) fits ontology.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0067",
+   "name": "Carelon",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payment_integrity_fwa",
+      "prior_auth_utilization_management",
+      "pharmacy_benefit_tech"
+     ],
+     "reason": "Tagging rule allows at most two secondary categories; profile lists three. Kept Carelon Medical Benefits Management (ex-AIM, sold to many external plans) and CarelonRx (largest revenue line); dropped care_management_member_engagement.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Elevance Health services brand launched 2022, Indianapolis, 10,000+ staff consistent with known facts.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0068",
+   "name": "Carenet Health",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "1001-5000",
+     "reason": "filled gap: clinically staffed contact-centre operator serving 500+ healthcare organisations; headcount in the low thousands (estimate).",
+     "source": "own knowledge (LinkedIn company size)"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Privately held (formerly Carenet Healthcare Services); no financial sponsor publicly disclosed; acquirer of Citra Health Solutions' engagement/telehealth unit (2019) and Invene",
+     "reason": "Search confirms private status, 1988 founding and San Antonio HQ but no named PE owner; added acquisition context.",
+     "source": "https://en.wikipedia.org/wiki/Carenet_Health ; https://hitconsultant.net/2019/07/02/carenet-health-acquires/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding year and HQ confirmed; ownership and headcount remain undisclosed/estimated.",
+     "source": "https://mergr.com/company/carenet-healthcare-services"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "text": "Carenet Health acquired Invene, an AI and healthcare data consulting firm, to add data and AI capabilities to its engagement services."
+    }
+   ]
+  },
+  {
+   "cid": "c0069",
+   "name": "CARFAX",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "Mobility Global, Inc. (NYSE: MBGL; spun off from S&P Global July 2026)",
+     "reason": "S&P Global separated its Mobility division (CARFAX, Polk, automotiveMastermind, Market Scan) as independent public company Mobility Global, Inc., distributed to S&P shareholders effective 1 July 2026; CARFAX CEO Bill Eager leads the new company.",
+     "source": "https://www.repairerdrivennews.com/2026/07/20/mobility-global-carfax-parent-company-separates-from-sp-global/ ; https://press.spglobal.com/2026-02-03-S-P-Global-Introduces-New-Brand-Identity-for-Mobility-Division-as-Mobility-Global"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by R.L. Polk (1999); part of IHS Markit then S&P Global Mobility; since July 2026 a unit of independent public company Mobility Global, Inc. (NYSE: MBGL)",
+     "reason": "Updated for 2026 spin-off.",
+     "source": "https://autoremarketing.com/ar/technology/mobility-global-completes-spinoff-begins-trading-on-nyse/"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "1001-5000",
+     "reason": "filled gap: CARFAX employs over 1,000 people across Centreville VA and Columbia MO (estimate).",
+     "source": "own knowledge (LinkedIn company size)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ownership chain now verified through the 2026 spin-off.",
+     "source": "https://press.spglobal.com/2026-02-03-S-P-Global-Introduces-New-Brand-Identity-for-Mobility-Division-as-Mobility-Global"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-07",
+     "text": "S&P Global completed the spin-off of its Mobility division as Mobility Global, Inc. (NYSE: MBGL), making CARFAX part of a standalone public company led by former CARFAX CEO Bill Eager.",
+     "url": "https://www.repairerdrivennews.com/2026/07/20/mobility-global-carfax-parent-company-separates-from-sp-global/"
+    },
+    {
+     "date": "2026-02",
+     "text": "S&P Global announced 'Mobility Global' as the name of the Mobility division to be spun off, keeping the CARFAX, Polk, automotiveMastermind and Market Scan brands.",
+     "url": "https://press.spglobal.com/2026-02-03-S-P-Global-Introduces-New-Brand-Identity-for-Mobility-Division-as-Mobility-Global"
+    }
+   ]
+  },
+  {
+   "cid": "c0070",
+   "name": "Carpe Data",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding (2016), Santa Barbara HQ, Minerva/ClaimsX products and category mapping (commercial data enrichment primary, claims fraud data scores secondary) consistent with own knowledge and ontology examples; funding beyond the Series A could not be verified (company site unreachable from this session).",
+     "source": "own knowledge; ontology commercial_risk_data_enrichment examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0071",
+   "name": "Castlight Health (apree health)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "apree health, a business unit of Mosaic Health (primary-care company formed 2024 by Elevance Health and Clayton, Dubilier & Rice with Millennium Physician Group)",
+     "reason": "Refines parent chain: Vera Whole Health (CD&R-backed) merged with Castlight in 2022 to form apree health; in 2024 apree became part of Mosaic Health, in which Elevance Health is a partner; Castlight still operates as a brand.",
+     "source": "https://cdr.com/portfolio/apree-health ; https://morganhealth.com/apree-health.htm ; https://en.wikipedia.org/wiki/Castlight_Health"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership chain broadly verified; exact legal structure of the 2024 Mosaic/Elevance transaction described inconsistently by sources.",
+     "source": "https://mergr.com/apree-health-acquires-castlight-health"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0072",
+   "name": "CCC Intelligent Solutions Holdings Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "auto_damage_ai_estimating",
+      "claims_decision_document_ai",
+      "medical_bill_review_casualty_networks"
+     ],
+     "reason": "Tagging rule allows at most two secondary categories; profile lists three. Kept EvolutionIQ (ontology example for claims_decision_document_ai) and CCC Casualty (auto injury bill review); dropped subrogation (Safekeep), the smallest line.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "1980 founding, Chicago HQ, NASDAQ: CCCS via 2021 Dragoneer SPAC (~$6.5B), ~2,300-2,500 staff consistent with public filings.",
+     "source": "own knowledge (CCC 10-K)"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-01",
+     "text": "CCC completed its ~$730M acquisition of EvolutionIQ, adding AI claims guidance for disability, workers' comp and casualty claims."
+    }
+   ]
+  },
+  {
+   "cid": "c0073",
+   "name": "CDL (Cheshire Datasystems Ltd)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1983,
+     "reason": "filled gap: CDL (Cheshire Datasystems) was founded in Stockport in 1983 (marked 40 years in 2023).",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ, Strata product and UK personal-lines broker/insurer focus consistent with own knowledge; company site unreachable from this session to reconfirm ownership and founding year.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0074",
+   "name": "Cedar Gate Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Greenwich CT HQ, 2014 founding, GTCR backing and Deerwalk add-on consistent with own knowledge; primary category (self-funded analytics vs payer value-based-care analytics) is a judgement call.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0075",
+   "name": "Cegedim Insurance Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_core_admin_enrollment",
+      "payer_data_exchange_clearinghouses",
+      "bpo_outsourcing"
+     ],
+     "reason": "Tagging rule allows at most two secondaries and tags a core suite once; Activ'Infinite is a single health-and-protection platform, so group_insurance_core_admin is dropped while tiers-payant flows (SP Sante/iSante) and iGestion BPO are kept as distinct products.",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Division of Cegedim SA (Boulogne-Billancourt) with Activ'Infinite, tiers-payant and iGestion offerings consistent with own knowledge; division headcount undisclosed.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  }
+ ]
+}

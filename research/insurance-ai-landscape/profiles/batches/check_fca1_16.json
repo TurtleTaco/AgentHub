@@ -1,0 +1,375 @@
+{
+ "checks": [
+  {
+   "cid": "c0341",
+   "name": "Quadient",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts check out: Euronext Paris QDT, Bagneux HQ, roots in 1924 (Neopost), about 5,000 staff, Inspire CCM suite. Kind horizontal_enterprise and primary ccm_documents_esign follow tagging rule 6 for horizontal CCM vendors, and Quadient is an ontology example for that category.",
+     "source": "own knowledge; ontology ccm_documents_esign examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0342",
+   "name": "Quadrant Information Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category (competitive filed-rate data -> pricing_profitability_analytics, where it is an ontology example), kind non_ai and personal-lines buyers are right. HQ city, founding year and ownership could not be verified: quadinfo.com would not resolve from this environment.",
+     "source": "ontology pricing_profitability_analytics examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0343",
+   "name": "Qualia",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2015 in San Francisco, Series D at a valuation of $1B+ led by Tiger Global, ResWare acquisition, title_escrow_tech primary (ontology example) and title -> travel_pet_warranty line are all consistent. The total raised (~$200M) and any 2021 extension are not verified, and it is unverified whether newer AI products would move kind from non_ai.",
+     "source": "own knowledge; ontology title_escrow_tech examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0344",
+   "name": "Quantexa",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "siu_investigation_tools",
+      "claims_fraud_analytics",
+      "sanctions_aml_screening"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories, and the profile listed three. Dropped application_identity_fraud: underwriting/application fraud is a use case of the same entity-resolution platform, not a separate product. Claims fraud and KYC/AML are separately marketed solutions, so they stay.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, founded 2016, Series F of $175M (March 2025) led by Teachers' Venture Growth at about $2.6B valuation, cumulative ~$540M; primary siu_investigation_tools matches the ontology example.",
+     "source": "own knowledge; ontology siu_investigation_tools examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-03",
+     "text": "Quantexa raised a $175M Series F led by Teachers' Venture Growth (Ontario Teachers'), valuing the company at about $2.6B."
+    }
+   ]
+  },
+  {
+   "cid": "c0345",
+   "name": "Quantiphi",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Growth equity",
+      "amount_usd_m": 20,
+      "date": "2019",
+      "leads": [
+       "Multiples Alternate Asset Management"
+      ]
+     },
+     "reason": "filled gap: last_round had no date; the $20M Multiples Alternate Asset Management investment was announced in 2019.",
+     "source": "own knowledge (2019 funding announcement)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ Marlborough MA, founded 2013, ~4,000 staff, it_services kind and it_services_si primary with Dociphi as document-AI secondary are consistent. The funding history is old and no later rounds or secondaries are confirmed.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0346",
+   "name": "Quest Analytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: Quest Analytics (including the BetterDoctor unit it acquired in 2019) is a mid-size firm whose public headcount sits in the low hundreds. Approximate.",
+     "source": "own knowledge (LinkedIn-style headcount)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category provider_data_network_management (ontology example), health_payer buyer and network-adequacy focus are right. Founding year and ownership could not be verified: questanalytics.com would not resolve from this environment.",
+     "source": "ontology provider_data_network_management examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0347",
+   "name": "RegEd",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1998,
+     "reason": "filled gap: RegEd (Morrisville, NC) has run its producer licensing and compliance business since 1998.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: RegEd's headcount is a few hundred. Approximate.",
+     "source": "own knowledge (LinkedIn-style headcount)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Producer licensing primary plus regulatory change and advertising review secondaries match the product set. The PE owner (Gryphon Investors, from seed data) was not independently verified.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0348",
+   "name": "Regnology",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "1001-5000",
+     "reason": "Stale headcount: Nordic Capital's 2026 case study gives 1,845 employees (and elsewhere '2,000+ across 30+ offices') after the Vizor, Invoke, VERMEG AGILE and Wolters Kluwer FRR acquisitions.",
+     "source": "https://nordiccapital.com/portfolio-cases/case-studies/regnology-transforming-regulatory-and-supervisory-technology-across-financial-services"
+    },
+    {
+     "field": "employees_approx",
+     "new_value": 1845,
+     "reason": "Headcount given on Nordic Capital's portfolio case page.",
+     "source": "https://nordiccapital.com/portfolio-cases/case-studies/regnology-transforming-regulatory-and-supervisory-technology-across-financial-services"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "PE-owned (Nordic Capital X/XI majority since 2020; CPP Investments significant minority, ~EUR 460M, Dec 2024)",
+     "reason": "In December 2024 CPP Investments took a significant minority stake (~EUR 460M) and Nordic Capital kept majority control through Funds X and XI. The 2024 sale process did not lead to an outright sale.",
+     "source": "https://cppinvestments.com/wp-content/uploads/2024/12/CPP-Investments-Nordic-Capital-Regnology-Press-Release-FINAL-20Dec2024-ENGLISH.pdf"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Frankfurt HQ, 2020 carve-out from BearingPoint RegTech, Nordic Capital majority and Solvency II/XBRL reporting focus are confirmed.",
+     "source": "https://www.nordiccapital.com/portfolio-cases/investments/regnology"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Invoke insurance regulatory reporting (France)",
+     "description": "Solvency II and statutory reporting software for French and European insurers, from Regnology's acquisition of Invoke.",
+     "capabilities": [
+      "Solvency II QRT production",
+      "XBRL filing",
+      "statutory insurance reporting"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2024-12",
+     "text": "CPP Investments committed about EUR 460M for a significant minority stake in Regnology; Nordic Capital keeps majority control.",
+     "url": "https://cppinvestments.com/wp-content/uploads/2024/12/CPP-Investments-Nordic-Capital-Regnology-Press-Release-FINAL-20Dec2024-ENGLISH.pdf"
+    },
+    {
+     "date": "2025-07",
+     "text": "Regnology agreed to acquire Wolters Kluwer's Finance, Risk & Regulatory Reporting (FRR) business unit.",
+     "url": "https://nordiccapital.com/news-views/press-releases/regnology-to-acquire-wolters-kluwer-s-finance-risk-regulatory-reporting-business-unit-frr"
+    },
+    {
+     "date": "2025-12",
+     "text": "Regnology signed an agreement to acquire Moody's regulatory reporting and ALM solutions.",
+     "url": "https://www.nordiccapital.com/news-views/press-releases/regnology-backed-by-nordic-capital-signs-an-agreement-to-acquire-moody-s-regulatory-reporting-alm-solutions/"
+    },
+    {
+     "date": "2026-07",
+     "text": "Regnology announced the acquisition of Fed Reporter to expand in US regulatory reporting.",
+     "url": "https://nordiccapital.com/insights/press-releases/regnology-to-acquire-fed-reporter-accelerating-us-leadership-and-advancing-regulatory-modernization"
+    }
+   ]
+  },
+  {
+   "cid": "c0349",
+   "name": "Reinsurance Group of America (RGA)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "NYSE: RGA, Chesterfield MO, founded 1973, ~4,000 staff. RGA is a risk-bearing reinsurer, so under tagging rule 14 only its licensed AURA NEXT underwriting engine is tagged, and life_underwriting_evidence_automation explicitly includes reinsurer-offered automated underwriting engines. The ontology also lists 'RGA (AURA)' as an example under life_actuarial_valuation_alm, which looks like an ontology error. The primary here is the better fit.",
+     "source": "own knowledge; ontology life_underwriting_evidence_automation includes"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0350",
+   "name": "Reply S.p.A.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Turin HQ, founded 1996, Euronext Milan (STAR) REY, ~15,000+ staff. it_services kind with it_services_si primary follows tagging rule 7.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0351",
+   "name": "Reserv",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Confirmed: founded 2022, New York and London, Series C of $125M on 2026-05-04 led by KKR (with Bain Capital Ventures and Flourish Ventures), Series B of $41M total after a $16M extension led by QBE Ventures in Sept 2025. The company reports ~$100M ARR and nearly 200 insurer, captive, MGA and broker clients.",
+     "source": "https://www.businesswire.com/news/home/20260504407536/en/"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-05-04",
+     "text": "Reserv announced a $125M Series C led by KKR (Next Generation Technology Growth), with Bain Capital Ventures and Flourish Ventures; it reports $100M ARR and nearly 200 insurer, captive, MGA and broker clients.",
+     "url": "https://www.businesswire.com/news/home/20260504407536/en/"
+    },
+    {
+     "date": "2025-09-16",
+     "text": "Reserv extended its Series B by $16M, led by QBE Ventures, bringing the Series B to $41M.",
+     "url": "https://www.businesswire.com/news/home/20250916644465/en"
+    }
+   ]
+  },
+  {
+   "cid": "c0352",
+   "name": "ReSource Pro",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "New York HQ, founded 2005, 5,000-10,000 staff (mostly offshore), insurance-only BPO with licensing-compliance services: bpo_outsourcing primary and it_services kind follow tagging rule 7. The PE backer (Lightyear Capital, from memory) is not verified. 'TowerIQ' is a product, not an alias of the company.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0353",
+   "name": "Reveleer",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 135,
+     "reason": "filled gap: the profile's own funding text and last_round give a disclosed $135M growth investment led by Hg, but the numeric field was empty.",
+     "source": "own knowledge (Hg-led growth investment)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "risk_adjustment_quality primary (Reveleer is the ontology example), health_payer buyer and AI-assisted coding are right. Founding year, headcount and round date are still unverified.",
+     "source": "ontology risk_adjustment_quality examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0354",
+   "name": "RGI Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 1987 in Ivrea, Corsair Capital majority (bought from Ardian), ~1,000+ staff, PASS_ suite: regional_midmarket_core primary with la_policy_admin secondary for PASS_Life is consistent. Not checked: whether the main office has moved to Milan, and any 2025-2026 ownership change.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0355",
+   "name": "Rialtic",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2020,
+     "reason": "filled gap: the merger press release says Rialtic was founded in 2020 and is headquartered in Atlanta.",
+     "source": "https://www.businesswire.com/news/home/20260511479708/en/"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: a venture-backed company founded in 2020 with ~$82M raised; its headcount is in the low hundreds or below. Approximate.",
+     "source": "own knowledge (LinkedIn-style headcount)"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series B (2023); definitive merger agreement with Exponential AI announced 2026-05-11 (closing not confirmed)",
+     "reason": "The merger was announced on 2026-05-11 as a definitive agreement. Paul Roma becomes CEO on close and Doug Williams moves to Executive Chairman. No closing has been reported.",
+     "source": "https://www.businesswire.com/news/home/20260511479708/en/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Atlanta HQ, founding year, payment_integrity_fwa primary and non_ai kind are confirmed: the release describes Rialtic's product as rules-based prepay editing. Funding amounts are from the profile and unverified. If the Exponential AI merger closes, kind should be re-evaluated (Enso is an AI decision-agent platform).",
+     "source": "https://www.businesswire.com/news/home/20260511479708/en/"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Enso (Exponential AI decision-agent platform)",
+     "description": "Exponential AI's real-time healthcare decision-agent platform, to be combined with Rialtic's prepay claims editing after the merger.",
+     "capabilities": [
+      "real-time claims decision intelligence",
+      "agentic automation for payer claims operations"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-05-11",
+     "text": "Rialtic and Exponential AI (Atlanta, founded 2019, R&D in Hyderabad) signed a definitive merger agreement to combine prepay editing with Exponential's Enso decision-agent platform; Paul Roma is to be CEO on close.",
+     "url": "https://www.businesswire.com/news/home/20260511479708/en/"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

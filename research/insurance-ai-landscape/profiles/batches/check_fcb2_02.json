@@ -1,0 +1,393 @@
+{
+ "searches_used": 2,
+ "checks": [
+  {
+   "cid": "c0704",
+   "name": "Decisions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Decisions is a horizontal no-code workflow/rules platform (kind horizontal_enterprise, primary process_automation_lowcode_rules); the ontology says leave line_of_business empty when the product is genuinely line-agnostic. Insurance use cases are showcases, not line-specific products.",
+     "source": "ontology facet line_of_business def; tagging rule 6"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Name, website, category and posture are solid; founding year, headcount and funding could not be verified (decisions.com blocked from this session).",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0705",
+   "name": "Democrance",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2014,
+     "reason": "filled gap: Democrance describes itself as founded in 2014 in Dubai.",
+     "source": "own knowledge (company boilerplate)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ, category and Series A (Wa'ed Ventures, 2023) consistent; headcount unverified.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0706",
+   "name": "DeNexus",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Boston",
+     "reason": "Series A coverage (Oct 2024) and company profiles place DeNexus headquarters in Boston, Massachusetts, with engineering in Madrid and teams in the UK and Switzerland; Palo Alto not supported.",
+     "source": "WebSearch: securityweek.com / siliconangle.com / prnewswire.com Series A coverage (Oct 16 2024)"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 35.4,
+     "reason": "$32.8M through the Oct 2024 $17.5M Series A plus a further ~$2.56M Series A-II on 2025-10-09 (CB Insights; ZoomInfo labels the same $2.6M round as 2025 private round). CB Insights headline total is $43.3M over 8 rounds, ZoomInfo $20.1M, so figures vary.",
+     "source": "https://www.cbinsights.com/company/denexus/financials ; https://www.zoominfo.com/financial/denexus-inc/538038328"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "~$35.4M ($15.3M pre-seed/seed + $17.5M Series A Oct 2024 + ~$2.56M Series A-II Oct 2025); CB Insights reports $43.3M over 8 rounds",
+     "reason": "Update to include 2025 extension.",
+     "source": "CB Insights; Series A press coverage"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series A-II",
+      "amount_usd_m": 2.56,
+      "date": "2025-10",
+      "leads": []
+     },
+     "reason": "Latest disclosed round is a $2.56M Series A-II extension (Oct 9 2025, undisclosed investors); prior Series A of $17.5M (Oct 2024) was led by Punja Global Ventures with AXA XL, Prosegur/SegTech and HCS Capital.",
+     "source": "https://www.cbinsights.com/company/denexus/financials"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Funding, investors, HQ and founding year (2019) now corroborated by multiple sources.",
+     "source": "WebSearch results"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-10",
+     "text": "DeNexus added ~$2.56M Series A-II extension (investors undisclosed) on top of its $17.5M Oct 2024 Series A led by Punja Global Ventures with AXA XL participation.",
+     "url": "https://www.cbinsights.com/company/denexus/financials"
+    }
+   ]
+  },
+  {
+   "cid": "c0707",
+   "name": "DESAISIV",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0708",
+   "name": "DICEUS",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2011,
+     "reason": "filled gap: DICEUS describes itself as a European software development company founded in 2011.",
+     "source": "own knowledge (company boilerplate)"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: DICEUS markets a team of 250+ engineers/specialists.",
+     "source": "own knowledge (company site claims)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Kind it_services and categories fit; HQ/offices (Kyiv plus Poland/US) not re-verified (diceus.com blocked).",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0889",
+   "name": "insured.io",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "portals_apps_digital_journeys",
+      "billing_payments_disbursements",
+      "conversational_voice_ai_agents"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; profile had three. Payments/payment IVR is a long-standing standalone revenue product and the AI Virtual Agent is a distinct product; Claims AI FNOL is the narrowest add-on and is dropped (record it as a product, not a category).",
+     "source": "ontology tagging_rules[0]; profile products list"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ontology itself lists Insured.io as a portals example; HQ city, founding year and headcount still unknown.",
+     "source": "ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0890",
+   "name": "InsuredHQ",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: InsuredHQ is a small Auckland-based cloud insurance software vendor with a team of a few dozen staff.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Name, website, HQ and category consistent; founding year unverified.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0891",
+   "name": "InsuredMine",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category (agency CRM/client app = agency_broker_management) and buyer correct; founding year, headcount and funding unverified.",
+     "source": "ontology agency_broker_management includes"
+    }
+   ]
+  },
+  {
+   "cid": "c0892",
+   "name": "Insurely",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2017,
+     "reason": "filled gap: Insurely AB was founded in Stockholm in 2017.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category (consumer-permissioned policy/pension data APIs = distribution_connectivity_apis) correct; funding history unverified.",
+     "source": "ontology distribution_connectivity_apis includes"
+    }
+   ]
+  },
+  {
+   "cid": "c0893",
+   "name": "InsurePay",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category and lines (pay-as-you-go workers' comp premium billing) correct; founding year 2003 and headcount not independently re-verified.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0894",
+   "name": "Insurercore",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Appetite directory correctly mapped to comparative_rating_quote_bind (includes 'appetite directories and market search'); founding year and headcount unknown.",
+     "source": "ontology comparative_rating_quote_bind includes"
+    }
+   ]
+  },
+  {
+   "cid": "c0895",
+   "name": "Insureware",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: Insureware is a small founder-led (Dr Ben Zehnwirth) Melbourne actuarial software firm.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ontology itself lists Insureware (ICRFS) as a reserving_capital_modelling example; founding year unverified.",
+     "source": "ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0896",
+   "name": "Insurmi",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0897",
+   "name": "Insurwave",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding (2018 EY/Guardtime/Maersk-originated platform), London HQ and specialty marine focus are solid; funding details and the 'divested AI submission ingestion' product remain unverified.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0898",
+   "name": "Intelligent AI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ontology lists Intelligent AI as an exposure_accumulation_management example, matching the primary; funding, founding year and headcount unverified.",
+     "source": "ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0899",
+   "name": "Intelligent Life Technologies",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0900",
+   "name": "Intense Technologies Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "NSE/BSE-listed, Secunderabad, founded 1990, UniServe NXT CCM platform all well established. Note: alias 'Intensel' is wrong and should be removed - Intensel is an unrelated Hong Kong climate-risk analytics firm.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0901",
+   "name": "Interactions LLC",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "SoundHound AI acquired Interactions; deal completed 2025-09-03 and Interactions is now a wholly owned subsidiary.",
+     "source": "https://en.wikipedia.org/wiki/Interactions_Corporation ; https://www.nasdaq.com/press-release/soundhound-ai-strengthens-its-leadership-agentic-ai-acquisition-interactions-pioneer"
+    },
+    {
+     "field": "parent",
+     "new_value": "SoundHound AI",
+     "reason": "Acquirer (2025).",
+     "source": "https://en.wikipedia.org/wiki/Interactions_Corporation"
+    },
+    {
+     "field": "stage",
+     "new_value": "Subsidiary/Acquired",
+     "reason": "No longer an independent late-stage private company after the Sept 2025 SoundHound acquisition.",
+     "source": "https://en.wikipedia.org/wiki/Interactions_Corporation"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by SoundHound AI (NASDAQ: SOUN), closed Sept 2025; previously VC/growth-backed (SoftBank Capital, Sigma, Updata, NewSpring and others)",
+     "reason": "Reflect acquisition.",
+     "source": "WebSearch results"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 167,
+     "reason": "filled gap: ~$167M equity raised before acquisition (2016 $56M round brought total to ~$167M); CB Insights reports $196M.",
+     "source": "https://en.wikipedia.org/wiki/Interactions_Corporation ; TechCrunch 2016 $56M round"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "~$167M (Wikipedia; TechCrunch 2016); CB Insights reports $196.1M",
+     "reason": "filled gap",
+     "source": "Wikipedia; CB Insights"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition (by SoundHound AI)",
+      "date": "2025-09",
+      "leads": [
+       "SoundHound AI"
+      ]
+     },
+     "reason": "filled gap: terminal transaction; price undisclosed.",
+     "source": "https://en.wikipedia.org/wiki/Interactions_Corporation"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Status, parent, HQ (Franklin, MA), founding (2004) and funding corroborated.",
+     "source": "WebSearch results"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-09-03",
+     "text": "SoundHound AI completed its acquisition of Interactions (customer-service conversational AI with insurance and health-plan clients); Interactions becomes a wholly owned SoundHound subsidiary alongside its earlier Amelia acquisition.",
+     "url": "https://www.nasdaq.com/press-release/soundhound-ai-strengthens-its-leadership-agentic-ai-acquisition-interactions-pioneer"
+    }
+   ]
+  },
+  {
+   "cid": "c0902",
+   "name": "Intermap Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: Intermap reports roughly 100 employees in recent filings.",
+     "source": "own knowledge (TSX filings)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "TSX-listed (IMP), Denver/Englewood HQ, founded 1997, InsitePro/NEXTMap products well established.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0903",
+   "name": "International Risk Management Institute, Inc. (IRMI)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Dallas-based, founded 1978, privately held publisher/educator (CRIS designation, IRMI Online); category training_knowledge_certification correct.",
+     "source": "own knowledge"
+    }
+   ]
+  }
+ ]
+}

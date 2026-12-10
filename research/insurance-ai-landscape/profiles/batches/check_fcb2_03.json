@@ -1,0 +1,344 @@
+{
+ "checks": [
+  {
+   "cid": "c1084",
+   "name": "Ping Data Technology",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: early-stage single-product (SOVFixer) startup; team size estimated, not verified",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Identity, HQ (Boston) and SOV-intake positioning are consistent; funding and founding year still unverified (company site unreachable from this session)",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1085",
+   "name": "Pinnacle Actuarial Resources, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (Bloomington IL, founded 1984, independent P&C actuarial consultancy, 51-200 staff) are well established; tagging as actuarial_consulting_advisory with it_services posture follows the tagging rules",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1086",
+   "name": "Pinpoint Predictive",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: small venture-backed data-science startup; team size estimated",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product and category fit are solid; HQ city and round lead could not be re-verified this pass",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1087",
+   "name": "Planet Labs PBC",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "SPAC merger with dMY Technology Group IV (NYSE listing)",
+      "date": "2021-12",
+      "leads": []
+     },
+     "reason": "filled gap: went public on NYSE (PL) in Dec 2021 via SPAC merger, as stated in stage_raw",
+     "source": "own knowledge; Planet investor relations"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company; HQ, founding year, listing and product set are well documented",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1088",
+   "name": "Plansight",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Benefits-broker renewal/RFP positioning and category are right; HQ and funding figures vary across trackers ($12.5M-$18.5M) and the CB Insights round label is unusual",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1089",
+   "name": "PLNAR",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: small venture-backed company (formerly Smart Picture Technologies); team size estimated",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product and category are solid (PLNAR is the ontology's own example for property_claims_estimating); founding year and funding not confirmed (site unreachable from this session)",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1090",
+   "name": "Pole Star Global",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1999,
+     "reason": "filled gap: Pole Star Space Applications established in London in 1999 as a satellite vessel-tracking/LRIT provider",
+     "source": "own knowledge"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: mid-size maritime data company; estimate",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Products (PurpleTRAC, fleet tracking, LRIT) and London HQ consistent; current ownership/stage not verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1091",
+   "name": "Policy Administration Solutions, Inc.",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1092",
+   "name": "Policy Works",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1093",
+   "name": "Polonious Systems",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product, category (Polonious is the ontology's own example for siu_investigation_tools) and FRISS ownership consistent; exact acquisition date not re-verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1094",
+   "name": "PolyAI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage",
+     "new_value": "Series D",
+     "reason": "Stale: PolyAI raised an $86M Series D on 15 Dec 2025",
+     "source": "https://poly.ai/blog/polyai-raises-86m-to-transform-how-enterprises-talk-to-their-customers"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series D (Dec 2025)",
+     "reason": "Stale: Series D announced 15 Dec 2025",
+     "source": "https://tech.eu/2025/12/15/polyai-raises-86m/"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 200,
+     "reason": "Company states total funding now exceeds $200M after the Series D (CB Insights lists $204.5M over 13 rounds)",
+     "source": "https://poly.ai/blog/polyai-raises-86m-to-transform-how-enterprises-talk-to-their-customers"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "Over $200M (company, Dec 2025); CB Insights $204.5M over 13 rounds",
+     "reason": "Updated for Series D",
+     "source": "https://www.cbinsights.com/company/polyai/financials"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series D",
+      "amount_usd_m": 86,
+      "date": "2025-12",
+      "leads": [
+       "Georgian",
+       "Hedosophia",
+       "Khosla Ventures"
+      ]
+     },
+     "reason": "Series D co-led by Georgian, Hedosophia and Khosla Ventures, with NVentures, British Business Bank, Citi Ventures, Point72 Ventures and others participating; SiliconANGLE reported a ~$750M valuation (not company-confirmed)",
+     "source": "https://siliconangle.com/2025/12/15/call-center-chatbot-startup-polyai-raises-86m-750m-valuation/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Funding verified against company announcement and press; HQ, founding year and posture well known",
+     "source": "https://poly.ai/blog/polyai-raises-86-million-series-d"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-12-15",
+     "text": "PolyAI raised an $86M Series D co-led by Georgian, Hedosophia and Khosla Ventures (with NVentures, Citi Ventures, Point72 Ventures, British Business Bank and others), taking total funding above $200M; funds go to Agent Studio development and go-to-market expansion.",
+     "url": "https://poly.ai/blog/polyai-raises-86m-to-transform-how-enterprises-talk-to-their-customers"
+    }
+   ]
+  },
+  {
+   "cid": "c1095",
+   "name": "PolySystems, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Long-established Chicago life actuarial software vendor (founded 1976); category and buyer tags correct",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1096",
+   "name": "Pondera Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Thomson Reuters acquisition (Nov 2020), Sacramento-area HQ and government health/benefit-programme FWA focus are well documented",
+     "source": "own knowledge; Thomson Reuters press release Nov 2020"
+    }
+   ]
+  },
+  {
+   "cid": "c1097",
+   "name": "Premex Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "ExamWorks ownership (acquired 2014) and UK medico-legal positioning consistent; founding year and size not filled",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1098",
+   "name": "Presagia",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by AbsenceSoft (announced 30 Nov 2021; terms undisclosed)",
+     "reason": "Acquisition verified (profile said 'unverified'); AbsenceSoft of Golden, Colorado announced the Presagia acquisition on 30 Nov 2021. Presagia's separate sports unit had been sold to Kitman Labs in Jul 2021",
+     "source": "https://absencesoft.com/resources/absencesoft-expands-leadership-position-in-the-absence-management-market-with-presagia-acquisition/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ownership now verified; product and category (absence_disability_leave) correct",
+     "source": "https://absencesoft.com/presagia/"
+    }
+   ]
+  },
+  {
+   "cid": "c2043",
+   "name": "ELAP Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Reference-based pricing positioning, Wayne PA HQ and category tags consistent; founding year, size and ownership not filled",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2045",
+   "name": "Elm Company",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company (Tadawul 7203, IPO Dec 2021, PIF majority-owned), Riyadh HQ, founded 1988; well documented",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2046",
+   "name": "Encircle",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "property_claims_estimating"
+     ],
+     "reason": "Tagging rule 1: secondaries only for a distinct second product. Encircle's products (field documentation, Hydro moisture mapping, floor plans, contents) are all property-claim field capture and documentation; it does not sell a claims system or FNOL front door, so claims_systems_fnol_intake is not a material separate offering",
+     "source": "ontology tagging_rules; profile products"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Kitchener HQ, 2012 founding and product set consistent; equity funding history not verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2048",
+   "name": "Enrollment123 (e123)",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2051",
+   "name": "Envestnet, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Bain Capital take-private (~$4.5B, closed Nov 2024), Berwyn PA HQ, founded 1999 are well documented",
+     "source": "own knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 2
+}

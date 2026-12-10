@@ -69,8 +69,15 @@ def assemble_industry():
     json.dump(ind, open(P('domains', 'industry.json'), 'w'), indent=1, ensure_ascii=False)
     return ind
 
+def norm_parent(p):
+    p = re.sub(r'\s*\(.*?\)', '', str(p)).strip()
+    p = re.sub(r',?\s+(Inc\.?|Corporation|Corp\.?|Analytics|Technologies|plc|LLC|Ltd\.?|Holdings)$', '', p)
+    return p
+
 def main():
     cos = json.load(open(P('profiles', 'companies.json')))
+    n_profiled = len(cos)
+    if os.path.exists(P('profiles', 'listed.json')): cos += json.load(open(P('profiles', 'listed.json')))
     ont = json.load(open(P('ontology', 'ontology.json')))
     ind = assemble_industry()
     takeaways = json.load(open(P('ontology', 'takeaways.json'))) if os.path.exists(P('ontology', 'takeaways.json')) else []
@@ -141,11 +148,12 @@ def main():
             yr = None
             m = re.search(r'(20\d\d)', (c.get('stage_raw') or '') + ' ' + (c.get('notes') or ''))
             if m: yr = m.group(1)
-            acq[c['parent']].append({'name': c['name'], 'cid': c['cid'], 'year': yr})
+            acq[norm_parent(c['parent'])].append({'name': c['name'], 'cid': c['cid'], 'year': yr})
     acquirers = sorted([{'name': k, 'items': v} for k, v in acq.items() if len(v) >= 2], key=lambda a: -len(a['items']))[:24]
 
     stats = {
-        'companies_profiled': len(out),
+        'companies_profiled': sum(1 for c in out if c.get('profiled') is not False),
+        'companies_listed': sum(1 for c in out if c.get('profiled') is False),
         'by_region': counter_rows([c['region'] for c in out]),
         'by_country': counter_rows([c.get('hq_country') or 'Unknown' for c in out]),
         'by_stage': counter_rows([c.get('stage') for c in out], ['Pre-seed/Seed', 'Series A', 'Series B', 'Series C', 'Series D+', 'Growth/PE', 'Public', 'Subsidiary/Acquired', 'Bootstrapped', 'Non-profit/Mutual', 'Unknown']),
@@ -157,27 +165,32 @@ def main():
         'by_model': counter_rows([c['model'] for c in out], [m['id'] for m in MODELS]),
         'top_funded': [c['cid'] for c in sorted([c for c in out if c.get('total_raised_usd_m')], key=lambda c: -c['total_raised_usd_m'])[:25]],
     }
+    n_listed = sum(1 for c in out if c.get('profiled') is False)
+    n_checked = sum(1 for c in out if c.get('fact_checked'))
     method = {
         'steps': [
-            ['Discovery sweep', '28 search angles (value-chain stages, lines of business, regions, ecosystems, award lists) run by parallel agents, plus a 7-angle gap hunt; every hit recorded with an evidence URL or flagged as memory-sourced.'],
-            ['Dedupe & verify', 'Name/domain/alias dedupe in code, then 62 verification agents checked each candidate (scope, existence, HQ, status, parent, AI posture, tier) against company sites and Wikipedia.'],
+            ['Discovery sweep', '49 search angles (value-chain stages, lines of business, regions, ecosystems, award lists) run by parallel agents, including a gap hunt: 2,756 raw names.'],
+            ['Dedupe & verify', 'Name/domain/alias dedupe in code, then verification agents checked every candidate for scope, existence, HQ, status, parent, AI posture and tier.'],
             ['Ontology', 'Three independent proposals (value-chain, buyer/job, bottom-up problem clusters), three judges, one synthesis into domains and categories with includes/excludes rules.'],
-            ['Profiling & tagging', 'Batch agents profiled every company (HQ, founding, headcount, funding, products, customers, AI approach) and tagged it with one primary and up to three secondary categories.'],
-            ['Fact check', 'Second-pass agents re-checked funding, headcount, status and tags for higher-tier companies; corrections merged with sources.'],
-            ['Industry 101', 'Per-domain agents documented the usual workflow, roles, systems of record and the non-AI and AI tools adopted at each step, then cross-checked by a second agent.'],
-            ['Build', 'A Python build script computed statistics, domain overlaps, category pairs and acquirer roll-ups, then injected the JSON into this single-file atlas.'],
+            ['Profiling & tagging', f'Batch agents profiled {n_profiled:,} companies (HQ, founding, headcount, funding, products, customers, AI approach) and tagged each with one primary and up to three secondary categories.'],
+            ['Spot fact-check', f'A second agent re-checked {n_checked:,} profiles, correcting or filling founding year, headcount, funding, status and tags; stopped early by design (this is a field study, not a fact sheet).'],
+            ['Listed only', f'{n_listed:,} verified companies were not profiled; they appear with their verification one-liner and an automatically inferred category (71% category / 81% domain agreement on profiled companies).'],
+            ['Industry 101', 'Per-domain agents documented the usual workflow, roles, systems of record and the non-AI and AI tools adopted at each step; a second agent cross-checked each domain and the cross-cutting layer.'],
+            ['Build', 'A Python build script computed statistics, overlaps, category pairs and acquirer roll-ups for this atlas.'],
         ],
         'facets': [f"{f['name']}: " + ', '.join(v['name'] for v in f['values']) for f in ont['facets']] + [f"Ontology: {len(domains)} domains, {len(cat_index)} categories; rules: " + ' '.join(ont.get('tagging_rules', [])[:3])],
         'caveats': [
             'Funding, headcount and founding year come from public sources and vendor pages; private-company figures are often undisclosed or stale, so treat totals as lower bounds.',
-            'Memory-sourced candidates that could not be confirmed on a live page are marked low confidence or were excluded.',
+            'Many profiles were written from agent knowledge plus a few searches; about half are marked low confidence. Use them for orientation, not due diligence.',
+            'Listed-only companies have no products, funding or headcount; their category is inferred and may be wrong for about 1 in 4.',
             'Tagging is a judgement call: a core-suite vendor touches many categories, so we cap secondary categories at three and count "players" vs "primary players" separately.',
             'Insurers themselves (carriers, MGAs) are excluded unless they license technology to other insurers.',
             'Coverage skews to English-language markets; non-English regions were swept but are under-represented.',
             f'Snapshot as of {datetime.date.today().isoformat()}; the market moves quickly (acquisitions, rebrands, new rounds).',
         ],
         'files': [
-            ['research/insurance-ai-landscape/profiles/companies.json', 'all company profiles (JSON)'],
+            ['research/insurance-ai-landscape/profiles/companies.json', 'profiled companies (JSON)'],
+            ['research/insurance-ai-landscape/profiles/listed.json', 'verified but unprofiled companies'],
             ['research/insurance-ai-landscape/profiles/companies.csv', 'flat table of the key dimensions'],
             ['research/insurance-ai-landscape/ontology/ontology.json', 'domains, categories, facets, tagging rules'],
             ['research/insurance-ai-landscape/ontology/mindmap.json', 'mind-map tree with company leaves'],

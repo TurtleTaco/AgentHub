@@ -1,0 +1,280 @@
+{
+ "checks": [
+  {
+   "cid": "c0386",
+   "name": "Softtek",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Monterrey HQ, 1982 founding, privately held founder-led status, 10001+ headcount (~15k) and it_services/it_services_si tagging (ontology rule 7: implementation, engineering, QA = it_services_si) all consistent with known record",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0387",
+   "name": "Solera Holdings",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "auto_damage_ai_estimating",
+      "auto_claims_supply_chain",
+      "personal_lines_consumer_vehicle_data"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; profile had three. Kept auto_claims_supply_chain (LYNX glass network, Hollander/APU parts) and personal_lines_consumer_vehicle_data (Explore driver/MVR data, CAP HPI vehicle data) as distinct named insurance products; dropped telematics_connected_mobility because Omnitracs/eDriving are fleet-operator products, not a primary insurer offering",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "2005 founding (Tony Aquila), Westlake TX HQ, Vista Equity ~$6.5B take-private (2016) and Audatex/Qapter estimating as main insurance product are well established",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0388",
+   "name": "Sollers Consulting",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Warsaw HQ, 2000 founding, partner-owned insurance-only SI with Guidewire/Keylane/Fadata delivery is consistent with known record; employee bin (501-1000 vs 1001-5000) could not be verified (company site unreachable from this session)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0389",
+   "name": "Sopra Steria",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Paris HQ, Euronext SOP listing, 1968 founding (Sopra; Steria merger 2014), ~51k employees and it_services posture correct",
+     "source": "general knowledge; Sopra Steria annual reports"
+    }
+   ]
+  },
+  {
+   "cid": "c0390",
+   "name": "SS&C Blue Prism",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2001 in Warrington UK, acquired by SS&C (completed March 2022, ~GBP 1.2bn after contest with Vista/TIBCO), horizontal RPA posture correct; agentic secondary retained because WorkHQ is a separately named horizontal agent product",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0391",
+   "name": "SS&C Technologies Holdings, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "group_insurance_core_admin",
+      "payer_core_admin_enrollment",
+      "reserving_capital_modelling"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; profile had three. Dropped process_automation_lowcode_rules because Blue Prism/Chorus automation is already profiled separately as SS&C Blue Prism (c0390, primary process_automation_lowcode_rules) and the rules forbid double-listing the same offering",
+     "source": "ontology.json tagging_rules[0]; profile c0390"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Windsor CT HQ, 1986 founding, NASDAQ SSNC (IPO 1996, Carlyle LBO 2005, re-IPO 2010), ~27k employees and DST-heritage health/L&A businesses all correct",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0392",
+   "name": "SSP Limited (SSP Worldwide)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1984,
+     "reason": "filled gap: Fox Williams (Volaris's legal adviser) deal note states SSP was founded in 1984 (CB Insights' 2002 likely reflects a later incorporation)",
+     "source": "https://www.foxwilliams.com/?p=25712"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Volaris Group (Constellation Software): agreed Dec 2020, completed 17 Feb 2021; previously private-equity owned",
+     "reason": "Added acquisition year: Volaris deal agreed late 2020 and completed 17 February 2021",
+     "source": "https://www.foxwilliams.com/?p=25712; https://www.insurancebusinessmag.com/uk/news/technology/ssp-reveals-the-completion-of-its-purchase-by-volaris-group-246847.aspx"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Halifax (Dean Clough) HQ, Volaris ownership and 1984 founding now sourced; employee bin and primary core-vs-broker revenue split not verified",
+     "source": "https://www.volarisgroup.com/?p=11405"
+    }
+   ]
+  },
+  {
+   "cid": "c0393",
+   "name": "Strala",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "2024 founding, $3.8M seed from Founders Fund with Emergence Capital, and $51.3M equity raise per 2026 filing at ~$205M valuation corroborated by Coverager/Dealroom/Clera; round label (Series A vs B) and headcount (sources range 7-43) remain inconsistent across sources",
+     "source": "https://coverager.com/strala-raises-51-million-to-scale-claims-platform/; https://dealroom.co/companies/strala-ai/; https://map.getclera.com/company/strala-c262"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-03",
+     "text": "Strala raised $51.3M in an equity offering from 17 investors per a regulatory filing (backers include Founders Fund and Emergence); Dealroom shows ~$205M valuation and ~$55M total raised",
+     "url": "https://coverager.com/strala-raises-51-million-to-scale-claims-platform/"
+    }
+   ]
+  },
+  {
+   "cid": "c0394",
+   "name": "SuranceBay",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Hallandale Beach, Florida",
+     "reason": "filled gap: trade press coverage of the Verisk deal lists SuranceBay as based in Hallandale Beach, Fla.",
+     "source": "https://iireporter.com/verisk-to-acquire-surancebay-for-162-5-million/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Verisk for USD 162.5M cash (signed and completed 2025-07-17); operates within Verisk Life Solutions",
+     "reason": "Verisk 8-K states the acquisition was completed on July 17, 2025 (not merely announced); SuranceBay folded into Verisk's Life Solutions unit / FAST platform",
+     "source": "https://www.sec.gov/Archives/edgar/data/1442145/000143774925023861/ex_820890.htm"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership, deal value, HQ and SureLC product are now sourced; founding year and headcount remain unknown",
+     "source": "https://www.verisk.com/company/newsroom/verisk-signs-definitive-agreement-to-acquire-surancebay-to-expand-its-life--annuity-offerings/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-07-17",
+     "text": "Verisk completed its $162.5M cash acquisition of SuranceBay (SureLC producer licensing, onboarding and contracting), integrating it into Verisk Life Solutions and its FAST life & annuity platform",
+     "url": "https://www.verisk.com/company/newsroom/verisk-signs-definitive-agreement-to-acquire-surancebay-to-expand-its-life--annuity-offerings/"
+    }
+   ]
+  },
+  {
+   "cid": "c0395",
+   "name": "Sure (Sure, Inc.)",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Santa Monica HQ, 2015 founding and $100M Series C (Oct 2021, Declaration Partners and Kinnevik) correct; total raised range and the 2025 liquidity event could not be verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0396",
+   "name": "Surescripts, LLC",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Arlington VA HQ, 2001 founding, 2008 RxHub merger, PBM/pharmacy-association ownership and e-prescribing/real-time benefit network tagged to pharmacy_benefit_tech (which explicitly includes real-time benefit networks and Rx prior auth) are correct. Note: it is a for-profit industry-owned LLC, so 'Non-profit/Mutual' is only an approximate stage bucket",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0397",
+   "name": "Sutherland Global Services",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Pittsford NY HQ, 1986 founding by Dilip Vellodi, private founder ownership, 10001+ headcount and BPO-led tagging (rule 7) correct",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0398",
+   "name": "Swiss Re Ltd (Magnum and Reinsurance Solutions)",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Zurich HQ, 1863 founding, SIX SREN listing; Magnum fits life_underwriting_evidence_automation (includes reinsurer-offered engines) and CatNet fits climate hazard data; licensed-technology exception to risk-bearer exclusion applies",
+     "source": "general knowledge; ontology.json tagging_rules"
+    }
+   ]
+  },
+  {
+   "cid": "c0399",
+   "name": "SymphonyAI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "claims_fraud_analytics",
+     "reason": "The insurer-facing main product is Sensa-NetReveal Insurance Fraud Detection (the profile's focus and unique_angle both lead with insurance claims fraud); NetReveal AML/sanctions screening is sold mainly to banks. Rule 1 picks the primary from the main product in the one-liner",
+     "source": "ontology.json tagging_rules[0]; claims_fraud_analytics includes 'enterprise fraud platforms spanning claims and underwriting leakage'"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_fraud_analytics",
+      "sanctions_aml_screening",
+      "siu_investigation_tools"
+     ],
+     "reason": "Reordered so the new primary leads; AML/sanctions and investigation hub kept as secondaries",
+     "source": "ontology.json"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Palo Alto HQ, 2017 founding by Romesh Wadhwani and 2022 acquisition of NetReveal from BAE Systems are correct; stage label (founder-funded vs Growth/PE) and headcount not re-verified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0400",
+   "name": "symplr",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2006,
+     "reason": "filled gap: symplr was founded in 2006 in Houston (company history)",
+     "source": "general knowledge (symplr company history)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Houston HQ, Clearlake/Charlesbank PE ownership and payer credentialing/CVO/directory products correct; note symplr sells mostly to providers, with symplr Payer the insurer-facing line",
+     "source": "general knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

@@ -1,0 +1,259 @@
+{
+ "searches_used": 2,
+ "checks": [
+  {
+   "cid": "c2052",
+   "name": "ePlace Solutions, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "inspection_loss_control"
+     ],
+     "reason": "The insurer-branded portal is how the cyber/EPL loss-control content is delivered, so it is a feature and not a second product. Tagging rule 1 allows secondaries only for distinct products, and portals_apps_digital_journeys is for policyholder self-service on the policy itself. Website could not be fetched (host blocked in this session); HQ, founding year and size are still unknown.",
+     "source": "ontology tagging_rules[0]; portals_apps_digital_journeys definition"
+    }
+   ]
+  },
+  {
+   "cid": "c2054",
+   "name": "eReinsure",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2056",
+   "name": "EstImage",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "EstImage is now the software suite of Stelvio Australia, a unit of Stelvio Inc. (Canada). The site presents EstImage Motor and Connect as Stelvio products, and AAMC's 2022 rollout is described as 'Stelvio's EstImage Motor and Connect'. Acquisition year is not disclosed.",
+     "source": "https://estimage.squarespace.com/about-us; https://www.insurancenews.com.au/corporate/aamc-introduces-stelvios-estimage-motor-and-connect-solutions"
+    },
+    {
+     "field": "parent",
+     "new_value": "Stelvio Inc. (Canada)",
+     "reason": "filled gap: EstImage belongs to Stelvio Australia, whose parent is Stelvio Inc. (founder/CEO Albert Carbone).",
+     "source": "https://estimage.squarespace.com/stelvio"
+    },
+    {
+     "field": "stage",
+     "new_value": "Subsidiary/Acquired",
+     "reason": "Owned by Stelvio Inc., not an independent company.",
+     "source": "https://estimage.squarespace.com/stelvio"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Part of Stelvio Inc. (Stelvio Australia); acquisition date undisclosed",
+     "reason": "Records the ownership.",
+     "source": "https://estimage.squarespace.com/about-us"
+    },
+    {
+     "field": "hq_city",
+     "new_value": "Sydney",
+     "reason": "filled gap: a directory listing places Stelvio Australia / EstImage HQ in Sydney, NSW (single directory source).",
+     "source": "WebSearch result summary (company directory listing)"
+    },
+    {
+     "field": "founded",
+     "new_value": 2001,
+     "reason": "filled gap: a directory listing gives 2001 as the founding year of the Australian business (single source, medium confidence).",
+     "source": "WebSearch result summary (company directory listing)"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: a directory listing shows about 25 employees.",
+     "source": "WebSearch result summary (company directory listing)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership and product are confirmed; HQ, founding year and headcount rest on one directory listing.",
+     "source": "https://estimage.squarespace.com/about-us"
+    }
+   ]
+  },
+  {
+   "cid": "c2058",
+   "name": "Ethos Risk Services",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2062",
+   "name": "Exdion Solutions",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2064",
+   "name": "FactSet Research Systems Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts check out: Norwalk CT, founded 1978, listed on NYSE and Nasdaq as FDS, ~12k+ employees, horizontal financial-data vendor. The primary category (financial_regulatory_reporting) is a loose fit for a portfolio-analytics data vendor but is acceptable; no better insurance category exists.",
+     "source": "FactSet 10-K / general knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-09",
+     "text": "Sanoke Viswanathan (ex-JPMorgan) succeeded Phil Snow as FactSet CEO in September 2025 (announced June 2025)."
+    }
+   ]
+  },
+  {
+   "cid": "c2065",
+   "name": "FairDee",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2067",
+   "name": "Faster Forward",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2068",
+   "name": "FE fundinfo",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts check out: London HQ, created by the 2018 merger of FE and fundinfo, Hg-backed, ~1,500+ staff, fund data and regulatory templates (TPT/EMT/EPT) for unit-linked insurers.",
+     "source": "general knowledge; fefundinfo.com"
+    }
+   ]
+  },
+  {
+   "cid": "c2069",
+   "name": "Fiduciary Exchange, LLC (FIDx)",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2072",
+   "name": "Finalyse",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Brussels-based risk/actuarial consultancy; HQ, kind and categories hold up. Founding year and headcount are still unknown.",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2073",
+   "name": "Financial Risk Solutions",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2075",
+   "name": "FinSall",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding history confirmed: INR 2.4 cr seed (Jan 2021, Unicorn India Ventures, SEA Fund), INR 12 cr pre-Series A (Jan 2022), INR 15 cr (~$1.7M) bridge (Jun 2024, Unicorn India Ventures and Seafund) to build an NBFC. Founded 2018 per Inc42/YourStory (CB Insights says 2019). HQ is contested: 2021-22 coverage says Bengaluru, 2024 Inc42 says Mumbai. Mumbai kept as the latest. Founders: Promod Khanna, Tim Mathews, Prabal Khanna.",
+     "source": "https://inc42.com/buzz/finsall-pockets-funding-to-build-nbfc-in-insurance-premium-financing-space; https://india.entrepreneur.com/en-in/finance/insuretech-startup-finsall-raises-inr-24-cr-in-seed-round/362754; https://business-standard.com/article/companies/fintech-platform-finsall-raises-rs-12-cr-in-pre-series-a-funding-122011901023_1.html"
+    }
+   ]
+  },
+  {
+   "cid": "c2077",
+   "name": "First American Data & Analytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Division of First American Financial (NYSE: FAF), Santa Ana CA. Property, recorder and title-plant data (DataTree) licensed for underwriting. Categories and kind hold up.",
+     "source": "general knowledge; dna.firstam.com"
+    }
+   ]
+  },
+  {
+   "cid": "c2078",
+   "name": "First Connect Insurance Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Hippo (NYSE: HIPO) acquired it in 2021, and the independent-agent carrier-access and multi-carrier quoting platform matches comparative_rating_quote_bind. HQ city and founding year are still unknown.",
+     "source": "general knowledge (Hippo 2021 acquisition)"
+    }
+   ]
+  },
+  {
+   "cid": "c2079",
+   "name": "FlexiInternational Software",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Shelton CT, founded 1990, OTC-quoted (FLXI), FlexiFinancials multi-book GL for insurers. Facts are consistent; headcount is unknown.",
+     "source": "general knowledge; flexi.com"
+    }
+   ]
+  },
+  {
+   "cid": "c2080",
+   "name": "Flexperto",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2082",
+   "name": "FloodMapp",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Brisbane, founded 2018 (Juliette Murphy), real-time flood forecasting (ForeCast/NowCast/PostCast). Categories hold up; funding totals are unverified.",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2084",
+   "name": "Flume",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "San Luis Obispo smart water monitor sold through insurer programs (e.g. HSB) and utilities. No IoT/loss-prevention category exists, so inspection_loss_control is the closest fit. Funding is unknown.",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2087",
+   "name": "Forsides",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Paris-based actuarial and risk consultancy for insurers and mutuals. HQ, kind and category hold up; founding year and headcount are unknown.",
+     "source": "general knowledge"
+    }
+   ]
+  }
+ ]
+}

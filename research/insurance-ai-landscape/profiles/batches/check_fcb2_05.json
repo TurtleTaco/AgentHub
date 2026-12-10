@@ -1,0 +1,265 @@
+{
+ "checks": [
+  {
+   "cid": "c2090",
+   "name": "Frontier Adjusters",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1957,
+     "reason": "filled gap: Frontier Adjusters (Frontier Adjusters of America) has operated its Phoenix-based independent-adjuster franchise network since 1957",
+     "source": "general knowledge (company history 'since 1957')"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Phoenix HQ, franchise IA network and claims_tpa_adjusting_services tagging are solid; employee bin and current ownership could not be verified (company site not reachable from this session)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2094",
+   "name": "Gain Compliance",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "NAIC statutory/financial reporting is line-agnostic (used by P&C, life and health filers alike); the ontology says leave lines empty when the product is genuinely line-agnostic, and the listed personal_auto/commercial_pc/life subset was arbitrary",
+     "source": "ontology.json line_of_business facet def"
+    }
+   ]
+  },
+  {
+   "cid": "c2095",
+   "name": "Crosstie (formerly Gain Life)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Private, VC-backed; rebranded from Gain Life to Crosstie in Feb 2026 (leadership and ownership unchanged)",
+     "reason": "Rebrand confirmed by Business Wire release of 2 Feb 2026; release states ownership, leadership and products unchanged",
+     "source": "https://www.businesswire.com/news/home/20260202560541/en ; https://iireporter.com/gain-life-rebrands-as-crosstie-to-expand-insurance-workflow-automation/"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap (estimate): small Boston insurtech startup with a single platform; consistent with a 11-50 LinkedIn bin",
+     "source": "general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Rebrand, Boston base, carrier/TPA/self-insured buyer set and WC/disability claimant-engagement focus confirmed by Feb 2026 coverage",
+     "source": "https://fintech.global/2026/02/03/gain-life-rebrands-to-crosstie-to-expand-pc-automation/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-02-02",
+     "text": "Gain Life rebrands as Crosstie, repositioning as an AI-powered workflow automation platform for P&C carriers, TPAs and self-insureds",
+     "url": "https://www.businesswire.com/news/home/20260202560541/en"
+    },
+    {
+     "date": "2026",
+     "text": "ReEmployAbility partners with Crosstie to launch an Injured Worker Portal for workers' comp transitional-duty placements",
+     "url": "https://www.workerscompensation.com/sponsored-content/reemployability-announces-partnership-with-crosstie-formerly-gain-life-to-enhance-the-injured-worker-experience/"
+    }
+   ]
+  },
+  {
+   "cid": "c2097",
+   "name": "Geospatial Insight",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2101",
+   "name": "H2O.ai",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agentic_ai_digital_workforce",
+      "data_platforms_analytics_bi",
+      "document_ai_idp_horizontal"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; profile had three. Dropped pricing_profitability_analytics because insurance pricing is a use case built on the horizontal AutoML platform, not a distinct insurance pricing product; Driverless AI (ML platform) and H2O Document AI are distinct named products",
+     "source": "ontology.json tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Mountain View HQ, 2012 founding, Nov 2021 $100M Series E led by Commonwealth Bank of Australia at ~$1.6B valuation and ~$250M total raised are well documented",
+     "source": "general knowledge; H2O.ai Series E press release (Nov 2021)"
+    }
+   ]
+  },
+  {
+   "cid": "c2420",
+   "name": "Wardlaw Claims Service",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Waco, Texas independent-adjusting firm offering daily, CAT and desk claims is consistent with general knowledge; founding year and headcount could not be verified (site unreachable)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2423",
+   "name": "Web Connectivity Limited (WCL)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Zywave (Nov 2020) as part of Zywave's acquisition of parent Advisen, which had owned WCL since 2011",
+     "reason": "Replaces 'per batch data; unverified': WCL's own site and Zywave materials confirm Zywave acquired WCL with Advisen in November 2020; WCL now styles itself 'a Zywave company'",
+     "source": "https://webconnectivityltd.com/?p=2004 ; https://iireporter.com/zywave-acquires-advisen/ ; https://www.insurancejournal.com/news/national/2020/11/17/590998.htm"
+    },
+    {
+     "field": "website",
+     "new_value": "https://www.webconnectivityltd.com",
+     "reason": "WCL publishes its own news (e.g. 'Zywave acquires WCL') on webconnectivityltd.com; webconnectivity.com is not the company's domain",
+     "source": "https://webconnectivityltd.com/?p=2004"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, ACORD messaging hub for London market/Blueprint Two and Zywave ownership all confirmed",
+     "source": "https://www.zywave.com/wp-content/uploads/sites/2/2025/02/WCL-Digital-Brochure.pdf"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-10",
+     "text": "WCL (a Zywave company) partners with mea platform to automate risk-data acquisition from placing platforms, broker portals and email",
+     "url": "https://www.zywave.com/blog/mea-platform-and-wcl-partner-to-automate-risk-data-acquisition-across-email-and-digital-channels/"
+    },
+    {
+     "text": "WCL supplies ACORD4ALL mappings to Velonetic in support of London market Blueprint Two adoption",
+     "url": "https://insurancenewsnet.com/oarticle/wcl-supplies-acord4all-mappings-to-velonetic-in-support-of-blueprint-two-adoption-in-london-market"
+    },
+    {
+     "text": "WCL and Imaginera announce strategic partnership to provide ACORD messaging capabilities to Imaginera's Orca product suite customers",
+     "url": "https://www.zywave.com/blog/wcl-and-imaginera/"
+    }
+   ]
+  },
+  {
+   "cid": "c2424",
+   "name": "Weather Source",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Manchester, New Hampshire HQ, OnPoint product line and Pelmorex ownership are consistent with general knowledge; acquisition year and headcount not verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2425",
+   "name": "Webline",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2427",
+   "name": "WeGoLook",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Oklahoma City HQ, 2010 founding and Crawford & Company's 2017 majority (85%) acquisition are well documented; people-based field-inspection network correctly tagged it_services / claims_tpa_adjusting_services",
+     "source": "general knowledge; Crawford & Company 2017 press release"
+    }
+   ]
+  },
+  {
+   "cid": "c2428",
+   "name": "Wellthie",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "New York base and carrier/broker small-group quoting and enrollment focus consistent with general knowledge; funding and headcount unverified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2432",
+   "name": "Wink, Inc.",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Sheryl Moore's Wink, Inc. (AnnuitySpecs, LifeSpecs, Wink's Sales & Market Report) correctly described; HQ city (Iowa) and founding year not verified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2433",
+   "name": "WINT Water Intelligence",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Israeli AI water-leak detection vendor distributed with insurers such as HSB; the 2025 Series D amount/leads could not be re-verified within budget",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c2438",
+   "name": "Xtract360",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c2443",
+   "name": "Zhibao Technology Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2015,
+     "reason": "filled gap: Zhibao describes itself as founded in 2015 and the first to introduce the 2B2C digital embedded insurance model in China (per IPO prospectus)",
+     "source": "Zhibao Technology F-1 / company description"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Shanghai HQ, Nasdaq ZBAO IPO in April 2024 (2.5M shares at $4, ~$10M gross) and 2B2C embedded-brokerage model are documented in SEC filings",
+     "source": "Zhibao Technology IPO press release (April 2024)"
+    }
+   ]
+  },
+  {
+   "cid": "c2444",
+   "name": "zizzl health",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Portland, Oregon ICHRA administration vendor selling through benefits brokers is consistent with general knowledge; in scope via ontology benefits_admin_enrollment (ICHRA platforms) and benefits_admin buyer; founding year and headcount unverified",
+     "source": "general knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 2
+}

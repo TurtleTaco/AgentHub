@@ -1,0 +1,360 @@
+{
+ "checks": [
+  {
+   "cid": "c0519",
+   "name": "Ametros",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: Ametros has roughly 250-300 staff (from knowledge, approximate); LinkedIn-style bin 201-500.",
+     "source": "model knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts (Wilmington MA, founded 2010, Lightyear Capital PE backing, CareGuard MSA professional administration) match known facts. Could not fetch the site to re-verify (host blocked in this session).",
+     "source": "model knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0520",
+   "name": "Amodo",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0521",
+   "name": "Ancep",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-11",
+     "text": "Ancep raised $8.5M in a round led by Creandum to build AI agents that let commercial brokers place small risks (as stated in the profile; not re-verified)."
+    }
+   ]
+  },
+  {
+   "cid": "c0522",
+   "name": "Ancileo",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0523",
+   "name": "AndDone",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0524",
+   "name": "Andesa Services",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0525",
+   "name": "Andros",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0526",
+   "name": "Anomaly",
+   "verdict": "out_of_scope",
+   "corrections": [
+    {
+     "field": "name",
+     "new_value": "Anomaly Insights",
+     "reason": "The company announces its funding as Anomaly Insights (brand Anomaly).",
+     "source": "https://fintech.global/2026/05/14/anomaly-insights-raises-17m-to-tackle-payer-asymmetry/"
+    },
+    {
+     "field": "founded",
+     "new_value": 2020,
+     "reason": "filled gap: coverage of the May 2026 round calls it a New York company founded in 2020.",
+     "source": "https://hitconsultant.net/2026/05/13/anomaly-insights-funding-payer-intelligence-ai/"
+    },
+    {
+     "field": "buyers",
+     "new_value": [],
+     "reason": "OUT OF SCOPE: health systems and providers buy the 'payer intelligence' platform to find payer denials, underpayments and contract deviations and to support managed-care negotiations against insurers. It is provider revenue-cycle software, not payment integrity sold to health payers. No buyer facet value fits. (The ontology lists Anomaly as a payment_integrity_fwa example; that example should be removed.)",
+     "source": "https://www.healthcareittoday.com/2026/06/02/anomaly-secures-an-additional-17m-to-fundamentally-change-how-health-systems-engage-with-payers/"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Unspecified (additional round)",
+      "amount_usd_m": 17,
+      "date": "2026-05",
+      "leads": [
+       "Sound Ventures"
+      ]
+     },
+     "reason": "Announced 13 May 2026 as an 'additional $17M'. Sound Ventures led, with Alumni Ventures joining and Link Ventures, Redesign Health and RRE Ventures following on. The round was not labelled Series B. Total raised is now $34M (confirmed).",
+     "source": "https://medcitynews.com/2026/05/anomaly-raises-17m-for-ai-powered-payer-intelligence-platform/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Several outlets agree on the funding, the HQ and that the platform is sold to health systems.",
+     "source": "https://www.mobihealthnews.com/news/anomaly-raises-17m-expand-ai-platform-payer-intelligence"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-05-13",
+     "text": "Anomaly Insights raised $17M led by Sound Ventures (total $34M) to take its provider-side payer-intelligence platform from revenue cycle into managed-care contracting.",
+     "url": "https://medcitynews.com/2026/05/anomaly-raises-17m-for-ai-powered-payer-intelligence-platform/"
+    }
+   ]
+  },
+  {
+   "cid": "c0527",
+   "name": "Anoud Technologies",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0528",
+   "name": "Anzen",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 26,
+     "reason": "The company says the $16M Series A brings total capital raised to $26M. The profile's $16M counts only the Series A. Aggregators show $31.8M-$33.5M, but $26M is the company-stated figure.",
+     "source": "https://www.insurancejournal.com/news/west/2025/11/13/847422.htm"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "$26M (company-stated, incl. $16M Series A Nov 2025)",
+     "reason": "Matches the company-stated total.",
+     "source": "https://www.insurancejournal.com/news/west/2025/11/13/847422.htm"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series A",
+      "amount_usd_m": 16,
+      "date": "2025-11",
+      "leads": [
+       "Madrona"
+      ],
+      "participants": [
+       "Sandbox Industries",
+       "SNR",
+       "Andreessen Horowitz"
+      ]
+     },
+     "reason": "Confirmed: $16M Series A announced 13 Nov 2025 and led by Madrona, with Sandbox Industries, SNR and a16z participating.",
+     "source": "https://www.axios.com/pro/fintech-deals/2025/11/13/anzen-16m-ai-commercial-insurance"
+    },
+    {
+     "field": "lines",
+     "new_value": [
+      "commercial_pc",
+      "specialty_london_market"
+     ],
+     "reason": "Anzen Pro gives retail agents access to Specialty, E&S and P&C markets, so E&S/specialty is a target line.",
+     "source": "https://fintech.global/2025/11/14/ai-insurance-platform-anzen-bags-16m-series-a/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding and California HQ confirmed. An aggregator (Simplify Jobs) carries an unverified claim that Anzen shut its brokerage and cut most staff after the Series A. That claim has not been verified and should be checked before the next refresh.",
+     "source": "https://simplify.jobs/c/Anzen"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Anzen AI",
+     "description": "Extraction engine behind Anzen Pro. It turns unstructured submissions (PDFs, email threads) into structured data for quoting across Specialty, E&S and P&C markets.",
+     "capabilities": [
+      "submission extraction",
+      "document AI",
+      "market routing"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-11-13",
+     "text": "Anzen raised a $16M Series A led by Madrona (total $26M) and publicly launched Anzen Pro, a unified workspace for submitting, quoting, renewing and handling claims. Commercial property and auto support is planned.",
+     "url": "https://www.insurancejournal.com/news/west/2025/11/13/847422.htm"
+    }
+   ]
+  },
+  {
+   "cid": "c0694",
+   "name": "Data Dimensions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Janesville, Wisconsin",
+     "reason": "Adds the state to tell this city apart from other US Janesvilles. Data Dimensions is headquartered in Janesville, WI.",
+     "source": "model knowledge"
+    },
+    {
+     "field": "primary_category",
+     "new_value": "bpo_outsourcing",
+     "reason": "Tagging rule 7 tags people-based vendors by what the people do. The one-liner leads with outsourced mailroom, document capture and data entry, which is BPO work. It describes no bill repricing, auditing or casualty network, which is what medical_bill_review_casualty_networks covers. Medical bill intake for casualty payers stays as a secondary.",
+     "source": "ontology tagging_rules[6]; bpo_outsourcing includes"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "bpo_outsourcing",
+      "medical_bill_review_casualty_networks"
+     ],
+     "reason": "Reordered so the primary category comes first.",
+     "source": "ontology tagging_rules"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0695",
+   "name": "DataArt",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1997, New York HQ, about 5,000+ staff (5001-10000 bin) and a Charlesbank minority growth investment all match known facts. The insurance practice (incl. London market) is well documented.",
+     "source": "model knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0696",
+   "name": "DataCare Corporation",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0697",
+   "name": "DataPath",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0698",
+   "name": "DataRobot",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "data_platforms_analytics_bi",
+     "reason": "The main revenue-bearing product is a horizontal enterprise AI/ML platform, and data_platforms_analytics_bi explicitly includes 'ML platforms sold horizontally into insurers'. Pricing is one insurance use case of that platform, not the main problem solved. Rule 6 says horizontal vendors get their functional category plus horizontal_enterprise.",
+     "source": "ontology data_platforms_analytics_bi includes; tagging_rules[5]"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "data_platforms_analytics_bi",
+      "agentic_ai_digital_workforce",
+      "pricing_profitability_analytics"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondaries, and the profile had four categories. The Agent Workforce Platform is a distinct named product for cross-functional agents (agentic_ai_digital_workforce). Pricing is kept because the pricing category includes 'horizontal AI pricing applied to insurance'. claims_fraud_analytics is only a use case. ai_governance_model_risk excludes ML platforms without a governance focus, so both were dropped.",
+     "source": "ontology tagging_rules[0]; ai_governance_model_risk excludes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Boston HQ, founded 2012, Series G $300M (Jul 2021, Altimeter and Tiger Global, $6.3B valuation) and the 1001-5000 headcount bin all match known facts.",
+     "source": "model knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "DataRobot repositioned as an agentic AI platform and launched the Agent Workforce Platform, co-developed with NVIDIA (from model knowledge)."
+    }
+   ]
+  },
+  {
+   "cid": "c0699",
+   "name": "Datassur",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Brussels-based GIE owned by Belgian insurers that runs the RSR file. This matches known facts, and the ontology lists Datassur as a fraud_data_consortia example. Founded year and headcount remain unknown.",
+     "source": "model knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0700",
+   "name": "DataTrace Information Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "First American subsidiary providing title plant data, DTS and TitleIQ. This matches known facts, and the ontology lists DataTrace as a title_escrow_tech example. HQ city not re-verified.",
+     "source": "model knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0701",
+   "name": "DAVID Corporation",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0702",
+   "name": "Decerto",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0703",
+   "name": "Decision Research Corporation",
+   "verdict": "ok",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  }
+ ],
+ "searches_used": 2
+}

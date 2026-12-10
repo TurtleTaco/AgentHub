@@ -1,0 +1,356 @@
+{
+ "searches_used": 2,
+ "checks": [
+  {
+   "cid": "c1830",
+   "name": "Wejo Group Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: last known headcount before the 2023 administration was a few hundred staff (roughly 250-300 in 2021-2022 SEC filings)",
+     "source": "Wejo F-4/20-F filings (own knowledge)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (Manchester, founded 2014, NYSE via Virtuoso SPAC Nov 2021, administration and delisting in 2023) are well documented",
+     "source": "own knowledge; SEC filings"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1831",
+   "name": "Whooster",
+   "verdict": "ok",
+   "corrections": [],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1832",
+   "name": "WorkCare, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1985,
+     "reason": "filled gap: WorkCare was founded in 1985 by occupational physician Peter P. Greaney, MD",
+     "source": "WorkCare company history (own knowledge)"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "injury_medical_management"
+     ],
+     "reason": "inspection_loss_control covers property and workplace loss-control sold with insurance (surveys, risk engineering, COI tracking). WorkCare's onsite clinics and OSHA medical surveillance are employer occupational-health services, not an insurer loss-control product. The material insurance-relevant offer is point-of-injury nurse triage, which is injury_medical_management",
+     "source": "ontology includes/excludes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ (Anaheim), founding and service mix are well established; headcount and ownership are not disclosed",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1833",
+   "name": "Workday, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 250,
+     "reason": "filled gap: Workday raised about $250M in venture funding before its Oct 2012 IPO (Greylock, NEA, Kleiner Perkins, T. Rowe Price, Morgan Stanley); the last private round was an $85M Series F in Oct 2011",
+     "source": "own knowledge (widely cited pre-IPO funding total)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company; HQ, founding year, IPO and headcount are well known",
+     "source": "Workday 10-K"
+    }
+   ],
+   "added_news": [
+    {
+     "text": "Workday agreed to acquire Paradox (conversational AI for frontline recruiting) in Aug 2025 and AI-agent builder Flowise in Aug 2025",
+     "date": "2025-08"
+    },
+    {
+     "text": "Workday agreed to acquire Sana (AI knowledge and agent platform) for about $1.1B",
+     "date": "2025-09"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c1834",
+   "name": "WorldCover",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "non_ai",
+     "reason": "WorldCover sold conventional satellite-rainfall index (parametric) crop cover through mobile channels. Standard index insurance does not depend on an ML/GenAI model, so it does not meet the ai_native definition ('would not exist without the model')",
+     "source": "ontology ai_posture facet definitions; profile focus"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1835",
+   "name": "Xactly Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2005, San Jose HQ, 2015 NYSE IPO and 2017 Vista take-private (~$564M) are well documented",
+     "source": "own knowledge; Vista/Xactly 2017 deal announcement"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1836",
+   "name": "Yousign",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Caen",
+     "reason": "Yousign was founded in Caen and its registered head office is in Normandy (Caen); Paris is a secondary office",
+     "source": "CB Insights company profile (HQ listed in Normandie); Yousign press coverage"
+    },
+    {
+     "field": "stage",
+     "new_value": "Series A",
+     "reason": "The 2021 EUR 30M round was reported as a Series A, not a Series B. No later priced equity round is known",
+     "source": "https://siliconcanals.com/yousign-acquires-canyon/ ; https://tech.eu/2022/01/20/going-beyond-e-signature-yousign-buys-canyon-to-enter-e20-billion-document-automation-market-in-europe/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series A (EUR 30M, Jun 2021, led by Lead Edge Capital); acquired Canyon (document automation) Jan 2022",
+     "reason": "Replaces the unverified 'growth round' wording with the verified round",
+     "source": "https://siliconcanals.com/yousign-acquires-canyon/"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 40.3,
+     "reason": "filled gap: CB Insights lists total disclosed funding of $40.28M",
+     "source": "https://www.cbinsights.com/company/yousign/financials"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series A",
+      "amount_usd_m": 36,
+      "date": "2021-06",
+      "leads": [
+       "Lead Edge Capital"
+      ]
+     },
+     "reason": "filled gap: EUR 30M (about $36M) Series A closed about seven months before the Jan 2022 Canyon acquisition",
+     "source": "https://tech.eu/2022/01/20/going-beyond-e-signature-yousign-buys-canyon-to-enter-e20-billion-document-automation-market-in-europe/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founding, HQ, funding and M&A verified",
+     "source": "search results above"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1837",
+   "name": "Zendesk, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2007 (Copenhagen), San Francisco HQ, about $85.5M of pre-IPO VC, 2014 NYSE IPO and the Nov 2022 $10.2B H&F/Permira take-private are well documented",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "text": "Zendesk acquired HyperArc (AI-native analytics) to strengthen its AI-powered service analytics",
+     "date": "2025-07"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c1838",
+   "name": "Zipstack Inc. (Unstract)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "document_ai_idp_horizontal",
+     "reason": "Unstract is a cross-industry, open-source LLM document-extraction platform; insurance submission intake is one showcased use case. Tagging rules 3 and 6 put horizontal IDP whose one-liner names no single function in data_it.document_ai_idp_horizontal; submission intake stays as a secondary",
+     "source": "ontology tagging_rules 3 and 6; profile focus"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "document_ai_idp_horizontal",
+      "submission_intake_ai"
+     ],
+     "reason": "Reorders the categories so the horizontal IDP is primary and insurance submission intake is the secondary solution",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "kind",
+     "new_value": "horizontal_enterprise",
+     "reason": "Tagging rule 6: horizontal IDP vendors get ai_posture = horizontal_enterprise; Unstract sells across finance, healthcare, legal and insurance rather than being insurance-specific",
+     "source": "ontology tagging_rules 6; ai_posture facet definition"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product and positioning are clear; funding and HQ entity details are unverified",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1839",
+   "name": "Zoho Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agency_broker_management",
+      "crm_marketing_retention",
+      "ccm_documents_esign"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Dropped process_automation_lowcode_rules (Zoho Creator), the least insurance-material of the four; Zoho Sign keeps ccm_documents_esign because the e-signature rule always lands there",
+     "source": "ontology tagging_rules 1"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1996 (AdventNet), Chennai HQ, bootstrapped, about 18-19k staff: well documented",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "text": "Co-founder Sridhar Vembu stepped down as Zoho CEO to become Chief Scientist; Shailesh Kumar Davey became Group CEO",
+     "date": "2025-01"
+    },
+    {
+     "text": "Zoho launched its proprietary Zia LLM and AI agent marketplace across its apps, including Zoho CRM",
+     "date": "2025-07"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c1840",
+   "name": "Zorro",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series A",
+      "amount_usd_m": 20,
+      "date": "2025-06",
+      "leads": [
+       "Entree Capital"
+      ],
+      "participants": [
+       "10D",
+       "Pitango"
+      ]
+     },
+     "reason": "Verified the $20M Series A (Jun 2025) led by Entree Capital, with existing investors 10D and Pitango participating",
+     "source": "https://fintech.global/?p=204038 ; https://www.axios.com/pro/health-tech-deals/2025/06/11/zorro-raises-20m-series-a-ichra-health-plans"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product and Series A verified; founding year, headcount and earlier seed amounts are undisclosed",
+     "source": "https://hlth.com/insights/news/zorro-raises-20m-to-transform-benefits-administration-with-ai-powered-ichra-platform-2025-06-12"
+    }
+   ],
+   "added_news": [
+    {
+     "text": "Zorro raised a $20M Series A led by Entree Capital (with 10D and Pitango) to scale its AI-powered ICHRA benefits platform and add integrated payments, ancillary benefits and financial-planning features",
+     "date": "2025-06",
+     "url": "https://coverager.com/zorro-raises-20-million/"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c1841",
+   "name": "Zymr, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2012,
+     "reason": "filled gap: Zymr was founded in 2012 as a Silicon Valley cloud/product-engineering firm with a delivery centre in Ahmedabad, India",
+     "source": "own knowledge (Zymr company profile)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Service model and HQ region are clear; headcount and ownership are not disclosed",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1842",
+   "name": "123Seguro",
+   "verdict": "ok",
+   "corrections": [],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1849",
+   "name": "Acrisure Re",
+   "verdict": "ok",
+   "corrections": [],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1859",
+   "name": "Agency Height",
+   "verdict": "ok",
+   "corrections": [],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c1862",
+   "name": "Agency VA",
+   "verdict": "ok",
+   "corrections": [],
+   "added_news": [],
+   "added_products": []
+  }
+ ]
+}

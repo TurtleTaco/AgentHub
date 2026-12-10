@@ -1,16 +1,39 @@
-# Insurance AI & Enterprise Software Landscape
+# Insurance AI Atlas: field study
 
-Market research on companies selling AI and non-AI enterprise software, data and services
-to the insurance industry (carriers, reinsurers, MGAs, brokers/agencies, TPAs, health payers).
+Vendors selling AI and enterprise software to insurers (late 2026 snapshot).
 
-Built by a multi-agent research pipeline on 2026-12-10. Every stage writes its output here so
-the work can be audited and refreshed.
+- **Live atlas:** https://claude.ai/artifact/GQQTEq2e4HhDotBnJrVejc (private to the owner until shared)
+- **Offline copy:** `atlas.html` (self-contained, opens in any browser)
 
-Folders (filled as the pipeline runs):
+## What's here
 
-- `raw/`       every agent's raw output: discovery sweeps, verification, profiles, tags
-- `profiles/`  verified company profiles (JSON + CSV)
-- `ontology/`  the ontology (domains, categories, facets), mind-map tree, overlap matrix
-- `domains/`   insurance domain explainers: workflows, roles, tools adopted (AI and non-AI)
-- `scripts/`   merge / consolidate / build scripts
-- `atlas.html` the interactive Insurance AI Atlas (also published as a Claude artifact)
+| Path | Contents |
+|---|---|
+| `profiles/companies.json` / `.csv` | 1,283 profiled companies: HQ, founding, headcount, funding, products, customers, tags |
+| `profiles/listed.json` | 1,081 verified companies not profiled (one-liner + inferred category) |
+| `ontology/ontology.json` | 14 domains, 94 categories, facets, tagging rules |
+| `ontology/mindmap.json` | Mind-map tree with company leaves |
+| `ontology/takeaways.json` | Key takeaways shown on the overview |
+| `domains/*.json`, `domains/industry.json` | Industry 101: per-domain workflows, roles, systems, AI and non-AI tools, glossary |
+| `data/atlas_data.json` | Everything the atlas loads |
+| `raw/` | Discovery sweeps, candidates, verification verdicts |
+| `scripts/` | Merge, classify and build scripts; `template.html` is the atlas page |
+
+## Method, in brief
+
+1. Discovery: 49 search angles → 2,756 raw names → dedupe → verified 2,373.
+2. Ontology: three competing proposals, judged, synthesised into 14 domains / 94 categories.
+3. Profiling: 1,283 companies profiled by batch agents.
+4. Spot fact-check: 642 profiles re-checked (461 corrected or filled). Stopped early on purpose.
+5. Listed only: 1,081 companies classified automatically (71% category / 81% domain agreement).
+6. Industry 101: per-domain research plus a cross-cutting layer, each checked by a second agent.
+
+## Caveats
+
+Field study, not a fact sheet: about half the profiles are low confidence, funding is disclosed equity only, and listed-only companies have no product or funding data.
+
+## Rebuild
+
+```bash
+python3 scripts/build.py
+```

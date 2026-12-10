@@ -1,0 +1,397 @@
+{
+ "checks": [
+  {
+   "cid": "c1259",
+   "name": "Talage",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Reno NV HQ, AmTrust ownership, Wheelhouse multi-carrier small-commercial quote/bind and comparative_rating_quote_bind tagging are consistent with known facts; founding year, acquisition year and pre-acquisition funding could not be verified (company site unreachable from this session)",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1260",
+   "name": "Tarmika (an Applied Systems company)",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Applied Systems acquisition (2022), Tarmika Bridge commercial comparative rater and ontology example status (Tarmika is a named example of comparative_rating_quote_bind) are solid; Boston HQ city and founding year not verified (site unreachable)",
+     "source": "general knowledge; ontology.json comparative_rating_quote_bind examples"
+    }
+   ]
+  },
+  {
+   "cid": "c1261",
+   "name": "Tchek",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1262",
+   "name": "Teambase",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1263",
+   "name": "tech11",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1264",
+   "name": "Technosylva",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1997 (Spain), US HQ La Jolla CA, TA Associates (2022) and General Atlantic BeyondNetZero (2024) growth investments, and KatRisk/ADS/Heartland add-ons are consistent with known facts",
+     "source": "general knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "text": "Technosylva acquired catastrophe-model vendor KatRisk (flood, wind and severe convective storm models, SpatialKat), extending from wildfire analytics into multi-peril probabilistic cat modelling for insurers and reinsurers."
+    }
+   ]
+  },
+  {
+   "cid": "c1265",
+   "name": "Temblor",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2014,
+     "reason": "filled gap: Temblor was founded in 2014 by USGS seismologist Ross Stein and Volkan Sevilgen",
+     "source": "general knowledge (Temblor about page / company history)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Redwood City HQ, founders and earthquake-model positioning are solid; headcount and funding remain undisclosed",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1266",
+   "name": "Tensorflight",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1267",
+   "name": "TestingXperts",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "QA/test-automation services are line-agnostic (the profile's own buyers include life and health carriers, yet lines listed only P&C lines); facet rule: leave lines empty when the offering is genuinely line-agnostic",
+     "source": "ontology.json line_of_business facet def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2013, Mechanicsburg PA US HQ, 1001-5000 headcount and it_services_si/it_services tagging consistent with known facts; Damco Group parent link not re-verified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1268",
+   "name": "The Berwyn Group",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ohio-based death-audit/DMF matching and locate bureau for life insurers and pension plans; primary inforce_servicing_life_claims matches ontology (DMF matching explicitly included). Founding year and ownership not verified",
+     "source": "general knowledge; ontology.json inforce_servicing_life_claims includes"
+    }
+   ]
+  },
+  {
+   "cid": "c1269",
+   "name": "The Demex Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "parametric_platforms",
+      "climate_hazard_data_analytics"
+     ],
+     "reason": "Demex designs index-based (parametric) reinsurance for retained severe convective storm losses and sells climate analytics; it does not run a reinsurance placement/submission or electronic placing platform. Under tagging rule 1 the RCR product is already captured by parametric_platforms, so reinsurance_placement_risk_exchanges is not a distinct material offering",
+     "source": "ontology.json tagging_rules 1 and reinsurance_placement_risk_exchanges includes; general knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Washington DC HQ, Series A funding history (~$23.5M) and RCR product are consistent with press coverage; headcount unknown",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1270",
+   "name": "The Institutes",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Malvern PA non-profit, roots to 1909, CPCU/associate designations and RiskStream Collaborative are well-established facts",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1271",
+   "name": "ThingCo",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "London",
+     "reason": "filled gap: ThingCo Limited (England & Wales co. 11106355) is London-based; CB Insights lists 51 Eastcheap, London",
+     "source": "CB Insights company profile (cbinsights.com/company/thingco); Insurance Times"
+    },
+    {
+     "field": "founded",
+     "new_value": 2018,
+     "reason": "filled gap: founded January 2018 by Mike Brockman, founder and former CEO of insurethebox",
+     "source": "insurtechdigital.com (Aug 2020); Insurance Times"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "11-50",
+     "reason": "filled gap: Dealroom lists ~23 employees",
+     "source": "dealroom.co/companies/thingco"
+    },
+    {
+     "field": "stage",
+     "new_value": "Series A",
+     "reason": "filled gap: latest disclosed round is a Series A-II (July 2025)",
+     "source": "CB Insights financials (cbinsights.com/company/thingco/financials)"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series A-II (Jul 2025, BHL (UK) Holdings / BGL Group); earlier £3M-$4.2M rounds",
+     "reason": "filled gap: replaces 'rounds not confirmed'",
+     "source": "CB Insights; coverager.com 'ThingCo secures $4.2 million'; Insurance Times 'Mike Brockman's ThingCo secures £3m investment'"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 6.65,
+     "reason": "filled gap: CB Insights reports ~$6.65M across 4 rounds (Company Check ~$6.74M)",
+     "source": "CB Insights financials"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series A-II",
+      "date": "2025-07",
+      "leads": [
+       "BHL (UK) Holdings (BGL Group)"
+      ]
+     },
+     "reason": "filled gap: Series A-II dated 31 Jul 2025 with BHL (UK) Holdings investing; amount undisclosed",
+     "source": "CB Insights financials"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding, founder, London HQ consistent across sources; funding totals are third-party estimates",
+     "source": "CB Insights; Dealroom; Insurance Times"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Little Theo",
+     "description": "Compact self-installed telematics device with intelligent voice and crash detection, sold B2B to motor insurers and brokers",
+     "capabilities": [
+      "crash detection",
+      "driver behaviour scoring",
+      "voice interaction",
+      "automated FNOL"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "text": "ThingCo closed a Series A-II round with BHL (UK) Holdings (BGL Group) investing.",
+     "date": "2025-07",
+     "url": "https://www.cbinsights.com/company/thingco/financials"
+    }
+   ]
+  },
+  {
+   "cid": "c1272",
+   "name": "Thomson Reuters",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "siu_investigation_tools",
+      "subrogation_litigation_legal_spend",
+      "filings_premium_tax_compliance"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories (profile had three). Dropped sanctions_aml_screening: Thomson Reuters' sanctions/PEP screening franchise World-Check went with Refinitiv and now belongs to LSEG; CLEAR adverse media is a feature of the CLEAR investigative product already covered by siu_investigation_tools",
+     "source": "ontology.json tagging_rules 1; general knowledge (Refinitiv/World-Check sold to LSEG, closed 2021)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Toronto HQ, 2008 Thomson-Reuters merger, ~26k employees, public listing and CLEAR/Legal Tracker/ONESOURCE products are well established",
+     "source": "general knowledge; Thomson Reuters annual report"
+    }
+   ]
+  },
+  {
+   "cid": "c1273",
+   "name": "tigerlab",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1274",
+   "name": "Tint",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "San Francisco HQ, 2018 founding and $25M Series A (Feb 2022, QED Investors) consistent with press coverage; no later round or exit known; headcount unknown",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1275",
+   "name": "Tomorrow.io",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Late-stage VC (2021 round at ClimaCell/Tomorrow.io rebrand; SPAC with Pine Technology terminated 2022; ~$87M raise in 2023 to fund radar satellite constellation)",
+     "reason": "stage_raw stopped at 2021; company raised again in 2023 to build its satellite constellation",
+     "source": "general knowledge (2023 press coverage of $87M raise)"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Late-stage venture",
+      "amount_usd_m": 87,
+      "date": "2023"
+     },
+     "reason": "filled gap: ~$87M round announced 2023 to fund the proprietary weather satellite constellation",
+     "source": "general knowledge (2023 press coverage)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2016 as ClimaCell, Boston HQ, late-stage VC, weather API/satellite products are well established; exact cumulative funding not confirmed",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1276",
+   "name": "Tongdun Technology",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Hangzhou HQ, 2013 founding, large late-stage private anti-fraud/risk-control vendor consistent with known facts; funding totals unverified",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1277",
+   "name": "TONI Digital",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2017,
+     "reason": "filled gap: TONI Digital Insurance Solutions AG founded 2017 in Zurich",
+     "source": "startupticker.ch company profile; CB Insights"
+    },
+    {
+     "field": "stage",
+     "new_value": "Series B",
+     "reason": "filled gap: closed $12.5M Series B in January 2023 (Series A April 2020 with Credit Suisse and PostFinance)",
+     "source": "fintech.global 2023-01-12 'Swiss InsurTech TONI Digital bags $12.5m'; TONI Series A press release 2020-04-28"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Series B ($12.5M, Jan 2023); Series A (Apr 2020, Credit Suisse and PostFinance)",
+     "reason": "filled gap: replaces 'rounds not confirmed'",
+     "source": "fintechnews.ch; TONI Digital press releases"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": ">= $12.5M (Series B $12.5M Jan 2023; Series A 2020 amount undisclosed)",
+     "reason": "filled gap: only the Series B amount is disclosed",
+     "source": "fintech.global; insurtechdigital.com"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series B",
+      "amount_usd_m": 12.5,
+      "date": "2023-01"
+     },
+     "reason": "filled gap",
+     "source": "fintech.global 2023-01-12; fintechnews.ch"
+    },
+    {
+     "field": "lines",
+     "new_value": [
+      "personal_auto",
+      "life",
+      "cyber"
+     ],
+     "reason": "TONI's white-label IaaS lines are motor, payment protection and life cover (plus the Sunrise cyber cover); no evidence for homeowners or travel/pet/warranty programmes",
+     "source": "startupticker.ch / CB Insights profile; ZHAW SunriseCyber case study"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Zurich HQ, 2017 founding and funding confirmed; no 2025-2026 news found, so current status and headcount unverified",
+     "source": "web search results 2020-2023"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "TONI IaaS platform on Socotra",
+     "description": "Insurance-as-a-service technology platform built on Socotra's policy administration core, powering partner-branded motor, payment protection and life products (e.g. Sunrise, PostFinance)",
+     "capabilities": [
+      "white-label distribution",
+      "policy administration",
+      "partner APIs"
+     ]
+    }
+   ]
+  },
+  {
+   "cid": "c1278",
+   "name": "Topdown Systems",
+   "verdict": "ok",
+   "corrections": []
+  }
+ ],
+ "searches_used": 2
+}

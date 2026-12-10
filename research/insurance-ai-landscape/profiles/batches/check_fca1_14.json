@@ -1,0 +1,328 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c0311",
+   "name": "Ortec Finance",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Name, website, Rotterdam HQ, 1981 origin, size and product scope are consistent with known facts; ownership and funding are still unverified (homepage fetch blocked in this session)."
+    }
+   ]
+  },
+  {
+   "cid": "c0312",
+   "name": "OutSystems",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Boston",
+     "reason": "OutSystems' corporate HQ is Boston, Massachusetts; its press releases carry a BOSTON dateline. Portugal (Linda-a-Velha/Lisbon) is the founding and main R&D site.",
+     "source": "OutSystems press releases (PR Newswire, BOSTON dateline), from own knowledge"
+    },
+    {
+     "field": "hq_country",
+     "new_value": "United States",
+     "reason": "Goes with the Boston corporate HQ. Portugal remains the main R&D and engineering base."
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founding year, funding history (KKR/Goldman $360M in 2018; Abdiel/Tiger $150M at $9.5B in 2021), size and category are well established."
+    }
+   ]
+  },
+  {
+   "cid": "c0313",
+   "name": "Owl.co",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2018,
+     "reason": "filled gap: most sources date owl.co's founding to 2018 in Vancouver; one directory says 2017.",
+     "source": "https://biv.com/article/2021/11/vancouvers-owlco-raises-30m-help-crack-down-insurance-fraud ; https://www.insurancejournal.com/news/international/2021/11/04/640638.htm"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: about 60-80 staff at the 2021 Series B, with offices in Vancouver, Toronto, New York and Seattle; a LinkedIn-style 51-200 is the best estimate.",
+     "source": "Series B coverage (BetaKit, Carrier Management 2021-11), from own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Confirmed: $30M Series B (2021-11) led by Cota Capital with Sorenson, FUSE, Impression, Luge and Plug and Play, ~$40M raised in total, Vancouver HQ, and a focus on disability and workers' comp claims.",
+     "source": "https://www.carriermanagement.com/news/2021/11/03/228458.htm"
+    }
+   ]
+  },
+  {
+   "cid": "c0314",
+   "name": "Pace",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 56,
+     "reason": "filled gap: $10M Series A led by Sequoia (Bryan Schreier), reported by Fortune in Jan 2026, plus the $46M Series B co-led by Thrive and Sequoia on 2026-05-27, with Emergence Capital and Pruven Capital also in.",
+     "source": "https://fortune.com/2026/01/27/exclusive-pace-raises-10-million-sequoia-enterprise-ai-collides-with-insurance/ ; https://www.businesswire.com/news/home/20260527047143/en/"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "~$56M ($10M Series A led by Sequoia, Jan 2026; $46M Series B co-led by Thrive Capital and Sequoia, May 2026)",
+     "reason": "filled gap: the earlier round was a disclosed $10M Series A, not an undisclosed round.",
+     "source": "https://fortune.com/2026/01/27/exclusive-pace-raises-10-million-sequoia-enterprise-ai-collides-with-insurance/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding, product (agents for submissions, renewals, policy servicing and claims) and named customers (Prudential, Palomar, WTW) confirmed; founding year and HQ city not independently confirmed.",
+     "source": "https://www.insurtechinsights.com/pace-raises-46m-series-b-to-expand-ai-operations-platform-for-insurers/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-01",
+     "text": "Pace raised a $10M Series A led by Sequoia Capital (Bryan Schreier) for its AI agents that run insurance back-office work.",
+     "url": "https://fortune.com/2026/01/27/exclusive-pace-raises-10-million-sequoia-enterprise-ai-collides-with-insurance/"
+    },
+    {
+     "date": "2026-05-27",
+     "text": "Pace raised a $46M Series B co-led by Thrive Capital and Sequoia, with Emergence Capital and Pruven Capital. It reports more than 250,000 insurance workflows completed autonomously; customers include Prudential, Palomar and WTW.",
+     "url": "https://www.businesswire.com/news/home/20260527047143/en/"
+    }
+   ]
+  },
+  {
+   "cid": "c0315",
+   "name": "Paradigm",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "it_services",
+     "reason": "Paradigm sells clinical, people-delivered catastrophic and complex care management for workers' comp payers, not a software product. Tagging rule 7: casualty medical services vendors are tagged injury_medical_management and take ai_posture = it_services.",
+     "source": "ontology tagging_rules[6]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category, HQ (Walnut Creek) and 1991 founding are consistent with known facts; the PE sponsor and headcount are still unverified (site fetch blocked)."
+    }
+   ]
+  },
+  {
+   "cid": "c0316",
+   "name": "PartsTrader",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "Enlyte (parent of Mitchell) agreed to acquire PartsTrader, announced Dec 2025 and completed around April 2026.",
+     "source": "https://finance.yahoo.com/news/enlyte-acquire-partstrader-complementing-mitchells-160200676.html ; https://autofile.co.nz/enlyte-acquires-partstrader-"
+    },
+    {
+     "field": "parent",
+     "new_value": "Enlyte",
+     "reason": "Now owned by San Diego-based Enlyte (Mitchell, Genex, Coventry). The NZ holding company PartsTrader Markets Ltd is no longer the ultimate parent.",
+     "source": "https://www.collisionrepairmag.com/technology/article/15774484/mitchell-international-major-acquisition-enlyte-absorbing-partstrader"
+    },
+    {
+     "field": "stage",
+     "new_value": "Subsidiary/Acquired",
+     "reason": "Acquired by Enlyte (deal announced 2025-12, closed 2026)."
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Enlyte (announced Dec 2025, completed 2026); previously private NZ-origin company that raised ~US$30-40M in a 2015 share sale",
+     "reason": "Updated for the acquisition and the earlier 2015 private equity raise.",
+     "source": "https://www.repairerdrivennews.com/2015/03/05/examining-who-bought-in-on-partstraders-30m-stock-sale/"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition (by Enlyte)",
+      "date": "2025-12",
+      "leads": [
+       "Enlyte"
+      ]
+     },
+     "reason": "filled gap: the acquisition by Enlyte is the latest ownership event; deal value not disclosed.",
+     "source": "https://finance.yahoo.com/news/enlyte-acquire-partstrader-complementing-mitchells-160200676.html"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership and status are now confirmed. Founding year conflicts across sources (2004, 2005, 2010, Wellington NZ origin), so it was left blank. HQ is dual Chicago/Wellington."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-12",
+     "text": "Enlyte announced it would acquire PartsTrader to complement Mitchell's collision repair and claims software; reported as completed in 2026.",
+     "url": "https://finance.yahoo.com/news/enlyte-acquire-partstrader-complementing-mitchells-160200676.html"
+    }
+   ]
+  },
+  {
+   "cid": "c0317",
+   "name": "Patra Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "bpo_outsourcing",
+     "reason": "Patra's main revenue is people-delivered policy checking, certificates, renewals, accounting and data entry for agencies, MGAs and carriers. Tagging rule 7 sends policy and back-office outsourcing to data_it.bpo_outsourcing, which explicitly includes submission and policy-checking operations BPO. Its PatraOne/AI tooling is a secondary offering.",
+     "source": "ontology tagging_rules[6]; bpo_outsourcing includes"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "bpo_outsourcing",
+      "broker_agent_ai_sales_automation"
+     ],
+     "reason": "Primary moved to BPO; broker/agency AI (PatraOne, Patra AI) kept as the secondary."
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ, founding year, size (~3,500) and FTV Capital/SkyKnight backing are consistent with known facts."
+    }
+   ]
+  },
+  {
+   "cid": "c0318",
+   "name": "Peak3",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Rebrand from ZA Tech to Peak3 (2024), Singapore HQ, Graphene core and ZhongAn affiliation are consistent with known facts. The external investor/ownership split (ZhongAn vs SoftBank Vision Fund) and headcount are unverified, so the stage stays as given."
+    }
+   ]
+  },
+  {
+   "cid": "c0319",
+   "name": "Pegasystems",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "process_automation_lowcode_rules",
+      "contact_center_agent_assist",
+      "crm_marketing_retention"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Pega's material revenue lines beyond the platform are Customer Service (agent desktop/workflow) and Customer Decision Hub (CRM/next-best-action). The Smart Claims Engine for health payers is a smaller module, so payer_core_admin_enrollment was dropped.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company (NASDAQ: PEGA), founded 1983, HQ moved to Waltham MA in 2024, ~5,000+ staff; all well established."
+    }
+   ]
+  },
+  {
+   "cid": "c0320",
+   "name": "Perficient",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "EQT take-private (~$3.0B, closed Oct 2024), St. Louis HQ, founded 1997 and ~6,500-7,000 staff are well established."
+    }
+   ]
+  },
+  {
+   "cid": "c0321",
+   "name": "Performant Healthcare (Performant Financial Corporation)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "it_services",
+     "reason": "Performant mainly sells outsourced, contingency-fee audit and recovery services (claims audit, COB, MSP recovery, RAC) delivered by its own staff, not a licensed product. The ontology defines it_services as selling people and outsourcing, and tagging rule 7 gives people-based vendors ai_posture = it_services.",
+     "source": "ontology facets ai_posture.it_services; tagging_rules[6]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Machinify take-private (announced Aug 2025, ~$670M at $7.75/share), Plano TX HQ, founded 1976 and payment-integrity focus are well established."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-08",
+     "text": "Machinify (New Mountain Capital-backed) agreed to acquire Performant Financial for $7.75 per share in cash (~$670M), taking it private and combining it with Machinify's AI payment-integrity platform."
+    }
+   ]
+  },
+  {
+   "cid": "c0322",
+   "name": "PERILS AG",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Zurich HQ, 2009 founding, (re)insurance-industry ownership and industry loss-index role are well established."
+    }
+   ]
+  },
+  {
+   "cid": "c0323",
+   "name": "Perr&Knight",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Santa Monica HQ, 1987 founding, StateFilings.com and actuarial/filing services are consistent with known facts; current ownership not re-verified (fetch blocked)."
+    }
+   ]
+  },
+  {
+   "cid": "c0324",
+   "name": "Persistent Systems",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Listed on NSE/BSE, Pune HQ, founded 1990, ~24,000-25,000 staff (FY25); well established."
+    }
+   ]
+  },
+  {
+   "cid": "c0325",
+   "name": "Ping An Technology (Shenzhen) Co., Ltd.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "agentic_ai_digital_workforce",
+      "auto_damage_ai_estimating",
+      "conversational_voice_ai_agents"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Kept the two insurance-specific product lines (image-based auto loss assessment, AI voice robots). Dropped integration_cloud_infrastructure because Ping An Cloud mostly hosts group workloads and is not an insurance-specific offering.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership (wholly owned by Ping An Group), Shenzhen HQ and 2008 founding are well known. Headcount and how much it sells to external insurers (much of that went through the OneConnect spin-off) are uncertain."
+    }
+   ]
+  }
+ ]
+}

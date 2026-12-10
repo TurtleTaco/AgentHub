@@ -1,0 +1,240 @@
+{
+ "checks": [
+  {
+   "cid": "c0674",
+   "name": "Corestream",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0675",
+   "name": "Counterpart Health",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Clover Health subsidiary (2024 launch), Counterpart Assistant (ex-Clover Assistant) licensed to MA plans and provider groups, and the tagging as clinical AI licensed to plans all fit what is known. Employee count and whether it has its own HQ separate from Clover's Franklin, TN office are unverified.",
+     "source": "general knowledge; Clover Health public disclosures"
+    }
+   ]
+  },
+  {
+   "cid": "c0676",
+   "name": "Covenir",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0677",
+   "name": "Coverflow",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0678",
+   "name": "CoverForce",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Confirmed: $13M Series A in March 2025 led by Insight Partners, with Nyca Partners and QED Investors also involved; CB Insights puts total funding at $18M. The company is described as commercial quote-and-bind API and carrier-agency connectivity infrastructure, which matches the primary and secondary categories.",
+     "source": "https://www.prnewswire.com/news-releases/coverforce-secures-13-million-in-series-a-funding-led-by-insight-partners-to-build-infrastructure-and-connectivity-between-insurance-carriers-and-agencies-302392405.html ; https://www.cbinsights.com/company/coverforce-1/financials"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-03",
+     "text": "CoverForce raised a $13M Series A led by Insight Partners, with Nyca Partners participating, to expand engineering and carrier-agency connectivity infrastructure; Insight VP Sophie Beshar joined the board.",
+     "url": "https://www.insightpartners.com/ideas/coverforce-secures-13-million-in-series-a-funding-led-by-insight-partners-to-build-infrastructure-and-connectivity-between-insurance-carriers-and-agencies/"
+    }
+   ]
+  },
+  {
+   "cid": "c0679",
+   "name": "CoverMyMeds",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Facts are well established: Columbus, OH; founded 2008; acquired by McKesson in 2017 (~$1.1B upfront); ePA network and real-time benefit check. The ontology's pharmacy_benefit_tech category explicitly includes prescription prior auth and real-time benefit networks.",
+     "source": "general knowledge; McKesson 2017 acquisition announcement"
+    }
+   ]
+  },
+  {
+   "cid": "c0680",
+   "name": "Covr Financial Technologies",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0681",
+   "name": "COVR Global",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0682",
+   "name": "Creatio",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Facts match known record: Boston HQ; founded 2002 as Terrasoft; $68M Series A (2021, Volition) plus $200M Series B (June 2024, Sapphire Ventures) at a ~$1.2B valuation. Horizontal no-code CRM/BPM platform, so horizontal_enterprise with the CRM category as primary is consistent with tagging rule 6.",
+     "source": "general knowledge; Creatio June 2024 Series B announcement"
+    }
+   ]
+  },
+  {
+   "cid": "c0683",
+   "name": "Creative Virtual",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "London HQ, 2003 founding, privately held, and the V-Person/V-Portal conversational AI and knowledge products are consistent with the company's known profile. The employee bin is unverified.",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0684",
+   "name": "Cropin",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Bengaluru HQ, 2010 founding, ~$20M Series C (ABC World Asia) and ~$14M round led by Google and JSW Ventures are consistent with known record; crop-insurance yield/acreage intelligence fits crop_agri_microinsurance. Date of the latest round and cumulative total not verified (insurers are a minority of Cropin's agribusiness customer base).",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0685",
+   "name": "CUBE",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "London HQ, 2011 founding, Hg investment in 2024, and the 2024 acquisitions of Thomson Reuters Regulatory Intelligence and Oden Insurance Services (US state insurance regulatory content) all match the known record. A cross-financial-services RegTech is correctly tagged horizontal_enterprise with regulatory_change_grc.",
+     "source": "general knowledge; CUBE 2024 acquisition announcements"
+    }
+   ]
+  },
+  {
+   "cid": "c0686",
+   "name": "Curacel",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_decision_document_ai",
+      "payment_integrity_fwa",
+      "embedded_insurance_iaas"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; the profile had four categories. Health-claims fraud/FWA for HMOs maps to payment_integrity_fwa (claims_fraud_analytics excludes health payer FWA). Auto fraud is a feature of Curacel Auto rather than a separate product, so claims_fraud_analytics is dropped. Curacel Grow (embedded insurance APIs) is kept as a distinct product line.",
+     "source": "ontology.json tagging_rules[0], claims_fraud_analytics excludes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Lagos HQ, ~$1M pre-seed (2021) plus $3M seed (Jan 2023, led by Atlantica Ventures), and the health/auto claims AI plus embedded insurance offering match known coverage. The founding year and employee bin are unverified.",
+     "source": "general knowledge; TechCrunch coverage of Jan 2023 seed"
+    }
+   ]
+  },
+  {
+   "cid": "c0687",
+   "name": "Custom Software Solutions Inc.",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0688",
+   "name": "Cyberscout",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Facts match known record: Scottsdale, AZ; founded 2003 as IDT911; acquired by Sontiq in 2020; Sontiq acquired by TransUnion for $638M (closed Dec 2021). The white-label identity-theft and breach-response fulfilment that insurers bundle into policies is post-loss service delivery, so claims_tpa_adjusting_services is a defensible tag.",
+     "source": "general knowledge; TransUnion 2021 Sontiq acquisition release"
+    }
+   ]
+  },
+  {
+   "cid": "c0689",
+   "name": "Cyberwrite",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0690",
+   "name": "Daffodil Health",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Confirmed: $16.3M Series A in February 2026 led by Flare Capital Partners, with LRVHealth and Maverick Ventures; total ~$20.9M; San Francisco based. The platform lets payors and TPAs bring out-of-network repricing and pre-pay payment integrity in-house, which matches payment_integrity_fwa.",
+     "source": "https://www.businesswire.com/news/home/20260217231553/en/ ; https://www.flarecapital.com/insight/investing-in-daffodil-health"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-02-17",
+     "text": "Daffodil Health raised a $16.3M Series A led by Flare Capital Partners, with LRVHealth and Maverick Ventures, to scale out-of-network repricing and pre-pay payment integrity for health plans and TPAs nationally; total funding is ~$20.9M.",
+     "url": "https://www.businesswire.com/news/home/20260217231553/en/Daffodil-Health-Raises-%2416.3M-Series-A-to-Break-Health-Plans-Reliance-on-Percent-of-Savings-Middlemen"
+    }
+   ]
+  },
+  {
+   "cid": "c0691",
+   "name": "Daisy Intelligence",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Toronto HQ, 2003 founding and the autonomous AI claims-fraud product match the known record, and the ontology lists Daisy as a claims_fraud_analytics example. Funding and headcount are unverified.",
+     "source": "general knowledge; ontology.json claims_fraud_analytics examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0692",
+   "name": "Damco Solutions",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Plainsboro, NJ HQ; founded 1996; privately held IT services/BPO firm (~2,000 staff, mostly in India) that owns the InsureEdge core. The it_services posture with SI primary and core/BPO secondaries is consistent with rule 7.",
+     "source": "general knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0693",
+   "name": "Danlaw",
+   "verdict": "ok",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Novi, MI HQ; founded 1980; privately held automotive electronics firm supplying OBD-II telematics devices and a connected-vehicle data platform for UBI and fleet programs. Correctly tagged telematics_connected_mobility (telematics hardware and data providers).",
+     "source": "general knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 2
+}

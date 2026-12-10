@@ -1,0 +1,389 @@
+{
+ "checks": [
+  {
+   "cid": "c0136",
+   "name": "ECHO Health, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1997,
+     "reason": "filled gap: ECHO Health was founded in 1997 in Westlake, Ohio",
+     "source": "https://www.cbinsights.com/company/echo-health"
+    },
+    {
+     "field": "primary_category",
+     "new_value": "payer_data_exchange_clearinghouses",
+     "reason": "ECHO's main business is health plan and TPA payments to providers (virtual card, ACH, EOP payment hub). The ontology explicitly excludes payer-to-provider payment networks from billing_payments_disbursements and routes them to payer_data_exchange_clearinghouses. P&C claim disbursement is a secondary line.",
+     "source": "ontology core_admin_billing.billing_payments_disbursements excludes; https://www.prnewswire.com/news-releases/rectangle-health-and-echo-health-forge-strategic-partnership-to-revolutionize-payer-payments-for-healthcare-providers-302521372.html"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_data_exchange_clearinghouses",
+      "billing_payments_disbursements"
+     ],
+     "reason": "Reordered so the primary (payer-to-provider payments) comes first; P&C/TPA claim disbursements stay as the secondary",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "lines",
+     "new_value": [
+      "health_medical",
+      "workers_comp",
+      "personal_auto",
+      "commercial_pc"
+     ],
+     "reason": "ECHO's P&C business is mostly medical provider payments for workers' comp and auto medical claims. Homeowners property disbursement is not a material offering.",
+     "source": "own knowledge of ECHO's P&C/workers' comp provider-payment offering"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding year, HQ and business model are confirmed. Ownership, headcount and funding are still unknown.",
+     "source": "https://www.cbinsights.com/company/echo-health"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-02-12",
+     "text": "HealthEdge and ECHO Health partner to simplify healthcare payments between payers and providers",
+     "url": "https://echohealthinc.com/news"
+    },
+    {
+     "date": "2025-08-06",
+     "text": "Rectangle Health and ECHO Health partner; Rectangle's PayerSync automates the deposit of ECHO payer payments into provider bank accounts via API",
+     "url": "https://hitconsultant.net/2025/08/06/rectangle-health-echo-health-partner-to-automate-claims-payments/"
+    }
+   ]
+  },
+  {
+   "cid": "c0137",
+   "name": "Edifecs",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "payer_data_exchange_clearinghouses",
+     "reason": "Edifecs' core franchise is health-plan EDI transaction management and interoperability (Smart Trading/XEngine, FHIR APIs, encounter data submission). The profile's own focus leads with interoperability, and Cotiviti positioned the deal around Edifecs' data exchange/interoperability. Risk adjustment is a material secondary, not the main problem solved.",
+     "source": "Cotiviti-Edifecs acquisition announcement (Jan 2025); ontology health_payer_ops.payer_data_exchange_clearinghouses includes 'EDI networks, interoperability and FHIR APIs'"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_data_exchange_clearinghouses",
+      "risk_adjustment_quality",
+      "prior_auth_utilization_management"
+     ],
+     "reason": "Reordered to match the corrected primary",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founding year, HQ, parent and acquisition date are well established",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-01",
+     "text": "Cotiviti (Veritas Capital, with new KKR investment) announced the acquisition of Edifecs, combining payment accuracy, risk adjustment and quality with Edifecs' interoperability and encounter platforms",
+     "url": ""
+    }
+   ]
+  },
+  {
+   "cid": "c0138",
+   "name": "EIS Group",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Name, HQ, founding year, kind and category are consistent with the ontology (EIS Group is listed as an example in group_insurance_core_admin). Total funding is still disputed across aggregators.",
+     "source": "ontology group_benefits.group_insurance_core_admin examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0139",
+   "name": "Employee Navigator",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Growth equity: $34M from JMI Equity (Jan 2021); acquired Spectrum Equity-backed Ease (Apr 2023); $100M minority round from existing investors JMI Equity and Spectrum Equity (Aug 2025), used to fund a $120M tender offer",
+     "reason": "There was no 2022 'investor consortium' round. The rounds were the 2021 JMI growth round, the 2023 Ease acquisition (which brought in Spectrum) and the 2025 $100M round.",
+     "source": "https://www.businesswire.com/news/home/20210112005105/en/Employee-Navigator-Raises-34-Million-in-Growth-Equity-Financing; https://www.businesswire.com/news/home/20230404005819/en/Employee-Navigator-Announces-Acquisition-of-Ease; https://coverager.com/employee-navigator-completes-100-million-funding-round/"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 134,
+     "reason": "filled gap: disclosed equity is $34M (Jan 2021, JMI) plus $100M (Aug 2025, JMI and Spectrum). Ease's own pre-merger funding is excluded.",
+     "source": "https://www.businesswire.com/news/home/20210112005105/en/Employee-Navigator-Raises-34-Million-in-Growth-Equity-Financing; https://www.jmi.com/?p=5006"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "$134M disclosed ($34M growth equity 2021 + $100M minority round 2025)",
+     "reason": "filled gap",
+     "source": "https://www.businesswire.com/news/home/20250804784823/en"
+    },
+    {
+     "field": "kind",
+     "new_value": "ai_enabled_incumbent",
+     "reason": "In Sept 2025 this established ben-admin vendor acquired Velocity Benefits' AI plan-building software and launched major AI initiatives. That is material AI added to an existing product.",
+     "source": "https://www.businesswire.com/news/home/20250923712901/en/Employee-Navigator-Announces-AI-Technology-Acquisition-and-Launch-of-Major-AI-Initiatives-Ahead-of-Open-Enrollment"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Funding history, the Ease acquisition and scale (195,000+ companies, 5,000+ brokers) are confirmed by press releases",
+     "source": "https://www.businesswire.com/news/home/20250923712901/en"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "AI plan builder (Velocity Benefits technology)",
+     "description": "AI plan-building software acquired from Velocity Benefits in Sept 2025 and being integrated into the Employee Navigator platform for brokers",
+     "capabilities": [
+      "AI benefits plan building",
+      "broker workflow automation"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-08-04",
+     "text": "Employee Navigator completes a $100M minority funding round from existing investors JMI Equity and Spectrum Equity, funding a $120M tender offer for existing shareholders",
+     "url": "https://www.businesswire.com/news/home/20250804784823/en"
+    },
+    {
+     "date": "2025-09-23",
+     "text": "Employee Navigator acquires Velocity Benefits' AI plan-building software and launches major AI initiatives; platform now serves 195,000+ companies and 5,000+ brokers",
+     "url": "https://www.businesswire.com/news/home/20250923712901/en/Employee-Navigator-Announces-AI-Technology-Acquisition-and-Launch-of-Major-AI-Initiatives-Ahead-of-Open-Enrollment"
+    }
+   ]
+  },
+  {
+   "cid": "c0140",
+   "name": "Empyrean Benefit Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Securian Financial from FTV Capital (announced Nov 25, 2019; terms undisclosed); operates independently of Securian",
+     "reason": "Acquisition date was missing ('not confirmed'). Securian announced the deal in Nov 2019.",
+     "source": "https://businesswire.com/news/home/20191125005624/en/Securian-Financial-Strengthens-Position-Employee-Benefits-Market"
+    },
+    {
+     "field": "founded",
+     "new_value": 2006,
+     "reason": "filled gap: Securian/Empyrean releases describe Empyrean as founded in 2006",
+     "source": "https://www.businesswire.com/news/home/20230322005145/en/Securian-Financial-subsidiary-acquires-employee-communication-and-engagement-platform"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "501-1000",
+     "reason": "filled gap: about 600 employees at the 2019 acquisition and 700+ in 2023 (Houston HQ, Nashville, Minneapolis)",
+     "source": "https://www.businesswire.com/news/home/20230322005145/en"
+    },
+    {
+     "field": "employees_approx",
+     "new_value": 700,
+     "reason": "filled gap: 700+ employees per the March 2023 release",
+     "source": "https://www.businesswire.com/news/home/20230322005145/en"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ownership, acquisition date, HQ, founding year and size are confirmed",
+     "source": "https://www.startribune.com/securian-to-acquire-a-houston-based-employee-benefits-enrollment-company/565492712/"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Enspire employee communication & engagement",
+     "description": "Employee benefits communication and engagement platform (Austin, TX), acquired by Empyrean in March 2023",
+     "capabilities": [
+      "benefits communication",
+      "employee engagement"
+     ]
+    }
+   ]
+  },
+  {
+   "cid": "c0241",
+   "name": "KPMG",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "London",
+     "reason": "Since the 2020 restructuring, the network's coordinating entity is KPMG International Limited, an English private company limited by guarantee (it replaced the Swiss KPMG International Cooperative). Amstelveen is the legacy operational base. This also matches how the Deloitte and PwC profiles in this dataset are recorded.",
+     "source": "KPMG International Limited legal structure (kpmg.com/governance); own knowledge"
+    },
+    {
+     "field": "hq_country",
+     "new_value": "United Kingdom",
+     "reason": "See hq_city",
+     "source": "KPMG International Limited legal structure"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "it_services_si",
+      "actuarial_consulting_advisory"
+     ],
+     "reason": "financial_regulatory_reporting is for IFRS 17/LDTI sub-ledger and reporting products. Under tagging rule 7, KPMG's IFRS 17 and finance-transformation work is people-based implementation and advisory, already covered by it_services_si and actuarial_consulting_advisory.",
+     "source": "ontology tagging_rules (IT services, SIs, BPO); finance_compliance.financial_regulatory_reporting includes"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Well-known firm: founded 1987 (Peat Marwick/KMG merger), about 275k staff",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0242",
+   "name": "Kyndryl",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_approx",
+     "new_value": 73000,
+     "reason": "Headcount fell from about 90k at the 2021 spin-off to about 80k (FY2024) and about 73k (FY2025, March 2025). The 10001+ bin is unchanged.",
+     "source": "Kyndryl FY2025 annual report (10-K); own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company; spin-off date, HQ and listing are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0243",
+   "name": "Kyruus Health",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founding year (2010), Boston HQ and the HealthSparq and Epion acquisitions are consistent. The investor and funding detail (Francisco Partners as lead, total raised) could not be verified.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0244",
+   "name": "League",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Toronto HQ, 2014 founding and the $95M Series C (June 2021, TDM Growth Partners) are consistent. Total raised is not filled because the figures are uncertain.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0245",
+   "name": "LexisNexis Risk Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "RELX division, Alpharetta HQ, product lines and category (consumer/driver/vehicle data, where LNRS is an ontology example) are correct",
+     "source": "ontology underwriting_pc.personal_lines_consumer_vehicle_data examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0246",
+   "name": "Liberate",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "The $50M Series B (Oct 2025, Battery Ventures, about $300M valuation) and about $72M total are consistent with coverage. The founding year was not independently verified.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0247",
+   "name": "LightBox",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category and PE ownership are plausible. HQ (Irvine versus New York) and current sponsor detail could not be verified in this pass.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0248",
+   "name": "Likewize",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Brightstar heritage (founded 1997) and the device-protection admin category are correct. The details of the Oct 2024 Genstar transaction could not be verified in this pass.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0249",
+   "name": "LTIMindtree",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public L&T subsidiary; Mumbai HQ, the 2022 merger and headcount (about 84-86k) are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0250",
+   "name": "Lumera",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "pensions_retirement_admin",
+     "reason": "The ontology lists Lumera as an example in pensions_retirement_admin, and examples must not span two categories. Lumera's growth (Ai-London, AxyWare, ITM pensions data, Acuity) is centred on pension and retirement-scheme administration and data.",
+     "source": "ontology life_annuity.pensions_retirement_admin examples"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "pensions_retirement_admin",
+      "la_policy_admin"
+     ],
+     "reason": "Reordered to match the corrected primary; the life PAS stays as the secondary",
+     "source": "ontology tagging_rules"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Monterro ownership and the Stockholm HQ are consistent. The founding year (Itello heritage) and headcount are not verified.",
+     "source": "own knowledge"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

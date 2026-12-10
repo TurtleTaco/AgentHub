@@ -1,0 +1,246 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c1845",
+   "name": "Abacus Insights",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (Boston, founded 2017, payer data platform, Series B $35M 2020 + Series C 2022) are consistent across trackers; a claimed 2025 $100M Goldman round turned out to be Federato, not Abacus, so funding stays as profiled",
+     "source": "https://www.venturecapitaljournal.com/abacus-insights-pulls-in-35m-series-b/ ; https://www.cbinsights.com/company/abacus-insights/financials"
+    }
+   ]
+  },
+  {
+   "cid": "c1847",
+   "name": "Accuserve Solutions",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1852",
+   "name": "ActiveProspect",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Name, website, Austin HQ, 2004 founding and TrustedForm/LeadConduit products are well established; ownership and funding still unverified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1867",
+   "name": "Agger",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "parent",
+     "new_value": "Dimensa (Evertec)",
+     "reason": "Dimensa (then controlled by TOTVS with B3) bought 100% of Agger in June 2025 for R$260M; Evertec then completed its acquisition of Dimensa in April 2026, so the ultimate parent is now Evertec, not TOTVS/B3",
+     "source": "https://www.baguete.com.br/noticias/dimensa-compra-agger-por-r-260-milhoes ; https://revistaapolice.com.br/2026/09/quiver-e-agger-se-unem-em-nova-plataforma-da-dimensa/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Dimensa (TOTVS/B3 JV) June 2025 for R$260M; Dimensa itself acquired by Evertec (closed April 2026)",
+     "reason": "Adds deal value and the 2026 change of control at Dimensa",
+     "source": "https://itforum.com.br/?p=9604474 ; https://revistaapolice.com.br/2026/09/quiver-e-agger-se-unem-em-nova-plataforma-da-dimensa/"
+    },
+    {
+     "field": "unique_angle",
+     "new_value": "Major Brazilian multicálculo network (40+ insurers) now combined with Quiver inside Dimensa, owned by Evertec",
+     "reason": "Parent changed from TOTVS to Evertec in 2026; multicálculo connects 40+ insurers",
+     "source": "https://revistaapolice.com.br/2026/09/quiver-e-agger-se-unem-em-nova-plataforma-da-dimensa/"
+    },
+    {
+     "field": "founded",
+     "new_value": 1994,
+     "reason": "filled gap: Revista Apolice deal coverage says Agger was founded in 1994",
+     "source": "https://revistaapolice.com.br/2025/06/ampliando-sua-atuacao-dimensa-adquire-plataforma-agger/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ownership chain, founding year and product scope confirmed by several Brazilian trade sources",
+     "source": "https://revistaapolice.com.br/2025/06/ampliando-sua-atuacao-dimensa-adquire-plataforma-agger/"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Dimensa ONE (Quiver + Agger)",
+     "description": "Combined platform for small and mid-size Brazilian brokers that merges Quiver brokerage management with Agger multicálculo (40+ insurers, 15 lines), launched 2026",
+     "capabilities": [
+      "comparative rating",
+      "broker management",
+      "policy management"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-06",
+     "text": "Dimensa (TOTVS/B3) agrees to buy 100% of Agger for R$260M, its sixth and largest acquisition, putting Agger alongside Quiver in its insurance unit",
+     "url": "https://www.baguete.com.br/noticias/dimensa-compra-agger-por-r-260-milhoes"
+    },
+    {
+     "date": "2026-04",
+     "text": "Evertec completes acquisition of Dimensa, which becomes Agger's new parent",
+     "url": "https://revistaapolice.com.br/2026/09/quiver-e-agger-se-unem-em-nova-plataforma-da-dimensa/"
+    },
+    {
+     "date": "2026-09",
+     "text": "Dimensa launches ONE, unifying Quiver and Agger technology for small and mid-size brokers",
+     "url": "https://revistaapolice.com.br/2026/09/quiver-e-agger-se-unem-em-nova-plataforma-da-dimensa/"
+    }
+   ]
+  },
+  {
+   "cid": "c1876",
+   "name": "ALE Solutions",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1879",
+   "name": "All Web Leads, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2005,
+     "reason": "filled gap: All Web Leads is widely profiled as founded in 2005 in Austin, Texas",
+     "source": "own knowledge (company profiles)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Name, website, Austin HQ, founding year and lead/live-transfer business are consistent; ownership and size unverified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1880",
+   "name": "Allcat Claims Service",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1881",
+   "name": "Allianz Partners",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "auto_claims_supply_chain",
+      "embedded_insurance_iaas",
+      "warranty_protection_admin"
+     ],
+     "reason": "The tagging rules allow at most two secondary categories. travel_pet_niche_personal is dropped: Allianz Travel is risk-bearing travel cover distributed through travel and airline partners, which the niche-lines rule assigns to embedded_insurance_iaas, not a travel admin platform licensed to carriers",
+     "source": "ontology tagging_rules 1 and 11"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Allianz SE unit formed 2013 as Allianz Worldwide Partners (renamed Allianz Partners), Saint-Ouen HQ, about 20k+ staff: all well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1891",
+   "name": "AOK Systems GmbH",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Captive AOK core-system house in Bonn with SAP-based oscare is well established; founding year and headcount not verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1896",
+   "name": "Arbitration Forums, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Not-for-profit inter-company arbitration utility, Tampa, origins in 1943, E-Subro Hub: all well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1900",
+   "name": "Arete Incident Response",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1901",
+   "name": "Arine",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2017,
+     "reason": "filled gap: Arine (CEO and co-founder Yoona Kim, PharmD) was founded in San Francisco in 2017",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ, founding and product are solid; round-by-round amounts not independently verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1908",
+   "name": "ATI Restoration",
+   "verdict": "out_of_scope",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1989,
+     "reason": "filled gap: ATI Restoration was founded in 1989 in Southern California (Anaheim HQ). Verdict out_of_scope: ATI is a self-performing restoration and remediation contractor, and the ontology's exclusion rule leaves remediation contractors untagged unless they license technology; it licenses none",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1914",
+   "name": "Autonomize AI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Austin HQ, 2022 founding and June 2025 $28M Series A (Valtruis-led, Cigna Ventures participating) for payer UM/prior-auth agents are consistent with launch coverage",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1915",
+   "name": "AUTOonline",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Neuss-based salvage and residual-value exchange founded 1996, majority-acquired by Solera in 2009: well established",
+     "source": "own knowledge"
+    }
+   ]
+  }
+ ]
+}

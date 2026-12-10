@@ -1,0 +1,300 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c0091",
+   "name": "Coherent",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "rating_product_configuration"
+     ],
+     "reason": "process_automation_lowcode_rules is not a separate product: Spark is one spreadsheet-to-API product modelling engine, and the low-code front ends are features of it. rating_product_configuration explicitly covers spreadsheet-to-API product modelling and excludes generic rules engines (process_automation_lowcode_rules). The tagging rules allow secondaries only for distinct named products.",
+     "source": "ontology.json category includes/excludes; tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category, buyers and the 2022 Series B (USD 75M, Maverick) fit known facts; founding year and current headcount could not be verified (company site unreachable from this session)."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0092",
+   "name": "Comarch S.A.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Taken private in 2024: tender offer by the Filipiak family, CVC Capital Partners Fund IX and Anna Prokop (launched July 2024, final price PLN 332.20/share) reached about 98% of capital; squeeze-out completed 4 Dec 2024 (bidders hold 100%); EGM in Dec 2024 voted to delist from WSE",
+     "reason": "Makes the take-private timeline precise: the tender completed and the squeeze-out finished in Dec 2024, so the company is no longer a listed company with a pending offer.",
+     "source": "https://biznes.pap.pl/wiadomosci/firmy/comarch-it-parties-now-hold-100-pct-companys-shares-following-compulsory-buyout ; https://www.bloomberg.com/news/articles/2024-07-17/cvc-capital-partners-in-bid-to-buyout-and-delist-polish-software-company-comarch"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founding year (1993), HQ Krakow, headcount of about 6,500 and the 2024 take-private are all confirmed."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2024-12",
+     "text": "Filipiak family and CVC Capital Partners Fund IX completed the squeeze-out of Comarch minority shareholders (100% ownership), and shareholders voted to delist from the Warsaw Stock Exchange.",
+     "url": "https://biznes.pap.pl/wiadomosci/firmy/comarch-it-shareholders-vote-delist-company-warsaw-stock-exchange"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0093",
+   "name": "Compart",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "DocBridge output and document management is cross-industry and line-agnostic (banks, utilities, insurers). The facet definition says to leave lines empty when the product is genuinely line-agnostic; the listed lines are arbitrary.",
+     "source": "ontology.json line_of_business facet def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Böblingen HQ, 1992 founding, privately held founder-owned status and DocBridge product line are well established."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0094",
+   "name": "Conduent Incorporated",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public company (Nasdaq: CNDT), Florham Park NJ, spun off from Xerox in 2017, 10001+ staff. Tagging as payer core admin plus BPO follows tagging rule 7. The Strataware/casualty aliases are stale (see news) and do not affect the categories."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2024",
+     "text": "Conduent sold its Casualty Claims Solutions business (Strataware workers' comp and auto bill review) to MedRisk for about USD 240M. The profile's aliases 'Conduent (Strataware)' and 'Conduent Casualty Claims Solutions (Strataware)' and the ontology example under medical_bill_review_casualty_networks are therefore stale and should point to MedRisk."
+    },
+    {
+     "date": "2025",
+     "text": "Conduent disclosed a January 2025 cybersecurity incident that disrupted client government-services operations. Later breach notifications put the number of affected individuals at about 10.5 million."
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0095",
+   "name": "ConnectureDRX",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Brookfield WI HQ, 1999 founding and the Francisco Partners take-private are consistent with known facts. Headcount and the current website domain (connecture.com vs connecturedrx.com) could not be verified. The primary category follows the rule that agent-facing Medicare quoting goes to life_new_business_distribution."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0096",
+   "name": "Conning",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Hartford HQ, 1912 founding and the Generali acquisition from Cathay Life (agreed 2024, completed 2025, with Cathay taking a stake in Generali Investments Holding) are consistent with known facts. The GEMS ESG maps to reserving_capital_modelling per the category includes."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0097",
+   "name": "ControlExpert",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "Majority owned by Allianz: Allianz X and Allianz Germany agreed in March 2020 to buy a majority stake from General Atlantic (majority holder since May 2017) and other shareholders; company keeps its brand and operational autonomy",
+     "reason": "The profile said Allianz acquired its stake around 2017. In fact General Atlantic bought the majority in 2017, and Allianz X took it over in 2020.",
+     "source": "https://www.allianz.com/en/press/news/financials/stakes_investments/200309_Allianz-X-to-invest-in-ControlExpert.html ; https://www.unquote.com/dach/official-record/3018574/general-atlantic-exits-controlexpert-to-allianz-x"
+    },
+    {
+     "field": "parent",
+     "new_value": "Allianz (majority stake held via Allianz X and Allianz Germany since 2020)",
+     "reason": "Gives the vehicle and year of the Allianz majority stake.",
+     "source": "https://www.allianz.com/en/press/news/financials/stakes_investments/200309_Allianz-X-to-invest-in-ControlExpert.html"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "501-1000",
+     "reason": "filled gap: about 800 employees reported at the 2020 Allianz X deal (auditing about 10M claims a year), which is the 501-1000 bin.",
+     "source": "https://www.unquote.com/dach/official-record/3018574/general-atlantic-exits-controlexpert-to-allianz-x"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Langenfeld HQ, 2002 founding, Allianz ownership and the motor claims auditing focus are confirmed."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0098",
+   "name": "Convey Health Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Fort Lauderdale HQ, the June 2021 NYSE IPO and the 2022 TPG take-private are correct. The founding year could not be verified, so it stays a gap."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0099",
+   "name": "Convista Consulting AG",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Cologne HQ, 1999 founding, the SAP for Insurance practice and Faktor Zehn ownership are consistent with known facts. The current ownership structure (stage Growth/PE) and the exact headcount bin could not be verified."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0100",
+   "name": "Convr",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Still independent and active in late 2025, with no acquisition reported. Series B stage and about USD 18M total funding confirmed by Tracxn. Schaumburg IL HQ confirmed. Tracxn gives the founding year as 2016, against 2015 here (the company started as Datacubes), so it is left unchanged.",
+     "source": "https://tracxn.com/d/companies/convr/__o5-kbdb9vPUFANph_CqAX2Hbw5k5Ib8rtz1GqSrZV38"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-12",
+     "text": "Zurich North America expanded its relationship with Convr AI to raise underwriting efficiency with the Convr underwriting workbench.",
+     "url": "https://www.reinsurancene.ws/zurich-north-america-enhances-underwriting-efficiency-with-convr-ai/"
+    },
+    {
+     "date": "2025",
+     "text": "Convr added agentic workflow agents to its underwriting workbench (referral, declination, financial analyst and underwriting authority agents).",
+     "url": "https://insurtech.ffnews.com/newsarticle/insurtech/convr-ai-ushers-in-the-new-year-with-significant-underwriting-workbench-enhancements/"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "Convr underwriting AI agents",
+     "description": "Agentic workflow agents inside the workbench for referrals, declinations, financial analysis and underwriting authority checks.",
+     "capabilities": [
+      "agentic_workflow",
+      "genai_copilot"
+     ]
+    }
+   ]
+  },
+  {
+   "cid": "c0101",
+   "name": "Copart, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Dallas HQ (moved from California in 2012), founded 1982, Nasdaq CPRT (IPO 1994), more than 10,000 employees, salvage auctions for insurers. All correct."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0102",
+   "name": "Corlytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Regulatory change monitoring and policy management are line-agnostic, and the listed lines (life, annuities, commercial P&C) are arbitrary. The facet definition says to leave lines empty for line-agnostic products.",
+     "source": "ontology.json line_of_business facet def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Dublin HQ, 2013 founding and the Clausematch and SparQ acquisitions are consistent with known facts. Funding rounds are undisclosed. Most customers are banks, though it also sells to insurers."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0103",
+   "name": "CorVel Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Fort Worth HQ (moved from Irvine), founded 1987, Nasdaq CRVL (IPO 1991), about 5,000 employees. Tagging as a TPA with managed care and the CareMC Edge platform is correct per tagging rule 7."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0104",
+   "name": "Cotality",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "CoreLogic rebranded as Cotality in March 2025. Irvine CA HQ, Stone Point and Insight take-private (about USD 6B, closed June 2021) and the property data, cat model and claims estimating lines are all correct."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-03",
+     "text": "CoreLogic rebranded as Cotality, unifying its property data, insurance (RCT, Navigate cat modelling, Symbility claims) and mortgage businesses under the new name."
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0105",
+   "name": "Cotiviti, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "South Jordan UT HQ, formed in 2014 (iHealth Technologies and Connolly), owned by Veritas Capital, and KKR's 50% co-control stake (2024, about USD 10.5B valuation) are correct. Categories match payment integrity, risk adjustment and quality, and Edifecs interoperability."
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  }
+ ]
+}

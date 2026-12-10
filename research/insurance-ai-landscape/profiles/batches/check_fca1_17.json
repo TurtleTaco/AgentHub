@@ -1,0 +1,354 @@
+{
+ "checks": [
+  {
+   "cid": "c0356",
+   "name": "Rising Medical Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 1999,
+     "reason": "filled gap: incorporated February 1999 (grew out of founder Jason Beans' 1996 consulting firm BND Operations)",
+     "source": "https://www.wikipedia.org/wiki/Rising_Medical_Solutions"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: aggregators report ~167-173 employees (Top Workplaces 167 US employees, Built In 173)",
+     "source": "https://www.builtinchicago.org/company/rising-medical-solutions"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Privately held, founder-led (CEO Jason Beans); no disclosed outside equity",
+     "reason": "filled gap: no institutional funding rounds found",
+     "source": "https://www.builtinchicago.org/company/rising-medical-solutions"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core facts (Chicago HQ, 1999, bill review/casualty focus, ~170 staff) now corroborated"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0357",
+   "name": "Riskonnect",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Atlanta HQ, 2007 founding, PE ownership and RMIS/claims-admin positioning consistent with known facts; employee bin and investor split not independently re-verified (fetches blocked)"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0358",
+   "name": "RxSense",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Boston HQ, PBM-platform plus SingleCare positioning consistent; headcount and Parthenon deal terms not independently re-verified"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0359",
+   "name": "S&P Global Sustainable1",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2021,
+     "reason": "filled gap: S&P Global launched the Sustainable1 unit in 2021 (The Climate Service/Climanomics folded in after its Jan 2022 acquisition)",
+     "source": "own knowledge (S&P Global press materials)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Business-unit status, parent and product set (Climanomics, Trucost, ESG Scores) are well known"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0360",
+   "name": "Safelite Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "buyers",
+     "new_value": [
+      "carrier_pc",
+      "tpa_adjuster"
+     ],
+     "reason": "embedded_partner is defined as non-insurance brands distributing/administering insurance; Safelite Solutions' non-carrier clients are fleets and rental companies that self-insure glass claims, which the ontology maps to tpa_adjuster (self-insured for claims)",
+     "source": "ontology buyer facet definitions"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership chain (Safelite Group, Belron, D'Ieteren-controlled) and glass-claims-administration role are well established"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0361",
+   "name": "Sagility",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "bpo_outsourcing",
+      "payment_integrity_fwa",
+      "prior_auth_utilization_management"
+     ],
+     "reason": "Tagging rule allows at most two secondary categories; member/provider engagement services are contact-centre outsourcing already covered by bpo_outsourcing, so care_management_member_engagement is dropped",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Listing, EQT ownership, 2021 HGS carve-out and BirchAI ownership solid; HQ city is ambiguous across sources (CB Insights: Westminster, CO; Indeed: Atlanta, GA)"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "Acquired BroadPath Healthcare Solutions (US payer operations outsourcing); contributed to Q3 FY26 revenue growth.",
+     "url": "https://www.cbinsights.com/company/sagility"
+    },
+    {
+     "date": "2026-06-11",
+     "text": "Announced acquisition of CareSeed, a US healthcare analytics firm specialising in NCQA-certified HEDIS quality reporting, medical record review and chart abstraction for health plans.",
+     "url": "https://www.indeed.com/cmp/Sagility-1/about"
+    }
+   ]
+  },
+  {
+   "cid": "c0362",
+   "name": "Salesforce, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "crm_marketing_retention",
+      "agentic_ai_digital_workforce",
+      "contact_center_agent_assist"
+     ],
+     "reason": "Tagging rule allows at most two secondary categories; Agentforce and Service Cloud are the most material insurer offerings beyond CRM, so data_platforms_analytics_bi (Data Cloud/Tableau/Informatica) is dropped",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public-company facts (HQ, 1999 founding, 2004 IPO, ~76k staff) are well established"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-11",
+     "text": "Completed the ~$8B acquisition of Informatica, adding data integration, MDM and governance to Data Cloud/Agentforce.",
+     "url": "https://investor.salesforce.com"
+    }
+   ]
+  },
+  {
+   "cid": "c0363",
+   "name": "SambaSafety",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Denver HQ, 1998 origins, Stone Point ownership and MVR/driver-monitoring focus consistent with known facts"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0364",
+   "name": "SAP Fioneer",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "pc_core_suites",
+      "financial_regulatory_reporting",
+      "billing_payments_disbursements"
+     ],
+     "reason": "Max two secondaries; the FS-PM/FS-CM policy-claims suite is one core and is tagged once in core (rule 5), so la_policy_admin is dropped; FPSL (IFRS 17 subledger) and FS-CD are sold standalone under their own product names and stay as secondaries",
+     "source": "ontology tagging_rules[0], tagging_rules[4]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "2021 carve-out JV (Dediq ~80% / SAP ~20%), Walldorf HQ and product set are well documented"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0365",
+   "name": "SAP SE",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "financial_regulatory_reporting",
+      "process_automation_lowcode_rules",
+      "data_platforms_analytics_bi"
+     ],
+     "reason": "Max two secondaries; integration_cloud_infrastructure (BTP Integration Suite) is the least insurance-specific and is dropped",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "ERP, analytics and process platforms are genuinely line-agnostic; facet def says leave empty in that case",
+     "source": "ontology line_of_business facet def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public-company facts (Walldorf, 1972, ~108k staff, XETRA/NYSE listing) are well established"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0366",
+   "name": "Sapiens International Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "pc_core_suites",
+      "la_policy_admin",
+      "reinsurance_administration"
+     ],
+     "reason": "Max two secondaries; L&A core (ALIS) and ReinsurancePro/Master are the larger standalone lines, so financial_regulatory_reporting (StatementPro/FinancialPro) is dropped",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Advent take-private (~$2.5B, announced Aug 2025), Holon HQ, 1982 founding and product set are well documented"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0367",
+   "name": "SAS Institute Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_fraud_analytics",
+      "payment_integrity_fwa",
+      "data_platforms_analytics_bi"
+     ],
+     "reason": "Max two secondaries; SAS Viya as a horizontal ML/analytics platform and health FWA are more material to insurers than the bank-centric Model Risk Management product, so ai_governance_model_risk is dropped",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Cary NC HQ, 1976 founding, private self-funded status (IPO still not completed) well established"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0368",
+   "name": "SAS Institute Inc.",
+   "verdict": "duplicate",
+   "duplicate_of_cid": "c0367",
+   "corrections": [],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0369",
+   "name": "Scalepoint Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "TSS (Constellation Software) acquisition of Scalepoint on 2 Dec 2025 confirmed; Scalepoint continues as an independent company"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-12-02",
+     "text": "Total Specific Solutions (Constellation Software group) acquired Scalepoint; terms undisclosed, Scalepoint continues as an independent SaaS company.",
+     "url": "https://app.mergerlinks.com/transactions/2025-12-02-scalepoint-a-s"
+    }
+   ]
+  },
+  {
+   "cid": "c0370",
+   "name": "Sedgwick",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_tpa_adjusting_services",
+      "absence_disability_leave",
+      "injury_medical_management"
+     ],
+     "reason": "Max two secondaries; field loss adjusting delivered as a service is explicitly excluded from property_claims_estimating and belongs to claims_tpa_adjusting_services, so property_claims_estimating is dropped",
+     "source": "ontology tagging_rules[0]; property_claims_estimating excludes"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Secondary / significant investment",
+      "date": "2024-02",
+      "leads": [
+       "Altas Partners"
+      ]
+     },
+     "reason": "filled gap: Altas Partners investment announced February 2024 at ~$13B valuation; Carlyle remains majority owner",
+     "source": "own knowledge (Sedgwick press release, Feb 2024)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Memphis HQ, 1969 founding, Carlyle majority ownership, ~33k colleagues well established"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  }
+ ],
+ "searches_used": 3
+}

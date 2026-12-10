@@ -1,0 +1,325 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c0266",
+   "name": "Minsait",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "it_services_si",
+      "regional_midmarket_core"
+     ],
+     "reason": "Indra Group agreed in December 2025 to sell its BPO business to Teknei, so insurance BPO is no longer a material Minsait offering. The 'Insurance BPO and managed services' product is now stale.",
+     "source": "https://www.indragroup.com/cms-content/2025/12/251202-PR-BPO-Indra-Group.pdf"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts verified: parent Indra Group, Madrid HQ, brand launched 2016, 10001+ staff even after the BPO and MBC carve-outs.",
+     "source": "https://www.indragroup.com/cms-content/2026/05/260528-PR-Indra-Group-MBC-Waterland.pdf"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-12",
+     "text": "Indra Group agreed to sell its BPO business (previously part of the Minsait perimeter) to Teknei.",
+     "url": "https://www.indragroup.com/cms-content/2025/12/251202-PR-BPO-Indra-Group.pdf"
+    },
+    {
+     "date": "2026-05-28",
+     "text": "Indra Group agreed to sell 100% of Minsait Business Consulting (MBC, including ALG and NAE brands, about 1,700 staff) to Waterland Private Equity. Indra keeps the rest of Minsait.",
+     "url": "https://www.indragroup.com/cms-content/2026/05/260528-PR-Indra-Group-MBC-Waterland.pdf"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0267",
+   "name": "Mitchell International, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts verified: founded 1946, San Diego HQ, part of Enlyte (Stone Point/KKR). No sale or spin-off of Mitchell reported through 2026.",
+     "source": "https://www.claimsjournal.com/news/national/2025/12/18/334649.htm"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-12-18",
+     "text": "Mitchell parent Enlyte agreed to acquire PartsTrader, a collision parts procurement marketplace, to complement Mitchell's Auto Physical Damage solutions. PartsTrader keeps its own identity as a wholly owned Enlyte subsidiary.",
+     "url": "https://www.claimsjournal.com/news/national/2025/12/18/334649.htm"
+    },
+    {
+     "date": "2026-04",
+     "text": "Enlyte completed the PartsTrader acquisition. Terms were undisclosed; New Zealand media reported about $650M (unconfirmed).",
+     "url": "https://www.claimsjournal.com/news/national/2026/04/07/336713.htm"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0268",
+   "name": "Mitratech Holdings, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts consistent with public record: founded 1987, Austin HQ, Ontario Teachers' majority buyout in 2021 at about $1.5B, Acuity ELM as the ontology example for subrogation_litigation_legal_spend.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0269",
+   "name": "Moody's Analytics (insurance solutions: Barrie & Hibbert, GGY AXIS)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "primary_category",
+     "new_value": "life_actuarial_valuation_alm",
+     "reason": "The main revenue-bearing product is AXIS, a standard life and annuity actuarial valuation/projection system in North America. The profile's own buyers (life primary) and lines (life, annuities) are life-led. The economic scenario generator (reserving_capital_modelling) is the secondary product.",
+     "source": "own knowledge; ontology life_actuarial_valuation_alm includes 'life actuarial modelling and valuation systems, ALM'"
+    },
+    {
+     "field": "categories",
+     "new_value": [
+      "life_actuarial_valuation_alm",
+      "reserving_capital_modelling",
+      "financial_regulatory_reporting"
+     ],
+     "reason": "Reordered to match the new primary. ESG and RiskIntegrity remain secondaries.",
+     "source": "ontology tagging_rules (primary = main revenue-bearing product)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership and products verified (B&H acquired 2011, GGY/AXIS acquired 2015). This is a composite of two acquired units (B&H Edinburgh, founded c.1999; GGY Toronto), so founded and headcount cannot be stated for one entity. Note: c0270 (Moody's RMS) carries several of this profile's aliases (AXIS, RiskIntegrity), which should move here.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0270",
+   "name": "Moody's RMS",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: RMS founded 1988, Newark CA HQ, acquired by Moody's from DMGT in September 2021 for about $2.0B, catastrophe_models primary (the ontology example). Data hygiene note: aliases 'Moody's (RiskIntegrity, AXIS, Grid)', 'Moody's Analytics (AXIS)' and 'Moody's Analytics (AXIS, RiskIntegrity)' belong to c0269, not this cat-model profile. It is not a duplicate: these are separate product lines.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0271",
+   "name": "Mphasis Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: formed 2000, Bengaluru HQ, NSE/BSE listed, Blackstone-controlled since 2016, about 31,000 staff, owns Wyde Wynsure.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0272",
+   "name": "mPulse",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "Filled gap: mPulse (about 150 pre-deal) plus HealthTrio and Decision Point after the December 2023 combination is consistent with LinkedIn's 201-500 band. This is an estimate.",
+     "source": "own knowledge (LinkedIn company size band)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Category, buyer and 2023 HealthTrio/Decision Point combination are solid. Equity raised and exact HQ (Encino, Los Angeles) could not be verified: mpulse.com is not reachable from this environment.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0273",
+   "name": "msg systems ag (msg group)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "regional_midmarket_core",
+      "la_policy_admin",
+      "it_services_si"
+     ],
+     "reason": "The tagging rules allow at most two secondary categories. Dropped financial_regulatory_reporting: msg global solutions' SAP-for-Insurance finance/IFRS 17 work is mainly implementation, already covered by it_services_si. The core suite (msg.Insurance Suite) and life PAS (msg.Life Factory) are the distinct products.",
+     "source": "ontology tagging_rules rule 1"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: founded 1980, Ismaning HQ, privately held, more than 10,000 employees, steward of the SAP-origin policy management suite.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0274",
+   "name": "Munich Re (Münchener Rückversicherungs-Gesellschaft AG)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "climate_hazard_data_analytics",
+      "life_underwriting_evidence_automation",
+      "rating_product_configuration"
+     ],
+     "reason": "Dropped mga_program_enablement for two reasons. Munich Re Digital Partners provides risk capacity, and the rules tag only a reinsurer's licensed technology, not its risk-bearing. The rules also allow at most two secondary categories. Kept LRI (primary), ALLFINANZ/alitheia and realytix zero (the ontology example for rating_product_configuration).",
+     "source": "ontology tagging_rules rules 1 and 14"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: founded 1880, Munich HQ, DAX-listed, about 43,000 staff. Licensed products are correctly identified.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0275",
+   "name": "myMatrixx",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Parent chain (Express Scripts 2017, Cigna/Evernorth 2018), Tampa HQ and category (workers' comp PBM in medical_bill_review_casualty_networks, an ontology example) are solid. Founded year and headcount remain unverified.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0276",
+   "name": "Nagarro SE",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: founded 1996, Munich HQ, Frankfurt-listed since the December 2020 Allgeier spin-off, about 18,000 staff, IT services firm.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0277",
+   "name": "Najm for Insurance Services",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_tpa_adjusting_services",
+      "telematics_connected_mobility",
+      "claims_systems_fnol_intake"
+     ],
+     "reason": "The tagging rules allow at most two secondary categories. Dropped auto_claims_supply_chain: vehicle inspection is ancillary. Accident attendance and liability determination (primary), motor accident data services and the digital accident-reporting app are the distinct offerings.",
+     "source": "ontology tagging_rules rule 1"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2007, Riyadh HQ, insurer ownership and role are solid. Headcount not verified, and the 'Non-profit/Mutual' stage is approximate (it is a for-profit closed joint-stock company owned by insurers).",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0278",
+   "name": "NantHealth, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "NaviNet is still operated by NantHealth in 2025, with no sale, deregistration or bankruptcy found. OTC status after the 2023 Nasdaq delisting is consistent. Headcount and current HQ were not re-verified.",
+     "source": "https://www.businesswire.com/news/home/20250121064635/en/NantHealth%C2%AE-Offers-New-NaviNet%C2%AE-AllPayer-Subscription-Packages-Now-With-Electronic-Claim-Submission"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-01-21",
+     "text": "NantHealth launched new NaviNet AllPayer subscription packages, adding electronic claim submission.",
+     "url": "https://www.businesswire.com/news/home/20250121064635/en/NantHealth%C2%AE-Offers-New-NaviNet%C2%AE-AllPayer-Subscription-Packages-Now-With-Electronic-Claim-Submission"
+    }
+   ],
+   "added_products": []
+  },
+  {
+   "cid": "c0279",
+   "name": "National Insurance Crime Bureau (NICB)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: formed 1992 from the NATB and ICPI merger, member-funded not-for-profit, about 1,200 members, fraud_data_consortia primary (ontology example). HQ is now Oak Brook IL (formerly Des Plaines).",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  },
+  {
+   "cid": "c0280",
+   "name": "National Insurance Producer Registry (NIPR)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Kansas City, Missouri",
+     "reason": "Clarified state: NIPR is co-located with the NAIC in Kansas City, Missouri, not Kansas City, Kansas.",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: founded 1996, NAIC non-profit affiliate, producer_licensing_compensation primary (ontology example), products correct.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [],
+   "added_products": []
+  }
+ ]
+}

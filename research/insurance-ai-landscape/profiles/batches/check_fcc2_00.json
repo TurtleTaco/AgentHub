@@ -1,0 +1,280 @@
+{
+ "searches_used": 2,
+ "checks": [
+  {
+   "cid": "c0904",
+   "name": "INTX Insurance Software",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Austin",
+     "reason": "filled gap: CB Insights and Insurance Business list INTX headquarters in Austin, Texas (hq_country United States confirmed)",
+     "source": "https://www.cbinsights.com/company/intx-insurance-software"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ, buyers and product scope confirmed by 2025-2026 press; founding year conflicts across sources (2020 vs 2024) and headcount only given as fewer than 80",
+     "source": "https://www.insurancebusinessmag.com/us/annual-guides/core-systems-and-policy-administration-568089.aspx"
+    }
+   ],
+   "added_products": [
+    {
+     "name": "INTX ReinsureConnect",
+     "description": "Cloud-native reinsurance system launched at ITC Vegas, October 2025",
+     "capabilities": [
+      "ceded and assumed reinsurance administration"
+     ]
+    },
+    {
+     "name": "INTX Insurance Operating System (InsurOS)",
+     "description": "Unified control layer spanning policy, capital, reinsurance and financial performance for specialty P&C insurers, MGAs, reinsurers and captives",
+     "capabilities": [
+      "policy administration",
+      "reinsurance",
+      "financial performance"
+     ]
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-05",
+     "text": "INTX officially launched in North America with an end-to-end policy management solution and no implementation cost",
+     "url": "https://businesswire.com/news/home/20250528545768/en/INTX-Insurance-Software-Officially-Launches-in-North-America-With-End-to-End-Policy-Management-Solution-and-No-Implementation-Cost"
+    },
+    {
+     "date": "2025-10",
+     "text": "INTX launched INTX ReinsureConnect, a cloud-native reinsurance system, at ITC Vegas",
+     "url": "https://www.businesswire.com/news/home/20251013041462/en/"
+    },
+    {
+     "date": "2026",
+     "text": "Customer wins: SWBC replacing its legacy PAS with INTX; Bermuda-based Xitus selected INTX for run-off, LPT and captive operations",
+     "url": "https://www.businesswire.com/news/home/20260218485259/en"
+    }
+   ]
+  },
+  {
+   "cid": "c0905",
+   "name": "iNube Software Solutions",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0906",
+   "name": "Inveda",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0907",
+   "name": "InvoiceCloud",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2009,
+     "reason": "filled gap: InvoiceCloud was founded in 2009 in Braintree, Massachusetts (later part of EngageSmart, taken private by Vista Equity Partners in Jan 2024)",
+     "source": "own knowledge (InvoiceCloud company about page)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ, ownership (EngageSmart/Vista, Jan 2024), category and buyers are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0908",
+   "name": "Invoke",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "XBRL/Solvency II regulatory and tax reporting is line-agnostic; ontology says leave lines empty when the product is genuinely line-agnostic (commercial_pc in particular is unsupported)",
+     "source": "ontology facet line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Paris HQ and Regnology acquisition consistent with own knowledge; founding year and headcount not verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0909",
+   "name": "Inworx",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0910",
+   "name": "Irys",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2021,
+     "reason": "filled gap: press coverage describes Irys as Tampa-based, founded 2021; seed rounds of $3.5M (Aug 2023) and $12.5M (Oct 2025), both led by Markd, confirm the profile's funding fields",
+     "source": "https://coverager.com/irys-raises-12-5-million/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ, founding year, both funding rounds and lead investor verified in press",
+     "source": "https://www.reinsurancene.ws/irys-insurtech-completes-3-5m-seed-funding-round-led-by-markd/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-10",
+     "text": "Irys raised a $12.5M seed round led by Markd with Deepwork Capital, Florida Opportunity Fund, Ansay & Associates, HICO Ventures and JMG Capital; supports brokerages and MGAs with close to $1B in written premium",
+     "url": "https://ffnews.com/newsarticle/funding/investors-back-irys-insurtech-with-12-5-million-to-reinvent-insurance-software/"
+    }
+   ]
+  },
+  {
+   "cid": "c0911",
+   "name": "ISIS Papyrus",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: ISIS Papyrus (founded 1988 by Max J. Pucher) is a mid-size founder-owned software firm with offices in Europe, the US and Asia; LinkedIn-style bin 201-500",
+     "source": "own knowledge (LinkedIn company page)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "HQ, founding year, ownership, horizontal CCM posture and categories are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0912",
+   "name": "iSoftStone Information Technology (Group) Co., Ltd.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "IT services / SI offering for banks and insurers is line-agnostic; the specific lines (life, personal_auto, health_medical) are not supported by any line-specific product",
+     "source": "ontology facet line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Beijing HQ, 2001 founding, SZSE ChiNext 301236 listing (2022) and earlier NYSE listing are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0913",
+   "name": "Itiliti Health",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0914",
+   "name": "IXT (OneDegree Group)",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0915",
+   "name": "J.D. Power",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Troy MI HQ, 1968 founding, Thoma Bravo majority ownership since 2019 and vehicle valuation/Autovista product set are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0916",
+   "name": "J.P. Morgan Payments",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Business unit of JPMorgan Chase; InstaMed ownership and insurer payments offering are well established",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0917",
+   "name": "JAVLN",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0918",
+   "name": "Jenesis Software",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Lenoir NC small-agency AMS vendor (JenesisNow) consistent with own knowledge; founding year and headcount not verified",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1069",
+   "name": "Penstock Group",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1070",
+   "name": "Pentation Analytics",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c1071",
+   "name": "PeppercornAI",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Cardiff HQ, Pipr product and funding figures (GBP 1.8M 2022 + GBP 3.25M 2024, ~USD 6.3M) are internally consistent; 2025-2026 status not re-verified (web fetch unavailable)",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1072",
+   "name": "Percayso Inform",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding rounds and Cazana acquisition consistent with own knowledge; HQ city and headcount not re-verified (web fetch unavailable)",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c1073",
+   "name": "Perceptiviti Data Solutions",
+   "verdict": "ok",
+   "corrections": []
+  }
+ ]
+}

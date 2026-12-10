@@ -1,0 +1,325 @@
+{
+ "checks": [
+  {
+   "cid": "c0046",
+   "name": "Bevaya (formerly Roots Automation)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series B",
+      "amount_usd_m": 22.2,
+      "date": "2024",
+      "leads": [
+       "Harbert Growth Partners"
+      ]
+     },
+     "reason": "filled gap: Series B of $22.2M led by Harbert Growth Partners was announced in 2024 (date missing from profile)",
+     "source": "own knowledge (2024 trade-press coverage of Roots Automation Series B)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Rebrand confirmed: Bevaya replaces the Roots platform and is the go-forward company brand, serving carriers, brokers and TPAs across underwriting, claims and policy servicing on InsurGPT; 3+ functions so agentic_ai_digital_workforce primary is correct. Funding total is aggregator-based.",
+     "source": "https://martechseries.com/?p=400978 ; https://www.prnewswire.com/news-releases/roots-announces-rebrand-a-bold-new-vision-for-the-future-of-ai-302411766.html"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "Roots Automation announced a rebrand to Roots, dropping 'Automation' and repositioning around AI agents",
+     "url": "https://www.prnewswire.com/news-releases/roots-announces-rebrand-a-bold-new-vision-for-the-future-of-ai-302411766.html"
+    },
+    {
+     "text": "Launched Bevaya, an insurance AI agent platform powered by InsurGPT that replaces the Roots platform and becomes the company's brand; claims 115+ production AI deployments at large carriers, brokers and TPAs",
+     "url": "https://martechseries.com/?p=400978"
+    }
+   ]
+  },
+  {
+   "cid": "c0047",
+   "name": "Bitsight",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 400,
+     "reason": "filled gap: about $150M in VC rounds 2011-2016 (Menlo-led Series B, GGV-led Series C, Warburg Pincus-led $60M Series D) plus Moody's $250M in 2021 comes to about $400M in disclosed equity",
+     "source": "own knowledge (Bitsight funding history; aggregators list ~$400M total)"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "~$400M (VC ~$150M 2011-2016 + $250M Moody's 2021)",
+     "reason": "filled gap: makes the text match the numeric total",
+     "source": "own knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts (founded 2011, Boston HQ, Moody's $250M at ~$2.4B in 2021, Cybersixgill acquisition 2024) are well established. Category, horizontal_enterprise posture and cyber line are correct.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0048",
+   "name": "Bizagi",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Bizagi is a horizontal low-code/BPM platform; its insurance accelerators (claims, underwriting, policy servicing) are generic workflows, not built for life or commercial P&C. The facet definition says to leave lines empty when the product is line-agnostic.",
+     "source": "ontology line_of_business facet def; Bizagi positioning"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 1989 (Bogota origins) and horizontal_enterprise / process_automation_lowcode_rules tagging are correct per tagging rule 6. HQ shown as Chalfont St Peter UK (LinkedIn-style listing). Ownership and funding are undisclosed, so the 'Unknown' stage stands.",
+     "source": "own knowledge; ontology tagging_rules"
+    }
+   ]
+  },
+  {
+   "cid": "c0049",
+   "name": "blau direkt",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: the blau direkt group (Lubeck broker pool plus technology arm) is reported at roughly 300-500 staff",
+     "source": "own knowledge (approximate; German trade press)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 1998 in Lubeck, Warburg Pincus majority-backed, and Ameise/Simplr broker software are consistent. Borderline scope: it is a broker pool (intermediary), but it licenses its own broker management software and insurer data interfaces to brokers, so it stays in agency_broker_management.",
+     "source": "own knowledge; ontology tagging_rules (risk-bearing/intermediary entities tagged only for licensed technology)"
+    }
+   ]
+  },
+  {
+   "cid": "c0050",
+   "name": "Bold Penguin",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Verified: American Family closed the Bold Penguin acquisition in February 2021. Bold Penguin stays a Columbus, Ohio subsidiary under its own brand, and no later divestiture was found. comparative_rating_quote_bind primary matches the ontology example.",
+     "source": "https://insurancejournal.com/news/national/2021/02/16/601435.htm"
+    }
+   ]
+  },
+  {
+   "cid": "c0051",
+   "name": "bolttech",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Singapore HQ, 2020 founding, and the Series C ($147M final close in June 2025 at ~$2.1B, led by Dragon Fund) are consistent. Primary embedded_insurance_iaas and secondary warranty_protection_admin fit niche-line rule 11. The $690M total is a reported figure; equity-only estimates are lower.",
+     "source": "own knowledge"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-06",
+     "text": "bolttech closed its Series C at $147M (led by Dragon Fund), valuing the company at about $2.1B"
+    }
+   ]
+  },
+  {
+   "cid": "c0052",
+   "name": "Boost Insurance",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: Boost is a small insurance-infrastructure company with roughly 50-100 staff",
+     "source": "own knowledge (approximate)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2017, New York, insurance-as-a-service: consistent. NOTE: the alias 'boost.ai' is wrong and should be removed. boost.ai is an unrelated Norwegian conversational-AI vendor, and merging the two would corrupt dedupe.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0053",
+   "name": "Bottomline Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1989, Portsmouth NH, Thoma Bravo take-private (~$2.6B, closed May 2022): correct. Legal Spend Management is the ontology example for subrogation_litigation_legal_spend. The Paymode secondary is a cross-industry B2B payments network and only marginally an insurer disbursement product.",
+     "source": "own knowledge; ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0054",
+   "name": "Bravura Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2004,
+     "reason": "filled gap: Bravura Solutions was formed in 2004 by consolidating wealth/life administration software businesses; ASX-listed 2006, later Ironbridge-owned, re-listed 2016",
+     "source": "own knowledge (Bravura corporate history)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Sydney HQ, ASX: BVS, Sonata/Garradin/Midwinter products and pensions_retirement_admin primary (matches the ontology example) are correct.",
+     "source": "own knowledge; ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0055",
+   "name": "BriteCore",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2009,
+     "reason": "filled gap: BriteCore began as IWS (Intuitive Web Solutions), founded in Springfield, MO by Phil Reynolds around 2009",
+     "source": "own knowledge"
+    },
+    {
+     "field": "stage",
+     "new_value": "Growth/PE",
+     "reason": "filled gap: growth-equity backed. Radian Capital $13M (2018), $47.5M led by Warburg Pincus (Jul 2019, with Radian and WCF Mutual), $20M led by Warburg Pincus (2021).",
+     "source": "https://warburgpincus.com/?p=12001 ; https://britecore.com/resources/britecore-receives-13-million-growth-equity-investment-from-radian-capital ; https://www.cbinsights.com/company/britecore/financials"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Growth equity: Radian Capital $13M (2018); Warburg Pincus-led $47.5M (2019); Warburg Pincus-led $20M (2021, Series C per CB Insights)",
+     "reason": "filled gap",
+     "source": "https://www.sbj.net/stories/insurance-software-firm-receives-47m-investment,64682 ; https://coverager.com/?p=127492"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 90,
+     "reason": "filled gap: the company said total funding passed $70M after the 2019 round; the later $20M Warburg-led round brings it to about $90M",
+     "source": "https://coverager.com/britecore-receives-47-5m-of-growth-capital-led-by-warburg-pincus/ ; https://coverager.com/?p=127492"
+    },
+    {
+     "field": "total_raised_text",
+     "new_value": "~$90M (>$70M through 2019 + $20M 2021)",
+     "reason": "filled gap",
+     "source": "same as above"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Growth round (Series C per CB Insights)",
+      "amount_usd_m": 20,
+      "date": "2021",
+      "leads": [
+       "Warburg Pincus"
+      ]
+     },
+     "reason": "filled gap: most recent disclosed round",
+     "source": "https://www.cbinsights.com/company/britecore/financials ; https://coverager.com/?p=127492"
+    },
+    {
+     "field": "employees_bin",
+     "new_value": "201-500",
+     "reason": "filled gap: BriteCore has roughly 200-300 staff (LinkedIn-scale estimate)",
+     "source": "own knowledge (approximate)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "HQ and funding verified by search. Founding year and headcount are from knowledge. regional_midmarket_core primary matches the ontology example.",
+     "source": "web search results above"
+    }
+   ]
+  },
+  {
+   "cid": "c0056",
+   "name": "Broadridge Financial Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "2007 ADP spin-off, NYSE: BR, Lake Success NY HQ, ~15k employees: correct. ccm_documents_esign with horizontal_enterprise posture follows tagging rule 6.",
+     "source": "own knowledge"
+    }
+   ]
+  },
+  {
+   "cid": "c0057",
+   "name": "Broadspire",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_tpa_adjusting_services",
+      "absence_disability_leave",
+      "injury_medical_management"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Medical bill review is bundled into Broadspire's managed-care offering, while disability/absence and medical (case) management are distinct service lines, so medical_bill_review_casualty_networks is dropped.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Crawford & Company subsidiary (acquired 2006 from Platinum Equity). it_services posture and claims_tpa_adjusting_services primary follow tagging rule 7.",
+     "source": "own knowledge; ontology tagging_rules"
+    }
+   ]
+  },
+  {
+   "cid": "c0058",
+   "name": "bswift",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Chicago HQ, founded 1996, Aetna/CVS ownership 2014-2024, then Francisco Partners carve-out: consistent. benefits_admin_enrollment primary matches the ontology example.",
+     "source": "own knowledge; ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0059",
+   "name": "Businessolver",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "West Des Moines HQ, founded 1998, Vista Equity majority investment 2017: correct. benefits_admin_enrollment primary matches the ontology example.",
+     "source": "own knowledge; ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0060",
+   "name": "Cambridge Mobile Telematics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "MIT spin-out founded 2010 in Cambridge MA; SoftBank Vision Fund $500M (Dec 2018) at >$1B valuation; TrueMotion acquired 2021. telematics_connected_mobility primary matches the ontology example.",
+     "source": "own knowledge; ontology examples"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

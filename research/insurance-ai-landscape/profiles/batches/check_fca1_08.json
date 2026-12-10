@@ -1,0 +1,311 @@
+{
+ "checks": [
+  {
+   "cid": "c0121",
+   "name": "DigitalOwl",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition",
+      "date": "2025-10",
+      "amount_usd_m": 200,
+      "leads": [
+       "Datavant"
+      ],
+      "note": "Agreement announced 2025-09-25, closed 2025-10-08; Calcalist reported price above $200M (otherwise undisclosed)"
+     },
+     "reason": "Deal closed 8 Oct 2025 (announced 25 Sep 2025); Calcalist reported a price of more than $200M",
+     "source": "https://www.businesswire.com/news/home/20251008646025/en/Datavant-Completes-Acquisition-of-DigitalOwl ; https://www.calcalistech.com/ctechnews/article/r11jpiz3ll"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Datavant (announced Sep 2025, closed Oct 2025; reported >$200M), combined with Datavant's Ontellus records-retrieval unit; previously Series A (2022) + RGA strategic investment",
+     "reason": "Replaces the 'per CB Insights' wording with the confirmed announcement and close dates",
+     "source": "https://www.businesswire.com/news/home/20250925927307/en/Datavant-to-Acquire-DigitalOwl-Powering-Faster-Smarter-Medical-Data-Reviews"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Core facts and the acquisition are confirmed by press releases"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-09-25",
+     "text": "Datavant agreed to acquire DigitalOwl; Calcalist put the price above $200M. DigitalOwl is to be combined with Datavant's Ontellus records-retrieval business for insurance and legal medical-record review.",
+     "url": "https://www.businesswire.com/news/home/20250925927307/en/Datavant-to-Acquire-DigitalOwl-Powering-Faster-Smarter-Medical-Data-Reviews"
+    },
+    {
+     "date": "2025-10-08",
+     "text": "Datavant completed its acquisition of DigitalOwl.",
+     "url": "https://www.businesswire.com/news/home/20251008646025/en/Datavant-Completes-Acquisition-of-DigitalOwl"
+    }
+   ]
+  },
+  {
+   "cid": "c0122",
+   "name": "Digitide Solutions Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Demerger from Quess, 2025 listing and Bengaluru HQ match known facts. The founding year of the demerged entity was not verified (could not fetch digitide.com)."
+    }
+   ]
+  },
+  {
+   "cid": "c0123",
+   "name": "Diligenta Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "bpo_outsourcing",
+      "pensions_retirement_admin"
+     ],
+     "reason": "Diligenta sells outsourced administration, run by its own people on its parent TCS's BaNCS platform; the platform is TCS's product, not Diligenta's. la_policy_admin excludes 'L&A outsourcing without a proprietary platform (data_it.bpo_outsourcing)', and tagging rule 7 sends policy outsourcing to bpo_outsourcing. Pension administration outsourcing stays as a secondary.",
+     "source": "ontology la_policy_admin excludes; tagging_rules[6]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "TCS ownership, Peterborough HQ and 2005 formation from the Pearl Group operations are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0124",
+   "name": "Docusign, Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public-company facts (HQ, 2003 founding, about 6.8k staff, April 2018 IPO of about $629M) are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0125",
+   "name": "Doxee S.p.A.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Modena HQ, 2001 founding and December 2019 Euronext Growth Milan (ex-AIM Italia) listing match known facts. Recent corporate events (2025-2026) could not be checked because the site fetch was blocked."
+    }
+   ]
+  },
+  {
+   "cid": "c0126",
+   "name": "Doxim Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "GI Partners ownership, Markham HQ and the Striata combination match known facts. Employee count and founding year were not verified (doxim.com fetch blocked)."
+    }
+   ]
+  },
+  {
+   "cid": "c0127",
+   "name": "Drips",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "employees_bin",
+     "new_value": "51-200",
+     "reason": "filled gap: LinkedIn lists Drips at 51-200 employees, Akron OH (24 N High St)",
+     "source": "https://linkedin.com/company/drips"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Growth equity from Accel-KKR (July 2021) and Blue Venture Fund (Oct 2021), amounts undisclosed; debt facilities from Wells Fargo Capital Finance (Aug 2021) and CIBC Innovation Banking (2024)",
+     "reason": "Adds dates: Accel-KKR in July 2021, Blue Venture Fund in Oct 2021, CIBC growth financing (debt) in 2024",
+     "source": "https://businesswire.com/news/home/20210728005609/en/Drips-Receives-Significant-Strategic-Growth-Investment-from-Accel-KKR ; https://innovationbanking.cibc.com/en/news/deal/cibc-innovation-banking-provides-growth-capital-to-drips-holdings-llc"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Akron HQ, investors and headcount confirmed. Founding year is reported as 2014 (LinkedIn, CB Insights) but some sources say 2016. Equity amounts are undisclosed."
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2024",
+     "text": "CIBC Innovation Banking provided growth financing (debt) to Drips Holdings, LLC; amount undisclosed.",
+     "url": "https://innovationbanking.cibc.com/en/news/deal/cibc-innovation-banking-provides-growth-capital-to-drips-holdings-llc"
+    }
+   ]
+  },
+  {
+   "cid": "c0128",
+   "name": "Duck Creek Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "pc_core_suites",
+      "reinsurance_administration",
+      "producer_licensing_compensation"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Billing is part of the core suite: pc_core_suites and billing_payments_disbursements both exclude 'billing inside a core suite', and rule 5 says not to tag the suite's modules. Reinsurance Management (ex-Effisoft) and Distribution Management are sold standalone and stay.",
+     "source": "ontology tagging_rules[0], tagging_rules[4]; billing_payments_disbursements excludes"
+    },
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 230,
+     "reason": "filled gap: $230M pre-IPO private equity round in Jan 2020 (Neuberger Berman-led consortium incl. Dragoneer, Insight Partners, Temasek); IPO in Aug 2020 then raised about $405M. Figure is from memory and was not checked against a source.",
+     "source": "Duck Creek pre-IPO financing announcement, Jan 2020 (knowledge)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Boston HQ, Vista take-private (about $2.6B, closed March 2023) and product set are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0129",
+   "name": "DXC Technology Company",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "la_policy_admin",
+      "bpo_outsourcing",
+      "claims_systems_fnol_intake"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Kept the owned insurance products (life/annuity policy admin; DXC Assure Claims, ex-RISKMASTER, sold standalone to TPAs and self-insureds, which supports the tpa_adjuster buyer and workers_comp line) and insurance BPS. Dropped generic IT outsourcing/SI (it_services_si), which is not insurance-specific; kind stays it_services.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Public-company facts (Ashburn HQ, 2017 CSC/HPE ES merger, NYSE: DXC) are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0130",
+   "name": "e2Value",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Product scope (replacement-cost valuation) matches the ontology example. Founding year, headcount and HQ town could not be verified (site fetch blocked)."
+    }
+   ]
+  },
+  {
+   "cid": "c0131",
+   "name": "EagleView Technologies",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Rochester",
+     "reason": "EagleView's recent materials put HQ at 25 Methodist Hill Drive, Rochester NY (ex-Pictometry campus), and a January 2025 press release is datelined Rochester, NY. Bellevue WA is the older (2021-2023) HQ.",
+     "source": "https://www.globenewswire.com/fr/news-release/2025/01/22/3013515/0/en/eagleview-launches-new-property-data-ecosystem.html ; https://www.cbinsights.com/company/eagleview-technologies"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "PE-owned, jointly by Clearlake Capital and Vista Equity Partners (Vista majority from 2013-2015 Pictometry/EagleView combination; Clearlake bought an equal stake in 2018). In 2025 it was negotiating an amend-and-extend of a loan maturing Aug 2025 with lenders.",
+     "reason": "Adds the 2025 debt negotiations and the joint-ownership detail",
+     "source": "https://news.bloomberglaw.com/bankruptcy-law/clearlake-backed-eagleview-lenders-in-talks-for-loan-extension"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Ownership, founding year and product set confirmed; HQ updated"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-01-22",
+     "text": "EagleView launched a new property data ecosystem (AI-derived property attributes delivered from its aerial imagery archive).",
+     "url": "https://www.globenewswire.com/fr/news-release/2025/01/22/3013515/0/en/eagleview-launches-new-property-data-ecosystem.html"
+    },
+    {
+     "date": "2025-03",
+     "text": "Clearlake/Vista-backed EagleView and its lenders were negotiating an amend-and-extend of a term loan maturing in August 2025 (Evercore advising the company, Centerview the lenders).",
+     "url": "https://news.bloomberglaw.com/bankruptcy-law/clearlake-backed-eagleview-lenders-in-talks-for-loan-extension"
+    }
+   ]
+  },
+  {
+   "cid": "c0132",
+   "name": "Earnix",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "2001 founding, $75M Insight Partners growth round (Feb 2021), 2024 Zelros acquisition and pricing/rating product suite are well established"
+    }
+   ]
+  },
+  {
+   "cid": "c0133",
+   "name": "EasySend",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "founded",
+     "new_value": 2015,
+     "reason": "filled gap: EasySend was founded in 2015 in Tel Aviv (by Tal Daskal and co-founder), per company and Crunchbase descriptions. Fairly but not fully certain; not checked against a source.",
+     "source": "knowledge (EasySend company profile / Crunchbase)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "The Series B ($55M, Feb 2022) and product scope are solid. The founding year and earlier rounds were not verified online."
+    }
+   ]
+  },
+  {
+   "cid": "c0134",
+   "name": "eBaoTech",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Shanghai HQ, 2000 founding and InsureMO / eBao GI / eBao LI products match known facts. The funding and investor history are unverified."
+    }
+   ]
+  },
+  {
+   "cid": "c0135",
+   "name": "Ebix",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "life_new_business_distribution",
+      "agency_broker_management",
+      "payer_core_admin_enrollment"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. Kept the life exchanges (WinFlex, LifeSpeed, AnnuityNet), broker/agency systems (SmartOffice, EbixEnterprise) and health administration (FACTS / EbixHealth), which match the listed health_payer buyer and health_medical line. Dropped inspection_loss_control (Ebix RCS certificate tracking), which is sold mostly to lenders and commercial insureds rather than insurers.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Johns Creek HQ, 1976 founding and 2024 acquisition out of Chapter 11 by Eraaya Lifespaces are well established"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}

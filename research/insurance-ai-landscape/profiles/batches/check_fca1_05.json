@@ -1,0 +1,410 @@
+{
+ "searches_used": 3,
+ "checks": [
+  {
+   "cid": "c0076",
+   "name": "Centauri Health Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Core identity (Scottsdale HQ, PE-backed risk adjustment/quality/eligibility vendor for health plans) consistent with knowledge; founded year, headcount and current PE owner could not be verified (company site unreachable from this session).",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0077",
+   "name": "CGI Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Montreal HQ, founded 1976, NYSE: GIB / TSX: GIB.A, ~90k+ consultants, Ratabase ownership all well established; tagging (it_services_si primary, Ratabase as rating_product_configuration secondary, BPO) is consistent with tagging rules.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0078",
+   "name": "Change Healthcare",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payer_data_exchange_clearinghouses",
+      "prior_auth_utilization_management",
+      "payment_integrity_fwa"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories; risk_adjustment_quality dropped as the smallest of the payer lines (clearinghouse/network and InterQual are the core businesses; payment integrity retained though ClaimsXten was divested to TPG/Lyric in 2022 as a deal condition).",
+     "source": "ontology tagging_rules[0]; analyst knowledge"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Acquisition by UnitedHealth Group/Optum closed Oct 2022 (~$13B incl. debt) after DOJ challenge failed; Nashville HQ; former NASDAQ: CHNG. Well documented.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-01",
+     "text": "UnitedHealth confirmed the February 2024 ALPHV/BlackCat ransomware attack on Change Healthcare exposed data of roughly 190 million people, the largest US healthcare data breach on record.",
+     "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/change-healthcare-cybersecurity-incident-frequently-asked-questions/index.html"
+    }
+   ]
+  },
+  {
+   "cid": "c0079",
+   "name": "Charles Taylor InsureTech",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "name",
+     "new_value": "CT InsureTech",
+     "reason": "Unit now trades as CT InsureTech (formerly Charles Taylor InsureTech); the ontology example also uses 'CT InsureTech (Charles Taylor InsureTech)'.",
+     "source": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    },
+    {
+     "field": "status",
+     "new_value": "acquired",
+     "reason": "In Aug 2026 Charles Taylor agreed to sell CT InsureTech to Vencora (Constellation Software's financial-services/insurance software operating group); deal reported completed 31 Oct 2026. Terms undisclosed.",
+     "source": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    },
+    {
+     "field": "parent",
+     "new_value": "Vencora (Constellation Software)",
+     "reason": "No longer owned by Charles Taylor/Lovell Minnick after the Oct 2026 sale to Vencora.",
+     "source": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Acquired by Vencora (Constellation Software) from Charles Taylor (Lovell Minnick-owned since Jan 2020 take-private); agreed Aug 2026, completed 31 Oct 2026, terms undisclosed",
+     "reason": "Ownership change in 2026.",
+     "source": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition by Vencora (Constellation Software)",
+      "date": "2026-10",
+      "leads": [
+       "Vencora"
+      ]
+     },
+     "reason": "filled gap: corporate carve-out sale is the latest ownership transaction.",
+     "source": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Ownership change confirmed via deal reports; headcount, founding year and post-deal website not verified.",
+     "source": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2026-08",
+     "text": "Charles Taylor agreed to sell CT InsureTech (formerly Charles Taylor InsureTech) to Vencora, Constellation Software's insurance/financial-services software group, and its US TPA business to AvonRisk.",
+     "url": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    },
+    {
+     "date": "2026-10",
+     "text": "Vencora completed the acquisition of CT InsureTech (reported closing 31 Oct 2026).",
+     "url": "https://dealroom.co/news/169292-vencora-acquires-charles-taylors-insurance-tech-unit-ct-insuretech/"
+    }
+   ]
+  },
+  {
+   "cid": "c0080",
+   "name": "Cheche Group Inc.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Beijing HQ, founded 2014, NASDAQ: CCG via Sep 2023 de-SPAC (Prime Impact Acquisition I) consistent with knowledge; headcount and pre-SPAC equity raised not verified. In scope as a multi-insurer auto-insurance transaction platform (lead_gen_consumer_marketplaces includes agent-led digital distribution platforms such as Huize/InsuranceDekho).",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0081",
+   "name": "CLARA Analytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Identity, Santa Clara HQ, casualty/workers' comp claims-AI focus and primary category (CLARA is an ontology example for claims_decision_document_ai) are solid; individual round sizes (Series B amount) could not be re-verified in this session.",
+     "source": "analyst knowledge; ontology examples"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0082",
+   "name": "Clarify Health Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "total_raised_usd_m",
+     "new_value": 330,
+     "reason": "filled gap: the Nov 2021 $150M Series D led by SoftBank Vision Fund 2 was reported as bringing total funding to about $330M.",
+     "source": "analyst knowledge (Clarify Health Series D announcement, Nov 2021)"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Series D",
+      "amount_usd_m": 150,
+      "date": "2021-11",
+      "leads": [
+       "SoftBank Vision Fund 2"
+      ]
+     },
+     "reason": "filled gap: added missing round date (Nov 2021).",
+     "source": "analyst knowledge (Clarify Health Series D announcement, Nov 2021)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Funding history solid; current headcount after 2023-2024 restructurings not verified.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0083",
+   "name": "Claritev Corporation",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "payment_integrity_fwa",
+      "provider_data_network_management",
+      "medical_bill_review_casualty_networks"
+     ],
+     "reason": "Profile listed four categories; tagging rule 1 allows a primary plus at most two secondaries. Kept the PHCS rental network (network-based services, a large revenue line) and the casualty network/bill-review offering that justifies the carrier_pc buyer and workers_comp line; dropped payer_data_exchange_clearinghouses (BST data analytics is a small line).",
+     "source": "ontology tagging_rules[0]; analyst knowledge of MultiPlan/Claritev segments"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "MultiPlan founded 1980, listed via Churchill Capital III (2020), rebranded Claritev in Feb 2025 with NYSE ticker CTEV; ~2.7k employees. Note: principal executive office may have moved from New York to McLean, Virginia; not verified in this session, so hq_city left unchanged.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-02",
+     "text": "MultiPlan Corporation rebranded as Claritev Corporation and changed its NYSE ticker from MPLN to CTEV, repositioning as a healthcare technology, data and insights company.",
+     "url": "https://www.claritev.com"
+    }
+   ]
+  },
+  {
+   "cid": "c0084",
+   "name": "Clearwater Analytics",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "stage_raw",
+     "new_value": "PE take-private by Permira and Warburg Pincus-led group (with Francisco Partners and Temasek) completed 25 June 2026 at $24.55/share (~$8.4B); delisted from NYSE (previously CWAN)",
+     "reason": "Confirms and adds detail: deal announced Dec 2025, closed 25 Jun 2026; ~$5.7B equity, ~$2.7B debt.",
+     "source": "https://www.permira.com/news-and-insights/announcements/clearwater-analytics-completes-84-billion-take-private-acquisition-by-permira-and-warburg-pincus"
+    },
+    {
+     "field": "lines",
+     "new_value": [],
+     "reason": "Investment accounting and statutory investment reporting are line-agnostic across life, P&C, health and reinsurance clients; ontology says leave lines empty when genuinely line-agnostic.",
+     "source": "ontology facets.line_of_business def"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Take-private completion verified via Permira announcement and trade press; Boise HQ, founded 2004.",
+     "source": "https://www.reinsurancene.ws/permira-and-warburg-pincus-led-investor-group-complete-clearwater-acquisition/"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-04",
+     "text": "Clearwater completed its acquisitions of Enfusion (~$1.5B) and Beacon Platform (~$560M), adding front-office portfolio management and risk analytics.",
+     "url": "https://clearwateranalytics.com"
+    },
+    {
+     "date": "2025-12",
+     "text": "Clearwater agreed to be taken private by a Permira and Warburg Pincus-led investor group for $24.55 per share (~$8.4B).",
+     "url": "https://finance.yahoo.com/news/permira-warburg-pincus-led-group-095634600.html"
+    },
+    {
+     "date": "2026-06-25",
+     "text": "Take-private completed; Clearwater delisted from NYSE. Francisco Partners supported the deal and Temasek participated; Goldman Sachs private credit provided the debt.",
+     "url": "https://www.permira.com/news-and-insights/announcements/clearwater-analytics-completes-84-billion-take-private-acquisition-by-permira-and-warburg-pincus"
+    }
+   ]
+  },
+  {
+   "cid": "c0085",
+   "name": "Cleva (Cleva Solutions)",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "name",
+     "new_value": "Cleva",
+     "reason": "The entity is Cleva SAS (product family Cleva / Cleva Insurance Solution); no 'Cleva Solutions' entity appears in deal coverage.",
+     "source": "https://inetum.com/en/press/anacap-enters-exclusive-negotiations-inetum-acquire-cleva-sas"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "PE-owned: AnaCap acquired Cleva SAS from Inetum (Bain Capital-owned IT services group) in a 2024 carve-out (exclusive negotiations announced Jul 2024; terms undisclosed)",
+     "reason": "Ownership now confirmed rather than 'per input'.",
+     "source": "https://inetum.com/en/press/anacap-enters-exclusive-negotiations-inetum-acquire-cleva-sas"
+    },
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "PE carve-out buyout from Inetum",
+      "date": "2024-07",
+      "leads": [
+       "AnaCap"
+      ]
+     },
+     "reason": "filled gap: AnaCap buyout of Cleva SAS from Inetum, announced 2 Jul 2024 (closing later in 2024).",
+     "source": "https://www.proskauer.com/release/proskauer-advises-anacap-on-agreement-to-acquire-cleva"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Owner and Paris HQ confirmed (CEO Rodolphe Peim; 60+ insurer and broker clients in France, Portugal and Spain); website, founding year and headcount still unknown.",
+     "source": "https://www.reinsurancene.ws/anacap-enters-exclusive-talks-to-acquire-cleva-from-inetum/"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0086",
+   "name": "Close Brothers Premium Finance",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Status as a premium finance division of Close Brothers Group plc (LSE: CBG) serving UK and Irish brokers is solid; division headcount, founding year and exact office location not verified.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0087",
+   "name": "Coforge Limited",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Noida HQ, NSE/BSE listed, renamed from NIIT Technologies in 2020, ~30k+ employees, Duck Creek/London-market practices, SLK Global and Cigniti acquisitions all consistent with knowledge.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0088",
+   "name": "Cognigy",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition by NICE",
+      "amount_usd_m": 955,
+      "date": "2025-09",
+      "leads": [
+       "NICE Ltd."
+      ]
+     },
+     "reason": "Status is acquired; last transaction is NICE's ~$955M acquisition (announced Jul 2025, completed Sep 2025), consistent with how other acquired profiles record the acquisition as last_round. Prior Series C $100M (Eurazeo, Jun 2024) remains in stage_raw.",
+     "source": "analyst knowledge (NICE press releases, Jul and Sep 2025)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Dusseldorf HQ, founded 2016, Series C 2024 and NICE acquisition 2025 well documented.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-07",
+     "text": "NICE agreed to acquire Cognigy for about $955M to add agentic conversational AI to its CXone platform.",
+     "url": "https://www.nice.com"
+    },
+    {
+     "date": "2025-09",
+     "text": "NICE completed the acquisition of Cognigy.",
+     "url": "https://www.nice.com"
+    }
+   ]
+  },
+  {
+   "cid": "c0089",
+   "name": "Cognizant Technology Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Teaneck NJ HQ, founded 1994, Nasdaq: CTSH, ~340k employees, TriZetto ownership all well established; tagging (it_services_si primary, TriZetto as payer_core_admin_enrollment, BPO) fits rules.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": []
+  },
+  {
+   "cid": "c0090",
+   "name": "Cohere Health",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Boston HQ, founded 2019, AI prior-auth focus and May 2025 $90M Series C led by Temasek consistent with knowledge; cumulative funding and current headcount not verified.",
+     "source": "analyst knowledge"
+    }
+   ],
+   "added_products": [],
+   "added_news": [
+    {
+     "date": "2025-05",
+     "text": "Cohere Health raised a $90M Series C led by Temasek to expand AI-driven prior authorization and utilization management for health plans.",
+     "url": "https://coherehealth.com"
+    }
+   ]
+  }
+ ]
+}

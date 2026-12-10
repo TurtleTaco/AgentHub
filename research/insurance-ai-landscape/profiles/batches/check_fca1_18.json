@@ -1,0 +1,293 @@
+{
+ "checks": [
+  {
+   "cid": "c0371",
+   "name": "Selerix Systems",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0372",
+   "name": "Send Technology Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Acquisition by Duck Creek Technologies (mid-July 2026, terms undisclosed) confirmed by trade press; Send stays available as a standalone product and co-founder/CEO Andy Moss leads it as GM of underwriting. Core facts (London HQ, workbench/orchestration product, buyers) are consistent.",
+     "source": "https://www.insurancejournal.com/news/national/2026/07/15/877681.htm ; https://iireporter.com/duck-creek-acquires-send/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2026-07",
+     "text": "Duck Creek Technologies acquired Send Technology Solutions (terms undisclosed). Send's underwriting orchestration engine supports more than $26B GWP and stays available standalone; co-founder and CEO Andy Moss becomes Duck Creek GM of underwriting. The deal backs Duck Creek's Agentic AI Platform and Agentic Underwriting Workbench strategy.",
+     "url": "https://www.carriermanagement.com/news/2026/07/15/290009.htm"
+    }
+   ]
+  },
+  {
+   "cid": "c0373",
+   "name": "ServiceNow",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "contact_center_agent_assist",
+      "process_automation_lowcode_rules",
+      "claims_systems_fnol_intake"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. The profile had three. Dropped conversational_voice_ai_agents because AI voice agents are a feature of the CSM/Now Assist platform, while the FSO Insurance Claims Management app and the App Engine low-code platform are separately named products.",
+     "source": "ontology tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Well-known public company (NYSE: NOW, IPO 2012). Founded 2004, Santa Clara HQ and about 26k employees (FY2024) are all correct.",
+     "source": "ServiceNow 10-K (FY2024)"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025",
+     "text": "ServiceNow agreed in March 2025 to buy Moveworks (about $2.85B), an agentic AI assistant company. The deal closed in late 2025 and Moveworks now sits inside ServiceNow's AI agent offering."
+    }
+   ]
+  },
+  {
+   "cid": "c0374",
+   "name": "Shift Technology",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "categories",
+     "new_value": [
+      "claims_fraud_analytics",
+      "claims_decision_document_ai",
+      "subrogation_litigation_legal_spend"
+     ],
+     "reason": "Tagging rule 1 allows at most two secondary categories. The profile had three. Dropped application_identity_fraud: the primary category's includes already cover 'enterprise fraud platforms spanning claims and underwriting leakage', so Underwriting Risk Detection belongs under the claims_fraud_analytics primary. Claims automation and subrogation detection remain as separately named products.",
+     "source": "ontology claims_fraud_analytics includes; tagging_rules[0]"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Funding history matches the public record: Series A (2016), Series B $28M (2017, Accel), Series C $60M (2019, Bessemer) and Series D $220M (May 2021, led by Advent International) at a valuation above $1B, for about $320M total. Founded 2014 in Paris.",
+     "source": "Shift Technology Series D press release (May 2021)"
+    }
+   ]
+  },
+  {
+   "cid": "c0375",
+   "name": "Signify Health",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "kind",
+     "new_value": "non_ai",
+     "reason": "Signify's offering is clinician-delivered in-home health evaluations and value-based care enablement services for MA plans. It is a people-based clinical services vendor with no material AI product, so it does not fit the facet definition of an AI-enabled incumbent (an established vendor that has added material AI features).",
+     "source": "ontology ai_posture facet definitions; CVS Health description of Signify Health"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "CVS Health completed the acquisition in March 2023 (about $8B, $30.50 per share). Formed in 2017 and headquartered in Dallas, both correct.",
+     "source": "CVS Health press release, 29 Mar 2023"
+    }
+   ]
+  },
+  {
+   "cid": "c0376",
+   "name": "Sinosoft Co., Ltd.",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 1996 as a Chinese Academy of Sciences spin-out, Beijing HQ, Shanghai Stock Exchange listing (603927, 2019) and 10k+ staff are all consistent with the public record.",
+     "source": "Sinosoft SSE listing documents (603927)"
+    }
+   ]
+  },
+  {
+   "cid": "c0377",
+   "name": "Sistran",
+   "verdict": "ok",
+   "corrections": []
+  },
+  {
+   "cid": "c0378",
+   "name": "Sixfold",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2023 in New York. Earlier rounds ($9.5M seed led by Bessemer, Jan 2024; $15M Series A, 2024) plus the $30M Series B add up to the stated $54.5M total. The Jan 2026 Series B lead was not independently verified in this pass.",
+     "source": "Sixfold funding announcements 2024; profile figures"
+    }
+   ]
+  },
+  {
+   "cid": "c0379",
+   "name": "Slalom",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2001, Seattle HQ, privately held consultancy with more than 10k employees, correctly tagged it_services / it_services_si.",
+     "source": "Slalom corporate information"
+    }
+   ]
+  },
+  {
+   "cid": "c0380",
+   "name": "SLK Software",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "last_round",
+     "new_value": {
+      "type": "Acquisition (majority stake)",
+      "date": "2025-10",
+      "leads": [
+       "Altimetrik",
+       "TPG"
+      ]
+     },
+     "reason": "The deal was announced 27 Jun 2025 as Altimetrik and TPG acquiring a majority stake, and completion was announced in Oct 2025. The company now trades as 'SLK, an Altimetrik company'.",
+     "source": "https://www.businesswire.com/news/home/20250627894293/en ; https://www.businesswire.com/news/home/20251024035009/en ; https://www.ey.com/en_in/technical/strategy-transactions/deal-alerts/2025/07/altimetrik-and-tpg-acquire-majority-stake-in-global-technology-services-provider-slk-software"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "Majority stake acquired by Altimetrik with TPG (announced Jun 2025, completed Oct 2025); operates as 'SLK, an Altimetrik company'; previously founder-owned",
+     "reason": "Adds the completion date and TPG's co-investor role.",
+     "source": "https://www.businesswire.com/news/home/20251024035009/en"
+    },
+    {
+     "field": "parent",
+     "new_value": "Altimetrik (TPG-backed)",
+     "reason": "TPG co-invested in the majority-stake acquisition alongside its portfolio company Altimetrik.",
+     "source": "https://www.ey.com/en_in/technical/strategy-transactions/deal-alerts/2025/07/altimetrik-and-tpg-acquire-majority-stake-in-global-technology-services-provider-slk-software"
+    },
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Acquisition verified. The '25 years' in the deal release matches founding in 2000. Bengaluru HQ and insurance-heavy services mix confirmed.",
+     "source": "https://insurance-edge.net/2025/07/02/deals-altimetrik-is-buying-slk-software/"
+    }
+   ],
+   "added_news": [
+    {
+     "date": "2025-06",
+     "text": "Altimetrik and TPG agreed to acquire a majority stake in SLK Software to create an 'AI-first engineering services' firm with more than 10,000 staff. Completion was announced in Oct 2025, and SLK now operates as 'SLK, an Altimetrik company'.",
+     "url": "https://www.businesswire.com/news/home/20250627894293/en/Altimetrik-and-SLK-Software-Join-Forces-to-Create-an-AI-First-Engineering-Services-Powerhouse"
+    }
+   ]
+  },
+  {
+   "cid": "c0381",
+   "name": "Smart Communications",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "high",
+     "reason": "Founded 2010 with London HQ. Thoma Bravo took a majority stake in 2019. Assentis (2021) and Intelledox (2022, now SmartIQ) were acquired. The CCM primary with horizontal_enterprise posture matches tagging rule 6. Note that the aliases list contains a stray pipeline artifact ('Smart Communications (Intelledox) duplicate check skip') that should be removed; aliases is not a correctable field here.",
+     "source": "Smart Communications press releases (Thoma Bravo 2019, Assentis 2021, Intelledox 2022)"
+    }
+   ]
+  },
+  {
+   "cid": "c0382",
+   "name": "Smart Data Solutions",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Eagan",
+     "reason": "Field should hold the city only. The state belongs in neither hq_city nor hq_country; the profile had 'Eagan, Minnesota'.",
+     "source": "normalisation"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Eagan HQ, health-payer claims intake/EDI focus and the Parthenon Capital PE recap (Oct 2021) are consistent. Founded year and headcount remain unverified.",
+     "source": "Parthenon Capital investment announcement (2021)"
+    }
+   ]
+  },
+  {
+   "cid": "c0383",
+   "name": "Snapsheet",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2010 in Chicago, with cloud claims, virtual appraisal and payments products. Category tags fit the ontology, which uses Snapsheet as a claims_systems_fnol_intake example. Round letter and total equity raised were not verified in this pass.",
+     "source": "ontology examples; company profile"
+    }
+   ]
+  },
+  {
+   "cid": "c0384",
+   "name": "Socotra",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "status",
+     "new_value": "active",
+     "reason": "No report of Zinnia (or anyone else) acquiring Socotra was found. Zinnia's recorded deals are Policygenius, Breathe Life (via SE2) and Ebix's North American L&A assets, which suggests the profile confused Socotra with one of these. Socotra's own latest M&A was buying Avolanta (May 2022), which became Socotra Unified Portal.",
+     "source": "Web search 'Zinnia acquires Socotra' (no matches); https://www.zinnia.com/history/ ; https://www.socotra.com/socotra-avolanta-acquisition/"
+    },
+    {
+     "field": "parent",
+     "new_value": null,
+     "reason": "The unverified 'Zinnia' parent is removed. No acquisition was found.",
+     "source": "https://www.zinnia.com/history/"
+    },
+    {
+     "field": "stage",
+     "new_value": "Series B",
+     "reason": "Independent VC-backed company. The last disclosed priced round is Series B, as the profile itself notes.",
+     "source": "profile stage_raw; https://www.cbinsights.com/company/socotra/financials"
+    },
+    {
+     "field": "stage_raw",
+     "new_value": "VC-backed (Series B); independent, no verified acquisition as of Dec 2026",
+     "reason": "Replaces the unverified acquisition claim.",
+     "source": "Web search 'Zinnia acquires Socotra' (no matches)"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2014 in San Francisco with an API-first P&C core (composable_lowcode_core, where the ontology lists Socotra as an example). Ownership status corrected. Total raised still unverified.",
+     "source": "ontology examples"
+    }
+   ]
+  },
+  {
+   "cid": "c0385",
+   "name": "Softheon",
+   "verdict": "corrected",
+   "corrections": [
+    {
+     "field": "hq_city",
+     "new_value": "Stony Brook",
+     "reason": "Field should hold the city only; the profile had 'Stony Brook, New York'.",
+     "source": "normalisation"
+    },
+    {
+     "field": "confidence",
+     "new_value": "medium",
+     "reason": "Founded 2000 (by Eugene Sayan), Stony Brook NY, with ACA, Medicaid and MA enrollment and premium billing for health plans. The payer_core_admin_enrollment primary fits. Funding figures come from CB Insights only.",
+     "source": "company profile; CB Insights"
+    }
+   ]
+  }
+ ],
+ "searches_used": 3
+}
