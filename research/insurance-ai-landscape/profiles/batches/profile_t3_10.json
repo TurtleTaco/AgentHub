@@ -1,0 +1,1412 @@
+{
+ "profiles": [
+  {
+   "cid": "c1570",
+   "name": "IDMERIT",
+   "website": "https://www.idmerit.com",
+   "status": "active",
+   "hq_city": "Carlsbad",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; no disclosed venture rounds",
+   "kind": "non_ai",
+   "focus": "Global identity, age, AML and business verification data services and APIs used by insurers at onboarding and payout.",
+   "problem": "Insurers must confirm applicants and payees are real and eligible and satisfy KYC/AML rules without manual checks or friction at quote, bind and claim payment.",
+   "differentiators": "Aggregates authoritative identity data sources across many countries behind one API, covering person, phone, document, age and business checks.",
+   "unique_angle": "Single global KYC data utility spanning identity, age and AML checks.",
+   "ai_approach": "Mainly rules and data matching against authoritative sources; limited ML in document and fraud signals.",
+   "delivery": "API and web portal (SaaS)",
+   "integrations": [
+    "Government, credit, telecom and utility identity data sources",
+    "Sanctions and PEP watchlists"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "IDMkyx identity verification platform",
+     "description": "Global KYC platform that verifies individuals against authoritative data sources through one API.",
+     "capabilities": [
+      "Identity data matching across many countries",
+      "Age verification",
+      "Phone and address verification",
+      "Configurable verification workflows"
+     ]
+    },
+    {
+     "name": "Document verification and liveness",
+     "description": "ID document authentication with selfie and liveness checks for remote onboarding.",
+     "capabilities": [
+      "ID document capture and authentication",
+      "Selfie-to-ID face matching",
+      "Liveness detection"
+     ]
+    },
+    {
+     "name": "AML and watchlist screening",
+     "description": "Sanctions, PEP and adverse-media screening bundled with identity checks.",
+     "capabilities": [
+      "Sanctions and PEP screening",
+      "Adverse media checks",
+      "Ongoing monitoring"
+     ]
+    },
+    {
+     "name": "Business verification (KYB)",
+     "description": "Verification of companies and their beneficial owners.",
+     "capabilities": [
+      "Business registry checks",
+      "Beneficial owner identification"
+     ]
+    }
+   ],
+   "primary_category": "application_identity_fraud",
+   "categories": [
+    "application_identity_fraud",
+    "sanctions_aml_screening"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.idmerit.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Product names (IDMkyx etc.) recalled from memory and need checking. Cross-industry vendor (fintech, gaming, telecom) with insurance as one vertical; founding year, headcount and funding not confirmed."
+  },
+  {
+   "cid": "c1571",
+   "name": "Imburse AG",
+   "website": "https://www.imbursepayments.com",
+   "founders": [
+    "Tony Ainsworth"
+   ],
+   "status": "acquired",
+   "parent": "Duck Creek Technologies (owned by Vista Equity Partners)",
+   "hq_country": "Switzerland",
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Duck Creek Technologies (2022)",
+   "kind": "non_ai",
+   "focus": "Cloud payments orchestration middleware linking insurers' core systems to many payment providers for premium collection and claims payouts.",
+   "problem": "Insurer cores are hard-wired to a few payment providers, so adding payment methods, markets or payout rails needs costly custom integration and reconciliation.",
+   "differentiators": "Insurance-specific, provider-agnostic single API with no-code configuration for collections and payouts across markets; now embedded natively in Duck Creek's suite.",
+   "unique_angle": "Payment-provider-agnostic orchestration layer built only for insurers.",
+   "ai_approach": "None material; rules-based payment routing, reconciliation and reporting.",
+   "delivery": "SaaS / API middleware; offered within Duck Creek OnDemand",
+   "integrations": [
+    "Duck Creek Policy, Billing and Claims",
+    "Other insurance core systems via API",
+    "Card acquirers and payment service providers",
+    "Direct debit and open banking providers",
+    "Digital wallets"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Imburse payments orchestration platform (now part of Duck Creek Payments)",
+     "description": "Single API and configuration layer to accept premium and pay claims and refunds through any connected payment provider.",
+     "capabilities": [
+      "Premium collection by card, direct debit, open banking and wallets",
+      "Claims and refund payouts",
+      "Provider routing and failover",
+      "Payment reconciliation and reporting",
+      "No-code payment journey configuration"
+     ]
+    }
+   ],
+   "primary_category": "billing_payments_disbursements",
+   "categories": [
+    "billing_payments_disbursements"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2022",
+     "text": "Duck Creek Technologies acquired Imburse AG to add payments orchestration to its P&C suite."
+    },
+    {
+     "date": "2023-03",
+     "text": "Duck Creek, including Imburse, taken private by Vista Equity Partners in a ~$2.6B deal."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.imbursepayments.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Duplicate of c1572 (Imburse Payments). Founder recalled from memory (Tony Ainsworth, CEO). Swiss HQ city and pre-acquisition funding not confirmed."
+  },
+  {
+   "cid": "c1572",
+   "name": "Imburse AG (Imburse Payments)",
+   "website": "https://www.imbursepayments.com",
+   "status": "acquired",
+   "parent": "Duck Creek Technologies (owned by Vista Equity Partners)",
+   "hq_country": "Switzerland",
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Duck Creek Technologies (2022)",
+   "kind": "non_ai",
+   "focus": "Cloud payments orchestration middleware linking insurers' core systems to many payment providers for premium collection and claims payouts.",
+   "problem": "Insurer cores are hard-wired to a few payment providers, so adding payment methods, markets or payout rails needs costly custom integration and reconciliation.",
+   "differentiators": "Insurance-specific, provider-agnostic single API with no-code configuration for collections and payouts across markets; now embedded natively in Duck Creek's suite.",
+   "unique_angle": "Payment-provider-agnostic orchestration layer built only for insurers.",
+   "ai_approach": "None material; rules-based payment routing, reconciliation and reporting.",
+   "delivery": "SaaS / API middleware; offered within Duck Creek OnDemand",
+   "integrations": [
+    "Duck Creek Policy, Billing and Claims",
+    "Other insurance core systems via API",
+    "Card acquirers and payment service providers",
+    "Direct debit and open banking providers",
+    "Digital wallets"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Imburse payments orchestration platform (now part of Duck Creek Payments)",
+     "description": "Single API and configuration layer to accept premium and pay claims and refunds through any connected payment provider.",
+     "capabilities": [
+      "Premium collection by card, direct debit, open banking and wallets",
+      "Claims and refund payouts",
+      "Provider routing and failover",
+      "Payment reconciliation and reporting",
+      "No-code payment journey configuration"
+     ]
+    }
+   ],
+   "primary_category": "billing_payments_disbursements",
+   "categories": [
+    "billing_payments_disbursements"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2022",
+     "text": "Duck Creek Technologies acquired Imburse AG to add payments orchestration to its P&C suite."
+    },
+    {
+     "date": "2023-03",
+     "text": "Duck Creek, including Imburse, taken private by Vista Equity Partners in a ~$2.6B deal."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.imbursepayments.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Duplicate of c1571 (Imburse); merge. Input kind 'ai_native' corrected to non_ai: payments middleware without material AI."
+  },
+  {
+   "cid": "c1573",
+   "name": "inca (Inca Technologies)",
+   "website": "https://www.get-inca.com",
+   "status": "active",
+   "hq_city": "Berlin",
+   "hq_country": "Germany",
+   "employees_bin": "unknown",
+   "stage": "Pre-seed/Seed",
+   "stage_raw": "Pre-seed (amount undisclosed; company calls it one of Europe's largest insurtech pre-seed rounds)",
+   "kind": "ai_native",
+   "focus": "Agentic AI systems that automate end-to-end insurance claims processing for large German insurers.",
+   "problem": "High claims volumes, manual document review and staff shortages make claims handling slow and costly for German insurers.",
+   "differentiators": "Already deployed with DAX-listed insurers; team of ex-BCG project leaders and ex-Amazon and Meta engineers pairs claims process know-how with agent engineering.",
+   "unique_angle": "Consulting-style rollout of claims AI agents inside German incumbents.",
+   "ai_approach": "LLM-based agents that read claim documents, apply coverage rules and carry out claims steps in insurer systems.",
+   "delivery": "Deployed AI agents (enterprise software with implementation)",
+   "integrations": [
+    "Insurer claims systems at German incumbents"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Germany",
+    "DACH"
+   ],
+   "products": [
+    {
+     "name": "inca claims AI agents",
+     "description": "Agentic AI workforce that processes insurance claims from intake through decision support.",
+     "capabilities": [
+      "Claim document intake and extraction",
+      "Coverage and plausibility checks",
+      "Automated claim handling steps",
+      "Human-in-the-loop escalation"
+     ]
+    }
+   ],
+   "primary_category": "claims_decision_document_ai",
+   "categories": [
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2026",
+     "text": "Closed a pre-seed round it describes as one of Europe's largest insurtech pre-seed rounds; hiring founding AI engineers in Berlin.",
+     "url": "https://join.com/companies/get-incacom"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.get-inca.com",
+    "https://join.com/companies/get-incacom",
+    "https://builtin.com/company/inca/jobs"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Facts come from the company's job postings: deploys with DAX-listed insurers (unnamed), team of ex-BCG/Amazon/Meta staff. Founders, round size and investors not found. Lines assumed. News date approximate."
+  },
+  {
+   "cid": "c1574",
+   "name": "InEvo AI",
+   "status": "active",
+   "hq_country": "Unknown",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "AI intake that reads broker email submissions, extracts attachments and checks appetite and completeness for US commercial MGAs.",
+   "problem": "MGA and wholesale underwriters lose hours re-keying broker emails and attachments and chasing incomplete or out-of-appetite submissions.",
+   "differentiators": "Email-native intake producing a ranked, quote-ready queue; vendor claims 80% less data entry and 10x faster turnaround; bounded 60-day MGA pilot.",
+   "unique_angle": "Appetite-ranked, quote-ready submission queue for smaller MGAs and wholesalers.",
+   "ai_approach": "Document AI / LLM extraction from emails and attachments plus rules-based appetite and completeness checks.",
+   "delivery": "SaaS; pricing on request; 60-day pilot",
+   "integrations": [
+    "Microsoft Outlook",
+    "Gmail",
+    "Google Drive",
+    "SharePoint",
+    "Guidewire",
+    "Origami Risk",
+    "Vertafore",
+    "EZLynx"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "InEvo AI submission intake",
+     "description": "Reads broker submission emails, extracts attachment data and hands underwriters a ranked, quote-ready file.",
+     "capabilities": [
+      "Broker email and attachment ingestion",
+      "Attachment data extraction",
+      "Appetite and completeness checks",
+      "Ranked quote-ready submission queue"
+     ]
+    }
+   ],
+   "primary_category": "submission_intake_ai",
+   "categories": [
+    "submission_intake_ai"
+   ],
+   "buyers": [
+    "mga_mgu",
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://idp-software.com/vendors/inevo-ai/",
+    "https://www.itechguides.com/products/inevo-ai/"
+   ],
+   "notes": "Website not identified. Directory profiles say the vendor discloses no founding year, HQ, headcount, funding or owner; performance claims are vendor-stated with no named customers. Not API-first; no policy servicing. Not the same as Vertafore's Velocity AI Submission Processing Agent (launched July 2026)."
+  },
+  {
+   "cid": "c1575",
+   "name": "Infinilytics",
+   "website": "https://www.infinilytics.com",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "AI claims fraud detection and claims workflow analytics for P&C insurers, sold via core-vendor marketplaces.",
+   "problem": "Fraudulent and leaking P&C claims slip past manual SIU referrals and static rules, inflating loss costs and adjuster workload.",
+   "differentiators": "Pairs fraud scoring with claims workflow and triage analytics; distributed through core-system ecosystems such as Majesco EcoExchange.",
+   "unique_angle": "Fraud plus claims-workflow analytics delivered as a core-marketplace add-on.",
+   "ai_approach": "Predictive ML and text analytics on claims data to score fraud risk and prioritise claims.",
+   "delivery": "Cloud SaaS; marketplace app",
+   "integrations": [
+    "Majesco EcoExchange",
+    "Guidewire ecosystem (reported, unverified)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Claims fraud detection",
+     "description": "AI scoring that flags suspicious P&C claims for SIU review.",
+     "capabilities": [
+      "Claim-level fraud scores",
+      "SIU referral prioritisation",
+      "Anomaly and pattern detection"
+     ]
+    },
+    {
+     "name": "Claims workflow analytics",
+     "description": "Analytics on claims handling to triage files and surface workflow bottlenecks.",
+     "capabilities": [
+      "Claim triage and prioritisation",
+      "Workflow and cycle-time analytics",
+      "Adjuster dashboards"
+     ]
+    }
+   ],
+   "primary_category": "claims_fraud_analytics",
+   "categories": [
+    "claims_fraud_analytics",
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc",
+    "workers_comp"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.infinilytics.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Profile rests on the batch one-liner; HQ city, founders, funding and product names unconfirmed. Lines assumed for a P&C fraud tool."
+  },
+  {
+   "cid": "c1576",
+   "name": "InQuery",
+   "website": "https://www.inquery.ai",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "AI medical record review that organises, indexes and summarises records for carriers, TPAs, IME firms and law firms.",
+   "problem": "Adjusters, nurses and attorneys spend hours reading thousands of pages of medical records to evaluate injury claims and litigation.",
+   "differentiators": "Built for casualty claims and litigation: chronologies, indexing and summaries usable across carriers, TPAs, IME providers and defence counsel.",
+   "unique_angle": "Medical chronology AI serving both claims payers and legal teams.",
+   "ai_approach": "OCR plus LLM/NLP to classify, de-duplicate, index and summarise medical records.",
+   "delivery": "SaaS",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "InQuery medical record review",
+     "description": "AI platform that turns large medical record sets into indexed, summarised chronologies.",
+     "capabilities": [
+      "Record ingestion, OCR and de-duplication",
+      "Indexing and bookmarking by provider and date",
+      "Medical chronologies and summaries",
+      "Search across records"
+     ]
+    }
+   ],
+   "primary_category": "injury_medical_management",
+   "categories": [
+    "injury_medical_management",
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "workers_comp",
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.inquery.ai"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Tagged injury_medical_management under the medical-record rule because its buyers include TPAs, IMEs and law firms (claims and litigation). HQ city, founders and funding unknown."
+  },
+  {
+   "cid": "c1577",
+   "name": "INS Regulatory Insurance Services, Inc.",
+   "website": "https://www.insregulatory.com",
+   "status": "active",
+   "parent": "INS Companies",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private professional-services firm within INS Companies",
+   "kind": "it_services",
+   "focus": "Contract financial and market conduct examinations, exam support and regulatory consulting for state insurance regulators and insurers.",
+   "problem": "Regulators and insurers lack in-house examiner capacity to run statutory financial and market conduct exams and fix findings.",
+   "differentiators": "Long-standing contract examiner bench used by state insurance departments; also offers insurers exam-readiness and compliance reviews.",
+   "unique_angle": "Examiner-side expertise from working mainly for regulators.",
+   "ai_approach": "None; people-based examination and consulting.",
+   "delivery": "Professional services",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Market conduct examinations",
+     "description": "Contract market conduct exams performed for state insurance departments.",
+     "capabilities": [
+      "Claims, underwriting and complaint file reviews",
+      "Exam reports and findings",
+      "Regulator staffing support"
+     ]
+    },
+    {
+     "name": "Financial condition examinations",
+     "description": "Contract financial exams of insurers on behalf of regulators.",
+     "capabilities": [
+      "Statutory financial exam fieldwork",
+      "Risk-focused examination support"
+     ]
+    },
+    {
+     "name": "Regulatory consulting for insurers",
+     "description": "Exam readiness, mock exams and compliance reviews for insurers.",
+     "capabilities": [
+      "Mock market conduct exams",
+      "Compliance gap reviews",
+      "Remediation support"
+     ]
+    }
+   ],
+   "primary_category": "market_conduct_complaints",
+   "categories": [
+    "market_conduct_complaints"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "life",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.insregulatory.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Borderline scope: main clients are state regulators (exam costs billed to the insurers examined); consulting for insurers is secondary. HQ city, founding year and headcount unconfirmed."
+  },
+  {
+   "cid": "c1578",
+   "name": "Inscribe",
+   "website": "https://www.inscribe.ai",
+   "status": "active",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2017,
+   "founders": [
+    "Ronan Burke",
+    "Conor Burke"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Series B",
+   "stage_raw": "Series B (2022)",
+   "total_raised_usd_m": 38,
+   "total_raised_text": "~$38M",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 25,
+    "date": "2022-03",
+    "leads": [
+     "Threshold Ventures"
+    ]
+   },
+   "investors": [
+    "Threshold Ventures",
+    "Crosslink Capital",
+    "Uncork Capital"
+   ],
+   "kind": "ai_native",
+   "focus": "AI document fraud detection and risk agents checking bank statements, pay stubs, invoices and IDs; mainly lenders, some insurers.",
+   "problem": "Edited or AI-generated documents at onboarding or claims get past manual review, causing fraud losses and slow manual checks.",
+   "differentiators": "Detects tampering at scale from metadata, fonts and document structure; adds agentic AI risk analysts that automate review workflows.",
+   "unique_angle": "Document-tamper forensics combined with autonomous AI risk agents.",
+   "ai_approach": "Computer vision and ML for document forensics; LLM-based AI risk agents for review and decisioning.",
+   "delivery": "SaaS and API",
+   "integrations": [
+    "Onboarding, origination and claims systems via API",
+    "Bank and financial data providers"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Document Fraud Detection",
+     "description": "Automated detection of manipulated or fabricated documents submitted by applicants or claimants.",
+     "capabilities": [
+      "Metadata and font forensics",
+      "Template and structure anomaly detection",
+      "AI-generated document detection",
+      "Risk scores with explanations"
+     ]
+    },
+    {
+     "name": "AI Risk Agents",
+     "description": "Agentic AI analysts that carry out fraud and risk review tasks end to end.",
+     "capabilities": [
+      "Automated document review",
+      "Policy-based decision recommendations",
+      "Case summaries for analysts"
+     ]
+    },
+    {
+     "name": "Bank statement and cash-flow analysis",
+     "description": "Parses bank statements to verify income and cash flow.",
+     "capabilities": [
+      "Transaction parsing",
+      "Income and cash-flow metrics",
+      "Inconsistency detection"
+     ]
+    }
+   ],
+   "primary_category": "document_media_voice_forensics",
+   "categories": [
+    "document_media_voice_forensics",
+    "application_identity_fraud"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2022-03",
+     "text": "Raised $25M Series B led by Threshold Ventures."
+    },
+    {
+     "text": "Launched AI Risk Agents to automate fraud and credit review workflows."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.inscribe.ai"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Insurance is a minor vertical; core market is lenders and fintechs. Founded in Dublin, later moved HQ to San Francisco. Funding total and investor list from memory; verify."
+  },
+  {
+   "cid": "c1579",
+   "name": "Insurama",
+   "website": "https://www.insurama.com",
+   "status": "active",
+   "hq_city": "Madrid",
+   "hq_country": "Spain",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Device and embedded insurance distribution plus a white-label insurance software suite for retailers, telcos and insurers.",
+   "problem": "Retailers and telcos want to sell device and product protection at checkout without building their own insurance, claims and repair operations.",
+   "differentiators": "Runs device-protection programmes as a distributor and licenses the same platform, including repair-claims management, as white-label software.",
+   "unique_angle": "Operator-built device-protection stack offered as white-label software.",
+   "ai_approach": "None material.",
+   "delivery": "White-label SaaS platform plus managed distribution programmes",
+   "integrations": [
+    "Retailer and telco point-of-sale and e-commerce",
+    "Insurer partners",
+    "Repair networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Spain",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Insurama device protection programmes",
+     "description": "Embedded mobile and electronics insurance sold through retailers and telcos.",
+     "capabilities": [
+      "Point-of-sale and online enrolment",
+      "Accidental damage and theft cover",
+      "Repair-based claims handling"
+     ]
+    },
+    {
+     "name": "Insurama white-label software suite",
+     "description": "Platform letting partners and insurers run their own embedded insurance programmes.",
+     "capabilities": [
+      "Product configuration and sales",
+      "Policy administration",
+      "Claims and repair workflow",
+      "Partner dashboards"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas",
+    "warranty_protection_admin"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.insurama.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Founding year, founders, funding and named partners not confirmed. Part distributor (intermediary), part software vendor."
+  },
+  {
+   "cid": "c1580",
+   "name": "InsurAnalytics.ai",
+   "website": "https://insuranalytics.ai",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "ai_native",
+   "focus": "Cloud AI/ML that predicts subrogation recovery potential at first notice of loss for P&C claims.",
+   "problem": "Carriers miss recoverable subrogation because busy adjusters spot opportunities late or not at all, after evidence and deadlines lapse.",
+   "differentiators": "Scores subrogation potential at FNOL, before evidence is lost, rather than in back-end recovery audits.",
+   "unique_angle": "Subrogation prediction at FNOL.",
+   "ai_approach": "Predictive ML and NLP on FNOL notes and claim data.",
+   "delivery": "Cloud SaaS / API",
+   "integrations": [
+    "P&C claims systems (FNOL data feeds)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Subrogation prediction at FNOL",
+     "description": "ML model that flags claims with recovery potential at first notice.",
+     "capabilities": [
+      "Subrogation propensity scoring",
+      "Claim-note NLP",
+      "Referral alerts to recovery units",
+      "Recovery analytics"
+     ]
+    }
+   ],
+   "primary_category": "subrogation_litigation_legal_spend",
+   "categories": [
+    "subrogation_litigation_legal_spend"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://insuranalytics.ai"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Profile rests on the batch one-liner; HQ city, founders, funding and customers unknown."
+  },
+  {
+   "cid": "c1581",
+   "name": "Insurance Fraud Bureau of Australia (IFBA)",
+   "website": "https://www.ifba.org.au",
+   "status": "active",
+   "parent": "Insurance Council of Australia",
+   "hq_city": "Sydney",
+   "hq_country": "Australia",
+   "employees_bin": "unknown",
+   "stage": "Non-profit/Mutual",
+   "stage_raw": "Industry body within the Insurance Council of Australia",
+   "kind": "non_ai",
+   "focus": "Industry fraud intelligence sharing, analytics coordination and public fraud reporting for Australian general insurers.",
+   "problem": "Organised and opportunistic fraud spans many insurers; no single insurer sees cross-company patterns or coordinates police referrals alone.",
+   "differentiators": "Industry-wide mandate through the Insurance Council of Australia; connects member insurers' intelligence with law enforcement referrals.",
+   "unique_angle": "Australia's insurer-owned anti-fraud intelligence hub.",
+   "ai_approach": "Analytics on pooled insurer data; no material AI product.",
+   "delivery": "Industry membership service",
+   "integrations": [
+    "Member insurer claims and intelligence data",
+    "Australian law enforcement agencies"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Australia"
+   ],
+   "products": [
+    {
+     "name": "Fraud intelligence sharing",
+     "description": "Pooled analysis of suspicious claims and networks across member insurers.",
+     "capabilities": [
+      "Cross-insurer pattern detection",
+      "Intelligence reports to members",
+      "Law enforcement referrals"
+     ]
+    },
+    {
+     "name": "Public fraud reporting",
+     "description": "Channel for the public to report suspected insurance fraud.",
+     "capabilities": [
+      "Anonymous tip reporting",
+      "Triage of tips to insurers and police"
+     ]
+    }
+   ],
+   "primary_category": "fraud_data_consortia",
+   "categories": [
+    "fraud_data_consortia"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ifba.org.au"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Believed to have been set up by the Insurance Council of Australia around 2017 (year not confirmed). Non-profit industry body, not a commercial vendor."
+  },
+  {
+   "cid": "c1582",
+   "name": "InsuranceDekho (Girnar Insurance Brokers)",
+   "website": "https://www.insurancedekho.com",
+   "status": "active",
+   "parent": "CarDekho Group (Girnar Software)",
+   "hq_city": "Gurugram",
+   "hq_country": "India",
+   "founded": 2017,
+   "founders": [
+    "Ankit Agrawal",
+    "Ish Babbar"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Series B",
+   "stage_raw": "Series B (2024)",
+   "total_raised_usd_m": 220,
+   "total_raised_text": "~$220M",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 70,
+    "date": "2024-08",
+    "leads": [
+     "MUFG Bank",
+     "Avataar Ventures"
+    ]
+   },
+   "investors": [
+    "Goldman Sachs Asset Management",
+    "TVS Capital Funds",
+    "Investcorp",
+    "LeapFrog Investments",
+    "MUFG Bank",
+    "Avataar Ventures"
+   ],
+   "kind": "non_ai",
+   "focus": "Online and POSP agent-led distribution platform selling motor, health, life and SME policies from 45+ Indian insurers.",
+   "problem": "Insurers struggle to reach India's under-insured tier-2/3 markets cost-effectively; agent-led digital distribution brings sales and servicing at scale.",
+   "differentiators": "Hybrid model joining direct online comparison with a very large point-of-sale agent (POSP) network, fed by CarDekho's car-buyer funnel.",
+   "unique_angle": "Car-marketplace funnel feeding a nationwide POSP agent network.",
+   "ai_approach": "Limited; analytics and automation in quoting and servicing, not AI-core.",
+   "delivery": "Consumer web and app marketplace; POSP agent app; SME platform",
+   "integrations": [
+    "Quote and issuance APIs of 45+ Indian insurers",
+    "CarDekho and BikeDekho automotive platforms"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "India"
+   ],
+   "products": [
+    {
+     "name": "InsuranceDekho consumer platform",
+     "description": "Online comparison and purchase of motor, health, life and travel insurance.",
+     "capabilities": [
+      "Multi-insurer quote comparison",
+      "Online purchase and renewal",
+      "Claims assistance"
+     ]
+    },
+    {
+     "name": "InsuranceDekho POSP partner app",
+     "description": "Platform for point-of-sale agents to quote, sell and service policies.",
+     "capabilities": [
+      "Agent onboarding and certification",
+      "Multi-insurer quoting for agents",
+      "Commission tracking",
+      "Servicing tools"
+     ]
+    },
+    {
+     "name": "Verak (SME insurance)",
+     "description": "SME and commercial insurance distribution unit, acquired in 2023.",
+     "capabilities": [
+      "SME property and liability quotes",
+      "Business owner policies"
+     ]
+    }
+   ],
+   "primary_category": "lead_gen_consumer_marketplaces",
+   "categories": [
+    "lead_gen_consumer_marketplaces"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "health_payer",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "health_medical",
+    "life",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2023-02",
+     "text": "Raised $150M Series A led by Goldman Sachs Asset Management and TVS Capital Funds."
+    },
+    {
+     "date": "2024-08",
+     "text": "Raised $70M Series B led by MUFG Bank and Avataar Ventures."
+    },
+    {
+     "date": "2025",
+     "text": "Announced an all-stock merger with RenewBuy to form a larger Indian insurance distribution group."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.insurancedekho.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Licensed broker as well as a platform; in scope as the ontology example for lead_gen_consumer_marketplaces. Funding totals, Verak acquisition and RenewBuy merger timing from memory; verify. Headcount bin estimated."
+  },
+  {
+   "cid": "c1583",
+   "name": "Insuraxe Solutions",
+   "status": "unknown",
+   "hq_country": "Unknown",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Commission management and missing-payment tracking software for insurance agencies.",
+   "problem": "Agencies lose revenue when carrier commissions are missed, underpaid or hard to reconcile against expected payments.",
+   "differentiators": "Specialises in finding missing or short commission payments rather than full agency management.",
+   "unique_angle": "Missing-commission detection for agencies.",
+   "ai_approach": "None material; rules-based reconciliation.",
+   "delivery": "SaaS (assumed)",
+   "integrations": [
+    "Carrier commission statements",
+    "Agency management systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Commission management and tracking",
+     "description": "Software that reconciles carrier commission statements against expected commissions.",
+     "capabilities": [
+      "Commission statement import",
+      "Expected vs received reconciliation",
+      "Missing-payment alerts",
+      "Producer split reporting"
+     ]
+    }
+   ],
+   "primary_category": "producer_licensing_compensation",
+   "categories": [
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [],
+   "notes": "No website identified and nothing could be fetched; profile rests on the batch one-liner only. Existence and status unverified; geography and lines assumed (US agencies)."
+  },
+  {
+   "cid": "c1584",
+   "name": "Insurify",
+   "website": "https://insurify.com",
+   "status": "active",
+   "hq_city": "Cambridge",
+   "hq_country": "United States",
+   "founded": 2013,
+   "founders": [
+    "Snejina Zacharia"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series C",
+   "stage_raw": "Series C (2021)",
+   "total_raised_usd_m": 128,
+   "total_raised_text": "~$128M",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 100,
+    "date": "2021-10",
+    "leads": [
+     "Motive Partners"
+    ]
+   },
+   "investors": [
+    "Motive Partners",
+    "MTech Capital",
+    "Viola FinTech",
+    "Hearst Ventures",
+    "Nationwide Ventures",
+    "Rakuten Capital"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Online auto and home insurance comparison marketplace and licensed agency delivering bound policies and leads to partner carriers.",
+   "problem": "Carriers pay high acquisition costs for shoppers; Insurify delivers comparison-ready, often bound customers through digital channels at scale.",
+   "differentiators": "Real-time quotes from many carriers, AI virtual agent and data reports, and an early insurance app inside ChatGPT.",
+   "unique_angle": "Comparison marketplace that moved early into conversational AI channels.",
+   "ai_approach": "ML for matching and quote personalisation; conversational AI/LLM assistants (Evia, ChatGPT app).",
+   "delivery": "Consumer web marketplace, licensed agency, partner lead and policy delivery",
+   "integrations": [
+    "Carrier rating and quoting APIs",
+    "Consumer data pre-fill sources",
+    "ChatGPT apps platform"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Insurify car insurance comparison",
+     "description": "Real-time multi-carrier auto insurance quotes for consumers.",
+     "capabilities": [
+      "Real-time multi-carrier quotes",
+      "Personalised recommendations",
+      "Online or agent-assisted binding"
+     ]
+    },
+    {
+     "name": "Insurify home insurance comparison",
+     "description": "Home and renters insurance comparison and purchase.",
+     "capabilities": [
+      "Multi-carrier home quotes",
+      "Bundling with auto"
+     ]
+    },
+    {
+     "name": "Evia virtual insurance agent",
+     "description": "AI assistant guiding shoppers through quoting.",
+     "capabilities": [
+      "Conversational quote intake",
+      "Coverage guidance"
+     ]
+    },
+    {
+     "name": "Insurify app in ChatGPT",
+     "description": "Insurance comparison experience available inside ChatGPT.",
+     "capabilities": [
+      "Conversational quote comparison",
+      "Hand-off to purchase"
+     ]
+    }
+   ],
+   "primary_category": "lead_gen_consumer_marketplaces",
+   "categories": [
+    "lead_gen_consumer_marketplaces"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2021-10",
+     "text": "Raised $100M Series C led by Motive Partners."
+    },
+    {
+     "date": "2025",
+     "text": "Launched an insurance comparison app inside ChatGPT (reported)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://insurify.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Kind changed from ai_native to ai_enabled_incumbent: comparison marketplace with AI features, not built around a model. Licensed agency (intermediary); in scope as a lead-gen marketplace. Investor list and ChatGPT launch date from memory."
+  },
+  {
+   "cid": "c1585",
+   "name": "Insurobo",
+   "status": "unknown",
+   "hq_country": "South Korea",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Reported B2B API platform for insurance distribution and policy management in South Korea.",
+   "problem": "Non-insurance platforms and insurers need API plumbing to distribute and manage insurance products digitally.",
+   "differentiators": "Not verifiable; reportedly API-based B2B distribution for the Korean market.",
+   "unique_angle": "Korean B2B insurance distribution APIs.",
+   "ai_approach": "Unknown; none confirmed.",
+   "delivery": "API platform (reported)",
+   "integrations": [],
+   "customers_named": [],
+   "geographies": [
+    "South Korea"
+   ],
+   "products": [
+    {
+     "name": "Insurobo insurance platform",
+     "description": "Reported API-based platform for insurance distribution and management.",
+     "capabilities": [
+      "Product distribution APIs",
+      "Policy management"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [],
+   "notes": "No website identified and nothing could be fetched; existence, products and status unverified. Lines are a guess. Consider dropping if it cannot be confirmed."
+  },
+  {
+   "cid": "c1586",
+   "name": "InsurSign",
+   "website": "https://www.insursign.com",
+   "status": "active",
+   "hq_country": "United States",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "InsurHub e-signature and customer-interaction app built for insurance carriers and agencies.",
+   "problem": "Agencies and carriers lose time and deals chasing wet signatures and scattered customer communications on applications and forms.",
+   "differentiators": "Insurance-specific e-signature with templates and customer-interaction features in one app, rather than a generic e-sign tool.",
+   "unique_angle": "Insurance-only e-signature plus client interaction hub.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS / web and mobile app",
+   "integrations": [
+    "Agency management systems (unconfirmed)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "InsurHub",
+     "description": "E-signature and customer interaction app for insurance carriers and agencies.",
+     "capabilities": [
+      "Insurance document e-signature",
+      "Reusable form templates",
+      "Client messaging and document requests",
+      "Audit trail"
+     ]
+    }
+   ],
+   "primary_category": "ccm_documents_esign",
+   "categories": [
+    "ccm_documents_esign"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.insursign.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Rebranded from REACH in 2023 per batch. Possible name confusion with InsureSign, which Formstack (now Intellistack, c1589) acquired around 2020 and turned into Formstack Sign; check for a duplicate."
+  },
+  {
+   "cid": "c1587",
+   "name": "Insurtech Fuel (WePayClaims)",
+   "status": "active",
+   "hq_country": "Unknown",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "WePayClaims rules-driven claims resolution engine for touchless auto claims, integrated with Click-Ins AI damage detection.",
+   "problem": "Simple auto claims still need manual adjuster touches, slowing settlement and raising handling costs.",
+   "differentiators": "Configurable rules engine that settles qualifying claims straight through, using partner Click-Ins photo damage AI as input.",
+   "unique_angle": "Rules-based touchless settlement engine paired with partner damage AI.",
+   "ai_approach": "Rules engine; computer vision supplied by partner Click-Ins.",
+   "delivery": "SaaS / API (assumed)",
+   "integrations": [
+    "Click-Ins damage detection",
+    "Insurer claims systems"
+   ],
+   "customers_named": [],
+   "geographies": [],
+   "products": [
+    {
+     "name": "WePayClaims",
+     "description": "Rules-driven claims resolution engine for automated auto claim settlement.",
+     "capabilities": [
+      "Configurable settlement rules",
+      "Straight-through processing of eligible claims",
+      "Integration with photo damage assessment",
+      "Payment trigger"
+     ]
+    }
+   ],
+   "primary_category": "claims_decision_document_ai",
+   "categories": [
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [],
+   "notes": "No website identified and nothing could be fetched; profile rests on the batch one-liner only. HQ, founding and funding unknown. Tagged as a straight-through-processing claims engine; the damage AI comes from partner Click-Ins."
+  },
+  {
+   "cid": "c1588",
+   "name": "Intelli Warranty",
+   "status": "unknown",
+   "hq_country": "Unknown",
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "kind": "non_ai",
+   "focus": "Contract administration and claims software for home warranty and extended warranty providers and TPAs.",
+   "problem": "Warranty providers juggle contract sales, dealer remittances, claims and contractor dispatch across spreadsheets and legacy systems.",
+   "differentiators": "Purpose-built warranty and service-contract administration covering both home and product warranties.",
+   "unique_angle": "Single admin system for home and extended warranties.",
+   "ai_approach": "None material.",
+   "delivery": "SaaS (assumed)",
+   "integrations": [
+    "Dealer and retailer sales channels",
+    "Contractor and repair networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Intelli Warranty administration",
+     "description": "Contract administration and claims platform for warranty providers and TPAs.",
+     "capabilities": [
+      "Contract registration and rating",
+      "Dealer and agent remittance",
+      "Claims intake and adjudication",
+      "Contractor dispatch and payment"
+     ]
+    }
+   ],
+   "primary_category": "warranty_protection_admin",
+   "categories": [
+    "warranty_protection_admin"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "travel_pet_warranty",
+    "homeowners_property"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [],
+   "notes": "No website identified and nothing could be fetched; existence and status unverified; profile rests on the batch one-liner only. Geography assumed (US)."
+  },
+  {
+   "cid": "c1589",
+   "name": "Intellistack (formerly Formstack)",
+   "website": "https://www.formstack.com",
+   "status": "active",
+   "hq_city": "Fishers",
+   "hq_country": "United States",
+   "founded": 2006,
+   "founders": [
+    "Ade Olonoh"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Growth/PE",
+   "stage_raw": "Growth equity (Silversmith Capital Partners)",
+   "investors": [
+    "Silversmith Capital Partners"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "No-code forms, document generation and e-signature (Formstack Sign) sold to insurance agencies, including via Vertafore QQCatalyst integration.",
+   "problem": "Agencies re-key data from paper and PDF forms and chase signatures, slowing applications, renewals and servicing.",
+   "differentiators": "Single no-code suite from data capture to document generation to signature; Formstack Sign descends from insurance e-sign tool InsureSign.",
+   "unique_angle": "Horizontal forms-to-signature suite with insurance-agency e-sign roots.",
+   "ai_approach": "Mostly no-code workflow; newer AI-assisted data extraction and workflow features under the Intellistack brand.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Vertafore QQCatalyst",
+    "Salesforce",
+    "HubSpot",
+    "Google Workspace",
+    "Microsoft 365"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Formstack Forms",
+     "description": "No-code online forms for data collection.",
+     "capabilities": [
+      "Drag-and-drop form builder",
+      "Conditional logic",
+      "Payment collection",
+      "Integrations to CRMs and AMS"
+     ]
+    },
+    {
+     "name": "Formstack Documents",
+     "description": "Automated document generation from form and system data.",
+     "capabilities": [
+      "Template-based document generation",
+      "Data merge from integrations",
+      "Automated delivery"
+     ]
+    },
+    {
+     "name": "Formstack Sign",
+     "description": "E-signature product, based on the acquired InsureSign, used by insurance agencies.",
+     "capabilities": [
+      "Legally binding e-signatures",
+      "Signing templates",
+      "Audit trails",
+      "QQCatalyst integration"
+     ]
+    },
+    {
+     "name": "Intellistack Streamline",
+     "description": "Workflow platform tying data capture, documents and signatures into automated processes.",
+     "capabilities": [
+      "End-to-end workflow orchestration",
+      "AI-assisted data handling",
+      "Compliance controls"
+     ]
+    }
+   ],
+   "primary_category": "ccm_documents_esign",
+   "categories": [
+    "ccm_documents_esign",
+    "portals_apps_digital_journeys"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Formstack rebranded as Intellistack and launched Intellistack Streamline (reported)."
+    },
+    {
+     "date": "2020",
+     "text": "Formstack acquired insurance e-signature company InsureSign, which became Formstack Sign."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.formstack.com"
+   ],
+   "notes": "Company websites were unreachable from this session (DNS blocked for all six attempted hosts); profile built from model knowledge plus two web searches. Rebrand: Formstack became Intellistack, with Formstack kept as product names. Funding amount not disclosed here. Possible overlap with c1586 InsurSign (name similar to InsureSign). Rebrand and acquisition dates from memory."
+  }
+ ],
+ "searches_used": 2,
+ "fetches_used": 6
+}

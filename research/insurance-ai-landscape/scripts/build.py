@@ -47,6 +47,7 @@ MODELS = [
   {'id': 'managed', 'name': 'Managed service / BPO', 'def': 'Vendor runs the process or the stack for the insurer'},
   {'id': 'services', 'name': 'IT services & consulting', 'def': 'Projects, system integration, outsourcing'},
 ]
+SHORT = {'distribution': 'Distribution', 'underwriting_pc': 'P&C underwriting', 'property_climate': 'Property & climate', 'pricing_reinsurance_capital': 'Pricing & reinsurance', 'core_admin_billing': 'Core & billing', 'claims_pc': 'P&C claims', 'fraud_siu': 'Fraud & SIU', 'customer_service': 'Customer service', 'life_annuity': 'Life & annuity', 'group_benefits': 'Group benefits', 'health_payer_ops': 'Health payer', 'specialty_lines': 'Specialty lines', 'finance_compliance': 'Finance & compliance', 'data_it': 'Data, IT & services'}
 KINDS = [
   {'id': 'ai_native', 'name': 'AI-native'},
   {'id': 'ai_enabled_incumbent', 'name': 'AI-enabled incumbent'},
@@ -55,17 +56,30 @@ KINDS = [
   {'id': 'it_services', 'name': 'IT services / BPO'},
 ]
 
+DOMAIN_ORDER = ['product_pricing', 'distribution', 'underwriting_pc', 'underwriting_life', 'policy_admin', 'billing_payments', 'claims_pc', 'claims_life_health', 'fraud_siu', 'customer_service', 'reinsurance_capital', 'finance_compliance', 'health_payer_ops', 'data_it']
+def assemble_industry():
+    """Combine domains/<id>.json and domains/_cross.json into domains/industry.json (Industry 101 tab)."""
+    doms = []
+    for did in DOMAIN_ORDER:
+        f = P('domains', did + '.json')
+        if os.path.exists(f):
+            d = json.load(open(f)); d.pop('review', None); doms.append(d)
+    cross = json.load(open(P('domains', '_cross.json'))) if os.path.exists(P('domains', '_cross.json')) else {}
+    ind = {'domains': doms, 'cross': cross}
+    json.dump(ind, open(P('domains', 'industry.json'), 'w'), indent=1, ensure_ascii=False)
+    return ind
+
 def main():
     cos = json.load(open(P('profiles', 'companies.json')))
     ont = json.load(open(P('ontology', 'ontology.json')))
-    ind = json.load(open(P('domains', 'industry.json'))) if os.path.exists(P('domains', 'industry.json')) else {'domains': [], 'cross': {}}
+    ind = assemble_industry()
     takeaways = json.load(open(P('ontology', 'takeaways.json'))) if os.path.exists(P('ontology', 'takeaways.json')) else []
     facets = {f['id']: f for f in ont['facets']}
     fname = lambda fid, vid: next((v['name'] for v in facets.get(fid, {}).get('values', []) if v['id'] == vid), vid)
     cat2dom = {}
     domains = []
     for i, d in enumerate(ont['domains']):
-        dd = {'id': d['id'], 'name': d['name'], 'def': d.get('def', ''), 'color': PALETTE[i % len(PALETTE)], 'categories': []}
+        dd = {'id': d['id'], 'name': d['name'], 'short': SHORT.get(d['id'], d['name'].split(',')[0][:18]), 'def': d.get('def', ''), 'color': PALETTE[i % len(PALETTE)], 'categories': []}
         for c in d['categories']:
             cat2dom[c['id']] = d['id']
             dd['categories'].append({'id': c['id'], 'name': c['name'], 'def': c.get('def', ''), 'count': 0, 'primary_count': 0})
@@ -107,7 +121,7 @@ def main():
         d['primary_count'] = sum(1 for c in out if c['primary_domain'] == d['id'])
 
     ids = [d['id'] for d in domains]
-    M = [[sum(1 for c in out if a in c['domains'] and b in c['domains']) for b in ids] for a in ids]
+    M = {a: {b: sum(1 for c in out if a in c['domains'] and b in c['domains']) for b in ids} for a in ids}
     pc = Counter()
     for c in out:
         for a, b in itertools.combinations(sorted(c['categories']), 2): pc[(a, b)] += 1

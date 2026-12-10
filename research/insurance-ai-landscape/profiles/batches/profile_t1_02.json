@@ -1,0 +1,1496 @@
+{
+ "searches_used": 3,
+ "fetches_used": 5,
+ "profiles": [
+  {
+   "cid": "c0021",
+   "name": "AM Best (A.M. Best Company, Inc.)",
+   "website": "https://www.ambest.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Oldwick, New Jersey",
+   "hq_country": "United States",
+   "founded": 1899,
+   "founders": [
+    "Alfred M. Best"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Bootstrapped",
+   "stage_raw": "Privately held since 1899; no outside venture/PE funding known",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Insurer credit ratings plus BestLink statutory financial data, analytics, underwriting reference guides and industry news for (re)insurers and brokers.",
+   "problem": "Insurers, reinsurers and brokers need trusted, comparable views of carrier financial strength and statutory performance for counterparty security, peer benchmarking, M&A and market access.",
+   "differentiators": "Only global rating agency focused solely on insurance; proprietary BCAR capital model; deep historical statutory database; ratings widely required on broker and reinsurance security lists.",
+   "unique_angle": "Insurance-only rating agency whose ratings gate broker and reinsurance security lists.",
+   "ai_approach": "No material AI; analyst-driven rating methodology with a stochastic capital model (BCAR); data products are structured financial databases.",
+   "delivery": "Issuer-paid rating services; subscription web platform (BestLink), data downloads/feeds, publications, news and video.",
+   "integrations": [
+    "NAIC statutory annual statement filings",
+    "Non-US regulatory financial filings (Canada, EMEA, APAC)",
+    "Excel/data-feed downloads into insurer analytics"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Latin America",
+    "Europe",
+    "Middle East & Africa",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Best's Credit Ratings",
+     "description": "Financial strength, issuer credit and debt ratings for insurers and reinsurers worldwide.",
+     "capabilities": [
+      "Financial Strength Ratings (FSR)",
+      "Issuer Credit Ratings (ICR)",
+      "Debt and securities ratings",
+      "National scale ratings",
+      "Published rating rationale and outlooks"
+     ]
+    },
+    {
+     "name": "BestLink",
+     "description": "Subscription platform delivering AM Best ratings, financial data, research and analytics in one place.",
+     "capabilities": [
+      "Access to Best's Financial Suite data",
+      "Best's Credit Rating Center",
+      "Peer benchmarking and screening",
+      "Market segment research",
+      "Downloadable datasets"
+     ]
+    },
+    {
+     "name": "Best's Financial Suite (Best's Insurance Reports / Statement File)",
+     "description": "Statutory and regulatory financial data on US, Canadian and global insurers.",
+     "capabilities": [
+      "Statutory balance sheet and income data",
+      "Line-of-business premium and loss data",
+      "Multi-year history",
+      "Global insurer financials",
+      "Export for analysis"
+     ]
+    },
+    {
+     "name": "Best's Capital Adequacy Ratio (BCAR)",
+     "description": "AM Best's stochastic-based capital adequacy model used in its rating assessments.",
+     "capabilities": [
+      "Risk-adjusted capital measurement",
+      "Stress testing at confidence levels",
+      "Catastrophe and reserve risk charges",
+      "Balance-sheet strength assessment"
+     ]
+    },
+    {
+     "name": "Best's Credit Analysis / Rating Reports",
+     "description": "Detailed analytical reports explaining the basis of each rating.",
+     "capabilities": [
+      "Balance sheet strength analysis",
+      "Operating performance review",
+      "Business profile and ERM assessment",
+      "Rating history"
+     ]
+    },
+    {
+     "name": "Best's Market Segment Reports",
+     "description": "Industry research on insurance lines, regions and market trends.",
+     "capabilities": [
+      "Line and segment profitability analysis",
+      "Regional market studies",
+      "Impairment and default studies"
+     ]
+    },
+    {
+     "name": "Best's Underwriting Guide",
+     "description": "Commercial underwriting reference describing hazards and exposures for hundreds of business classes.",
+     "capabilities": [
+      "Class-of-business hazard descriptions",
+      "Hazard grades by coverage",
+      "Recommended coverages and loss exposures",
+      "SIC/NAICS mapping"
+     ]
+    },
+    {
+     "name": "Best's Performance Assessments",
+     "description": "Non-credit assessments of delegated underwriting authority enterprises such as MGAs and program administrators.",
+     "capabilities": [
+      "Operational and governance assessment",
+      "Underwriting capability review",
+      "Benchmark for carrier delegation decisions"
+     ]
+    },
+    {
+     "name": "Best's Preliminary Credit Assessment",
+     "description": "Indicative assessment for start-up or proposed insurers and new capital structures.",
+     "capabilities": [
+      "Pre-formation rating view",
+      "Business plan and capital review"
+     ]
+    },
+    {
+     "name": "Best's Recommended Insurance Attorneys and Adjusters",
+     "description": "Directory of vetted insurance defence attorneys, adjusters and claims service providers.",
+     "capabilities": [
+      "Searchable provider directory",
+      "Insurer-referenced vendor listings"
+     ]
+    },
+    {
+     "name": "Best's Review, BestWire news and AM Best TV",
+     "description": "Insurance trade publication, daily news service and video coverage of the insurance industry.",
+     "capabilities": [
+      "Industry news and analysis",
+      "Rating action news",
+      "Executive interviews",
+      "Events and webinars"
+     ]
+    }
+   ],
+   "primary_category": "financial_regulatory_reporting",
+   "categories": [
+    "financial_regulatory_reporting",
+    "commercial_risk_data_enrichment",
+    "training_knowledge_certification"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property",
+    "specialty_london_market",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2024",
+     "text": "AM Best marked its 125th year since Alfred M. Best founded the firm in 1899."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.ambest.com",
+    "https://web.ambest.com/about (fetch attempted, failed)"
+   ],
+   "notes": "Ontology has no dedicated 'insurer rating agency / insurer financial data' category; tagged to financial_regulatory_reporting because its data products are built on statutory/regulatory filings (batch segment 'Regulatory filing data'). Underwriting Guide justifies commercial_risk_data_enrichment; news/publishing justifies training_knowledge_certification. Employee bin from memory. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0022",
+   "name": "Amazon Web Services (AWS)",
+   "website": "https://aws.amazon.com",
+   "status": "active",
+   "parent": "Amazon.com, Inc.",
+   "hq_city": "Seattle, Washington",
+   "hq_country": "United States",
+   "founded": 2006,
+   "founders": [
+    "Andy Jassy"
+   ],
+   "employees_bin": "10001+",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Operating segment/subsidiary of Amazon.com, Inc. (NASDAQ: AMZN)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Cloud infrastructure, Amazon Connect contact centre and Bedrock, Lex and Textract AI services, with a dedicated insurance industry practice.",
+   "problem": "Carriers need elastic infrastructure, modern contact centres and GenAI building blocks to exit data centres and mainframes and automate service, claims and underwriting work.",
+   "differentiators": "Largest hyperscaler; broad managed-AI stack (Bedrock, AgentCore, SageMaker, Textract); pay-per-use Amazon Connect CCaaS; major insurance core platforms such as Guidewire Cloud run on AWS.",
+   "unique_angle": "Hyperscaler on which leading insurance cores and CCaaS run natively.",
+   "ai_approach": "Foundation-model hosting and agents (Bedrock, AgentCore), ML platform (SageMaker), speech/NLU (Lex, Transcribe), document AI (Textract), computer vision (Rekognition).",
+   "delivery": "Public cloud IaaS/PaaS/SaaS, pay-as-you-go APIs, AWS Marketplace and partner-delivered industry solutions.",
+   "integrations": [
+    "Guidewire Cloud Platform (hosted on AWS)",
+    "Salesforce Service Cloud Voice (built on Amazon Connect)",
+    "AWS Marketplace insurance ISVs",
+    "Mainframe/COBOL estates via AWS Transform",
+    "Snowflake and Databricks running on AWS"
+   ],
+   "customers_named": [
+    "Liberty Mutual",
+    "Travelers",
+    "Aflac"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Amazon Connect",
+     "description": "AI-powered cloud contact centre used by insurers for service, sales and claims lines.",
+     "capabilities": [
+      "Omnichannel routing (voice, chat, messaging)",
+      "Contact Lens conversation analytics",
+      "Amazon Q in Connect real-time agent assist",
+      "AI self-service agents",
+      "Outbound campaigns"
+     ]
+    },
+    {
+     "name": "Amazon Bedrock",
+     "description": "Managed service for building GenAI applications on multiple foundation models.",
+     "capabilities": [
+      "Access to Anthropic Claude, Amazon Nova, Llama and other models",
+      "Knowledge bases / RAG",
+      "Guardrails",
+      "Agents and tool use",
+      "Model customisation"
+     ]
+    },
+    {
+     "name": "Amazon Bedrock AgentCore",
+     "description": "Infrastructure to deploy and operate AI agents securely at enterprise scale.",
+     "capabilities": [
+      "Agent runtime",
+      "Memory",
+      "Identity and access",
+      "Tool gateway",
+      "Observability"
+     ]
+    },
+    {
+     "name": "Amazon Q Business",
+     "description": "GenAI assistant for employees over enterprise data and applications.",
+     "capabilities": [
+      "Enterprise search and Q&A",
+      "Summarisation and drafting",
+      "Connectors to business apps",
+      "Lightweight workflow automation"
+     ]
+    },
+    {
+     "name": "Amazon Lex",
+     "description": "Service for building conversational chat and voice bots.",
+     "capabilities": [
+      "Intent recognition and slot filling",
+      "Voice and text channels",
+      "IVR integration with Amazon Connect",
+      "LLM-assisted bot building"
+     ]
+    },
+    {
+     "name": "Amazon Textract",
+     "description": "Document AI that extracts text, forms and tables from scanned documents.",
+     "capabilities": [
+      "OCR",
+      "Forms and table extraction",
+      "Queries over documents",
+      "ID document analysis"
+     ]
+    },
+    {
+     "name": "Amazon SageMaker",
+     "description": "Platform to build, train and deploy ML and AI models.",
+     "capabilities": [
+      "Model training and tuning",
+      "MLOps pipelines",
+      "Feature store",
+      "Unified studio and lakehouse"
+     ]
+    },
+    {
+     "name": "Amazon Comprehend / Comprehend Medical",
+     "description": "NLP services extracting entities and meaning from text, including medical entities.",
+     "capabilities": [
+      "Entity and key-phrase extraction",
+      "Classification",
+      "Medical entity and ontology linking"
+     ]
+    },
+    {
+     "name": "Amazon Rekognition",
+     "description": "Image and video analysis service.",
+     "capabilities": [
+      "Object and label detection",
+      "Custom labels (e.g., damage types)",
+      "Face comparison / identity checks"
+     ]
+    },
+    {
+     "name": "Amazon Transcribe",
+     "description": "Speech-to-text including call analytics for contact centres.",
+     "capabilities": [
+      "Transcription",
+      "Call analytics and sentiment",
+      "PII redaction"
+     ]
+    },
+    {
+     "name": "AWS HealthLake",
+     "description": "HIPAA-eligible FHIR data store for health payers and providers.",
+     "capabilities": [
+      "FHIR data ingestion and storage",
+      "Medical NLP enrichment",
+      "Interoperability APIs"
+     ]
+    },
+    {
+     "name": "AWS Transform (mainframe modernization)",
+     "description": "AI agents that assist migration and modernisation of mainframe and legacy applications.",
+     "capabilities": [
+      "Code analysis and documentation",
+      "COBOL refactoring to Java",
+      "Migration planning"
+     ]
+    },
+    {
+     "name": "AWS data & analytics (S3, Redshift, QuickSight, Clean Rooms)",
+     "description": "Data lake, warehouse, BI and privacy-safe data collaboration services.",
+     "capabilities": [
+      "Data lakes",
+      "Data warehousing",
+      "Dashboards",
+      "Privacy-preserving data sharing"
+     ]
+    }
+   ],
+   "primary_category": "integration_cloud_infrastructure",
+   "categories": [
+    "integration_cloud_infrastructure",
+    "contact_center_agent_assist",
+    "conversational_voice_ai_agents",
+    "agentic_ai_digital_workforce"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025-07",
+     "text": "AWS introduced Amazon Bedrock AgentCore (preview) to deploy and operate AI agents at enterprise scale."
+    },
+    {
+     "date": "2025-05",
+     "text": "AWS Transform became generally available, including agentic AI for mainframe modernization."
+    },
+    {
+     "date": "2024-12",
+     "text": "AWS launched the Amazon Nova family of foundation models at re:Invent 2024."
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://aws.amazon.com",
+    "https://aws.amazon.com/financial-services/insurance/"
+   ],
+   "notes": "Batch segment was 'CCaaS / conversational AI' (Amazon Connect, Lex); primary set to integration_cloud_infrastructure per the rule that hyperscalers/industry-cloud programs live there and cloud is AWS's largest insurance revenue line, with Connect/Lex as secondaries. Customer names from memory of public AWS case studies. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0023",
+   "name": "Amelia (a SoundHound AI company; formerly IPsoft)",
+   "website": "https://amelia.ai",
+   "status": "acquired",
+   "parent": "SoundHound AI",
+   "hq_city": "New York, New York",
+   "hq_country": "United States",
+   "founded": 1998,
+   "founders": [
+    "Chetan Dube"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by SoundHound AI (NASDAQ: SOUN), August 2024",
+   "investors": [],
+   "kind": "ai_native",
+   "last_round": {
+    "type": "Acquisition",
+    "date": "2024-08",
+    "leads": [
+     "SoundHound AI"
+    ]
+   },
+   "focus": "Enterprise conversational and agentic AI agents that automate customer service and assist human agents in insurance contact centres.",
+   "problem": "High volumes of policy, billing and claims-status calls and chats overwhelm contact centres; Amelia resolves routine requests autonomously and assists agents, cutting handle time and cost.",
+   "differentiators": "Two decades of enterprise conversational AI deployments; now combined with SoundHound's proprietary speech recognition; agents execute back-end processes, not just answer FAQs.",
+   "unique_angle": "Owned voice stack (SoundHound ASR) plus process-executing enterprise AI agents.",
+   "ai_approach": "Hybrid NLU and LLM-based agentic AI (Amelia 7.x) with SoundHound speech recognition; executes workflows via system integrations; GenAI knowledge answers.",
+   "delivery": "SaaS / private cloud enterprise licences across voice and digital channels.",
+   "integrations": [
+    "CCaaS and telephony platforms",
+    "CRM and ITSM systems (e.g., Salesforce, ServiceNow)",
+    "Policy, billing and claims systems via APIs"
+   ],
+   "customers_named": [
+    "Allstate"
+   ],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Amelia AI agent platform (Amelia 7.x)",
+     "description": "Agentic conversational AI platform for voice and chat customer service.",
+     "capabilities": [
+      "Autonomous voice and chat agents",
+      "Multi-step process execution in back-end systems",
+      "LLM orchestration with guardrails",
+      "Multilingual support",
+      "Conversation analytics"
+     ]
+    },
+    {
+     "name": "Amelia Answers",
+     "description": "GenAI knowledge assistant answering customer and employee questions from enterprise content.",
+     "capabilities": [
+      "Retrieval-augmented answers",
+      "Agent-assist knowledge surfacing",
+      "Content ingestion from enterprise sources"
+     ]
+    },
+    {
+     "name": "Amelia agent assist / contact-centre integration",
+     "description": "Real-time assistance and hand-off between AI agents and human agents.",
+     "capabilities": [
+      "Warm hand-off with context",
+      "Next-best-action suggestions",
+      "After-call summarisation"
+     ]
+    },
+    {
+     "name": "Amelia for IT and HR service desks",
+     "description": "Digital employee for internal IT and HR requests, from the IPsoft automation lineage.",
+     "capabilities": [
+      "Password resets and ticket handling",
+      "Self-service HR queries",
+      "ITSM integration"
+     ]
+    },
+    {
+     "name": "SoundHound speech AI (parent platform)",
+     "description": "Parent company's speech recognition and voice AI technology now underpinning Amelia voice agents.",
+     "capabilities": [
+      "Automatic speech recognition",
+      "Natural language understanding",
+      "Low-latency voice interaction"
+     ]
+    }
+   ],
+   "primary_category": "conversational_voice_ai_agents",
+   "categories": [
+    "conversational_voice_ai_agents",
+    "contact_center_agent_assist",
+    "agentic_ai_digital_workforce"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2024-08",
+     "text": "SoundHound AI acquired Amelia (reported at roughly $80M), adding enterprise customers in financial services, insurance, healthcare and telecom."
+    },
+    {
+     "date": "2025",
+     "text": "SoundHound launched Amelia 7.0, repositioning the platform around agentic AI."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://amelia.ai",
+    "https://www.soundhound.com"
+   ],
+   "notes": "Formerly IPsoft (founded 1998, rebranded Amelia c.2020-21); now operates within SoundHound AI and the website may redirect to soundhound.com. Allstate reference is the 2016 ABIe agent-assistant deployment. Deal value and employee count not verified. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0024",
+   "name": "Ant Group (Ant Insurance)",
+   "website": "https://www.antgroup.com",
+   "status": "active",
+   "parent": "Ant Group (Alibaba Group holds ~33%)",
+   "hq_city": "Hangzhou",
+   "hq_country": "China",
+   "founded": 2014,
+   "founders": [
+    "Jack Ma"
+   ],
+   "employees_bin": "10001+",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Insurance business unit of privately held Ant Group (Series C 2018 at ~$150B; 2023 buyback implied ~$78.5B)",
+   "total_raised_text": ">$18B at Ant Group level (Series B ~$4.5B in 2016; Series C $14B in 2018)",
+   "last_round": {
+    "type": "Series C (Ant Group parent)",
+    "amount_usd_m": 14000,
+    "date": "2018-06",
+    "leads": [
+     "GIC",
+     "Temasek"
+    ]
+   },
+   "valuation_usd_m": 78500,
+   "investors": [
+    "Alibaba Group",
+    "GIC",
+    "Temasek",
+    "Warburg Pincus",
+    "Carlyle",
+    "Silver Lake",
+    "General Atlantic",
+    "CPP Investments"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Alipay-based Ant Insurance marketplace distributing partner insurers' products, plus AI damage-assessment, claims and service tools for insurers.",
+   "problem": "Insurers struggle to reach and serve hundreds of millions of digital consumers cheaply; Ant supplies distribution, co-designed products and AI claims and service automation at super-app scale.",
+   "differentiators": "Distribution inside Alipay's billion-user super-app, payment and identity data, co-designed products such as Haoyibao health cover, and in-house AI including Dingsunbao image-based auto damage assessment.",
+   "unique_angle": "Super-app insurance distribution plus insurer-facing AI from China's largest fintech.",
+   "ai_approach": "Computer vision for auto damage (Dingsunbao), OCR/NLP for health-claims automation, and the AntFinGLM financial LLM powering consumer and professional insurance assistants.",
+   "delivery": "Consumer marketplace inside the Alipay app via a licensed brokerage; APIs and cloud tools for insurer partners.",
+   "integrations": [
+    "Alipay app, payments and identity",
+    "Taobao/Tmall e-commerce checkout",
+    "Medical-insurance and hospital data links for claims",
+    "Insurer core systems via APIs"
+   ],
+   "customers_named": [
+    "ZhongAn Online P&C Insurance"
+   ],
+   "geographies": [
+    "China"
+   ],
+   "products": [
+    {
+     "name": "Ant Insurance (Mayibao) platform",
+     "description": "Insurance marketplace inside Alipay, operated through Ant's licensed brokerage, distributing health, life, P&C and travel products from partner insurers.",
+     "capabilities": [
+      "Curated product shelf from many insurers",
+      "Co-designed products with carriers",
+      "Digital purchase, renewal and policy management",
+      "Claims service entry point",
+      "Consumer education content"
+     ]
+    },
+    {
+     "name": "Haoyibao (Good Medical Insurance)",
+     "description": "Series of medical insurance products co-designed with partner insurers and sold through Alipay.",
+     "capabilities": [
+      "High-limit medical expense cover",
+      "Long-term renewable health cover",
+      "Simplified digital underwriting"
+     ]
+    },
+    {
+     "name": "Dingsunbao",
+     "description": "AI image-based vehicle damage assessment tool offered to auto insurers (launched 2017).",
+     "capabilities": [
+      "Photo-based damage detection",
+      "Repair plan and cost estimation",
+      "Faster small-claim settlement",
+      "Leakage reduction"
+     ]
+    },
+    {
+     "name": "Smart health claims",
+     "description": "AI-assisted claims processing for health insurance sold on the platform.",
+     "capabilities": [
+      "OCR of medical invoices and records",
+      "Automated claim review support",
+      "Fast digital payout"
+     ]
+    },
+    {
+     "name": "Embedded e-commerce covers (e.g., return-shipping insurance)",
+     "description": "Micro covers embedded at Taobao/Tmall checkout and settled automatically.",
+     "capabilities": [
+      "Checkout-embedded cover",
+      "Automated claims triggers",
+      "High-volume micro policies"
+     ]
+    },
+    {
+     "name": "AntFinGLM with Zhixiaobao and Zhixiaozhu",
+     "description": "Ant's financial large language model and AI assistants for consumers and wealth/insurance professionals (2023).",
+     "capabilities": [
+      "Insurance Q&A for consumers",
+      "Product comparison and explanation",
+      "Advisor copilot for professionals"
+     ]
+    }
+   ],
+   "primary_category": "lead_gen_consumer_marketplaces",
+   "categories": [
+    "lead_gen_consumer_marketplaces",
+    "embedded_insurance_iaas",
+    "auto_damage_ai_estimating",
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "health_medical",
+    "life",
+    "personal_auto",
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2023-09",
+     "text": "Ant Group unveiled its AntFinGLM financial LLM with Zhixiaobao 2.0 and Zhixiaozhu assistants for wealth management and insurance."
+    },
+    {
+     "date": "2023-07",
+     "text": "Chinese regulators fined Ant Group about CNY 7.1B, ending its rectification; Ant announced a share buyback implying a ~$78.5B valuation."
+    },
+    {
+     "date": "2022-01",
+     "text": "Ant closed its Xianghubao online mutual-aid health plan."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.antgroup.com"
+   ],
+   "notes": "Funding, valuation and investor fields are Ant Group parent-level, not the insurance unit. Valuation shown is the 2023 buyback-implied figure (2018 Series C was ~$150B). Ant co-founded ZhongAn and reportedly holds a majority stake in Guotai P&C (risk-bearing). The brokerage is an intermediary; tagged as marketplace because it distributes many insurers' products. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0025",
+   "name": "Anterior",
+   "website": "https://www.anterior.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founders": [
+    "Abdel Mahmoud"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Series B",
+   "stage_raw": "$40M round (Feb 2026; series label not confirmed) after $20M Series A (Jun 2024)",
+   "total_raised_usd_m": 64,
+   "total_raised_text": "$64M",
+   "last_round": {
+    "type": "Growth round (likely Series B)",
+    "amount_usd_m": 40,
+    "date": "2026-02",
+    "leads": []
+   },
+   "valuation_usd_m": 95,
+   "investors": [
+    "NEA",
+    "Sequoia Capital",
+    "FPV Ventures",
+    "Kinnevik",
+    "Blue Lion Global",
+    "Neo"
+   ],
+   "kind": "ai_native",
+   "focus": "Clinical AI (Florence) that automates prior authorization and utilization review for health plans' clinical teams.",
+   "problem": "Manual prior-auth and utilization review consumes nurse and physician time, delays care for weeks and drives provider abrasion and regulatory pressure on turnaround times.",
+   "differentiators": "Physician-founded; AI recommends approval or escalates to clinicians rather than auto-denying; KLAS-validated 99.24% clinical accuracy; Geisinger cancer-care approvals in about 155 seconds.",
+   "unique_angle": "Approve-or-escalate clinical AI that never issues denials on its own.",
+   "ai_approach": "LLM-based clinical reasoning agents read medical records against coverage criteria; NLP evidence extraction; human clinician review for any non-approval.",
+   "delivery": "SaaS integrated into payer utilization-management workflows.",
+   "integrations": [
+    "Payer utilization-management platforms",
+    "Clinical guidelines and plan medical policies",
+    "Provider-submitted medical records"
+   ],
+   "customers_named": [
+    "Geisinger Health Plan"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Florence",
+     "description": "Clinical AI that reviews prior-authorization requests against medical-necessity criteria and recommends approval or clinician escalation.",
+     "capabilities": [
+      "Reads clinical documentation",
+      "Matches evidence to coverage criteria",
+      "Approve-or-escalate recommendations",
+      "Evidence citations for reviewers",
+      "Decisions in minutes rather than days"
+     ]
+    },
+    {
+     "name": "Anterior utilization-management platform",
+     "description": "Workflow layer that brings Florence's reviews into payer UM teams' daily work.",
+     "capabilities": [
+      "Case triage and prioritisation",
+      "Clinician review copilot",
+      "Audit trail",
+      "Accuracy monitoring"
+     ]
+    }
+   ],
+   "primary_category": "prior_auth_utilization_management",
+   "categories": [
+    "prior_auth_utilization_management"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2026-02",
+     "text": "Raised $40M with NEA and Sequoia returning and new investors FPV and Kinnevik; total funding $64M.",
+     "url": "https://medcitynews.com/2026/02/anterior-ai-health-plan/"
+    },
+    {
+     "date": "2024-06",
+     "text": "Raised $20M Series A led by NEA at a reported $95M post-money valuation, with Sequoia, Blue Lion Global and Neo.",
+     "url": "https://www.businesswire.com/news/home/20240610719247/en"
+    },
+    {
+     "text": "Geisinger Health Plan reports cancer-care approvals in about 155 seconds with KLAS-validated 99.24% clinical accuracy."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.anterior.com",
+    "https://www.businesswire.com/news/home/20240610719247/en",
+    "https://medcitynews.com/2026/02/anterior-ai-health-plan/",
+    "https://alleywatch.com/2026/03/anterior-health-insurance-clinical-ai-platform-prior-authorization-payer-workflow-administrative-efficiency-abdel-mahmoud/"
+   ],
+   "notes": "Formerly named Co:Helm. Valuation is the 2024 Series A post-money. The 2026 round's series label and lead were not stated in the sources seen. Founding year and full founder list not verified. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0026",
+   "name": "ANVA",
+   "website": "https://www.anva.nl",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Amersfoort",
+   "hq_country": "Netherlands",
+   "employees_bin": "51-200",
+   "employees_approx": 130,
+   "stage": "Unknown",
+   "stage_raw": "Private; ownership not confirmed",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Back-office, policy administration and process-automation platform (ANVA 6) for Dutch intermediaries, MGAs (volmachten) and insurers.",
+   "problem": "Dutch intermediaries and MGAs run fragmented, ageing back offices; ANVA centralises relations, policies, claims, finance and compliance in one platform to cut admin effort.",
+   "differentiators": "Long-established Dutch-market specialist serving hundreds of intermediaries, MGAs, insurers and advisers on one platform, with SIVI-standard data exchange and partner-led migration to ANVA 6.",
+   "unique_angle": "One platform covering broker, volmacht and insurer roles in the Dutch market.",
+   "ai_approach": "No material AI; rules-based workflow and business-process automation.",
+   "delivery": "Cloud platform (ANVA 6) and hosted software, implemented with partners.",
+   "integrations": [
+    "SIVI AFD (Dutch insurance data standard)",
+    "Dutch insurer connections",
+    "VCN (partner)",
+    "ITDS and PwC (ANVA 6 implementation partners)"
+   ],
+   "customers_named": [
+    "Feenstra Verzekeringen"
+   ],
+   "geographies": [
+    "Netherlands",
+    "Dutch Caribbean"
+   ],
+   "products": [
+    {
+     "name": "ANVA 6 / ANVA Platform",
+     "description": "Next-generation platform for intermediaries' and MGAs' back office.",
+     "capabilities": [
+      "Relationship and client management",
+      "Policy and portfolio administration",
+      "Claims handling",
+      "Financial administration and commissions",
+      "Document management",
+      "Workflow automation"
+     ]
+    },
+    {
+     "name": "ANVA for insurers",
+     "description": "Policy administration capabilities for small and mid-size insurers.",
+     "capabilities": [
+      "Product configuration",
+      "Policy issuance and mutations",
+      "Premium collection",
+      "Claims administration"
+     ]
+    },
+    {
+     "name": "ANVA for MGAs (volmachten)",
+     "description": "Administration for delegated-authority agents underwriting on behalf of insurers.",
+     "capabilities": [
+      "Underwriting within mandate",
+      "Insurer reporting and settlement",
+      "Claims settlement",
+      "Premium accounting"
+     ]
+    },
+    {
+     "name": "Business-process automation",
+     "description": "Tooling to automate recurring back-office processes on the ANVA platform.",
+     "capabilities": [
+      "Rules-based task automation",
+      "Straight-through processing of mutations",
+      "Process monitoring"
+     ]
+    },
+    {
+     "name": "Faster Forward",
+     "description": "Affiliated digital-channel business (about 28 staff) linked to ANVA; product scope not verified.",
+     "capabilities": [
+      "Digital customer channels (unverified)"
+     ]
+    }
+   ],
+   "primary_category": "agency_broker_management",
+   "categories": [
+    "agency_broker_management",
+    "mga_delegated_authority_admin",
+    "regional_midmarket_core"
+   ],
+   "buyers": [
+    "broker_agency",
+    "mga_mgu",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "text": "ANVA appointed ITDS and PwC as implementation partners for migrations to ANVA 6.",
+     "url": "https://www.consultancy.nl/nieuws/56739/anva-benoemt-itds-en-pwc-tot-implementatiepartner-voor-anva-6"
+    },
+    {
+     "text": "ANVA announced it is repositioning as a modern insurtech company.",
+     "url": "https://www.anva.nl/en/news-insights-customers/anva-takes-big-step-forward-and-moves-to-modern-insurtech-company"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.anva.nl",
+    "https://www.anva.nl/en/about-anva/about-anva",
+    "https://www.consultancy.nl/nieuws/56739/anva-benoemt-itds-en-pwc-tot-implementatiepartner-voor-anva-6",
+    "https://www.computable.nl/?p=11597"
+   ],
+   "notes": "HQ city kept from batch input (Amersfoort) but not verified; some recollection places ANVA in Leiden. Ownership/investors not found. Employee figure (~130 at ANVA, 28 at Faster Forward) is from an undated Computable article and may be stale. Self-describes as full-service insurance software for the Netherlands and Caribbean. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0027",
+   "name": "Appian Corporation",
+   "website": "https://www.appian.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "McLean, Virginia",
+   "hq_country": "United States",
+   "founded": 1999,
+   "founders": [
+    "Matt Calkins",
+    "Marc Wilson",
+    "Michael Beckley",
+    "Robert Kramer"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Public",
+   "stage_raw": "Public (NASDAQ: APPN), IPO May 2017",
+   "total_raised_usd_m": 37.5,
+   "total_raised_text": "$37.5M pre-IPO (NEA, 2014)",
+   "investors": [
+    "New Enterprise Associates"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Low-code AI process automation platform with insurance solutions for underwriting workbenches, claims/FNOL and policy servicing workflows.",
+   "problem": "Underwriting, claims and servicing work is scattered across legacy cores, email and spreadsheets; Appian orchestrates it end to end without replacing core systems.",
+   "differentiators": "Process orchestration plus data fabric unifies data across legacy systems without migration; prebuilt Connected Underwriting and Claims solutions; governed, private agentic AI.",
+   "unique_angle": "Data fabric orchestrates work across legacy insurance cores without data migration.",
+   "ai_approach": "IDP extraction, GenAI copilots and AI Skills, Agent Studio for agentic workflows, process mining; private AI deployment.",
+   "delivery": "SaaS (Appian Cloud) or self-managed; prebuilt industry solutions and partner implementations.",
+   "integrations": [
+    "Policy admin and claims cores via connectors/APIs",
+    "Salesforce",
+    "SAP",
+    "Microsoft 365",
+    "AWS (AI services)",
+    "Legacy mainframe systems via data fabric"
+   ],
+   "customers_named": [
+    "Aviva"
+   ],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Asia-Pacific",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Appian Platform",
+     "description": "Unified low-code platform for process automation and application development.",
+     "capabilities": [
+      "Low-code app development",
+      "Process orchestration / BPM",
+      "Case management",
+      "RPA",
+      "API integration"
+     ]
+    },
+    {
+     "name": "Appian Data Fabric",
+     "description": "Virtualised data layer that unifies data across systems without migrating it.",
+     "capabilities": [
+      "Cross-system data model",
+      "Record-level security",
+      "AI-ready data access"
+     ]
+    },
+    {
+     "name": "Appian AI (AI Skills, AI Copilot, Agent Studio)",
+     "description": "GenAI and agentic AI capabilities embedded in process workflows.",
+     "capabilities": [
+      "Document and email classification",
+      "AI agents inside processes",
+      "Prompt-based AI skills",
+      "Private AI with data governance"
+     ]
+    },
+    {
+     "name": "Appian Intelligent Document Processing",
+     "description": "Document capture and extraction with human-in-the-loop review.",
+     "capabilities": [
+      "OCR",
+      "Classification",
+      "Field extraction",
+      "Reconciliation tasks"
+     ]
+    },
+    {
+     "name": "Appian Process Mining (Process HQ)",
+     "description": "Process discovery and analytics for optimising workflows.",
+     "capabilities": [
+      "Process discovery",
+      "Bottleneck analysis",
+      "AI-driven insights"
+     ]
+    },
+    {
+     "name": "Connected Underwriting Workbench",
+     "description": "Prebuilt P&C and specialty underwriting workbench on the Appian platform.",
+     "capabilities": [
+      "Submission intake and triage",
+      "Risk data aggregation",
+      "Underwriter collaboration",
+      "Rules-based decision support",
+      "Broker communications"
+     ]
+    },
+    {
+     "name": "Connected Claims / FNOL",
+     "description": "Prebuilt claims intake and handling workflow solution.",
+     "capabilities": [
+      "Digital FNOL intake",
+      "Claims triage and routing",
+      "Adjuster workbench",
+      "Fraud referral integration"
+     ]
+    },
+    {
+     "name": "Connected Underwriting for Life",
+     "description": "Life and annuity new-business underwriting workbench.",
+     "capabilities": [
+      "Case management",
+      "Evidence-ordering orchestration",
+      "Rules-based triage"
+     ]
+    },
+    {
+     "name": "Appian Case Management Studio",
+     "description": "Modular case management application accelerator.",
+     "capabilities": [
+      "Configurable case types",
+      "Task and SLA management",
+      "Audit trails"
+     ]
+    }
+   ],
+   "primary_category": "process_automation_lowcode_rules",
+   "categories": [
+    "process_automation_lowcode_rules",
+    "underwriting_workbench_decisioning",
+    "claims_systems_fnol_intake",
+    "document_ai_idp_horizontal"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "commercial_pc",
+    "specialty_london_market",
+    "personal_auto",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Appian introduced Agent Studio, adding agentic AI to its process automation platform."
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.appian.com",
+    "https://appian.com/industries/insurance"
+   ],
+   "notes": "Horizontal low-code vendor; tagged process_automation_lowcode_rules per tagging rule despite insurance showcases. Insurance solution names and Aviva reference from memory. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0028",
+   "name": "Applied Systems, Inc.",
+   "website": "https://www.appliedsystems.com",
+   "status": "active",
+   "parent": "Hellman & Friedman",
+   "hq_city": "University Park, Illinois",
+   "hq_country": "United States",
+   "founded": 1983,
+   "employees_bin": "1001-5000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (Hellman & Friedman majority since 2014; JMI Equity and CPP Investments co-investors)",
+   "investors": [
+    "Hellman & Friedman",
+    "JMI Equity",
+    "CPP Investments"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Agency/broker management (Applied Epic), comparative rating (EZLynx, Tarmika), Ivans connectivity, agency payments and Cytora AI risk digitisation.",
+   "problem": "Agencies and carriers juggle disconnected systems for client data, quoting, policy downloads and submissions; Applied unifies the agency system of record with carrier connectivity and rating.",
+   "differentiators": "One of two dominant US independent-agency AMS vendors, plus the Ivans carrier-agency network and comparative raters, creating an agency-to-carrier digital roundtrip; Cytora adds carrier-side AI intake.",
+   "unique_angle": "Owns both the agency system of record and the carrier connectivity network.",
+   "ai_approach": "GenAI assistants embedded in Epic; Cytora ML/LLM submission digitisation; appetite and analytics built from Ivans network data.",
+   "delivery": "Cloud SaaS and hosted software; connectivity network services; integrated payments.",
+   "integrations": [
+    "Ivans carrier download network",
+    "ACORD standards",
+    "Carrier rating APIs (EZLynx, Tarmika)",
+    "Microsoft 365/Outlook",
+    "Carrier policy and underwriting systems (Cytora)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada",
+    "United Kingdom",
+    "Ireland"
+   ],
+   "products": [
+    {
+     "name": "Applied Epic",
+     "description": "Cloud agency and broker management system for P&C and benefits agencies.",
+     "capabilities": [
+      "Client and policy management",
+      "Agency accounting",
+      "Sales pipeline",
+      "Document management",
+      "Benefits management",
+      "Embedded GenAI assistance"
+     ]
+    },
+    {
+     "name": "Applied TAM",
+     "description": "Legacy agency management system for US independent agencies.",
+     "capabilities": [
+      "Policy and client records",
+      "Accounting",
+      "Carrier download"
+     ]
+    },
+    {
+     "name": "EZLynx",
+     "description": "Personal-lines comparative rating and agency management platform.",
+     "capabilities": [
+      "Multi-carrier comparative rating",
+      "Agency management system",
+      "Client portal",
+      "Marketing automation"
+     ]
+    },
+    {
+     "name": "Applied Rater",
+     "description": "Comparative rating integrated with Applied's agency systems.",
+     "capabilities": [
+      "Personal and commercial comparative quotes",
+      "Pre-fill from AMS data"
+     ]
+    },
+    {
+     "name": "Tarmika",
+     "description": "Commercial small-business multi-carrier quoting platform.",
+     "capabilities": [
+      "Single-entry commercial quoting",
+      "Carrier appetite matching",
+      "Quote comparison and bind"
+     ]
+    },
+    {
+     "name": "Applied Ivans",
+     "description": "Carrier-agency connectivity network and data services.",
+     "capabilities": [
+      "Policy, claims and commission download",
+      "Market access and appetite (Ivans Index)",
+      "Carrier distribution analytics (Ivans Insights)"
+     ]
+    },
+    {
+     "name": "Applied Analytics",
+     "description": "Business intelligence for agencies' books of business.",
+     "capabilities": [
+      "Dashboards",
+      "Book and carrier benchmarking",
+      "Producer performance"
+     ]
+    },
+    {
+     "name": "Applied CSR24",
+     "description": "Client self-service portal and mobile app for agencies.",
+     "capabilities": [
+      "Certificates and ID cards",
+      "Policy documents",
+      "Online payments",
+      "24/7 service requests"
+     ]
+    },
+    {
+     "name": "Applied Pay",
+     "description": "Integrated payments for agencies.",
+     "capabilities": [
+      "Card and ACH acceptance",
+      "Reconciliation in Epic",
+      "Digital invoicing"
+     ]
+    },
+    {
+     "name": "Applied Indio",
+     "description": "Digital application and renewal data-collection platform.",
+     "capabilities": [
+      "Smart forms",
+      "E-signature",
+      "Pre-fill from prior data",
+      "Renewal workflows"
+     ]
+    },
+    {
+     "name": "Cytora",
+     "description": "AI risk-digitisation platform for commercial carriers and MGAs, acquired 2025.",
+     "capabilities": [
+      "Submission ingestion from email and documents",
+      "Data extraction and enrichment",
+      "Appetite-based triage and routing",
+      "Integration into underwriting systems"
+     ]
+    },
+    {
+     "name": "Applied Europe (Applied Relay, Applied Epic UK/Ireland)",
+     "description": "Broker management and trading software for UK and Irish brokers (incl. ex-Transactor).",
+     "capabilities": [
+      "Broker policy administration",
+      "Insurer e-trading",
+      "Accounting"
+     ]
+    },
+    {
+     "name": "Applied Rating Services (Canada, ex-SEMCAT)",
+     "description": "Canadian comparative rating for brokers.",
+     "capabilities": [
+      "Auto and property comparative rating",
+      "Broker workflow integration"
+     ]
+    },
+    {
+     "name": "Ask Kodiak",
+     "description": "Commercial class-of-business and appetite research tool for producers.",
+     "capabilities": [
+      "NAICS/class lookup",
+      "Carrier appetite search"
+     ]
+    }
+   ],
+   "primary_category": "agency_broker_management",
+   "categories": [
+    "agency_broker_management",
+    "comparative_rating_quote_bind",
+    "distribution_connectivity_apis",
+    "submission_intake_ai"
+   ],
+   "buyers": [
+    "broker_agency",
+    "mga_mgu",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Applied acquired Cytora, a UK AI risk-digitisation platform for commercial carriers and MGAs, extending Applied into carrier-side submission intake."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.appliedsystems.com"
+   ],
+   "notes": "Merges many aliases (EZLynx, Ivans, Tarmika, SEMCAT/Applied Rating, Applied Europe/Transactor, Ask Kodiak). Applied Pay would map to agency_payments_trust_accounting but secondary slots were used for rating, connectivity and Cytora. Founders and exact co-investor list not verified; Cytora deal month not verified. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0029",
+   "name": "Aptitude Software",
+   "website": "https://www.aptitudesoftware.com",
+   "status": "active",
+   "parent": "Aptitude Software Group plc",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "employees_bin": "201-500",
+   "stage": "Public",
+   "stage_raw": "Public (LSE: APTD); group formerly Microgen plc, renamed 2019",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "IFRS 17 subledger, accounting hub and Fynapse finance-data platform linking insurers' actuarial results to the general ledger.",
+   "problem": "IFRS 17 and LDTI demand granular, auditable contract-level accounting from actuarial cash flows; legacy ledgers cannot, forcing manual reconciliations and slow closes.",
+   "differentiators": "High-volume, rules-based accounting engine at contract granularity; prebuilt IFRS 17 solution; GL-agnostic; long track record with large insurers and finance teams.",
+   "unique_angle": "Accounting-rules engine bridging actuarial models and the general ledger.",
+   "ai_approach": "No material AI; rules-based accounting engine, with automation and data-quality features in Fynapse.",
+   "delivery": "Licensed software (on-prem/private cloud) and SaaS (Fynapse).",
+   "integrations": [
+    "Actuarial modelling engines",
+    "General ledgers/ERPs (e.g., Oracle, SAP)",
+    "Policy admin and claims source systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe",
+    "North America",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Aptitude IFRS 17 Solution",
+     "description": "Insurance-contracts subledger and accounting engine for IFRS 17.",
+     "capabilities": [
+      "CSM, LRC and LIC accounting",
+      "Portfolio and cohort grouping",
+      "GMM, PAA and VFA accounting support",
+      "Disclosures and audit trail"
+     ]
+    },
+    {
+     "name": "Aptitude Accounting Hub",
+     "description": "Multi-GAAP accounting rules engine and subledger for high transaction volumes.",
+     "capabilities": [
+      "Multi-GAAP rules (IFRS, US GAAP/LDTI, local)",
+      "Subledger posting",
+      "Reconciliation",
+      "Drill-back audit"
+     ]
+    },
+    {
+     "name": "Fynapse",
+     "description": "Cloud intelligent finance data platform for accounting and finance data management.",
+     "capabilities": [
+      "Data ingestion and validation",
+      "Accounting rules",
+      "Subledger",
+      "Finance analytics"
+     ]
+    },
+    {
+     "name": "Aptitude revenue and lease accounting (incl. RevStream)",
+     "description": "Revenue recognition and lease accounting software, mainly for non-insurance industries.",
+     "capabilities": [
+      "IFRS 15/ASC 606 revenue recognition",
+      "Lease accounting"
+     ]
+    }
+   ],
+   "primary_category": "financial_regulatory_reporting",
+   "categories": [
+    "financial_regulatory_reporting"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc",
+    "reinsurer"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2022",
+     "text": "Launched Fynapse, a cloud finance data platform."
+    },
+    {
+     "date": "2019",
+     "text": "Microgen plc renamed itself Aptitude Software Group plc."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.aptitudesoftware.com"
+   ],
+   "notes": "Parent field set to the listed group per batch input (Aptitude Software Ltd is its operating company). Customer names, employee count and any 2025-26 corporate actions not verified. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  },
+  {
+   "cid": "c0030",
+   "name": "Arbol Inc.",
+   "website": "https://www.arbol.io",
+   "status": "active",
+   "parent": null,
+   "hq_city": "New York",
+   "hq_country": "United States",
+   "founded": 2018,
+   "founders": [
+    "Siddhartha Jha"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Series B",
+   "stage_raw": "Series B (2024)",
+   "total_raised_usd_m": 69,
+   "total_raised_text": "~$69M (CB Insights; other trackers ~$71M)",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 60,
+    "date": "2024-04",
+    "leads": [
+     "Giant Ventures",
+     "Opera Tech Ventures"
+    ]
+   },
+   "investors": [
+    "Giant Ventures",
+    "Opera Tech Ventures",
+    "Mubadala Capital",
+    "Susquehanna International Group (SIG)",
+    "Space Capital"
+   ],
+   "kind": "ai_native",
+   "focus": "Parametric weather and climate risk-transfer platform plus climate data, offering structured covers and capacity to insurers, reinsurers and MGAs.",
+   "problem": "Indemnity cover handles weather volatility and climate perils poorly, with slow loss adjustment and coverage gaps; Arbol prices and settles index-based covers automatically from data.",
+   "differentiators": "Large climate-data infrastructure (dClimate heritage) feeding automated pricing, trigger monitoring and settlement; connects risk to capital-market investors; spans agriculture, energy and property.",
+   "unique_angle": "Turns climate risk into an investable asset class via data-driven parametric contracts.",
+   "ai_approach": "ML weather and climate modelling and pricing on large satellite and station datasets; automated index-trigger calculation; AI-assisted property underwriting.",
+   "delivery": "Platform plus structured risk transfer (parametric contracts, MGA programs, reinsurance and capital-markets capacity).",
+   "integrations": [
+    "dClimate climate-data network",
+    "Public and commercial weather and satellite datasets",
+    "Reinsurance and institutional capital providers"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Parametric weather risk transfer",
+     "description": "Index-based covers for rainfall, temperature, wind and other weather variables, structured for corporates, insurers and MGAs.",
+     "capabilities": [
+      "Custom index design",
+      "Automated pricing",
+      "Trigger monitoring",
+      "Fast data-driven settlement",
+      "Agriculture, energy and hospitality structures"
+     ]
+    },
+    {
+     "name": "Climate data and analytics platform (dClimate heritage)",
+     "description": "Aggregated historical and forecast climate datasets powering Arbol's pricing and analytics.",
+     "capabilities": [
+      "Weather and satellite data aggregation",
+      "Risk analytics",
+      "Pricing engine inputs"
+     ]
+    },
+    {
+     "name": "Parametric reinsurance and capital-markets capacity",
+     "description": "Syndicates climate risk to reinsurers and institutional investors.",
+     "capabilities": [
+      "Risk syndication",
+      "Investor access to climate risk",
+      "Reinsurance support for insurers and MGAs"
+     ]
+    },
+    {
+     "name": "Renewable energy covers",
+     "description": "Parametric protection against solar and wind production shortfalls.",
+     "capabilities": [
+      "Generation-shortfall indices",
+      "Revenue protection for renewables"
+     ]
+    },
+    {
+     "name": "Arbol MGA programs",
+     "description": "Arbol's own underwriting programs offering parametric and AI-underwritten property covers (risk-bearing distribution).",
+     "capabilities": [
+      "Property cover in catastrophe-exposed regions",
+      "AI-assisted underwriting"
+     ]
+    }
+   ],
+   "primary_category": "parametric_platforms",
+   "categories": [
+    "parametric_platforms",
+    "climate_hazard_data_analytics",
+    "ils_captives_alternative_capital",
+    "crop_agri_microinsurance"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer",
+    "mga_mgu"
+   ],
+   "lines": [
+    "travel_pet_warranty",
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "date": "2024-04",
+     "text": "Closed a $60M Series B co-led by Giant Ventures and Opera Tech Ventures with Mubadala Capital, to expand into agriculture and renewable-energy risk transfer.",
+     "url": "https://arbol.io/post/arbol-raises-60-million-in-series-b-funding-to-scale-parametric-insurance-responding-to-increasing-climate-risk"
+    },
+    {
+     "date": "2021-01",
+     "text": "Raised a $7M Series A led by a member of Susquehanna International Group, with Mubadala Capital and Space Capital."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.arbol.io",
+    "https://arbol.io/post/arbol-raises-60-million-in-series-b-funding-to-scale-parametric-insurance-responding-to-increasing-climate-risk",
+    "https://www.artemis.bm/news/arbol-raises-60m-to-scale-parametrics-make-climate-risk-an-investable-asset-class",
+    "https://www.cbinsights.com/company/arbol-1"
+   ],
+   "notes": "Part of the business is risk-bearing (MGA/capacity); the licensed platform, data and structuring side is tagged. Employee bin from memory (not verified). The MGA product line and property program details are from memory. Direct page fetches failed (host not resolvable from this session's network allowlist); profile built from model knowledge plus web-search snippets where cited."
+  }
+ ]
+}

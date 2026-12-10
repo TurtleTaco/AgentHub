@@ -1,0 +1,1000 @@
+{
+ "searches_used": 3,
+ "fetches_used": 5,
+ "profiles": [
+  {
+   "cid": "c0321",
+   "name": "Performant Healthcare (Performant Financial Corporation)",
+   "website": "https://www.performanthealth.com",
+   "status": "acquired",
+   "parent": "Machinify",
+   "hq_city": "Plano",
+   "hq_country": "United States",
+   "founded": 1976,
+   "founders": [],
+   "employees_bin": "501-1000",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Machinify (announced Aug 2025); formerly Nasdaq: PFMT",
+   "last_round": {
+    "type": "Acquisition (take-private by Machinify)",
+    "amount_usd_m": 670,
+    "date": "2025-08",
+    "leads": [
+     "Machinify"
+    ]
+   },
+   "investors": [
+    "Machinify"
+   ],
+   "kind": "non_ai",
+   "focus": "Outsourced healthcare payment integrity: claims audit, coordination-of-benefits and eligibility recovery, subrogation and Medicare Secondary Payer recovery for payers.",
+   "problem": "Health plans and government programs pay claims that another party owed or that were coded incorrectly; Performant finds and recovers these improper payments on contingency.",
+   "differentiators": "Long-running CMS recovery contracts, large eligibility and other-coverage data assets, contingency-fee pricing, and now Machinify's AI claim-review platform behind it.",
+   "unique_angle": "Runs CMS's Medicare Secondary Payer Commercial Repayment Center recoveries.",
+   "ai_approach": "Mainly rules, data matching and analytics to select audits; Machinify ownership adds ML/LLM-based claim review.",
+   "delivery": "Managed service (contingency-fee audit and recovery) on a proprietary technology platform",
+   "integrations": [
+    "Health plan claims and eligibility feeds",
+    "CMS Medicare data",
+    "Commercial insurer coverage data",
+    "Machinify payment integrity platform"
+   ],
+   "customers_named": [
+    "Centers for Medicare & Medicaid Services (CMS)"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Claims audit (clinical and coding review)",
+     "description": "Pre- and post-payment clinical, coding and DRG reviews that find overpaid medical claims for health plans.",
+     "capabilities": [
+      "Complex clinical chart review",
+      "DRG and coding validation",
+      "Data-mined overpayment identification",
+      "Provider appeal support"
+     ]
+    },
+    {
+     "name": "Coordination of benefits / eligibility-based recovery",
+     "description": "Finds members who had other primary coverage or were ineligible and recovers the claims the plan paid in error.",
+     "capabilities": [
+      "Other-coverage discovery by data matching",
+      "COB recovery from other carriers",
+      "Retroactive eligibility (termed member) recovery"
+     ]
+    },
+    {
+     "name": "Subrogation and third-party liability recovery",
+     "description": "Recovers claim costs from liable third parties such as auto, workers' comp and liability insurers.",
+     "capabilities": [
+      "Accident and injury identification",
+      "Lien and recovery management",
+      "Negotiation with third-party insurers"
+     ]
+    },
+    {
+     "name": "CMS Commercial Repayment Center (MSP recovery)",
+     "description": "Recovers Medicare Secondary Payer conditional payments from employers, insurers and self-insureds for CMS.",
+     "capabilities": [
+      "MSP demand issuance",
+      "Conditional payment recovery",
+      "Government contract delivery"
+     ]
+    },
+    {
+     "name": "Medicare Recovery Audit (RAC) services",
+     "description": "Recovery-audit-contractor reviews of Medicare fee-for-service claims for improper payments.",
+     "capabilities": [
+      "Automated and complex claim reviews",
+      "Improper payment identification",
+      "Recovery and appeals support"
+     ]
+    }
+   ],
+   "primary_category": "payment_integrity_fwa",
+   "categories": [
+    "payment_integrity_fwa"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025-08",
+     "text": "Machinify agreed to acquire Performant Financial (Nasdaq: PFMT) for $7.75 per share in cash, about $670M enterprise value; Performant then became part of Machinify and left the stock market."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.performanthealth.com"
+   ],
+   "notes": "Company site could not be fetched: the host is not on this session's network allowlist. Profile is from memory. The batch gives the HQ as 'Sunrise', which does not match my recollection of Plano, Texas (the company moved there from Livermore, CA); needs checking. Headcount of about 1,000 is approximate, so employees_approx is left empty. The deal amount is enterprise value, not equity raised. Performant earlier left student-loan recovery and now works only in healthcare. Kind stays non_ai: it is tech-enabled services. Machinify itself is the AI-native parent and has its own profile."
+  },
+  {
+   "cid": "c0322",
+   "name": "PERILS AG",
+   "website": "https://www.perils.org",
+   "status": "active",
+   "hq_city": "Zurich",
+   "hq_country": "Switzerland",
+   "founded": 2009,
+   "founders": [
+    "Luzi Hitz (founding CEO)"
+   ],
+   "employees_bin": "11-50",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; owned by its founding (re)insurance-industry shareholders",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Industry insured-loss indices and industry exposure databases for natural catastrophes, used as ILW and cat bond triggers and model benchmarks.",
+   "problem": "Index-based risk transfer and cat model calibration need an independent estimate of industry-wide exposure and insured loss per event, which no single (re)insurer can produce.",
+   "differentiators": "Independent, industry-backed data collected directly from insurers; a standard event-loss reporting timeline; widely accepted as the trigger source for ILWs and catastrophe bonds.",
+   "unique_angle": "Neutral industry loss-reporting agency for European and other non-US territories.",
+   "ai_approach": "None material; actuarial aggregation of exposure and loss data that insurers submit.",
+   "delivery": "Subscription data licences (database portal) and index licensing for risk-transfer transactions",
+   "integrations": [
+    "Insurer exposure and claims data submissions",
+    "Vendor and in-house catastrophe models (calibration)",
+    "ILW and cat bond contracts (trigger source)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "PERILS Industry Exposure and Loss Database",
+     "description": "Subscription database of industry-wide property sums insured and event losses by territory, CRESTA zone and line of business.",
+     "capabilities": [
+      "Industry exposure by CRESTA zone and line",
+      "Event loss footprints",
+      "Market share and benchmarking",
+      "Input for cat model validation"
+     ]
+    },
+    {
+     "name": "PERILS industry loss index / event loss reports",
+     "description": "Staged reports of industry insured loss for each qualifying catastrophe, used to settle index-based reinsurance and ILS contracts.",
+     "capabilities": [
+      "Initial loss report about six weeks after the event",
+      "Scheduled updates up to 12 months",
+      "Trigger source for ILWs and cat bonds",
+      "Covers windstorm, earthquake, flood and other perils by territory (e.g. European windstorm, Italy, Turkey, Australia, New Zealand)"
+     ]
+    }
+   ],
+   "primary_category": "ils_captives_alternative_capital",
+   "categories": [
+    "ils_captives_alternative_capital",
+    "catastrophe_models",
+    "exposure_accumulation_management"
+   ],
+   "buyers": [
+    "reinsurer",
+    "carrier_pc"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.perils.org"
+   ],
+   "notes": "Site could not be fetched (host not on this session's allowlist). From memory: founded 2009 in Zurich by a group of (re)insurers and brokers; Luzi Hitz was the founding CEO. Which territories are covered is also from memory. No dated news could be checked, so news is empty. Primary category is ILS because its indices serve as triggers in index-based risk transfer. Its exposure database and model-calibration use justify the cat-model and exposure secondaries. The ontology has no dedicated home for industry loss-index agencies; worth considering alongside peers such as PCS (Verisk) and CatIQ."
+  },
+  {
+   "cid": "c0323",
+   "name": "Perr&Knight",
+   "website": "https://www.perrknight.com",
+   "status": "active",
+   "hq_city": "Santa Monica",
+   "hq_country": "United States",
+   "founded": 1987,
+   "founders": [],
+   "employees_bin": "51-200",
+   "stage": "Unknown",
+   "stage_raw": "Privately held",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Actuarial, product development and regulatory filing services plus StateFilings.com filing software for P&C, life and health insurers and MGAs.",
+   "problem": "Insurers and MGAs must build compliant products and file rates, rules and forms in every state; Perr&Knight supplies the actuaries, filing staff and tracking tools.",
+   "differentiators": "Credentialed actuaries, product and compliance specialists and filing operations under one roof, with decades of state DOI filing experience and its own filing-tracking software.",
+   "unique_angle": "Outsourced state rate/form filing desk paired with actuarial consulting.",
+   "ai_approach": "None material; people-based consulting supported by filing workflow software.",
+   "delivery": "Consulting and outsourced services; web-based filing management software (StateFilings.com)",
+   "integrations": [
+    "NAIC SERFF",
+    "ISO and AAIS advisory loss costs and forms",
+    "State department of insurance filing systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "StateFilings.com",
+     "description": "Web-based software and service to prepare, submit and track state rate, rule and form filings.",
+     "capabilities": [
+      "Filing status tracking across states",
+      "SERFF submission support",
+      "Objection and correspondence management",
+      "Filing history and reporting"
+     ]
+    },
+    {
+     "name": "Regulatory compliance and filing services",
+     "description": "Outsourced preparation and submission of rate, rule and form filings, plus responses to regulator objections.",
+     "capabilities": [
+      "Rate/rule/form filings in all US states",
+      "ISO/AAIS adoption filings",
+      "Regulatory research and compliance reviews",
+      "Market conduct support"
+     ]
+    },
+    {
+     "name": "Actuarial consulting",
+     "description": "P&C and life/health actuarial services covering ratemaking, reserving and predictive modelling.",
+     "capabilities": [
+      "Rate indications and development",
+      "Loss reserve analysis and opinions",
+      "Predictive modelling",
+      "Program pricing for MGAs"
+     ]
+    },
+    {
+     "name": "Product development",
+     "description": "Design of new insurance products and programs, including policy forms, rating plans and underwriting rules.",
+     "capabilities": [
+      "Policy form drafting",
+      "Rating plan design",
+      "Underwriting guideline development",
+      "Speed-to-market product launches"
+     ]
+    },
+    {
+     "name": "Insurance operations and data reporting support",
+     "description": "Outsourced compliance operations such as statistical data reporting and support for company licensing.",
+     "capabilities": [
+      "Statistical data reporting",
+      "Company licensing and admissions support",
+      "Ongoing compliance maintenance"
+     ]
+    }
+   ],
+   "primary_category": "filings_premium_tax_compliance",
+   "categories": [
+    "filings_premium_tax_compliance",
+    "actuarial_consulting_advisory"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "specialty_london_market",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.perrknight.com"
+   ],
+   "notes": "Site could not be fetched (host not on this session's allowlist); profile is from memory. The ontology already lists 'Perr&Knight (StateFilings.com)' as an example under filings_premium_tax_compliance. The operations/data-reporting product line and the headcount bin are not confirmed. Ownership is unknown (believed privately held, with no institutional funding found)."
+  },
+  {
+   "cid": "c0324",
+   "name": "Persistent Systems",
+   "website": "https://www.persistent.com",
+   "status": "active",
+   "hq_city": "Pune",
+   "hq_country": "India",
+   "founded": 1990,
+   "founders": [
+    "Anand Deshpande"
+   ],
+   "employees_bin": "10001+",
+   "employees_approx": 24000,
+   "stage": "Public",
+   "stage_raw": "Public (NSE: PERSISTENT; BSE: 533179)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "IT services and digital engineering for insurers: Guidewire/Duck Creek core modernization, Salesforce, data/cloud modernization and GenAI implementation.",
+   "problem": "Insurers' legacy cores, data estates and digital channels need modernizing at scale; Persistent supplies engineering capacity, platform expertise and AI accelerators.",
+   "differentiators": "Product-engineering heritage, strong Salesforce and hyperscaler partnerships, AI-assisted delivery through SASVA, and fast-growing BFSI and healthcare practices.",
+   "unique_angle": "Product-engineering DNA applied to insurance modernization with AI-assisted delivery.",
+   "ai_approach": "GenAI/LLM-assisted software engineering (SASVA) and GenAI Hub accelerators; builds bespoke ML and agentic solutions for clients.",
+   "delivery": "Professional services, managed services, offshore/nearshore delivery",
+   "integrations": [
+    "Guidewire",
+    "Duck Creek",
+    "Salesforce Financial Services Cloud",
+    "Microsoft Azure",
+    "AWS",
+    "Google Cloud",
+    "Databricks",
+    "Snowflake"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "India",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Insurance core modernization services",
+     "description": "Implementation, upgrade and cloud migration services for P&C core platforms such as Guidewire and Duck Creek.",
+     "capabilities": [
+      "Core implementation and upgrades",
+      "Legacy migration to cloud",
+      "Integration and API engineering",
+      "Testing and QA"
+     ]
+    },
+    {
+     "name": "Salesforce for insurance",
+     "description": "Salesforce Financial Services Cloud work for agent, broker and policyholder engagement, strengthened by the Software Corporation International and Youperience acquisitions.",
+     "capabilities": [
+      "Agent and broker portals",
+      "Policyholder service journeys",
+      "CRM data integration",
+      "Managed Salesforce services"
+     ]
+    },
+    {
+     "name": "Data and analytics modernization",
+     "description": "Data platform migration and analytics engineering on cloud data platforms for insurers.",
+     "capabilities": [
+      "Lakehouse and warehouse migration",
+      "Data governance and quality",
+      "BI and reporting modernization",
+      "ML model engineering"
+     ]
+    },
+    {
+     "name": "SASVA",
+     "description": "Persistent's AI-powered software engineering platform for faster application development and legacy modernization.",
+     "capabilities": [
+      "AI code generation and analysis",
+      "Legacy code comprehension",
+      "Automated test generation",
+      "Engineering productivity insights"
+     ]
+    },
+    {
+     "name": "GenAI Hub",
+     "description": "Accelerator platform for building, governing and deploying enterprise generative AI applications.",
+     "capabilities": [
+      "LLM orchestration",
+      "Prebuilt GenAI use-case templates",
+      "Model governance and evaluation"
+     ]
+    },
+    {
+     "name": "Healthcare payer engineering services",
+     "description": "Engineering, interoperability and data services for health plans.",
+     "capabilities": [
+      "Payer platform engineering",
+      "FHIR interoperability",
+      "Claims and member data solutions"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025-04",
+     "text": "Reported FY2025 revenue of about $1.41B, up roughly 19% year on year, continuing double-digit growth led by BFSI and healthcare."
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.persistent.com",
+    "https://en.wikipedia.org/wiki/Persistent_Systems"
+   ],
+   "notes": "Site fetch blocked (host not on allowlist). The core company facts are well known; the insurance-practice details and partner list come from the batch one-liner and memory. No insurance clients are publicly named. The headcount is roughly the FY25 figure."
+  },
+  {
+   "cid": "c0325",
+   "name": "Ping An Technology (Shenzhen) Co., Ltd.",
+   "website": "https://tech.pingan.com",
+   "status": "active",
+   "parent": "Ping An Insurance (Group) Company of China",
+   "hq_city": "Shenzhen",
+   "hq_country": "China",
+   "founded": 2008,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Wholly owned technology subsidiary of Ping An Group (HKEX: 2318; SSE: 601318)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "AI, cloud and smart-insurance technology (claims image AI, voice robots, risk analytics) for Ping An units and external financial institutions.",
+   "problem": "Insurers need scalable AI and cloud infrastructure to automate claims assessment, customer service and risk control without building it themselves.",
+   "differentiators": "Proven at Ping An's own scale, a large AI patent portfolio, and cloud, AI and healthcare-data capabilities combined inside one of the world's largest insurers.",
+   "unique_angle": "Insurer-built AI stack tested at the scale of one of the world's largest insurance groups.",
+   "ai_approach": "Computer vision (auto damage, documents, faces), speech/NLP voice robots, predictive risk models and LLM/GenAI platforms.",
+   "delivery": "Financial cloud (Ping An Cloud), SaaS and on-prem deployments, plus technology services",
+   "integrations": [
+    "Ping An Group insurance core systems",
+    "Ping An Cloud",
+    "OneConnect platforms",
+    "Ping An healthcare ecosystem data"
+   ],
+   "customers_named": [
+    "Ping An Property & Casualty",
+    "Ping An Life",
+    "Ping An Health"
+   ],
+   "geographies": [
+    "China",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "Ping An Cloud",
+     "description": "Financial-grade cloud platform serving Ping An units and external financial institutions.",
+     "capabilities": [
+      "IaaS/PaaS for regulated finance",
+      "Data and AI platform services",
+      "Security and compliance controls"
+     ]
+    },
+    {
+     "name": "Smart auto claims / image-based loss assessment",
+     "description": "Computer-vision damage recognition and loss estimation behind Ping An P&C's fast auto claims.",
+     "capabilities": [
+      "Photo-based damage identification",
+      "Repair cost estimation",
+      "Fraud risk flags",
+      "Straight-through small claims"
+     ]
+    },
+    {
+     "name": "AI customer service and voice robots",
+     "description": "Speech and NLP agents for inbound and outbound insurance service calls and chat.",
+     "capabilities": [
+      "Outbound voice robot calls (renewals, follow-ups)",
+      "Intelligent IVR",
+      "Chatbot service",
+      "Automated call quality inspection"
+     ]
+    },
+    {
+     "name": "Biometric identity verification",
+     "description": "Face and voiceprint recognition used for remote onboarding, policy servicing and claims.",
+     "capabilities": [
+      "Face recognition and liveness",
+      "Voiceprint authentication",
+      "ID document recognition"
+     ]
+    }
+   ],
+   "primary_category": "agentic_ai_digital_workforce",
+   "categories": [
+    "agentic_ai_digital_workforce",
+    "auto_damage_ai_estimating",
+    "conversational_voice_ai_agents",
+    "integration_cloud_infrastructure"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "life",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://tech.pingan.com",
+    "https://en.wikipedia.org/wiki/Ping_An_Insurance"
+   ],
+   "notes": "Site fetch blocked (host not on allowlist). I changed kind from the batch's ai_native to horizontal_enterprise: Ping An Technology began as the group's IT and data-centre arm and sells cloud and AI across industries, so it was not founded around a model. Its external sales of insurance technology mostly go through OneConnect Financial Technology, a separate Ping An affiliate, so the two may be duplicates. The named customers are Ping An's own units. Headcount and recent news could not be checked."
+  },
+  {
+   "cid": "c0326",
+   "name": "Placing Platform Limited (PPL)",
+   "website": "https://www.placingplatformlimited.com",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2013,
+   "founders": [],
+   "employees_bin": "11-50",
+   "stage": "Non-profit/Mutual",
+   "stage_raw": "Not-for-profit, owned by London market bodies",
+   "investors": [
+    "Lloyd's of London"
+   ],
+   "kind": "non_ai",
+   "focus": "Electronic placing platform (PPL Next Gen) letting London market brokers and insurers quote, negotiate and bind open-market and facility risks.",
+   "problem": "Placement by paper and email in the London market is slow, error-prone and duplicative; PPL digitises submission, negotiation and binding with a shared contract record.",
+   "differentiators": "Market-owned, not-for-profit utility aligned with Lloyd's Blueprint Two and the London Market Group; widely adopted by Lloyd's and company-market participants.",
+   "unique_angle": "The London market's industry-owned electronic placement utility.",
+   "ai_approach": "None material; structured digital placement workflow and data capture.",
+   "delivery": "Cloud SaaS platform with APIs",
+   "integrations": [
+    "Lloyd's Blueprint Two / Core Data Record",
+    "Broker and managing agent systems via API",
+    "MRC contract standards",
+    "ACORD standards"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe",
+    "Global (London market business)"
+   ],
+   "products": [
+    {
+     "name": "PPL Next Gen",
+     "description": "Next-generation electronic placing platform for open-market, facility and delegated placements in the London market.",
+     "capabilities": [
+      "Electronic submission and quote",
+      "Negotiation with line slip and facility support",
+      "Electronic binding and contract record",
+      "API integration with broker and insurer systems",
+      "Audit trail and data capture for Blueprint Two"
+     ]
+    },
+    {
+     "name": "Legacy PPL platform",
+     "description": "Original electronic placing platform (launched around 2016), shut down after the market moved to Next Gen.",
+     "capabilities": [
+      "Electronic MRC placement",
+      "Lloyd's and company-market access"
+     ]
+    }
+   ],
+   "primary_category": "reinsurance_placement_risk_exchanges",
+   "categories": [
+    "reinsurance_placement_risk_exchanges"
+   ],
+   "buyers": [
+    "broker_agency",
+    "reinsurer",
+    "carrier_pc"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "text": "PPL's Next Gen platform went live after delays; then-CEO Joe Gordon called it a 'major milestone' for the London market.",
+     "url": "https://www.insuranceinsider.com/article/2bd65d4pn7amg8t7mmadc/london-market-section/ppl-next-gen-platform-goes-live-after-delays"
+    },
+    {
+     "text": "PPL held a 1 October deadline for market firms to switch to Next Gen and confirmed the old platform would shut on 15 December.",
+     "url": "https://www.portal.insuranceinsider.com/article/2ch7lywlpps5o1qi8luyo/london-market-section/ppl-confirms-old-platform-to-shutter-on-15-december"
+    },
+    {
+     "date": "2025-05",
+     "text": "Registered office moved to 99 Bishopsgate, London; outgoing CEO Joe Gordon was succeeded and John Mason now appears as CEO amid growing competition from rival placing platforms.",
+     "url": "https://www.insuranceinsider.com/article/2d24btvcuvvc2ujtpxq80/london-market/placing-platforms-what-next-for-ppl"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.insuranceinsider.com/article/2d24btvcuvvc2ujtpxq80/london-market/placing-platforms-what-next-for-ppl",
+    "https://www.insuranceinsider.com/article/2bd65d4pn7amg8t7mmadc/london-market-section/ppl-next-gen-platform-goes-live-after-delays",
+    "https://find-and-update.company-information.service.gov.uk/company/08350117",
+    "https://www.cbinsights.com/company/placing-platform"
+   ],
+   "notes": "Site fetch blocked; facts come from search snippets and memory. Founded 2013 is the Companies House incorporation (company no. 08350117); the platform launched around 2016. The years of the Next Gen go-live and the switch deadlines are not visible in the snippets (most likely 2023). Ownership by the market associations (LMA, IUA, LIIBA, Lloyd's) is from memory; Caplight lists Lloyd's as an investor. The current technology partner is unconfirmed. Tagged to reinsurance_placement_risk_exchanges because the ontology puts 'electronic placing platforms for the London market' there, even though most business is direct and facultative specialty."
+  },
+  {
+   "cid": "c0327",
+   "name": "Planck",
+   "website": "https://planckdata.com",
+   "status": "acquired",
+   "parent": "Applied Systems",
+   "hq_city": "Tel Aviv",
+   "hq_country": "Israel",
+   "founded": 2016,
+   "founders": [
+    "Elad Tsur"
+   ],
+   "employees_bin": "51-200",
+   "employees_approx": 80,
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Applied Systems (Jul 2024); previously VC-backed",
+   "total_raised_usd_m": 70,
+   "total_raised_text": "$70M+",
+   "last_round": {
+    "type": "Acquisition",
+    "date": "2024-07",
+    "leads": [
+     "Applied Systems"
+    ]
+   },
+   "investors": [
+    "Applied Systems (acquirer)",
+    "Arbor Ventures",
+    "Viola Ventures",
+    "Eight Roads Ventures"
+   ],
+   "kind": "ai_native",
+   "focus": "AI-generated small-business risk data and underwriting insights (classification, operations, hazards) for commercial insurers, now embedded in Applied Systems' platform.",
+   "problem": "Commercial underwriters lack reliable, current data on small businesses and rely on long applications; Planck prefills and checks business characteristics automatically from web and public data.",
+   "differentiators": "Generative AI that turns web, image and public-record data into underwriting-ready answers per class, now distributed through Applied Systems' agency and carrier network.",
+   "unique_angle": "GenAI-built SMB risk profiles that answer carrier-specific underwriting questions.",
+   "ai_approach": "NLP, computer vision on web imagery, and LLM/GenAI synthesis of online business data into structured underwriting attributes.",
+   "delivery": "SaaS and API; embedded in Applied Systems products",
+   "integrations": [
+    "Applied Epic and Applied Systems platform",
+    "Carrier policy admin and underwriting systems via API",
+    "Agency submission workflows"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Planck underwriting data platform (Planck Insights)",
+     "description": "API and web app that return AI-generated profiles of small and mid-size businesses for commercial underwriting.",
+     "capabilities": [
+      "Business classification (NAICS/class codes)",
+      "Operations and exposure attributes",
+      "Hazard and risk-signal detection",
+      "Application prefill",
+      "Portfolio-level insights"
+     ]
+    },
+    {
+     "name": "Planck Submission AI / underwriting copilot",
+     "description": "GenAI assistant that enriches and summarises commercial submissions and answers underwriting questions; integrated by Applied after the acquisition.",
+     "capabilities": [
+      "Submission enrichment",
+      "Natural-language risk Q&A",
+      "Underwriting question auto-answering",
+      "Agency-to-carrier data handoff"
+     ]
+    }
+   ],
+   "primary_category": "commercial_risk_data_enrichment",
+   "categories": [
+    "commercial_risk_data_enrichment",
+    "underwriting_workbench_decisioning",
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "broker_agency"
+   ],
+   "lines": [
+    "commercial_pc",
+    "workers_comp"
+   ],
+   "news": [
+    {
+     "date": "2024-07",
+     "text": "Applied Systems acquired Planck (terms undisclosed); Planck had about 80 staff in New York and Tel Aviv and had raised over $70M.",
+     "url": "https://www.insurancejournal.com/news/national/2024/07/24/785252.htm"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.insurancejournal.com/news/national/2024/07/24/785252.htm",
+    "https://carriermanagement.com/news/2024/07/23/264616.htm",
+    "https://www.businessinsurance.com/applied-systems-buys-ai-specialist-planck/",
+    "https://iireporter.com/applied-systems-acquires-ai-platform-company-planck/",
+    "https://planckdata.com"
+   ],
+   "notes": "Site fetch blocked. The acquisition, founding year, funding total, headcount and CEO/co-founder Elad Tsur were confirmed in search snippets. HQ is split between New York and Tel Aviv; I kept Israel as in the batch. The VC investor names (Arbor, Viola, Eight Roads) are from memory and unconfirmed, as are product names. The ontology already lists 'Planck' as an example under commercial_risk_data_enrichment."
+  },
+  {
+   "cid": "c0328",
+   "name": "PlanSource",
+   "website": "https://plansource.com",
+   "status": "active",
+   "parent": "Vista Equity Partners",
+   "hq_city": "Orlando",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-backed (Vista Equity Partners)",
+   "investors": [
+    "Vista Equity Partners"
+   ],
+   "kind": "non_ai",
+   "focus": "Cloud benefits administration and enrollment platform with carrier connectivity, billing reconciliation and ACA compliance for employers, brokers and carriers.",
+   "problem": "Enrollment, eligibility data exchange and premium billing reconciliation are error-prone for employers, brokers and carriers; PlanSource centralises enrollment and syncs clean data to carriers.",
+   "differentiators": "Large carrier-connection network and a voluntary-benefits carrier program (Boost), mid-market and enterprise focus, built-in billing reconciliation and compliance, PE-backed scale.",
+   "unique_angle": "Voluntary-benefits carrier program (Boost) built into the ben-admin platform.",
+   "ai_approach": "Primarily rules-based enrollment and data-exchange logic; no material core AI.",
+   "delivery": "SaaS (multi-tenant cloud), mobile app, managed services",
+   "integrations": [
+    "Benefits carriers via EDI 834 and APIs",
+    "HRIS and payroll systems (e.g. ADP, Workday, UKG)",
+    "COBRA and CDH administrators"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "PlanSource Benefits Administration",
+     "description": "Cloud enrollment and benefits administration covering open enrollment, new hires, life events and eligibility.",
+     "capabilities": [
+      "Open and new-hire enrollment",
+      "Life-event processing",
+      "Eligibility management",
+      "Employee portal and mobile app"
+     ]
+    },
+    {
+     "name": "PlanSource Boost",
+     "description": "Program that plugs voluntary and supplemental benefits carriers directly into the enrollment platform with real-time data exchange.",
+     "capabilities": [
+      "Carrier product integration",
+      "Real-time enrollment and EOI data",
+      "Voluntary benefits promotion"
+     ]
+    },
+    {
+     "name": "Carrier connectivity / data exchange",
+     "description": "EDI and API feeds that send enrollment and eligibility changes to carriers.",
+     "capabilities": [
+      "834 EDI files",
+      "API-based carrier connections",
+      "Data integrity checks"
+     ]
+    },
+    {
+     "name": "Billing reconciliation",
+     "description": "Consolidated premium billing and reconciliation of carrier invoices against enrollment.",
+     "capabilities": [
+      "Invoice-to-enrollment reconciliation",
+      "Consolidated billing",
+      "Discrepancy detection"
+     ]
+    },
+    {
+     "name": "ACA compliance",
+     "description": "Affordable Care Act eligibility tracking and 1094-C/1095-C reporting.",
+     "capabilities": [
+      "Measurement-period tracking",
+      "1094-C/1095-C generation",
+      "IRS filing support"
+     ]
+    },
+    {
+     "name": "Decision support and benefits communications",
+     "description": "Guidance and communication tools that help employees choose and use their benefits.",
+     "capabilities": [
+      "Plan comparison and recommendations",
+      "Benefits education content",
+      "Targeted communications"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "broker_agency",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "group_benefits",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://plansource.com"
+   ],
+   "notes": "Site fetch blocked (host not on allowlist); profile from memory. The founding year is commonly given as 1999 but is unverified, so it is left empty. The Vista Equity Partners ownership comes from the batch and memory; the deal date and amount are unknown. The headcount bin is approximate. The decision-support module is believed to exist but is not confirmed. No dated news could be checked."
+  },
+  {
+   "cid": "c0329",
+   "name": "PLEXIS Healthcare Systems",
+   "website": "https://www.plexishealth.com",
+   "status": "active",
+   "hq_city": "Ashland",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Privately held",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Quantum Choice core administration and claims adjudication platform, plus portals and integration, for health plans, TPAs and government health programs.",
+   "problem": "Health plans and TPAs need configurable, accurate claims adjudication, eligibility and benefit administration without costly legacy systems or manual processing.",
+   "differentiators": "One configurable platform covering benefits, eligibility, provider contracts and adjudication for many payer types, including self-funded TPAs and government programs; mid-market focus.",
+   "unique_angle": "Configurable mid-market payer core serving both TPAs and government programs.",
+   "ai_approach": "None material; rules-based adjudication and configuration engine.",
+   "delivery": "Licensed software, hosted/SaaS and managed services",
+   "integrations": [
+    "X12 EDI (834, 837, 835, 270/271)",
+    "Healthcare clearinghouses",
+    "Member and provider portals",
+    "Third-party claims editing and repricing tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Quantum Choice",
+     "description": "Core payer administration platform for benefit configuration, eligibility, provider contracting, claims adjudication and premium billing.",
+     "capabilities": [
+      "Benefit plan configuration",
+      "Eligibility and enrollment management",
+      "Provider contracts and pricing",
+      "Auto-adjudication of medical claims",
+      "Premium billing and capitation",
+      "Operational reporting"
+     ]
+    },
+    {
+     "name": "PLEXIS Payor Gateway",
+     "description": "Web portal suite giving members, providers, brokers and employers self-service access to eligibility, claims and authorizations.",
+     "capabilities": [
+      "Member portal",
+      "Provider portal",
+      "Employer/broker portal",
+      "Claims and eligibility inquiry"
+     ]
+    },
+    {
+     "name": "Integration and data exchange services",
+     "description": "EDI and API integration connecting Quantum Choice to clearinghouses and partner systems.",
+     "capabilities": [
+      "X12 EDI processing",
+      "API integrations",
+      "Partner data feeds"
+     ]
+    },
+    {
+     "name": "Implementation and managed services",
+     "description": "Implementation, hosting and operational support for payer clients.",
+     "capabilities": [
+      "System implementation and configuration",
+      "Hosting",
+      "Ongoing operational support"
+     ]
+    }
+   ],
+   "primary_category": "payer_core_admin_enrollment",
+   "categories": [
+    "payer_core_admin_enrollment"
+   ],
+   "buyers": [
+    "health_payer",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.plexishealth.com"
+   ],
+   "notes": "Site fetch blocked (host not on allowlist). Profile is mostly from memory and the batch one-liner. The founding year, headcount and ownership are unknown, and it is unclear which state 'Ashland' is in (believed to be Oregon). The 'Payor Gateway' product name is from memory. The ontology already lists PLEXIS as an example under payer_core_admin_enrollment. tpa_adjuster is added as a secondary buyer because health TPAs and self-funded administrators are core clients."
+  },
+  {
+   "cid": "c0330",
+   "name": "Poetic",
+   "status": "active",
+   "hq_city": "",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Series A",
+   "stage_raw": "Series A per company release; some outlets call it a seed round ($50M, Jun 2026)",
+   "total_raised_usd_m": 50,
+   "total_raised_text": "$50M",
+   "last_round": {
+    "type": "Series A (reported by some as seed)",
+    "amount_usd_m": 50,
+    "date": "2026-06",
+    "leads": [
+     "Kleiner Perkins"
+    ]
+   },
+   "valuation_usd_m": 500,
+   "investors": [
+    "Kleiner Perkins",
+    "OpenAI",
+    "Founders Fund"
+   ],
+   "kind": "ai_native",
+   "focus": "Reliable AI automation of complex procedures such as insurance underwriting, compliance investigations and fraud checks for financial institutions.",
+   "problem": "Underwriting, compliance and fraud reviews follow long manual procedures that are slow and costly; Poetic automates them end to end with auditable AI.",
+   "differentiators": "Pitches reliability for high-stakes regulated workflows; backed by OpenAI, Kleiner Perkins and Founders Fund; early adoption by AIG and fintechs.",
+   "unique_angle": "OpenAI-backed agentic automation of high-stakes regulated financial procedures.",
+   "ai_approach": "LLM-based agents that run multi-step underwriting, compliance and fraud procedures under reliability controls.",
+   "delivery": "SaaS / enterprise platform",
+   "integrations": [],
+   "customers_named": [
+    "AIG"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Poetic platform",
+     "description": "Enterprise AI platform that automates complex, procedure-driven back-office work such as underwriting reviews, compliance investigations and fraud checks.",
+     "capabilities": [
+      "Underwriting review automation",
+      "Compliance investigation automation",
+      "Fraud detection checks",
+      "Auditable, reliability-focused outputs"
+     ]
+    }
+   ],
+   "primary_category": "agentic_ai_digital_workforce",
+   "categories": [
+    "agentic_ai_digital_workforce",
+    "underwriting_workbench_decisioning",
+    "regulatory_change_grc"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "commercial_pc",
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "date": "2026-06",
+     "text": "Came out of stealth with $50M led by Kleiner Perkins, with OpenAI and Founders Fund, reportedly at a $500M valuation; AIG, SoFi and Chime were named as early adopters.",
+     "url": "https://www.insurtechinsights.com/50m-openai-backed-poetic-emerges-from-stealth-to-automate-insurance-underwriting-and-compliance/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://thenextweb.com/news/poetic-openai-50m-enterprise-automation-underwriting",
+    "https://www.insurtechinsights.com/50m-openai-backed-poetic-emerges-from-stealth-to-automate-insurance-underwriting-and-compliance/",
+    "https://www.dig-in.com/articles/openai-backs-ai-startup-fielding-compliance-underwriting-tasks",
+    "https://dealroom.co/news/134326-poetic-raises-50m-seed-led-by-kleiner-perkins-with-openai-and-founders-f/",
+    "https://coverager.com/poetic-raises-50-million/"
+   ],
+   "notes": "Formerly called Forge. Facts come from search snippets only; no page was fetched. The website, HQ city, founders and headcount were not found. The founding year is disputed (2022 or 2023) and left empty. Outlets disagree on whether the round was seed or Series A; I used Series A, as in the press-release headline. The $500M valuation comes from a single outlet. It sells across financial services: SoFi and Chime are fintech, not insurers. The primary category is agentic_ai_digital_workforce because the one-liner names three functions (underwriting, compliance, fraud), per tagging rule 3."
+  }
+ ]
+}

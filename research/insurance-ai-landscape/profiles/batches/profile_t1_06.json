@@ -1,0 +1,1203 @@
+{
+ "profiles": [
+  {
+   "cid": "c0061",
+   "name": "cap hpi",
+   "website": "https://www.cap-hpi.com",
+   "status": "acquired",
+   "parent": "Solera (Vista Equity Partners-owned)",
+   "hq_city": "Leeds",
+   "hq_country": "United Kingdom",
+   "founded": 2016,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Solera subsidiary; CAP and HPI combined under Solera as cap hpi (2016)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "UK vehicle history checks, VRM-based vehicle identification/specification and trade/retail valuations used by motor insurers at quote and claim.",
+   "problem": "Misidentified or misdeclared vehicles at quote, hidden write-off, theft or finance history, and disputed vehicle values in total-loss settlements.",
+   "differentiators": "Long-running UK reference data (HPI Check, CAP Black Book values) combining finance, stolen, write-off and mileage registers with industry-standard cap codes for vehicle identification.",
+   "unique_angle": "De facto UK standard for vehicle valuations and cap code vehicle identification.",
+   "ai_approach": "Largely rules and statistical valuation models over transaction data; no material AI marketed.",
+   "delivery": "API and web lookups, data feeds, licensed datasets",
+   "integrations": [
+    "DVLA vehicle registration data",
+    "MIAFTR (ABI write-off register)",
+    "Police stolen-vehicle data",
+    "Finance house agreement data",
+    "Insurer quote engines and price-comparison sites",
+    "Solera Audatex (claims estimating)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom"
+   ],
+   "products": [
+    {
+     "name": "HPI Check",
+     "description": "Vehicle history check covering outstanding finance, stolen markers, insurance write-offs, plate and colour changes and mileage.",
+     "capabilities": [
+      "Outstanding finance check",
+      "Stolen vehicle check",
+      "Write-off (MIAFTR) category check",
+      "Plate and colour change history",
+      "Mileage discrepancy flags"
+     ]
+    },
+    {
+     "name": "cap hpi Valuations (incl. CAP Black Book / Gold Book)",
+     "description": "Trade, retail and part-exchange vehicle valuations used for underwriting sums insured and total-loss settlement.",
+     "capabilities": [
+      "Trade and retail values",
+      "Mileage and age adjusted values",
+      "Historic valuations at date of loss",
+      "Bulk portfolio valuation"
+     ]
+    },
+    {
+     "name": "Vehicle identification and specification data (cap codes, VRM lookup)",
+     "description": "Registration-to-vehicle lookup returning standardised make, model, derivative and specification for quote pre-fill.",
+     "capabilities": [
+      "VRM to vehicle lookup",
+      "cap code / derivative identification",
+      "Technical specification and option data",
+      "Quote pre-fill"
+     ]
+    },
+    {
+     "name": "National Mileage Register",
+     "description": "Recorded-mileage database used to detect clocking and mileage misrepresentation.",
+     "capabilities": [
+      "Mileage history records",
+      "Clocking detection"
+     ]
+    }
+   ],
+   "primary_category": "personal_lines_consumer_vehicle_data",
+   "categories": [
+    "personal_lines_consumer_vehicle_data",
+    "auto_damage_ai_estimating"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.cap-hpi.com (fetch failed: host not reachable from session)"
+   ],
+   "notes": "Profile from model knowledge; web fetches to cap-hpi.com and Wikipedia failed (host blocked). Brand formed 2016 by merging CAP (Leeds, est. c.1979) and HPI (est. 1938 as Hire Purchase Information), both Solera-owned; 'founded' set to 2016 merger. Exact Solera acquisition dates not confirmed. auto_damage_ai_estimating secondary reflects total-loss valuation data use. Employee count not confirmed."
+  },
+  {
+   "cid": "c0062",
+   "name": "Capco",
+   "website": "https://www.capco.com",
+   "status": "acquired",
+   "parent": "Wipro",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 1998,
+   "founders": [
+    "Rob Heyvaert"
+   ],
+   "employees_bin": "5001-10000",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Wipro (2021, $1.45B)",
+   "investors": [
+    "Wipro",
+    "Clayton, Dubilier & Rice (prior owner)",
+    "FIS (prior owner)"
+   ],
+   "kind": "it_services",
+   "focus": "Management and technology consulting for insurers: strategy, operating model, core modernisation, data/AI, digital and regulatory transformation programs.",
+   "problem": "Insurers lack internal capacity and specialist expertise to plan and deliver large core-system, data, regulatory and AI transformation programs.",
+   "differentiators": "Financial-services-only consultancy combining domain advisory with Wipro's global delivery, engineering and cloud scale.",
+   "unique_angle": "FS-pure-play consulting front end to an Indian IT-services delivery engine.",
+   "ai_approach": "Advisory and delivery of client GenAI/ML use cases; no proprietary AI product.",
+   "delivery": "Consulting and managed delivery (onsite and offshore via Wipro)",
+   "integrations": [
+    "Guidewire",
+    "Duck Creek",
+    "Salesforce",
+    "AWS",
+    "Microsoft Azure",
+    "Wipro FullStride Cloud"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Asia-Pacific",
+    "Middle East",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Insurance strategy and transformation consulting",
+     "description": "Business and operating-model strategy, target-state design and transformation management for P&C, life and specialty insurers.",
+     "capabilities": [
+      "Operating model design",
+      "Cost and efficiency programs",
+      "M&A integration",
+      "Program management"
+     ]
+    },
+    {
+     "name": "Core systems modernisation",
+     "description": "Advisory and delivery for policy, billing and claims platform replacement and legacy migration.",
+     "capabilities": [
+      "Vendor selection",
+      "Implementation assurance",
+      "Data migration",
+      "Legacy decommissioning"
+     ]
+    },
+    {
+     "name": "Data, analytics and AI",
+     "description": "Data strategy, platform builds and GenAI/ML use cases for underwriting, claims and servicing.",
+     "capabilities": [
+      "Data platform design",
+      "GenAI use-case delivery",
+      "Analytics and MI",
+      "AI governance advisory"
+     ]
+    },
+    {
+     "name": "Risk, regulatory and finance transformation",
+     "description": "Programs for regulatory change and finance/actuarial transformation.",
+     "capabilities": [
+      "IFRS 17 and Solvency programs",
+      "Consumer Duty / conduct remediation",
+      "Finance process redesign"
+     ]
+    },
+    {
+     "name": "Digital and customer experience",
+     "description": "Customer journey, digital channel and distribution redesign for insurers and brokers.",
+     "capabilities": [
+      "Journey design",
+      "Digital channel delivery",
+      "Broker and partner experience"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "reinsurer"
+   ],
+   "lines": [
+    "commercial_pc",
+    "specialty_london_market",
+    "life",
+    "annuities_retirement"
+   ],
+   "news": [
+    {
+     "date": "2021-04",
+     "text": "Wipro completed its $1.45B acquisition of Capco, announced March 2021."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.capco.com (fetch failed: host not reachable from session)"
+   ],
+   "notes": "Well-known facts from model knowledge (fetches blocked). Ownership history: FIS acquired 2010, Clayton Dubilier & Rice majority 2017, Wipro 2021. Headcount 'more than 5,000' at acquisition; current figure not confirmed. Insurance is one practice alongside banking and capital markets."
+  },
+  {
+   "cid": "c0063",
+   "name": "CAPE Analytics",
+   "website": "https://capeanalytics.com",
+   "status": "acquired",
+   "parent": "Moody's Corporation",
+   "hq_city": "Mountain View, California",
+   "hq_country": "United States",
+   "founded": 2014,
+   "founders": [
+    "Ryan Kottenstette",
+    "Suat Gedikli"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Moody's (announced Jan 2025; terms undisclosed); last private round Series C (2021)",
+   "total_raised_usd_m": 75,
+   "total_raised_text": "$75M",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 44,
+    "date": "2021-07",
+    "leads": [
+     "Pivot Investment Partners"
+    ]
+   },
+   "investors": [
+    "Pivot Investment Partners",
+    "Aquiline Technology Growth",
+    "HSCM Bermuda",
+    "State Farm Ventures",
+    "Formation 8",
+    "Data Collective (DCVC)"
+   ],
+   "kind": "ai_native",
+   "focus": "AI-derived property attributes and condition scores from aerial and satellite imagery for underwriting, pricing, inspections and claims.",
+   "problem": "Stale or self-reported property data and costly physical inspections that leave roof condition, hazards and wildfire exposure unknown at quote and renewal.",
+   "differentiators": "Instant address-level roof condition, roof age and hazard attributes validated against loss outcomes; now embedded in Moody's RMS Intelligent Risk Platform and cat models.",
+   "unique_angle": "Loss-predictive roof condition scores derived from historical imagery, now inside Moody's models.",
+   "ai_approach": "Computer vision and deep learning on aerial, satellite and street-level imagery, plus predictive ML linking attributes to loss.",
+   "delivery": "API, batch portfolio processing, web app; core-system marketplace integrations",
+   "integrations": [
+    "Guidewire Marketplace",
+    "Moody's RMS Intelligent Risk Platform",
+    "Aerial imagery providers",
+    "Insurer rating and underwriting engines"
+   ],
+   "customers_named": [
+    "Hippo"
+   ],
+   "geographies": [
+    "North America",
+    "Australia"
+   ],
+   "products": [
+    {
+     "name": "Roof Condition Rating",
+     "description": "Imagery-derived roof condition score predictive of claim frequency and severity.",
+     "capabilities": [
+      "Roof condition scoring",
+      "Staining, debris and patching detection",
+      "Loss-predictive segmentation",
+      "Renewal re-underwriting"
+     ]
+    },
+    {
+     "name": "Roof Age",
+     "description": "Estimates roof age or last replacement date from historical imagery.",
+     "capabilities": [
+      "Historical imagery change detection",
+      "Roof replacement date estimate",
+      "Rating factor input"
+     ]
+    },
+    {
+     "name": "Residential property intelligence",
+     "description": "Address-level attributes such as footprint, square footage, pools, trampolines, solar and yard debris.",
+     "capabilities": [
+      "Building footprint and size",
+      "Hazard feature detection",
+      "Pre-fill for quoting",
+      "Inspection triage"
+     ]
+    },
+    {
+     "name": "Wildfire defensible space",
+     "description": "Vegetation and defensible-space measurement around structures for wildfire underwriting.",
+     "capabilities": [
+      "Vegetation density near structure",
+      "Defensible space zones",
+      "Wildfire risk segmentation"
+     ]
+    },
+    {
+     "name": "Commercial property intelligence",
+     "description": "Imagery-derived attributes for commercial buildings to support commercial property underwriting.",
+     "capabilities": [
+      "Commercial roof condition",
+      "Building attributes",
+      "Portfolio scoring"
+     ]
+    },
+    {
+     "name": "Post-event and claims property insights",
+     "description": "Imagery-based property state before and after events to support claims triage.",
+     "capabilities": [
+      "Pre-loss condition evidence",
+      "Post-catastrophe damage triage",
+      "Claims verification"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery",
+    "property_claims_estimating"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "reinsurer"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025-01",
+     "text": "Moody's agreed to acquire CAPE Analytics to add AI geospatial property-risk intelligence to its Intelligent Risk Platform and insurance risk models; terms undisclosed, close expected Q1 2025.",
+     "url": "https://ir.moodys.com/press-releases/news-details/2025/Moodys-to-Acquire-CAPE-Analytics-Adding-AI-Powered-Geospatial-Property-Risk-Intelligence-to-Its-Industry-Leading-Insurance-Risk-Models/default.aspx"
+    },
+    {
+     "date": "2021-07",
+     "text": "Raised $44M Series C led by Pivot Investment Partners with Aquiline Technology Growth and HSCM Bermuda.",
+     "url": "https://iireporter.com/cape-analytics-raises-44m-in-series-c-round/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://ir.moodys.com/press-releases/news-details/2025/Moodys-to-Acquire-CAPE-Analytics-Adding-AI-Powered-Geospatial-Property-Risk-Intelligence-to-Its-Industry-Leading-Insurance-Risk-Models/default.aspx",
+    "https://coverager.com/moodys-to-acquire-cape-analytics/",
+    "https://www.insurancejournal.com/news/national/2025/01/13/807956.htm",
+    "https://iireporter.com/cape-analytics-raises-44m-in-series-c-round/",
+    "https://www.cbinsights.com/company/cape-analytics/financials"
+   ],
+   "notes": "Funding ($75M total, $44M Series C) from search snippets (Coverager, CB Insights, IIR); Preqin shows lower figures. Moody's deal announced 13 Jan 2025; closing assumed Q1 2025 but not confirmed on a fetched page. Product names partly generic (site not fetchable). Formation 8 / DCVC as early investors and Hippo as customer from memory. Employee bin estimated."
+  },
+  {
+   "cid": "c0064",
+   "name": "Capgemini SE",
+   "website": "https://www.capgemini.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "founded": 1967,
+   "founders": [
+    "Serge Kampf"
+   ],
+   "employees_bin": "10001+",
+   "employees_approx": 340000,
+   "stage": "Public",
+   "stage_raw": "Public (Euronext Paris: CAP)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Insurance consulting, core-system implementation (P&C and life/pensions), quality engineering, AI services and insurance BPO (expanded via WNS).",
+   "problem": "Insurers need scale delivery partners to modernise legacy cores, migrate to cloud, industrialise AI and run back-office operations at lower cost.",
+   "differentiators": "Global scale with Capgemini Invent consulting, Sogeti testing, major core-platform partnerships and, since 2025, WNS insurance BPO and agentic-AI operations.",
+   "unique_angle": "Europe's largest IT-services firm combining insurance SI with WNS-scale insurance BPO.",
+   "ai_approach": "Builds and operates client GenAI and agentic AI solutions; WNS brings document AI and process automation for insurance operations.",
+   "delivery": "Consulting, systems integration, managed services and BPO (onshore/offshore)",
+   "integrations": [
+    "Guidewire",
+    "Duck Creek",
+    "Sapiens",
+    "Majesco",
+    "Salesforce",
+    "Pega",
+    "AWS",
+    "Microsoft Azure",
+    "Google Cloud"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Asia-Pacific",
+    "Latin America",
+    "Middle East"
+   ],
+   "products": [
+    {
+     "name": "Capgemini Invent insurance consulting",
+     "description": "Strategy, operating-model and innovation consulting for insurers.",
+     "capabilities": [
+      "Business strategy",
+      "Operating model design",
+      "Innovation and design",
+      "Transformation management"
+     ]
+    },
+    {
+     "name": "Core system implementation and modernisation",
+     "description": "Implementation and migration of P&C, life and pensions policy, billing and claims platforms.",
+     "capabilities": [
+      "Guidewire and Duck Creek implementation",
+      "Life and pensions platform migration",
+      "Legacy modernisation",
+      "Cloud migration"
+     ]
+    },
+    {
+     "name": "Sogeti quality engineering and testing",
+     "description": "Insurance application testing and test automation services.",
+     "capabilities": [
+      "Test automation",
+      "Quality engineering (TMAP)",
+      "Performance and regression testing"
+     ]
+    },
+    {
+     "name": "Data, GenAI and agentic AI services",
+     "description": "Design and run of data platforms and AI agents for underwriting, claims and servicing.",
+     "capabilities": [
+      "Data platform builds",
+      "GenAI use cases",
+      "Agentic AI operations",
+      "AI governance"
+     ]
+    },
+    {
+     "name": "Business services and insurance BPO (incl. WNS)",
+     "description": "Outsourced claims support, policy servicing, underwriting support and finance operations.",
+     "capabilities": [
+      "Claims processing support",
+      "Policy administration operations",
+      "Underwriting support",
+      "Finance and accounting"
+     ]
+    },
+    {
+     "name": "World Insurance Report",
+     "description": "Annual insurance industry research published with Efma.",
+     "capabilities": [
+      "Industry benchmarking",
+      "Customer research"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si",
+    "bpo_outsourcing"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "reinsurer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life",
+    "annuities_retirement"
+   ],
+   "news": [
+    {
+     "date": "2025-07",
+     "text": "Capgemini agreed to acquire WNS for about $3.3B to build agentic-AI-powered business process services; deal completed later in 2025."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.capgemini.com (fetch failed: host not reachable from session)"
+   ],
+   "notes": "Well-known public company; facts from model knowledge (fetches blocked). Headcount ~340k is pre-WNS (WNS added roughly 60k). WNS completion date (believed Oct 2025) not confirmed on a fetched page. Aliases Sogeti and iGATE are subsidiaries/predecessors."
+  },
+  {
+   "cid": "c0065",
+   "name": "Capita plc",
+   "website": "https://www.capita.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 1984,
+   "founders": [
+    "Rod Aldridge"
+   ],
+   "employees_bin": "10001+",
+   "stage": "Public",
+   "stage_raw": "Public (LSE: CPI)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Outsourced life, pensions and closed-book administration, pension scheme administration software and customer contact services for UK insurers and schemes.",
+   "problem": "Costly legacy life and pensions books, sub-scale back offices and contact centres that insurers and scheme trustees cannot run efficiently in-house.",
+   "differentiators": "Long-running UK life and pensions outsourcer with its own pensions administration software (Hartlink) and large public-sector scheme mandates.",
+   "unique_angle": "Runs some of the UK's largest public pension schemes alongside insurer closed books.",
+   "ai_approach": "Automation and GenAI applied to contact-centre and back-office operations; no standalone insurance AI product.",
+   "delivery": "Business process outsourcing, managed services, licensed pensions administration software",
+   "integrations": [
+    "Hartlink pensions administration platform",
+    "Insurer policy administration systems",
+    "UK Pensions Dashboards"
+   ],
+   "customers_named": [
+    "Teachers' Pension Scheme",
+    "Civil Service Pension Scheme"
+   ],
+   "geographies": [
+    "United Kingdom",
+    "Ireland",
+    "India",
+    "South Africa"
+   ],
+   "products": [
+    {
+     "name": "Capita Life & Pensions (insurance BPO)",
+     "description": "Outsourced administration and customer servicing of life, pensions and closed-book insurance policies.",
+     "capabilities": [
+      "Closed-book policy administration",
+      "Customer servicing",
+      "Claims and payments processing",
+      "Platform migration"
+     ]
+    },
+    {
+     "name": "Capita Pension Solutions",
+     "description": "Pension scheme administration services for trustees, employers and public-sector schemes.",
+     "capabilities": [
+      "Member administration",
+      "Payroll and benefit payments",
+      "Member portals",
+      "Trustee reporting"
+     ]
+    },
+    {
+     "name": "Hartlink",
+     "description": "Capita's pensions administration software licensed to schemes and administrators.",
+     "capabilities": [
+      "Member record management",
+      "Benefit calculations",
+      "Workflow",
+      "Pensions dashboards connectivity"
+     ]
+    },
+    {
+     "name": "Capita Experience (contact centre services)",
+     "description": "Outsourced multichannel customer contact and digital servicing for insurers and other clients.",
+     "capabilities": [
+      "Contact centre operations",
+      "Digital and chat servicing",
+      "Complaints handling"
+     ]
+    }
+   ],
+   "primary_category": "bpo_outsourcing",
+   "categories": [
+    "bpo_outsourcing",
+    "pensions_retirement_admin"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "benefits_admin"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement"
+   ],
+   "news": [
+    {
+     "date": "2025-10",
+     "text": "UK ICO fined Capita GBP 14M over its 2023 cyber incident, which exposed data of pension scheme and other clients."
+    },
+    {
+     "date": "2025-12",
+     "text": "Capita took over administration of the UK Civil Service Pension Scheme under a contract won in 2024."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.capita.com (not fetched: network restricted)"
+   ],
+   "notes": "Facts from model knowledge; site not fetchable. Capita has restructured repeatedly (Public Service / Experience divisions, multiple disposals), so current insurance unit names may differ. Headcount (tens of thousands, falling) not pinned. Insurer clients not named because current mandates could not be verified."
+  },
+  {
+   "cid": "c0066",
+   "name": "CAQH",
+   "website": "https://www.caqh.org",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Washington, D.C.",
+   "hq_country": "United States",
+   "founded": 2000,
+   "founders": [],
+   "employees_bin": "201-500",
+   "stage": "Non-profit/Mutual",
+   "stage_raw": "Non-profit alliance of health plans",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Shared provider data, credentialing, coordination-of-benefits and administrative operating-rule utilities for US health plans.",
+   "problem": "Duplicative provider data collection and credentialing, inaccurate directories, missed coordination of benefits and costly non-standard administrative transactions.",
+   "differentiators": "Industry-owned utility: ProView holds self-reported data for millions of providers; CORE is the HHS-designated operating-rule author for HIPAA transactions.",
+   "unique_angle": "Payer-owned non-profit utility and federal operating-rule author.",
+   "ai_approach": "Mostly data-matching and rules; limited machine learning in data quality and COB matching.",
+   "delivery": "SaaS utilities, data services, standards and certification",
+   "integrations": [
+    "Health plan credentialing and provider data systems",
+    "Primary-source verification sources",
+    "Clearinghouses and practice management systems",
+    "HIPAA X12 transactions"
+   ],
+   "customers_named": [
+    "Aetna",
+    "Cigna",
+    "Elevance Health",
+    "Humana",
+    "UnitedHealthcare"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "CAQH ProView",
+     "description": "Provider self-reported data and credentialing application repository shared with participating health plans.",
+     "capabilities": [
+      "Single provider data profile",
+      "Credentialing application data",
+      "Attestation workflows",
+      "Document storage"
+     ]
+    },
+    {
+     "name": "CAQH VeriFide",
+     "description": "Credentialing verification service that automates primary-source verification for plans.",
+     "capabilities": [
+      "Primary-source verification",
+      "Credentialing file assembly",
+      "NCQA-aligned workflows"
+     ]
+    },
+    {
+     "name": "CAQH DirectAssure",
+     "description": "Provider directory data validation and maintenance service.",
+     "capabilities": [
+      "Directory data attestation",
+      "Directory accuracy updates",
+      "Regulatory directory compliance"
+     ]
+    },
+    {
+     "name": "CAQH SanctionsTrack",
+     "description": "Ongoing monitoring of provider sanctions and disciplinary actions.",
+     "capabilities": [
+      "Sanctions monitoring",
+      "License action alerts"
+     ]
+    },
+    {
+     "name": "CAQH Enroll / EnrollHub",
+     "description": "Provider enrollment for electronic funds transfer (EFT) and electronic remittance advice (ERA).",
+     "capabilities": [
+      "EFT enrollment",
+      "ERA enrollment",
+      "Multi-payer enrollment"
+     ]
+    },
+    {
+     "name": "CAQH COB Smart",
+     "description": "Coordination-of-benefits registry identifying members with overlapping coverage.",
+     "capabilities": [
+      "Duplicate coverage identification",
+      "Primacy determination",
+      "COB cost avoidance"
+     ]
+    },
+    {
+     "name": "CAQH CORE",
+     "description": "Operating rules and certification for HIPAA administrative transactions.",
+     "capabilities": [
+      "Operating rule authoring",
+      "CORE certification",
+      "Eligibility and claim status standards"
+     ]
+    },
+    {
+     "name": "CAQH Index",
+     "description": "Annual benchmark report on adoption and cost of electronic administrative transactions.",
+     "capabilities": [
+      "Industry benchmarking",
+      "Savings estimates"
+     ]
+    }
+   ],
+   "primary_category": "provider_data_network_management",
+   "categories": [
+    "provider_data_network_management",
+    "payment_integrity_fwa",
+    "payer_data_exchange_clearinghouses"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.caqh.org (not fetched: network restricted)"
+   ],
+   "notes": "Facts from model knowledge; site not fetchable. Named plans are listed as CAQH members/participants rather than verified purchase references. Employee bin estimated. payment_integrity_fwa secondary reflects COB Smart; clearinghouse secondary reflects CORE/EnrollHub."
+  },
+  {
+   "cid": "c0067",
+   "name": "Carelon",
+   "website": "https://www.carelon.com",
+   "status": "active",
+   "parent": "Elevance Health",
+   "hq_city": "Indianapolis",
+   "hq_country": "United States",
+   "founded": 2022,
+   "founders": [],
+   "employees_bin": "10001+",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Health services business unit of Elevance Health (NYSE: ELV), branded 2022",
+   "investors": [],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Payment integrity, pharmacy benefits, medical benefits (utilization) management, behavioral health and care services sold to Elevance and external health plans.",
+   "problem": "Improper medical claim payments, rising pharmacy and specialty costs, unnecessary procedures and fragmented behavioral and complex-care management.",
+   "differentiators": "Scale and claims data of a top US payer packaged as services for other plans, spanning prepay/postpay integrity, PBM, UM and behavioral health.",
+   "unique_angle": "Large payer's internal capabilities resold to rival plans.",
+   "ai_approach": "Predictive ML and analytics for prepay/postpay claim selection and FWA; clinical rules and AI-assisted review for utilization management.",
+   "delivery": "Managed services, BPaaS, SaaS analytics, PBM services",
+   "integrations": [
+    "Health plan claims adjudication systems",
+    "Provider networks",
+    "Pharmacy networks"
+   ],
+   "customers_named": [
+    "Elevance Health"
+   ],
+   "geographies": [
+    "United States",
+    "India",
+    "Philippines"
+   ],
+   "products": [
+    {
+     "name": "Carelon Payment Integrity",
+     "description": "Prepay and postpay claim review, coordination of benefits, subrogation and FWA services for health plans.",
+     "capabilities": [
+      "Prepay claim edits and review",
+      "Postpay data mining and recovery",
+      "Coordination of benefits",
+      "Subrogation",
+      "FWA investigations",
+      "Clinical claim review"
+     ]
+    },
+    {
+     "name": "Carelon Insights",
+     "description": "Healthcare analytics and data services for plans.",
+     "capabilities": [
+      "Cost and utilization analytics",
+      "Population insights",
+      "Data services"
+     ]
+    },
+    {
+     "name": "CarelonRx",
+     "description": "Pharmacy benefit manager (formerly IngenioRx) including specialty pharmacy.",
+     "capabilities": [
+      "PBM services",
+      "Formulary management",
+      "Specialty pharmacy",
+      "Home delivery pharmacy"
+     ]
+    },
+    {
+     "name": "Carelon Medical Benefits Management",
+     "description": "Utilization management for specialty services (formerly AIM Specialty Health).",
+     "capabilities": [
+      "Radiology and cardiology UM",
+      "Oncology and genetic testing management",
+      "Musculoskeletal and sleep programs",
+      "Prior authorization"
+     ]
+    },
+    {
+     "name": "Carelon Behavioral Health",
+     "description": "Behavioral health management for plans and government programs (formerly Beacon Health Options).",
+     "capabilities": [
+      "Behavioral health networks",
+      "Care management",
+      "EAP services"
+     ]
+    },
+    {
+     "name": "Carelon Health",
+     "description": "Care delivery and complex/home-based care services.",
+     "capabilities": [
+      "Home-based care",
+      "Palliative care",
+      "Complex care management"
+     ]
+    },
+    {
+     "name": "Carelon Post Acute Solutions",
+     "description": "Post-acute care management for health plans.",
+     "capabilities": [
+      "Post-acute utilization management",
+      "Discharge planning"
+     ]
+    },
+    {
+     "name": "Carelon Global Solutions",
+     "description": "Technology and operations services arm (formerly Legato Health Technologies).",
+     "capabilities": [
+      "IT services",
+      "Operations and BPO",
+      "Digital engineering"
+     ]
+    },
+    {
+     "name": "Carelon Research",
+     "description": "Health outcomes and real-world evidence research (formerly HealthCore).",
+     "capabilities": [
+      "Real-world evidence studies",
+      "Outcomes research"
+     ]
+    }
+   ],
+   "primary_category": "payment_integrity_fwa",
+   "categories": [
+    "payment_integrity_fwa",
+    "pharmacy_benefit_tech",
+    "prior_auth_utilization_management",
+    "care_management_member_engagement"
+   ],
+   "buyers": [
+    "health_payer",
+    "benefits_admin"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2024-03",
+     "text": "Elevance completed acquisition of Kroger Specialty Pharmacy, folded into CarelonRx."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.carelon.com (not fetched: network restricted)"
+   ],
+   "notes": "Facts from model knowledge; site not fetchable. Carelon is a unit of a health insurer; in scope because it sells payment integrity, PBM and UM to external plans. 'Founded' = 2022 brand launch. Kroger Specialty Pharmacy date from memory."
+  },
+  {
+   "cid": "c0068",
+   "name": "Carenet Health",
+   "website": "https://carenethealth.com",
+   "status": "active",
+   "parent": null,
+   "hq_city": "San Antonio, Texas",
+   "hq_country": "United States",
+   "founded": 1988,
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; sponsor not confirmed",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Outsourced member engagement, outreach and contact centres, 24/7 nurse advice lines and clinical support services for health plans.",
+   "problem": "Health plans struggle to reach members for onboarding, gap closure, retention and triage at scale while meeting Stars, HEDIS and CAHPS targets.",
+   "differentiators": "Combines clinical (nurse) and non-clinical engagement at scale, built up through acquisitions of Health Dialog, Stericycle Communication Solutions and Citra Health's engagement unit.",
+   "unique_angle": "Clinically staffed outsourced engagement centres serving 500+ healthcare organisations.",
+   "ai_approach": "Analytics-driven outreach targeting and digital/IVR automation alongside human agents and nurses; AI not core.",
+   "delivery": "Managed service (contact centre and clinical teams) with digital outreach channels",
+   "integrations": [
+    "Health plan CRM and care management systems",
+    "Telephony, SMS and IVR channels"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Member engagement and outreach",
+     "description": "Inbound and outbound programs for onboarding, health risk assessments, gap closure and retention.",
+     "capabilities": [
+      "New member onboarding",
+      "HRA completion",
+      "Care gap closure (Stars/HEDIS)",
+      "Medicare retention outreach"
+     ]
+    },
+    {
+     "name": "24/7 Nurse Advice Line",
+     "description": "Registered-nurse triage and advice line for health plan members.",
+     "capabilities": [
+      "Symptom triage",
+      "Care navigation",
+      "After-hours support"
+     ]
+    },
+    {
+     "name": "Clinical and care management support",
+     "description": "Clinical staff supporting plans' care management and telehealth programs.",
+     "capabilities": [
+      "Care management support",
+      "Telehealth engagement",
+      "Transitions of care calls"
+     ]
+    },
+    {
+     "name": "Health Dialog",
+     "description": "Acquired unit providing health coaching, shared decision-making and analytics-driven outreach.",
+     "capabilities": [
+      "Health coaching",
+      "Shared decision-making",
+      "Predictive outreach analytics"
+     ]
+    },
+    {
+     "name": "Digital engagement",
+     "description": "Text, IVR and digital outreach to complement agent-led programs.",
+     "capabilities": [
+      "SMS campaigns",
+      "IVR outreach",
+      "Multichannel orchestration"
+     ]
+    }
+   ],
+   "primary_category": "care_management_member_engagement",
+   "categories": [
+    "care_management_member_engagement",
+    "bpo_outsourcing"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2024-03",
+     "text": "Acquired Health Dialog (health coaching and shared decision-making).",
+     "url": "https://www.citybiz.co/article/528806/carenet-health-to-acquire-health-dialog/"
+    },
+    {
+     "date": "2022",
+     "text": "Acquired Stericycle Communication Solutions (reported c.$45M)."
+    },
+    {
+     "date": "2019-07",
+     "text": "Acquired the engagement and telehealth subsidiary of Citra Health Solutions.",
+     "url": "https://www.mobihealthnews.com/news/carenet-health-purchases-citra-health-solutions-telehealth-engagement-subsidiary"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.mobihealthnews.com/news/carenet-health-purchases-citra-health-solutions-telehealth-engagement-subsidiary",
+    "https://www.citybiz.co/article/528806/carenet-health-to-acquire-health-dialog/",
+    "https://mergr.com/company/carenet-healthcare-services/ma",
+    "https://www.cbinsights.com/investor/carenet-healthcare-services"
+   ],
+   "notes": "Founded 1988 and acquisitions from search snippets; ownership/PE sponsor and headcount not confirmed (an unaudited profile cites c.$210M revenue). Also acquired Balto Health Services (US/El Salvador). Primary set to payer member engagement (more specific than BPO) per tie-break rule."
+  },
+  {
+   "cid": "c0069",
+   "name": "CARFAX",
+   "website": "https://www.carfax.com",
+   "status": "acquired",
+   "parent": "S&P Global Mobility (S&P Global)",
+   "hq_city": "Centreville, Virginia",
+   "hq_country": "United States",
+   "founded": 1984,
+   "founders": [
+    "Ewin Barnett III",
+    "Robert Daniel Clark"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by R.L. Polk (1999); part of IHS Markit then S&P Global Mobility",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "VIN-level vehicle history, damage, service and odometer data plus valuations for auto underwriting, claims and total-loss handling.",
+   "problem": "Unknown prior damage, ownership, usage and odometer history at quote, and unsupported vehicle values and pre-existing damage disputes in claims.",
+   "differentiators": "Very large VIN history database (tens of billions of records from DMVs, repair shops, auctions, police and insurers) with consumer-recognised brand.",
+   "unique_angle": "Consumer-famous vehicle history brand repackaged for insurer underwriting and claims.",
+   "ai_approach": "Data aggregation and matching with statistical valuation models; no material AI marketed.",
+   "delivery": "API, batch data feeds, web reports",
+   "integrations": [
+    "State DMV records",
+    "Collision repair and service shops",
+    "Auto auctions",
+    "Police accident reports",
+    "Insurer underwriting and claims systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "CARFAX Vehicle History Reports",
+     "description": "VIN-level history of accidents, title brands, ownership, service and odometer readings.",
+     "capabilities": [
+      "Accident and damage history",
+      "Title brand checks",
+      "Ownership and usage history",
+      "Odometer readings",
+      "Service records"
+     ]
+    },
+    {
+     "name": "CARFAX for Insurance (underwriting)",
+     "description": "Vehicle history data delivered to insurers at quote and renewal to verify vehicle condition and usage.",
+     "capabilities": [
+      "Pre-existing damage flags",
+      "Ownership and garaging signals",
+      "Usage and mileage verification",
+      "Batch portfolio screening"
+     ]
+    },
+    {
+     "name": "CARFAX for Claims",
+     "description": "Vehicle history and history-based valuation data supporting claims and total-loss settlement.",
+     "capabilities": [
+      "Total-loss valuation support",
+      "Prior damage verification",
+      "Odometer and service history in claims"
+     ]
+    },
+    {
+     "name": "CARFAX History-Based Value",
+     "description": "Vehicle valuation adjusted for the vehicle's specific history.",
+     "capabilities": [
+      "History-adjusted valuation",
+      "Accident impact on value"
+     ]
+    },
+    {
+     "name": "CARFAX Canada",
+     "description": "Vehicle history and lien data for the Canadian market, including insurers.",
+     "capabilities": [
+      "Canadian vehicle history",
+      "Lien checks",
+      "Damage claims history"
+     ]
+    }
+   ],
+   "primary_category": "personal_lines_consumer_vehicle_data",
+   "categories": [
+    "personal_lines_consumer_vehicle_data",
+    "auto_damage_ai_estimating"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2025-04",
+     "text": "S&P Global announced plans to spin off its Mobility division, which includes CARFAX, as a separate public company."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.carfax.com (not fetched: network restricted)"
+   ],
+   "notes": "Facts from model knowledge; site not fetchable. Parent may change: S&P Global Mobility spin-off announced 2025 (completion status not verified). Product names for insurance lines approximate. Headcount not confirmed. auto_damage_ai_estimating secondary reflects total-loss valuation data."
+  },
+  {
+   "cid": "c0070",
+   "name": "Carpe Data",
+   "website": "https://www.carpe.io",
+   "status": "active",
+   "parent": null,
+   "hq_city": "Santa Barbara, California",
+   "hq_country": "United States",
+   "founded": 2016,
+   "founders": [
+    "Max Drucker",
+    "Geoff Andrews"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Series A",
+   "stage_raw": "Series A (2017, $6.6M); later rounds reported by aggregators but unconfirmed",
+   "total_raised_text": "$6.6M Series A confirmed; aggregators report $8M-$34M total",
+   "last_round": {
+    "type": "Series A",
+    "amount_usd_m": 6.6,
+    "date": "2017-05"
+   },
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI-derived online and public data on businesses and claimants for commercial underwriting, small-business classification and claims fraud detection.",
+   "problem": "Thin or inaccurate applicant information on small commercial risks, misclassification, and undetected claimant activity that signals fraud.",
+   "differentiators": "Mines web, social and digital footprint data at scale into underwriting attributes and claims monitoring alerts delivered through core-system integrations.",
+   "unique_angle": "Digital-footprint data spanning both small-commercial underwriting and claims fraud.",
+   "ai_approach": "ML and NLP entity resolution over web and social data; GenAI for summarising claimant activity (ClaimsX Ultra).",
+   "delivery": "API, SaaS, core-system marketplace integrations",
+   "integrations": [
+    "Guidewire",
+    "Insurer underwriting and claims systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Minerva",
+     "description": "Commercial underwriting data product providing business classification and risk characteristics from online sources.",
+     "capabilities": [
+      "Business classification (NAICS/class codes)",
+      "Business existence and operations signals",
+      "Risk characteristic attributes",
+      "Pre-fill for small commercial quoting"
+     ]
+    },
+    {
+     "name": "ClaimsX",
+     "description": "Claims monitoring that surfaces claimants' online activity relevant to fraud and claim validity.",
+     "capabilities": [
+      "Claimant online activity monitoring",
+      "Fraud indicators",
+      "Workers' comp and liability claims alerts",
+      "SIU referral support"
+     ]
+    },
+    {
+     "name": "ClaimsX Ultra",
+     "description": "Next-generation version of ClaimsX for insurance fraud detection.",
+     "capabilities": [
+      "Enhanced activity detection",
+      "Summarised investigative findings",
+      "Claims triage"
+     ]
+    }
+   ],
+   "primary_category": "commercial_risk_data_enrichment",
+   "categories": [
+    "commercial_risk_data_enrichment",
+    "claims_fraud_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "commercial_pc",
+    "workers_comp"
+   ],
+   "news": [
+    {
+     "text": "Launched ClaimsX Ultra, a next-generation insurance fraud detection product.",
+     "url": "https://carpe.io/company/about-us/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://carpe.io/company/about-us/",
+    "https://www.cbinsights.com/company/carpe-data",
+    "https://dealroom.co/companies/carpe-data/",
+    "https://builtin.com/company/carpe-data",
+    "https://tracxn.com/d/companies/carpe/__RFP8ESHO8U7ucK6v7gxme6OzE_8pwJ_6_dhnkMKYnxg"
+   ],
+   "notes": "Founders, HQ (735 State St, Santa Barbara; engineering in Lisbon), products from search snippets. Funding totals conflict ($6.6M-$33.8M) so total_raised_usd_m left empty. Dealroom lists status 'Acquired' with no acquirer found; kept active pending verification. Employees 83-152 per aggregators."
+  }
+ ],
+ "searches_used": 3,
+ "fetches_used": 4
+}

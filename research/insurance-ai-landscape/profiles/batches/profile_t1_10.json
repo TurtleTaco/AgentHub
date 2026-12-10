@@ -1,0 +1,1426 @@
+{
+ "searches_used": 3,
+ "fetches_used": 5,
+ "profiles": [
+  {
+   "cid": "c0101",
+   "name": "Copart, Inc.",
+   "website": "https://www.copart.com",
+   "status": "active",
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "founded": 1982,
+   "founders": [
+    "Willis J. Johnson"
+   ],
+   "employees_bin": "10001+",
+   "stage": "Public",
+   "stage_raw": "Public (NASDAQ: CPRT; IPO 1994)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Online salvage auctions, total-loss vehicle pickup, storage, title procurement and remarketing services for auto insurers.",
+   "problem": "Insurers must tow, store, title and sell totaled vehicles fast and at the best price; Copart shortens total-loss cycle time and maximizes salvage recovery.",
+   "differentiators": "Largest global salvage network (200+ locations, 11 countries) on largely owned land, online-only VB3 auctions with international buyers, plus integrated title and loan-payoff services.",
+   "unique_angle": "Owned yard real estate plus online-only global buyer base.",
+   "ai_approach": "No AI product sold; uses data analytics and models internally for salvage value estimates and auction pricing.",
+   "delivery": "Managed service plus online auction marketplace; insurer assignment portal and electronic (EDI/API) assignment feeds.",
+   "integrations": [
+    "Guidewire ClaimCenter (marketplace integration)",
+    "Insurer claims systems via electronic assignment feeds",
+    "State DMV title systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "UK & Ireland",
+    "Continental Europe (Germany, Spain, Finland)",
+    "Brazil",
+    "Middle East (UAE, Oman, Bahrain)"
+   ],
+   "products": [
+    {
+     "name": "Copart Online Vehicle Auctions (VB3)",
+     "description": "Online-only virtual bidding platform selling salvage, repairable and clean-title vehicles to a global buyer base.",
+     "capabilities": [
+      "Live and pre-bid online auctions",
+      "International buyer and broker access",
+      "Vehicle imaging and condition reports",
+      "Member and dealer registration"
+     ]
+    },
+    {
+     "name": "Total Loss Services for Insurers",
+     "description": "End-to-end handling of insurer total-loss vehicles from assignment through sale and remittance.",
+     "capabilities": [
+      "Vehicle pickup and towing",
+      "Storage at owned yards",
+      "Catastrophe surge capacity",
+      "Sale proceeds remittance",
+      "Online assignment and tracking portal"
+     ]
+    },
+    {
+     "name": "Title Express",
+     "description": "Title procurement service that obtains and processes vehicle titles and lien releases on behalf of insurers.",
+     "capabilities": [
+      "Owner and lienholder outreach",
+      "Loan payoff coordination",
+      "State title processing",
+      "Reduced storage days"
+     ]
+    },
+    {
+     "name": "ProQuote",
+     "description": "Salvage value estimation tool giving insurers expected auction returns to support total-loss and owner-retained decisions.",
+     "capabilities": [
+      "Pre-sale salvage value estimates",
+      "Historical auction data",
+      "Repair-versus-total-loss support"
+     ]
+    },
+    {
+     "name": "CashForCars.com / Copart Direct",
+     "description": "Consumer and dealer channel that buys vehicles directly for resale through Copart auctions.",
+     "capabilities": [
+      "Instant online offers",
+      "Vehicle pickup",
+      "Resale through auctions"
+     ]
+    },
+    {
+     "name": "National Powersport Auctions (NPA)",
+     "description": "Remarketing of motorcycles, ATVs and other powersport vehicles for dealers, lenders and insurers.",
+     "capabilities": [
+      "Powersport auctions",
+      "Condition reports",
+      "Dealer and lender remarketing"
+     ]
+    },
+    {
+     "name": "Purple Wave",
+     "description": "Online auction marketplace for heavy equipment, agricultural and fleet assets acquired by Copart.",
+     "capabilities": [
+      "Equipment remarketing",
+      "Online no-reserve auctions"
+     ]
+    },
+    {
+     "name": "Fleet, Rental, Bank and Dealer Remarketing",
+     "description": "Remarketing services for rental companies, fleets, finance companies and dealers alongside insurer volumes.",
+     "capabilities": [
+      "Off-lease and repossession sales",
+      "Dealer consignment",
+      "Fleet disposal"
+     ]
+    }
+   ],
+   "primary_category": "auto_claims_supply_chain",
+   "categories": [
+    "auto_claims_supply_chain"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "text": "Copart expanded beyond auto salvage into online equipment remarketing through its acquisition of Purple Wave (date not verified in this run)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.copart.com"
+   ],
+   "notes": "Well-known public company profiled from knowledge; all fetches were blocked by the session network (wikipedia, company sites unresolvable). Employee count exceeds ~10k per recent 10-Ks (exact figure not verified, approx left empty). Product names Title Express, ProQuote and the Purple Wave acquisition date are from memory and should be spot-checked. Copart is the ontology example for auto_claims_supply_chain."
+  },
+  {
+   "cid": "c0102",
+   "name": "Corlytics",
+   "website": "https://www.corlytics.com",
+   "status": "active",
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "founded": 2013,
+   "founders": [
+    "John Byrne"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Unknown",
+   "stage_raw": "Private, VC-backed (round details undisclosed)",
+   "investors": [
+    "Kernel Capital"
+   ],
+   "kind": "ai_native",
+   "focus": "Regulatory change monitoring, regulatory risk intelligence, policy management and obligations-to-controls mapping software for banks and insurers.",
+   "problem": "Compliance teams cannot track thousands of regulatory changes manually; Corlytics surfaces relevant rules, maps them to policies and controls, and quantifies enforcement risk.",
+   "differentiators": "Expert-curated regulatory taxonomy and enforcement risk data combined with AI; end-to-end workflow from regulatory feed to policy via Clausematch and ING SparQ acquisitions.",
+   "unique_angle": "Enforcement-data risk scoring linked to automated regulation-to-policy mapping.",
+   "ai_approach": "NLP/ML classification of regulatory text and AI/LLM-assisted mapping of obligations to internal policies and controls.",
+   "delivery": "SaaS platform plus regulatory data feeds/API",
+   "integrations": [
+    "GRC and policy repositories via API",
+    "Regulator publications and enforcement data feeds"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "United Kingdom",
+    "North America",
+    "APAC"
+   ],
+   "products": [
+    {
+     "name": "Regulatory Monitoring",
+     "description": "AI-driven horizon scanning that captures and classifies regulatory publications relevant to a firm.",
+     "capabilities": [
+      "Global regulator coverage",
+      "Relevance filtering and tagging",
+      "Change alerts",
+      "Impact assessment workflow"
+     ]
+    },
+    {
+     "name": "Regulatory Intelligence & Data",
+     "description": "Structured regulatory content and taxonomy delivered in-platform or by feed.",
+     "capabilities": [
+      "Expert-tagged regulatory taxonomy",
+      "Data feeds/API",
+      "Rule and obligation libraries"
+     ]
+    },
+    {
+     "name": "Policy Management (Clausematch)",
+     "description": "Collaborative policy and procedure management platform acquired with Clausematch in 2023.",
+     "capabilities": [
+      "Policy authoring and approval",
+      "Version control",
+      "Attestations",
+      "Policy library"
+     ]
+    },
+    {
+     "name": "Policy & Obligations Mapping (SparQ)",
+     "description": "Mapping of regulatory obligations to internal policies and controls, built on technology acquired from ING.",
+     "capabilities": [
+      "Obligation extraction",
+      "Regulation-to-policy mapping",
+      "Control linkage",
+      "Gap analysis"
+     ]
+    },
+    {
+     "name": "Enforcement & Regulatory Risk Analytics",
+     "description": "Analytics on regulatory enforcement actions used to quantify and benchmark compliance risk.",
+     "capabilities": [
+      "Enforcement action database",
+      "Risk scoring",
+      "Peer benchmarking"
+     ]
+    }
+   ],
+   "primary_category": "regulatory_change_grc",
+   "categories": [
+    "regulatory_change_grc"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2023-07",
+     "text": "Acquired London-based regtech Clausematch (undisclosed sum); combined group cited 80 clients incl. 14 of the top 50 global banks; Clausematch founder Evgeny Likhoded became president.",
+     "url": "https://www.irishtimes.com/technology/2023/07/05/regulatory-software-group-corlytics-acquires-uks-clausematch-for-undisclosed-sum"
+    },
+    {
+     "date": "2023-01",
+     "text": "Acquired ING's SparQ regulatory compliance technology in a deal reported at about EUR 5M aggregate.",
+     "url": "https://www.kernel-capital.com/2023/07/05/dublin-based-corlytics-acquires-uks-clausematch/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.irishtimes.com/technology/2023/07/05/regulatory-software-group-corlytics-acquires-uks-clausematch-for-undisclosed-sum",
+    "https://www.kernel-capital.com/2023/07/05/dublin-based-corlytics-acquires-uks-clausematch/",
+    "https://www.finextra.com/newsarticle/42592/corlytics-acquires-clausematch",
+    "https://www.corlytics.com"
+   ],
+   "notes": "Primarily sells to banks; insurers are a stated target segment rather than a confirmed named-customer list. Funding totals and headcount not disclosed in available sources; Kernel Capital listed as investor inferred from its portfolio news post; employee bin is an estimate (low confidence). ING (origin of SparQ) is a likely but unconfirmed customer. Clausematch is itself an ontology example in regulatory_change_grc (owned by Corlytics, avoid duplicate)."
+  },
+  {
+   "cid": "c0103",
+   "name": "CorVel Corporation",
+   "website": "https://www.corvel.com",
+   "status": "active",
+   "hq_city": "Fort Worth",
+   "hq_country": "United States",
+   "founded": 1987,
+   "founders": [
+    "V. Gordon Clemons"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Public",
+   "stage_raw": "Public (NASDAQ: CRVL; IPO 1991)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Workers' comp and casualty TPA, bill review, PPO networks, case management and CareMC Edge claims platform.",
+   "problem": "Employers and insurers face rising workers' comp medical and indemnity costs; CorVel integrates claims handling, cost containment and care management to cut costs and cycle times.",
+   "differentiators": "Single proprietary platform (CareMC Edge) unifying TPA, bill review, networks, pharmacy, nurse triage and case management; adjacent group-health payment integrity (CERiS) and AP automation (Symbeo).",
+   "unique_angle": "Vertically integrated TPA and managed care on one in-house platform.",
+   "ai_approach": "ML for claim triage, severity and bill review automation; generative AI summarisation features within CareMC Edge.",
+   "delivery": "Managed services (TPA, managed care) plus SaaS (CareMC Edge, bill review for self-administered payers)",
+   "integrations": [
+    "State EDI (FROI/SROI) reporting",
+    "CMS Medicare Section 111 reporting",
+    "Provider e-billing and pharmacy networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "CareMC Edge",
+     "description": "Integrated claims management platform used by CorVel's TPA and by self-administered employers and payers.",
+     "capabilities": [
+      "Claims workflow and diary management",
+      "Integrated medical cost containment data",
+      "Predictive triage and alerts",
+      "Client portal and reporting"
+     ]
+    },
+    {
+     "name": "Enterprise Comp / TPA Claims Administration",
+     "description": "Third-party administration of workers' comp, liability, auto and property claims for self-insureds and carriers.",
+     "capabilities": [
+      "Workers' comp claims handling",
+      "Liability and auto claims",
+      "Compliance and state reporting",
+      "Litigation management"
+     ]
+    },
+    {
+     "name": "Bill Review",
+     "description": "Medical bill repricing and review against fee schedules and network contracts for casualty payers.",
+     "capabilities": [
+      "Fee schedule repricing",
+      "Clinical and coding edits",
+      "Provider e-billing",
+      "Out-of-network negotiation"
+     ]
+    },
+    {
+     "name": "CorCare PPO Network",
+     "description": "Proprietary casualty preferred provider network for workers' comp and auto claimants.",
+     "capabilities": [
+      "Network access and steerage",
+      "Provider performance data"
+     ]
+    },
+    {
+     "name": "Case Management and Utilization Review",
+     "description": "Nurse case management, vocational services and utilization review for injured workers.",
+     "capabilities": [
+      "Field and telephonic case management",
+      "Utilization review",
+      "Return-to-work programs",
+      "Vocational rehabilitation"
+     ]
+    },
+    {
+     "name": "24/7 Nurse Triage (Advocacy)",
+     "description": "Point-of-injury nurse triage and claimant advocacy service.",
+     "capabilities": [
+      "Injury reporting",
+      "Nurse triage",
+      "Care direction"
+     ]
+    },
+    {
+     "name": "CorVel Pharmacy Services",
+     "description": "Workers' comp pharmacy benefit management.",
+     "capabilities": [
+      "Pharmacy network",
+      "Formulary management",
+      "Opioid monitoring"
+     ]
+    },
+    {
+     "name": "CERiS",
+     "description": "Healthcare payment integrity and claims review unit serving group health payers.",
+     "capabilities": [
+      "Itemized bill review",
+      "Clinical claim review",
+      "Pre-payment audit"
+     ]
+    },
+    {
+     "name": "Symbeo",
+     "description": "Accounts payable automation and document processing services for healthcare and insurance organisations.",
+     "capabilities": [
+      "Invoice capture",
+      "AP workflow",
+      "Payment processing"
+     ]
+    }
+   ],
+   "primary_category": "claims_tpa_adjusting_services",
+   "categories": [
+    "claims_tpa_adjusting_services",
+    "medical_bill_review_casualty_networks",
+    "injury_medical_management",
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "tpa_adjuster",
+    "carrier_pc",
+    "health_payer"
+   ],
+   "lines": [
+    "workers_comp",
+    "commercial_pc",
+    "personal_auto",
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.corvel.com"
+   ],
+   "notes": "Profiled from knowledge; fetches blocked by session network. ai_posture changed from input ai_enabled_incumbent to it_services per tagging rule 7 (people-based TPA/managed care vendor), though CorVel markets AI in CareMC Edge; revisit if the atlas prefers product posture. CERiS (group health payment integrity) could justify health_payer_ops.payment_integrity_fwa as a further secondary. Product names CorCare and Advocacy from memory. Headcount roughly 4-5k (not verified)."
+  },
+  {
+   "cid": "c0104",
+   "name": "Cotality",
+   "website": "https://www.cotality.com",
+   "status": "active",
+   "parent": "Stone Point Capital and Insight Partners",
+   "hq_city": "Irvine",
+   "hq_country": "United States",
+   "founded": 2010,
+   "founders": [],
+   "employees_bin": "5001-10000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (take-private by Stone Point Capital and Insight Partners, 2021, ~$6B); rebranded from CoreLogic 2025",
+   "last_round": {
+    "type": "Take-private buyout",
+    "amount_usd_m": 6000,
+    "date": "2021-06",
+    "leads": [
+     "Stone Point Capital",
+     "Insight Partners"
+    ]
+   },
+   "valuation_usd_m": 6000,
+   "investors": [
+    "Stone Point Capital",
+    "Insight Partners"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Property data, replacement-cost valuation, hazard scores, catastrophe models and property claims estimating software for P&C insurers.",
+   "problem": "Insurers misjudge property values, hazard exposure and repair costs; Cotality provides property data, valuations, cat models and claims tools across underwriting, portfolio and claims.",
+   "differentiators": "Nationwide proprietary property and parcel database, widely used RCT replacement-cost tools, ex-EQECAT catastrophe models (Navigate/RQE) and Symbility property claims platform.",
+   "unique_angle": "Property data, cat modeling and claims estimating from one provider.",
+   "ai_approach": "ML hazard and risk scoring, computer vision on property imagery and claim photos, GenAI assistants in claims workflows.",
+   "delivery": "SaaS applications, data APIs and bulk data licensing, catastrophe model software",
+   "integrations": [
+    "Guidewire PolicyCenter/ClaimCenter (marketplace integrations)",
+    "Duck Creek",
+    "GIS platforms (Esri)",
+    "Restoration contractor networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada",
+    "United Kingdom & Europe",
+    "Australia & New Zealand"
+   ],
+   "products": [
+    {
+     "name": "RCT Express (Residential Replacement Cost)",
+     "description": "Residential replacement-cost estimating used by insurers at quote, bind and renewal to set insurance-to-value.",
+     "capabilities": [
+      "Replacement-cost valuation",
+      "Property attribute pre-fill",
+      "Local construction cost data",
+      "Insurance-to-value checks"
+     ]
+    },
+    {
+     "name": "Commercial Express",
+     "description": "Commercial property replacement-cost valuation for underwriting.",
+     "capabilities": [
+      "Commercial building valuation",
+      "Construction cost data",
+      "Portfolio valuation updates"
+     ]
+    },
+    {
+     "name": "Property Data & Insights",
+     "description": "Nationwide property, parcel, structure and ownership data delivered by API or bulk license.",
+     "capabilities": [
+      "Property attributes",
+      "Parcel boundaries and geocoding",
+      "Structure and permit data",
+      "Pre-fill for quoting"
+     ]
+    },
+    {
+     "name": "Natural Hazard Risk Scores",
+     "description": "Location-level scores for wildfire, flood, wind, hail, earthquake and storm surge.",
+     "capabilities": [
+      "Wildfire risk score",
+      "Flood risk data",
+      "Storm surge reports",
+      "Hail and wind risk"
+     ]
+    },
+    {
+     "name": "Navigate (Catastrophe Modeling Platform)",
+     "description": "Next-generation catastrophe risk modeling and analytics platform succeeding RQE (ex-EQECAT).",
+     "capabilities": [
+      "Probabilistic loss modeling",
+      "Portfolio and treaty analytics",
+      "Multi-peril models",
+      "Reinsurance pricing support"
+     ]
+    },
+    {
+     "name": "Catastrophe Models (hurricane, earthquake, severe convective storm, wildfire, flood)",
+     "description": "Peril models for US and international natural catastrophe exposure.",
+     "capabilities": [
+      "North Atlantic hurricane",
+      "Earthquake",
+      "Severe convective storm",
+      "Wildfire and inland flood"
+     ]
+    },
+    {
+     "name": "Climate Risk Analytics",
+     "description": "Forward-looking climate-conditioned hazard and loss analytics for underwriting and disclosure.",
+     "capabilities": [
+      "Climate scenario loss projections",
+      "Regulatory climate disclosure support"
+     ]
+    },
+    {
+     "name": "Symbility / Claims Workspace",
+     "description": "Property claims estimating and workflow platform for insurers, adjusters and contractors.",
+     "capabilities": [
+      "Property and contents estimating",
+      "Mobile claims capture",
+      "Claims workflow",
+      "Contractor collaboration"
+     ]
+    },
+    {
+     "name": "Weather Verification Services",
+     "description": "Historical hail, wind and lightning event verification for claims validation.",
+     "capabilities": [
+      "Hail verification",
+      "Wind and lightning reports",
+      "Date-of-loss validation"
+     ]
+    },
+    {
+     "name": "Hazard HQ (Event Response)",
+     "description": "Real-time catastrophe event footprints and portfolio impact analysis.",
+     "capabilities": [
+      "Event footprints",
+      "Exposure impact analysis",
+      "CAT claims planning"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery",
+    "catastrophe_models",
+    "property_claims_estimating",
+    "climate_hazard_data_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer",
+    "mga_mgu"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2025-03",
+     "text": "CoreLogic rebranded as Cotality."
+    },
+    {
+     "date": "2021-06",
+     "text": "CoreLogic taken private by Stone Point Capital and Insight Partners in a deal valued at about $6B."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.cotality.com"
+   ],
+   "notes": "Rebranded from CoreLogic (2025); input status 'rebranded' set to 'active' because the record uses the new name. Mortgage, real-estate and MLS businesses out of insurance scope. Primary chosen as property_data_imagery (replacement-cost valuation and property data are the largest insurance line) per rule 8; note the ontology lists 'Cotality (formerly CoreLogic)' as an example under property_claims_estimating and the batch segment says catastrophe modeling, so reconcile. Founded 2010 = spin-off from First American (roots older). Employee bin from LinkedIn-style recollection; fetches blocked."
+  },
+  {
+   "cid": "c0105",
+   "name": "Cotiviti, Inc.",
+   "website": "https://www.cotiviti.com",
+   "status": "active",
+   "parent": "Veritas Capital and KKR",
+   "hq_city": "South Jordan",
+   "hq_country": "United States",
+   "founded": 2014,
+   "founders": [],
+   "employees_bin": "5001-10000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (Veritas Capital; KKR acquired 50% stake 2024)",
+   "last_round": {
+    "type": "PE co-control investment (50% stake)",
+    "date": "2024-05",
+    "leads": [
+     "KKR"
+    ]
+   },
+   "valuation_usd_m": 10500,
+   "investors": [
+    "Veritas Capital",
+    "KKR",
+    "Advent International (former)"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Payment accuracy, FWA detection, risk adjustment, quality/HEDIS analytics and payer data interoperability for health plans.",
+   "problem": "Health plans lose money to improper payments and inaccurate risk and quality data; Cotiviti prevents and recovers overpayments and improves risk-adjustment and Stars performance.",
+   "differentiators": "Massive claims dataset and clinical content, contingency-fee recovery model, NCQA-certified HEDIS engine, and Edifecs interoperability/encounter platforms after 2025 acquisition.",
+   "unique_angle": "Payment integrity, quality and payer interoperability combined at scale.",
+   "ai_approach": "ML and NLP for claim editing, chart review and FWA detection; GenAI-assisted clinical chart validation and coding.",
+   "delivery": "SaaS, analytics platforms and managed services (contingency-based recovery audits)",
+   "integrations": [
+    "Payer core admin systems (e.g. TriZetto Facets/QNXT, HealthEdge)",
+    "EDI clearinghouses",
+    "CMS encounter and risk adjustment submissions"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Prepay Claims Editing / Payment Policy Management",
+     "description": "Pre-payment clinical code editing and payment policy enforcement on medical claims.",
+     "capabilities": [
+      "Clinical code edits",
+      "Payment policy content",
+      "Pre-payment claim review"
+     ]
+    },
+    {
+     "name": "Prospective and Retrospective Payment Accuracy",
+     "description": "Claims audit and recovery programs that find and recover overpayments.",
+     "capabilities": [
+      "DRG and clinical chart validation",
+      "Itemized bill review",
+      "Credit balance recovery",
+      "Contingency-fee recovery audits"
+     ]
+    },
+    {
+     "name": "Coordination of Benefits",
+     "description": "Identification of other coverage and recovery of payments that belong to other payers.",
+     "capabilities": [
+      "COB discovery",
+      "Subrogation and recovery"
+     ]
+    },
+    {
+     "name": "Fraud, Waste and Abuse Detection",
+     "description": "FWA analytics and SIU case tooling for health plans.",
+     "capabilities": [
+      "Provider FWA scoring",
+      "SIU case management",
+      "Prepay FWA review"
+     ]
+    },
+    {
+     "name": "Risk Adjustment",
+     "description": "Medicare Advantage, ACA and Medicaid risk adjustment coding and analytics.",
+     "capabilities": [
+      "Chart retrieval and coding",
+      "NLP-assisted coding",
+      "Encounter submission support",
+      "RADV readiness"
+     ]
+    },
+    {
+     "name": "Quality Intelligence (HEDIS/Stars)",
+     "description": "NCQA-certified quality measurement and Stars analytics.",
+     "capabilities": [
+      "HEDIS measure engine",
+      "Gap-in-care identification",
+      "Stars performance analytics"
+     ]
+    },
+    {
+     "name": "Network and Episode Analytics",
+     "description": "Provider performance and episode-of-care analytics for value-based payment.",
+     "capabilities": [
+      "Episode grouping",
+      "Provider performance scoring",
+      "Value-based contract analytics"
+     ]
+    },
+    {
+     "name": "Edifecs",
+     "description": "Payer interoperability, encounter management and compliance data exchange platforms acquired in 2025.",
+     "capabilities": [
+      "Encounter data management",
+      "Interoperability and FHIR APIs",
+      "EDI trading partner management",
+      "Regulatory compliance"
+     ]
+    }
+   ],
+   "primary_category": "payment_integrity_fwa",
+   "categories": [
+    "payment_integrity_fwa",
+    "risk_adjustment_quality",
+    "payer_data_exchange_clearinghouses"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Cotiviti acquired Edifecs, adding payer interoperability and encounter management platforms."
+    },
+    {
+     "date": "2024-05",
+     "text": "KKR completed acquisition of a 50% stake in Cotiviti alongside Veritas Capital, at a reported valuation of about $10.5B."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.cotiviti.com"
+   ],
+   "notes": "Health payer vendor (no material P&C/WC business). Alias 'Verisk Health / Verscend': Verscend (ex-Verisk Health, bought by Veritas 2016) acquired Cotiviti in 2018 and adopted the Cotiviti name. Founded 2014 refers to formation of Cotiviti from iHealth Technologies and Connolly (roots to 1979). Valuation is reported enterprise value at the 2024 KKR deal; Edifecs deal month not verified. Ontology lists Cotiviti as example in payment_integrity_fwa. Fetches blocked; profile from knowledge."
+  },
+  {
+   "cid": "c0106",
+   "name": "Coventry Workers' Comp Services",
+   "website": "https://www.coventrywcs.com",
+   "status": "acquired",
+   "parent": "Enlyte (Stone Point Capital and KKR)",
+   "hq_city": "Downers Grove",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Enlyte brand (acquired from Aetna by Mitchell/Stone Point-KKR group c. 2018-19; unified under Enlyte 2022)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Workers' comp and auto PPO networks, bill review, First Script pharmacy benefits and ancillary networks for casualty payers.",
+   "problem": "Casualty payers overpay medical providers and pharmacies; Coventry reprices bills, steers injured workers to contracted networks and controls pharmacy spend.",
+   "differentiators": "First Health national workers' comp PPO, integrated First Script casualty PBM, and Enlyte-linked Mitchell bill review technology and Genex clinical services.",
+   "unique_angle": "Scale of First Health casualty network combined with integrated PBM.",
+   "ai_approach": "Largely rules-based repricing and network services; ML bill review comes via sister Enlyte/Mitchell software.",
+   "delivery": "Managed services and network access; bill review software via Enlyte/Mitchell",
+   "integrations": [
+    "Mitchell (Enlyte) bill review software",
+    "Payer claims systems via EDI",
+    "State fee schedules"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "First Health Network",
+     "description": "National PPO network for workers' comp and auto medical claims.",
+     "capabilities": [
+      "Provider network access",
+      "Network discounts",
+      "Provider steerage"
+     ]
+    },
+    {
+     "name": "Coventry Integrated Network",
+     "description": "Workers' comp network program combining PPO and specialty providers.",
+     "capabilities": [
+      "Network design",
+      "Network penetration management"
+     ]
+    },
+    {
+     "name": "Bill Review Services",
+     "description": "Medical bill repricing, review and negotiation for casualty payers.",
+     "capabilities": [
+      "Fee schedule repricing",
+      "Coding and clinical edits",
+      "Out-of-network negotiation"
+     ]
+    },
+    {
+     "name": "First Script",
+     "description": "Pharmacy benefit management for workers' comp and auto claims.",
+     "capabilities": [
+      "Pharmacy network",
+      "Formulary and clinical programs",
+      "Opioid management",
+      "Home delivery"
+     ]
+    },
+    {
+     "name": "Ancillary and Specialty Networks",
+     "description": "Networks for DME, physical therapy, diagnostics, transportation and other ancillary services.",
+     "capabilities": [
+      "DME and supplies",
+      "Physical therapy",
+      "Diagnostic imaging",
+      "Transport and translation"
+     ]
+    },
+    {
+     "name": "Auto/PIP Medical Cost Containment",
+     "description": "Bill review and network services tailored to auto first-party medical and PIP claims.",
+     "capabilities": [
+      "PIP bill review",
+      "State-specific auto fee schedules"
+     ]
+    }
+   ],
+   "primary_category": "medical_bill_review_casualty_networks",
+   "categories": [
+    "medical_bill_review_casualty_networks"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "workers_comp",
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2022",
+     "text": "Mitchell, Genex and Coventry unified under the Enlyte parent brand."
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.coventrywcs.com"
+   ],
+   "notes": "Brand of Enlyte; consider deduplicating against an Enlyte record (Enlyte and Coventry are both ontology examples in medical_bill_review_casualty_networks). Formerly Aetna/Coventry Health Care's workers' comp unit (First Health roots). Founding year, headcount and acquisition date not verified; fetches blocked."
+  },
+  {
+   "cid": "c0107",
+   "name": "CoverGo",
+   "website": "https://covergo.com",
+   "status": "active",
+   "hq_city": "Hong Kong",
+   "hq_country": "Hong Kong",
+   "founded": 2017,
+   "founders": [
+    "Tomas Holub"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Series B",
+   "stage_raw": "Series B1 initial close (2026)",
+   "total_raised_usd_m": 30,
+   "total_raised_text": "$30M+ (reported)",
+   "last_round": {
+    "type": "Series B1 (initial close)",
+    "amount_usd_m": 6,
+    "date": "2026-10",
+    "leads": [
+     "Betatron Venture Group"
+    ]
+   },
+   "investors": [
+    "Betatron Venture Group",
+    "SemperVirens VC",
+    "SixThirty",
+    "Tribeca Early Stage Partners",
+    "Fresco Capital",
+    "Old Mutual",
+    "Asia Financial Holdings",
+    "XN Worldwide Insurance (Henner Group)"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "No-code, API-first insurance platform for products, policy admin, claims, billing and distribution, with embedded AI agents.",
+   "problem": "Legacy cores make launching and servicing health, life and P&C products slow and costly; CoverGo lets insurers configure products and journeys without code.",
+   "differentiators": "Strong health and employee-benefits functionality, no-code product builder, modular APIs, APAC/MENA focus, and AI agents for claims and underwriting.",
+   "unique_angle": "No-code core purpose-built for health and benefits insurers in Asia.",
+   "ai_approach": "GenAI/LLM agents for document intake, claims adjudication, underwriting and servicing layered on the no-code platform.",
+   "delivery": "Cloud SaaS with modular APIs",
+   "integrations": [
+    "Legacy core systems via APIs",
+    "Payment gateways",
+    "Provider/TPA networks",
+    "Distribution partner channels"
+   ],
+   "customers_named": [
+    "Bupa International",
+    "MSIG Hong Kong",
+    "Asia Insurance",
+    "Insured Nomads",
+    "AXA",
+    "Dai-ichi Life"
+   ],
+   "geographies": [
+    "APAC",
+    "Middle East & North Africa",
+    "Europe",
+    "Africa",
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "CoverGo Policy Administration",
+     "description": "No-code policy administration core for health, life and P&C products.",
+     "capabilities": [
+      "Policy lifecycle management",
+      "Endorsements and renewals",
+      "Multi-line support",
+      "Configurable workflows"
+     ]
+    },
+    {
+     "name": "No-code Product Builder",
+     "description": "Tool for configuring insurance products, rules and pricing without code.",
+     "capabilities": [
+      "Product configuration",
+      "Rating and rules",
+      "Rapid product launch"
+     ]
+    },
+    {
+     "name": "Claims Management",
+     "description": "Claims module with health claims adjudication and workflow.",
+     "capabilities": [
+      "Claims intake",
+      "Adjudication rules",
+      "Provider claims",
+      "Automation"
+     ]
+    },
+    {
+     "name": "CoverGo Health",
+     "description": "End-to-end health insurance platform covering individual and group health.",
+     "capabilities": [
+      "Health product setup",
+      "Member management",
+      "Claims and provider integration"
+     ]
+    },
+    {
+     "name": "Employee Benefits Platform",
+     "description": "Group health and benefits administration for insurers, brokers and employers.",
+     "capabilities": [
+      "Group quoting and enrollment",
+      "Member portals",
+      "Benefits administration"
+     ]
+    },
+    {
+     "name": "Distribution Portals & Embedded APIs",
+     "description": "Agent, broker and customer portals and APIs for digital and embedded distribution.",
+     "capabilities": [
+      "Agent and broker portals",
+      "Customer self-service",
+      "Embedded quote-and-buy APIs"
+     ]
+    },
+    {
+     "name": "Billing & Payments",
+     "description": "Premium billing and payment collection module.",
+     "capabilities": [
+      "Invoicing",
+      "Payment collection",
+      "Reconciliation"
+     ]
+    },
+    {
+     "name": "CoverGo AI Agents",
+     "description": "GenAI agents embedded across the platform for claims, underwriting and servicing tasks.",
+     "capabilities": [
+      "Document extraction",
+      "Claims adjudication assistance",
+      "Underwriting support",
+      "Servicing automation"
+     ]
+    }
+   ],
+   "primary_category": "composable_lowcode_core",
+   "categories": [
+    "composable_lowcode_core",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "health_payer",
+    "carrier_life_annuity",
+    "carrier_pc"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits",
+    "life",
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2026-10",
+     "text": "Raised $6M in Series B1 initial close led by Betatron Venture Group to build out AI-native functionality; reported 25 institutional clients across 15 countries and total funding of $30M+.",
+     "url": "https://fintech.global/2026/10/29/covergo-raises-6m-series-b1-to-scale-ai-insurance-platform/"
+    },
+    {
+     "date": "2025-10",
+     "text": "Asia Insurance (Hong Kong/Macau general insurer) went live on CoverGo's end-to-end health insurance platform.",
+     "url": "https://fintech.global/2025/10/06/asia-insurance-adopts-covergos-digital-health-platform/"
+    },
+    {
+     "date": "2022",
+     "text": "Raised $15M Series A led by SemperVirens VC with SixThirty, Tribeca Early Stage Partners, Fresco Capital and strategic insurers.",
+     "url": "https://covergo.com/news/covergo-raises-15-million-series-a-to-expand-global-adoption-of-the-leading-no-code-insurance-platform"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://fintech.global/2026/10/29/covergo-raises-6m-series-b1-to-scale-ai-insurance-platform/",
+    "https://www.insurtechinsights.com/news/covergo-raises-6m-in-series-b1-initial-close-led-by-betatron-venture-group/7123/",
+    "https://fintech.global/2025/10/06/asia-insurance-adopts-covergos-digital-health-platform/",
+    "https://covergo.com/news/covergo-raises-15-million-series-a-to-expand-global-adoption-of-the-leading-no-code-insurance-platform",
+    "https://www.cbinsights.com/investor/covergo"
+   ],
+   "notes": "ai_posture changed from input non_ai to ai_enabled_incumbent: CoverGo now positions as an AI-native insurance platform with AI agents (2026 B1 raised to build AI functionality). Total funding reported '>$30M' (CB Insights shows $15M; discrepancy). Customer list mixes press-confirmed (Bupa, MSIG HK, Asia Insurance, Insured Nomads) and profile-listed (AXA, Dai-ichi Life) names. Employee bin estimated; other co-founders not confirmed. Series A month not verified."
+  },
+  {
+   "cid": "c0108",
+   "name": "Crawford & Company",
+   "website": "https://www.crawco.com",
+   "status": "active",
+   "hq_city": "Peachtree Corners",
+   "hq_country": "United States",
+   "founded": 1941,
+   "founders": [
+    "Jim Crawford"
+   ],
+   "employees_bin": "5001-10000",
+   "stage": "Public",
+   "stage_raw": "Public (NYSE: CRD.A, CRD.B)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Global loss adjusting, TPA claims management (Broadspire), managed repair (Contractor Connection) and on-demand field inspections for insurers.",
+   "problem": "Carriers and self-insureds need expert, scalable claims handling and catastrophe surge capacity without maintaining large in-house adjuster workforces.",
+   "differentiators": "World's largest publicly listed independent claims management firm; operations in ~70 countries, catastrophe surge capacity, Contractor Connection network and Broadspire casualty and disability TPA.",
+   "unique_angle": "Independent global adjusting scale combined with managed repair network.",
+   "ai_approach": "Mostly people-based; applies analytics, digital self-service, virtual inspection and AI-assisted triage in claims workflows.",
+   "delivery": "Managed services / claims outsourcing, plus digital platforms (Contractor Connection, WeGoLook app)",
+   "integrations": [
+    "Guidewire ClaimCenter",
+    "Xactimate",
+    "Symbility",
+    "Carrier claims systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "UK & Europe",
+    "APAC",
+    "Latin America",
+    "Middle East & Africa"
+   ],
+   "products": [
+    {
+     "name": "Crawford Loss Adjusting (Claims Solutions)",
+     "description": "Property and casualty loss adjusting for carriers, MGAs and Lloyd's markets worldwide.",
+     "capabilities": [
+      "Field and desk adjusting",
+      "Property and casualty claims",
+      "Delegated claims authority",
+      "Digital self-service claims"
+     ]
+    },
+    {
+     "name": "Global Technical Services",
+     "description": "Specialist adjusting for large, complex and specialty losses.",
+     "capabilities": [
+      "Large/complex property",
+      "Energy, marine and aviation losses",
+      "Business interruption"
+     ]
+    },
+    {
+     "name": "Crawford Catastrophe Services",
+     "description": "Surge adjusting capacity deployed for natural catastrophes.",
+     "capabilities": [
+      "CAT deployment",
+      "Surge staffing",
+      "Event response"
+     ]
+    },
+    {
+     "name": "Broadspire",
+     "description": "Third-party administrator for workers' comp, liability, disability and absence, with medical management.",
+     "capabilities": [
+      "Workers' comp claims administration",
+      "Liability claims",
+      "Disability and absence management",
+      "Medical/case management"
+     ]
+    },
+    {
+     "name": "Contractor Connection",
+     "description": "Managed repair network of credentialed contractors for property claims.",
+     "capabilities": [
+      "Contractor dispatch",
+      "Managed repair",
+      "Quality and pricing controls",
+      "Auto and property repair programs"
+     ]
+    },
+    {
+     "name": "WeGoLook",
+     "description": "On-demand gig-workforce platform for field inspections, verifications and data capture.",
+     "capabilities": [
+      "On-demand field inspections",
+      "Photo and video capture",
+      "Verification tasks",
+      "Mobile app workforce"
+     ]
+    }
+   ],
+   "primary_category": "claims_tpa_adjusting_services",
+   "categories": [
+    "claims_tpa_adjusting_services",
+    "property_claims_estimating",
+    "absence_disability_leave",
+    "injury_medical_management"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster",
+    "mga_mgu"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "workers_comp",
+    "specialty_london_market"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.crawco.com"
+   ],
+   "notes": "Profiled from knowledge; fetches blocked. Duplicate concern: alias 'Crawford Technologies' is a different, unrelated company (Crawford Technologies Inc., Toronto, document composition/accessibility software) and should not be merged. Ontology already lists 'Crawford & Company (Contractor Connection)' as an example in claims_tpa_adjusting_services. Headcount roughly 9-10k (not verified)."
+  },
+  {
+   "cid": "c0109",
+   "name": "Cresta",
+   "website": "https://cresta.com",
+   "status": "active",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founded": 2017,
+   "founders": [
+    "Zayd Enam",
+    "Tim Shi",
+    "Sebastian Thrun"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series D+",
+   "stage_raw": "Series D (2024); definitive agreement to be acquired by Salesforce (Nov 2026)",
+   "total_raised_usd_m": 270,
+   "total_raised_text": "$270M+",
+   "last_round": {
+    "type": "Series D",
+    "amount_usd_m": 125,
+    "date": "2024-11",
+    "leads": [
+     "World Innovation Lab",
+     "Qatar Investment Authority"
+    ]
+   },
+   "valuation_usd_m": 1600,
+   "investors": [
+    "Sequoia Capital",
+    "Andreessen Horowitz",
+    "Greylock",
+    "Tiger Global",
+    "World Innovation Lab",
+    "Qatar Investment Authority",
+    "Genesys",
+    "Five9"
+   ],
+   "kind": "ai_native",
+   "focus": "Real-time agent assist, conversation intelligence, AI quality management and AI agents for insurer contact centres.",
+   "problem": "Insurer contact centres suffer inconsistent agent performance, long handle times and little conversation visibility; Cresta coaches agents live, automates QA and automates routine calls.",
+   "differentiators": "Unified platform for human and AI agents, discovers top-performer behaviours from conversations, deep CCaaS partnerships (Genesys, Five9, Zoom are investors); $100M+ ARR.",
+   "unique_angle": "Learns top performers' behaviours to coach every agent in real time.",
+   "ai_approach": "LLM-based real-time guidance and summarisation, speech recognition and conversation analytics, generative voice and chat AI agents.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Genesys Cloud",
+    "Five9",
+    "Zoom Contact Center",
+    "Amazon Connect",
+    "Salesforce Service Cloud"
+   ],
+   "customers_named": [
+    "Mutual of Omaha",
+    "Mapfre",
+    "Penn Mutual"
+   ],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Cresta Agent Assist",
+     "description": "Real-time, in-call guidance that prompts agents with next-best actions, answers and compliance cues.",
+     "capabilities": [
+      "Live behavioural hints",
+      "Knowledge surfacing",
+      "Compliance prompts",
+      "Auto-summarisation"
+     ]
+    },
+    {
+     "name": "Cresta Conversation Intelligence",
+     "description": "Analytics across all conversations to find drivers of outcomes and top-performer behaviours.",
+     "capabilities": [
+      "Topic and driver discovery",
+      "Outcome correlation",
+      "Trend dashboards"
+     ]
+    },
+    {
+     "name": "Cresta Quality Management",
+     "description": "AI-scored QA on every interaction replacing manual sampling.",
+     "capabilities": [
+      "Automated scorecards",
+      "100% interaction coverage",
+      "Compliance monitoring"
+     ]
+    },
+    {
+     "name": "Cresta Coach",
+     "description": "Coaching workflows for supervisors driven by conversation data.",
+     "capabilities": [
+      "Coaching plans",
+      "Performance tracking",
+      "Behaviour targeting"
+     ]
+    },
+    {
+     "name": "Cresta AI Agent",
+     "description": "Generative voice and chat virtual agents that resolve routine customer requests end to end.",
+     "capabilities": [
+      "Voice and chat automation",
+      "Human handoff",
+      "Workflow integrations"
+     ]
+    },
+    {
+     "name": "Cresta Knowledge Assist",
+     "description": "GenAI answers grounded in company knowledge for agents during interactions.",
+     "capabilities": [
+      "Retrieval-augmented answers",
+      "Knowledge base integration"
+     ]
+    },
+    {
+     "name": "Cresta Automation Discovery",
+     "description": "Identifies which contact reasons are best suited to automation.",
+     "capabilities": [
+      "Intent analysis",
+      "Automation opportunity sizing"
+     ]
+    },
+    {
+     "name": "Cresta Opera",
+     "description": "No-code builder for defining custom AI guidance rules and triggers.",
+     "capabilities": [
+      "No-code rule creation",
+      "Custom triggers",
+      "Rapid deployment"
+     ]
+    }
+   ],
+   "primary_category": "contact_center_agent_assist",
+   "categories": [
+    "contact_center_agent_assist",
+    "conversational_voice_ai_agents"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc",
+    "health_payer"
+   ],
+   "lines": [
+    "life",
+    "personal_auto",
+    "homeowners_property",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2026-11",
+     "text": "Salesforce signed a definitive agreement to acquire Cresta, in a deal reported by The Information at about $2.7B (terms not disclosed by Salesforce)."
+    },
+    {
+     "date": "2026-04",
+     "text": "Cresta reported surpassing $100M ARR.",
+     "url": "https://www.axios.com/pro/enterprise-software-deals/2026/04/30/a16z-sequoia-ai-startup-cresta-100-million-arr"
+    },
+    {
+     "date": "2024-11",
+     "text": "Raised $125M Series D led by World Innovation Lab and QIA, bringing total funding above $270M.",
+     "url": "https://www.cresta.com/blog/cresta-raises-125m-to-create-the-unified-platform-for-human-and-virtual-agents"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.cresta.com/blog/cresta-raises-125m-to-create-the-unified-platform-for-human-and-virtual-agents",
+    "https://www.axios.com/pro/enterprise-software-deals/2026/04/30/a16z-sequoia-ai-startup-cresta-100-million-arr",
+    "https://cxtoday.com/genesys-five9-and-zoom-invest-in-cresta",
+    "https://sacra.com/c/cresta",
+    "https://tracxn.com/d/companies/cresta/__zjnOFlJnDhCAGTJryVLQ5Ii0rzodJMQK9LHhrDYCZkk"
+   ],
+   "notes": "Pending acquisition by Salesforce (agreement 2026-11-02); once closed set status acquired, parent Salesforce, stage Subsidiary/Acquired. Horizontal (cross-industry) contact-centre AI; ai_posture kept as input ai_native though the facet could also read horizontal_enterprise. Valuation $1.6B is the 2022 Series C post-money (latest disclosed). Total raised estimates range $270-282M. Insurance customers taken from batch one-liner, not re-verified. Zoom also a strategic investor."
+  },
+  {
+   "cid": "c0110",
+   "name": "CRIF S.p.A.",
+   "website": "https://www.crif.com",
+   "status": "active",
+   "hq_city": "Bologna",
+   "hq_country": "Italy",
+   "founded": 1988,
+   "founders": [
+    "Carlo Gherardi"
+   ],
+   "employees_bin": "5001-10000",
+   "stage": "Bootstrapped",
+   "stage_raw": "Private, founder/family-controlled (no institutional VC/PE round disclosed)",
+   "investors": [],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Credit, business and consumer data, claims fraud detection, underwriting decision engines and ESG analytics for insurers and banks.",
+   "problem": "Insurers lack reliable data on applicants, businesses and claim histories; CRIF supplies bureau data, fraud scores and decision engines to price risk and stop fraud.",
+   "differentiators": "Proprietary credit-bureau and business-information assets across Europe and Asia, StrategyOne decision engine, and analytics consulting; cross-sector bank data reused for insurance.",
+   "unique_angle": "Credit-bureau data assets repurposed for insurance underwriting and fraud.",
+   "ai_approach": "ML scoring, network/link analytics for fraud rings, rules-based decision engines; GenAI and open-banking analytics.",
+   "delivery": "SaaS, APIs and data services, decision software, consulting",
+   "integrations": [
+    "Insurer core and claims systems via API",
+    "Credit bureau and business registry data",
+    "Open banking data"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe (Italy, DACH, CEE)",
+    "Asia",
+    "Americas",
+    "Middle East & Africa"
+   ],
+   "products": [
+    {
+     "name": "CRIF Anti-Fraud Solutions for Insurance",
+     "description": "Claims and application fraud detection combining scoring models, rules and network analytics.",
+     "capabilities": [
+      "Claims fraud scoring",
+      "Link analysis of parties",
+      "Application fraud checks",
+      "Case alerts for SIU"
+     ]
+    },
+    {
+     "name": "StrategyOne",
+     "description": "Decision engine for automating credit and underwriting decisions.",
+     "capabilities": [
+      "Business rules and scorecards",
+      "Underwriting decision automation",
+      "Champion/challenger testing"
+     ]
+    },
+    {
+     "name": "Credit Bureau Data and Scores",
+     "description": "Consumer credit bureau data and scores usable for credit-based insurance scoring where permitted.",
+     "capabilities": [
+      "Consumer credit data",
+      "Risk scores",
+      "Identity and data enrichment"
+     ]
+    },
+    {
+     "name": "Business Information (CRIBIS / CRIF Buergel)",
+     "description": "Company data, financials and risk scores on businesses for commercial underwriting and credit.",
+     "capabilities": [
+      "Firmographics and financials",
+      "Business risk scores",
+      "Ownership data"
+     ]
+    },
+    {
+     "name": "Synesgy",
+     "description": "ESG assessment platform for SMEs and supply chains.",
+     "capabilities": [
+      "ESG questionnaires and scoring",
+      "Supply chain ESG assessment"
+     ]
+    },
+    {
+     "name": "CRIF Real Estate Services",
+     "description": "Property valuation and real estate data services.",
+     "capabilities": [
+      "Property valuation",
+      "Real estate appraisals"
+     ]
+    }
+   ],
+   "primary_category": "claims_fraud_analytics",
+   "categories": [
+    "claims_fraud_analytics",
+    "personal_lines_consumer_vehicle_data",
+    "commercial_risk_data_enrichment"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.crif.com"
+   ],
+   "notes": "Banking-led credit bureau group; insurance is a secondary vertical. Primary set to claims_fraud_analytics per batch segment/one-liner; under rule 8 the largest insurance product could instead be consumer/business data (personal_lines_consumer_vehicle_data or commercial_risk_data_enrichment). Insurance product names are generic descriptions (specific branded insurance modules not verified). Stage 'Bootstrapped' reflects founder-controlled private ownership without disclosed VC/PE rounds. Headcount roughly 6-7k (not verified); fetches blocked."
+  }
+ ]
+}

@@ -1,0 +1,1698 @@
+{
+ "searches_used": 2,
+ "fetches_used": 5,
+ "profiles": [
+  {
+   "cid": "c1590",
+   "name": "ICE Mortgage Technology (Intercontinental Exchange; incl. former Black Knight)",
+   "website": "https://www.icemortgagetechnology.com",
+   "status": "active",
+   "parent": "Intercontinental Exchange, Inc. (NYSE: ICE)",
+   "hq_city": "Atlanta",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "10001+",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Business unit of Intercontinental Exchange (NYSE: ICE); Ellie Mae acquired 2020, Black Knight acquired Sept 2023",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "US property records, valuation (AVM) and mortgage performance data, from former Black Knight, used by insurers for property underwriting",
+   "problem": "Property insurers lack reliable, current parcel, ownership, sale-price and valuation data for each US home, causing mis-rated risks and weak pre-fill at quote",
+   "differentiators": "Nationwide assessor and recorder coverage plus loan-level mortgage data (McDash) and AVMs, all tied to the dominant US mortgage origination and servicing systems",
+   "unique_angle": "Property data joined to the US mortgage origination and servicing stack",
+   "ai_approach": "Statistical and ML valuation models (AVMs); otherwise mainly data aggregation; no insurer-specific AI product",
+   "delivery": "Data licensing (bulk files, APIs) and web reports; SaaS mortgage platforms",
+   "integrations": [
+    "Encompass loan origination system",
+    "MSP loan servicing system",
+    "County assessor and recorder data feeds",
+    "MERS"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ICE property records data (formerly Black Knight property data)",
+     "description": "Assessor, recorder, deed and mortgage records for most US residential parcels, licensed as bulk data or via API.",
+     "capabilities": [
+      "Parcel and property attribute data",
+      "Ownership, deed and sale history",
+      "Mortgage and lien records",
+      "Bulk data and API delivery for pre-fill and underwriting"
+     ]
+    },
+    {
+     "name": "ICE AVMs and valuation analytics (incl. Collateral Analytics)",
+     "description": "Automated valuation models and home-price analytics estimating current market value of residential properties.",
+     "capabilities": [
+      "Property-level automated valuations",
+      "Confidence scores",
+      "Home price indices and market trend analytics",
+      "Portfolio revaluation"
+     ]
+    },
+    {
+     "name": "McDash loan performance data",
+     "description": "Loan-level mortgage performance dataset covering a large share of the US servicing market.",
+     "capabilities": [
+      "Loan-level performance and delinquency data",
+      "Market and portfolio benchmarking",
+      "Mortgage Monitor market reporting"
+     ]
+    },
+    {
+     "name": "SiteXPro property reports",
+     "description": "Web-based property profile and records reports used by title, real-estate and insurance professionals.",
+     "capabilities": [
+      "Property profile reports",
+      "Ownership and transfer history",
+      "Comparable sales",
+      "Parcel maps"
+     ]
+    },
+    {
+     "name": "Encompass and MSP platforms",
+     "description": "Mortgage origination (Encompass) and servicing (MSP) systems through which homeowners insurance, escrow and title data flow between lenders, servicers and providers.",
+     "capabilities": [
+      "Loan origination workflow",
+      "Loan servicing and escrow administration",
+      "Third-party service connections (title, insurance, flood)"
+     ]
+    }
+   ],
+   "primary_category": "property_data_imagery",
+   "categories": [
+    "property_data_imagery",
+    "title_escrow_tech"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "homeowners_property",
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2023-09",
+     "text": "ICE completed its acquisition of Black Knight (about $11.9B); Black Knight data and servicing businesses folded into ICE Mortgage Technology",
+     "url": "https://ir.theice.com"
+    },
+    {
+     "date": "2023-09",
+     "text": "As an FTC condition of the deal, Black Knight's Empower LOS and Optimal Blue were sold to Constellation Software"
+    },
+    {
+     "date": "2020-09",
+     "text": "ICE completed its roughly $11B acquisition of Ellie Mae, forming ICE Mortgage Technology"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.icemortgagetechnology.com (not fetched; network blocked)",
+    "https://ir.theice.com (knowledge)"
+   ],
+   "notes": "Record covers ICE Mortgage Technology and the former Black Knight property data business. Status set active (operating ICE unit), not acquired; the acquired entity is Black Knight. HQ given as Atlanta (ICE corporate). The unit's main offices are in Pleasanton CA (ex-Ellie Mae) and Jacksonville FL (ex-Black Knight). employees_bin is ICE group headcount (~13k). Founded 2020 is the unit's formation year; roots: Ellie Mae 1997, Black Knight/LPS 2008. Lenders buy most of the business; the insurance angle is property data. title_escrow_tech secondary is for property records and SiteX reports used by title agents. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2020
+  },
+  {
+   "cid": "c1591",
+   "name": "iWarranty",
+   "website": "https://www.iwarranty.co",
+   "status": "active",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private startup (funding not verified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Digital product registration, warranty management, extended-warranty sales and claims platform for manufacturers, retailers and warranty insurers",
+   "problem": "Manufacturers and warranty providers rely on paper cards and fragmented systems, so few products get registered, extended-warranty attach is low and claims are slow",
+   "differentiators": "Combines consumer product registration, extended-warranty upsell and claims handling in one white-label platform linking brand, retailer and warranty insurer",
+   "unique_angle": "Product registration as the entry point for warranty and protection sales",
+   "ai_approach": "Not verified; batch calls it AI-native, but no specific AI capability confirmed (possibly receipt/document capture)",
+   "delivery": "Cloud SaaS, white-label consumer portal and app, APIs",
+   "integrations": [
+    "E-commerce and retailer platforms",
+    "Manufacturer CRM systems",
+    "Warranty insurer and administrator systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Kingdom",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "iWarranty platform",
+     "description": "White-label digital warranty platform covering product registration, warranty records, extended-warranty sales and claims.",
+     "capabilities": [
+      "Digital product registration (QR/receipt capture)",
+      "Warranty record and document wallet for consumers",
+      "Extended warranty and protection plan sales",
+      "Warranty claims submission and tracking",
+      "Customer data and engagement analytics for brands"
+     ]
+    }
+   ],
+   "primary_category": "warranty_protection_admin",
+   "categories": [
+    "warranty_protection_admin"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.iwarranty.co (not fetched; network blocked)"
+   ],
+   "notes": "kind changed from the batch's ai_native to non_ai: nothing confirms AI is core to the product (by the facet definition the platform would exist without a model). Founders, founding year and funding unknown. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1592",
+   "name": "Javel Groupe",
+   "status": "active",
+   "hq_country": "United Kingdom",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Early-stage startup; Lloyd's Lab Cohort 13 alumnus (2024)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "KEN, a generative-AI tool for analysing and managing wording risk across portfolios of specialty insurance policies",
+   "problem": "Carriers and brokers cannot see which clauses, exclusions and deviations sit across thousands of bespoke policy wordings, leaving unintended exposures and contract-certainty gaps",
+   "differentiators": "Focuses on portfolio-level wording risk rather than single-document review; tested on real data with Lloyd's and specialty carriers Inigo, AXIS and Atrium",
+   "unique_angle": "GenAI portfolio wording-risk analysis for the London market",
+   "ai_approach": "LLM-based reading, comparison and classification of policy wordings and clauses across a portfolio",
+   "delivery": "SaaS (early-adopter Strategic Partner Programme)",
+   "integrations": [],
+   "customers_named": [
+    "Inigo",
+    "AXIS Capital",
+    "Atrium Underwriters"
+   ],
+   "geographies": [
+    "United Kingdom",
+    "London market"
+   ],
+   "products": [
+    {
+     "name": "KEN",
+     "description": "Generative-AI tool that reads and compares policy wordings across a portfolio to surface wording risk for carriers and brokers.",
+     "capabilities": [
+      "Clause and exclusion extraction across policy wordings",
+      "Deviation detection against standard or model wordings",
+      "Portfolio-level wording risk views",
+      "Support for underwriting, claims and wording teams"
+     ]
+    }
+   ],
+   "primary_category": "underwriting_workbench_decisioning",
+   "categories": [
+    "underwriting_workbench_decisioning"
+   ],
+   "buyers": [
+    "reinsurer",
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "specialty_london_market"
+   ],
+   "news": [
+    {
+     "date": "2024-09",
+     "text": "Selected for Lloyd's Lab Cohort 13; ran real-data KEN case studies with Inigo, AXIS and Atrium during the accelerator",
+     "url": "https://www.lloyds.com/news-and-insights/lloyds-lab/cohort-13"
+    },
+    {
+     "text": "Launched a Strategic Partner Programme for early-adopter customers after the accelerator",
+     "url": "https://www.lloyds.com/news-and-insights/lloyds-lab/insurtech/lloyds-lab-accelerator/alumni/javel-groupe"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.lloyds.com/news-and-insights/lloyds-lab/insurtech/lloyds-lab-accelerator/alumni/javel-groupe (via search snippet)",
+    "https://www.lloyds.com/news-and-insights/lloyds-lab/cohort-13 (via search snippet)"
+   ],
+   "notes": "Facts come from a web-search summary of the Lloyd's Lab alumni profile: UK head office, founded 2022, product KEN, case studies with Inigo/AXIS/Atrium. One Lloyd's cohort page reportedly gives the location as the United States. Website not identified. Tagged underwriting_workbench_decisioning as specialty/London-market underwriting AI and QA, the closest fit for portfolio wording risk. Customers named are accelerator case-study partners, not confirmed paying clients. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2022
+  },
+  {
+   "cid": "c1593",
+   "name": "Jotform",
+   "website": "https://www.jotform.com",
+   "status": "active",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founders": [
+    "Aytekin Tank"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Bootstrapped",
+   "stage_raw": "Bootstrapped; no institutional funding",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "No-code online forms, e-signatures, approval workflows and AI agents, with insurance intake, quote and claim templates for agencies",
+   "problem": "Agencies and small insurers collect quotes, applications and claims on paper or email; Jotform digitises intake, signature and routing without IT work",
+   "differentiators": "Very large template library including insurance forms, low price points, HIPAA-compliant options, and forms, sign, tables, apps and AI agents in one product",
+   "unique_angle": "Bootstrapped mass-market forms suite with ready insurance templates",
+   "ai_approach": "GenAI form builder and Jotform AI Agents (LLM chat/voice agents trained on form and business content)",
+   "delivery": "Cloud SaaS (freemium to Enterprise), mobile apps, on-premise/dedicated Enterprise option",
+   "integrations": [
+    "Salesforce",
+    "HubSpot",
+    "Google Workspace",
+    "Microsoft 365/Teams",
+    "Zapier",
+    "Stripe",
+    "PayPal",
+    "Dropbox"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Jotform Forms",
+     "description": "Drag-and-drop online form builder with thousands of templates, including insurance quote, application and claim forms.",
+     "capabilities": [
+      "Conditional logic and calculations",
+      "File and photo upload",
+      "Payment collection",
+      "Insurance quote, intake and claim templates",
+      "HIPAA-compliant forms"
+     ]
+    },
+    {
+     "name": "Jotform Sign",
+     "description": "E-signature product for collecting legally binding signatures on documents and forms.",
+     "capabilities": [
+      "Signature workflows with multiple signers",
+      "Audit trail",
+      "Reusable signing templates",
+      "Embedded signing in forms"
+     ]
+    },
+    {
+     "name": "Jotform Workflows / Approvals",
+     "description": "No-code approval flows that route submissions to reviewers.",
+     "capabilities": [
+      "Multi-step approval routing",
+      "Conditional branching",
+      "Notifications and reminders"
+     ]
+    },
+    {
+     "name": "Jotform Tables and Report Builder",
+     "description": "Spreadsheet-database workspace and reporting over form submissions.",
+     "capabilities": [
+      "Submission database",
+      "Filtering and views",
+      "Automated reports and charts"
+     ]
+    },
+    {
+     "name": "Jotform Apps",
+     "description": "No-code builder for mobile and web apps that bundle forms, documents and links.",
+     "capabilities": [
+      "Client-facing portal apps",
+      "Offline-capable forms",
+      "Branding"
+     ]
+    },
+    {
+     "name": "Jotform AI Agents",
+     "description": "AI agents that answer questions and fill forms conversationally over chat, voice and messaging channels.",
+     "capabilities": [
+      "Conversational form completion",
+      "Knowledge-base trained answers",
+      "Website, phone and messaging channels"
+     ]
+    },
+    {
+     "name": "Jotform Enterprise",
+     "description": "Enterprise edition with SSO, admin console, data residency and dedicated servers.",
+     "capabilities": [
+      "SSO and user management",
+      "Data residency options",
+      "Dedicated or on-premise hosting"
+     ]
+    }
+   ],
+   "primary_category": "portals_apps_digital_journeys",
+   "categories": [
+    "portals_apps_digital_journeys",
+    "ccm_documents_esign"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2024",
+     "text": "Launched Jotform AI Agents, extending forms into conversational chat and voice agents"
+    },
+    {
+     "date": "2023",
+     "text": "Passed 25 million users worldwide (company-reported)"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.jotform.com (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal forms vendor; the insurance angle is templates and agency use. Major engineering operations are in Ankara, Turkey. Headcount bin from memory (several hundred employees). News dates approximate. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2006
+  },
+  {
+   "cid": "c1594",
+   "name": "Jump Point (Jump Point AI)",
+   "status": "active",
+   "hq_country": "Canada",
+   "founders": [
+    "Jerry Chien",
+    "Yuri Kaplan"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Early-stage startup (funding not disclosed)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI operating system for insurance brokers: voice/text-driven agents that extract policy data and automate back-office servicing",
+   "problem": "Broker account managers spend hours reading policies, endorsements and quotes and re-keying data; Jump Point automates extraction and routine servicing tasks",
+   "differentiators": "Positions as the first broker-specific AI operating system, using a proprietary insurance language model and a suite of agents driven by natural-language prompts",
+   "unique_angle": "Broker AI OS run by voice and text prompts",
+   "ai_approach": "Proprietary insurance language model plus NLP extraction of coverage, endorsement and policy terms; agentic workflow automation",
+   "delivery": "SaaS",
+   "integrations": [
+    "Agency management systems (unspecified)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America"
+   ],
+   "products": [
+    {
+     "name": "Jump Point AI broker operating system",
+     "description": "AI platform with intelligent agents that pull coverage, endorsement and policy terms out of unstructured documents and automate broker workflows.",
+     "capabilities": [
+      "Unstructured document extraction (policies, endorsements, quotes)",
+      "Policy and coverage comparison",
+      "Voice and text prompt interface",
+      "Agentic back-office task automation",
+      "Proprietary insurance language model"
+     ]
+    }
+   ],
+   "primary_category": "broker_agent_ai_sales_automation",
+   "categories": [
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "broker_agency",
+    "mga_mgu"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2025-04",
+     "text": "Won the Carrier/Broker Prize ($100K in-kind) at InsurTech NY's 2025 startup competition",
+     "url": "https://www.insurtechny.com/insurtech-ny-announces-2025-competition-winners"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.insurtechny.com/insurtech-ny-announces-2025-competition-winners (via search)",
+    "https://www.crunchbase.com/organization/jump-point (via search)",
+    "https://www.celent.com/en/directory/companies/jump-point (via search)",
+    "https://theforge.mcmaster.ca/?p=6630 (via search)"
+   ],
+   "notes": "Company name appears as 'Jump Point'. Crunchbase lists Jerry Chien as CEO and Yuri Kaplan as CTO; they are assumed to be the founders. HQ country inferred as Canada from a McMaster University 'The Forge' incubator listing and is unverified; the team may sit in the US (New York). Website not identified. Not to be confused with 'Jump' (AI for financial advisors, partnered with Markel). WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1595",
+   "name": "Kanerika",
+   "website": "https://kanerika.com",
+   "status": "active",
+   "hq_city": "Austin",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "201-500",
+   "stage": "Unknown",
+   "stage_raw": "Private services firm (no disclosed venture funding)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Data, analytics and AI consulting and engineering for insurers, including an underwriting intake AI agent and process automation",
+   "problem": "Insurers' data sits in silos and legacy tools, and manual submission intake slows underwriting; Kanerika migrates data platforms and builds AI agents to automate intake",
+   "differentiators": "Microsoft Fabric/Power BI, Databricks and Snowflake partner with its own migration accelerators and a catalogue of prebuilt AI agents adapted to insurance use cases",
+   "unique_angle": "Mid-size data/AI services firm with prebuilt agents and migration accelerators",
+   "ai_approach": "LLM-based AI agents for document intake and summarisation, ML analytics; delivered as consulting projects",
+   "delivery": "Consulting and implementation services; managed services; reusable accelerators",
+   "integrations": [
+    "Microsoft Fabric",
+    "Power BI",
+    "Azure",
+    "Databricks",
+    "Snowflake",
+    "UiPath / Power Automate"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "India",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Underwriting intake AI agent",
+     "description": "AI agent that ingests broker submissions and documents, extracts key fields and prepares them for underwriter review.",
+     "capabilities": [
+      "Submission and document ingestion",
+      "Field extraction and validation",
+      "Summary generation for underwriters",
+      "Workflow hand-off to underwriting systems"
+     ]
+    },
+    {
+     "name": "FLIP",
+     "description": "Kanerika's DataOps/migration accelerator for moving legacy BI and ETL workloads to modern platforms such as Microsoft Fabric and Power BI.",
+     "capabilities": [
+      "Automated BI and ETL migration",
+      "Data pipeline automation",
+      "Migration assessment"
+     ]
+    },
+    {
+     "name": "Data, analytics and AI services",
+     "description": "Consulting and engineering for data platforms, BI, GenAI and RPA in insurance and other industries.",
+     "capabilities": [
+      "Data platform modernisation",
+      "BI and dashboarding",
+      "GenAI and agent development",
+      "RPA and process automation",
+      "Data governance"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si",
+    "submission_intake_ai"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "commercial_pc",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://kanerika.com (not fetched; network blocked)"
+   ],
+   "notes": "Multi-industry IT services firm; insurance is one vertical. Founders and founding year not confirmed. Headcount bin from memory (a few hundred staff, large delivery centre in Hyderabad, India) and approximate. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1596",
+   "name": "Karate Labs",
+   "website": "https://www.karatelabs.io",
+   "status": "active",
+   "hq_country": "United States",
+   "founders": [
+    "Peter Thomas",
+    "Kapil Bakshi"
+   ],
+   "employees_bin": "11-50",
+   "stage": "Unknown",
+   "stage_raw": "Seed-stage (amount not verified)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Open-source-based API, UI and performance test automation, offered to insurers as a Guidewire PartnerConnect testing solution",
+   "problem": "Insurers upgrading or moving Guidewire to the cloud must regression-test many APIs and integrations; manual or code-heavy testing slows releases",
+   "differentiators": "Built on the widely used open-source Karate framework; low-code readable test syntax covering API, mocks, UI and performance in one tool; Guidewire partner",
+   "unique_angle": "Open-source Karate framework packaged for Guidewire Cloud API testing",
+   "ai_approach": "Mainly rules/scripted test automation; no material AI confirmed",
+   "delivery": "Open-source core plus commercial licences (IDE plugins, desktop tooling) and enterprise support",
+   "integrations": [
+    "Guidewire Cloud APIs",
+    "CI/CD pipelines (Jenkins, GitHub Actions)",
+    "Gatling",
+    "IntelliJ IDEA",
+    "Visual Studio Code"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Karate (open-source framework)",
+     "description": "Open-source framework for API test automation, mocks, performance and UI testing using a readable domain-specific syntax.",
+     "capabilities": [
+      "REST, SOAP and GraphQL API testing",
+      "API mocks / service virtualisation",
+      "UI automation",
+      "Performance testing via Gatling",
+      "Parallel execution and reporting"
+     ]
+    },
+    {
+     "name": "Karate Labs commercial tools (IDE plugins, Karate Xplorer)",
+     "description": "Paid IDE extensions and desktop tooling that speed authoring, debugging and running Karate tests for enterprise teams.",
+     "capabilities": [
+      "IntelliJ and VS Code plugins",
+      "Visual debugging",
+      "Test generation from API specs",
+      "Enterprise support"
+     ]
+    },
+    {
+     "name": "Guidewire testing solution",
+     "description": "Karate-based test automation package for Guidewire InsuranceSuite and Cloud API integrations, listed on Guidewire PartnerConnect.",
+     "capabilities": [
+      "Guidewire Cloud API regression testing",
+      "Integration testing",
+      "Upgrade and migration test automation"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si"
+   ],
+   "buyers": [
+    "carrier_pc"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.karatelabs.io (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal developer-testing vendor; insurance relevance is the Guidewire PartnerConnect listing. Tagged it_services_si, whose includes cover test automation for insurance. Founders: Peter Thomas created the Karate framework at Intuit; Kapil Bakshi listed as co-founder from memory (unverified). HQ city unknown. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2021
+  },
+  {
+   "cid": "c1597",
+   "name": "Kissflow",
+   "website": "https://kissflow.com",
+   "status": "active",
+   "hq_city": "Chennai",
+   "hq_country": "India",
+   "founders": [
+    "Suresh Sambandam"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Bootstrapped",
+   "stage_raw": "Largely bootstrapped (predecessor OrangeScape had early venture backing)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Low-code/no-code workflow and application platform with insurance templates for claims registration, validation and approval workflows",
+   "problem": "Insurers run claims intake, approvals and back-office requests on email and spreadsheets; Kissflow lets business teams build trackable workflows without core changes",
+   "differentiators": "Business-user-friendly low-code platform combining process workflows, case boards, apps and integrations, with a separate procurement suite, at mid-market pricing",
+   "unique_angle": "Citizen-developer workflow platform from India's SaaS ecosystem",
+   "ai_approach": "GenAI copilot for app and workflow building; otherwise rules-based workflow",
+   "delivery": "Cloud SaaS",
+   "integrations": [
+    "Salesforce",
+    "SAP",
+    "Microsoft 365",
+    "Google Workspace",
+    "Zapier",
+    "REST APIs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global",
+    "India",
+    "North America",
+    "Middle East"
+   ],
+   "products": [
+    {
+     "name": "Kissflow Low-Code Platform",
+     "description": "Unified low-code/no-code platform for building workflows, case boards, data forms and apps.",
+     "capabilities": [
+      "Process workflows with approvals",
+      "Case/board management",
+      "Custom apps and data forms",
+      "Analytics and reports",
+      "Integrations and APIs"
+     ]
+    },
+    {
+     "name": "Kissflow insurance claims workflow solution",
+     "description": "Template-based workflows for claims registration, document validation and multi-level approval.",
+     "capabilities": [
+      "Claims registration forms",
+      "Document validation steps",
+      "Approval routing and SLAs",
+      "Status tracking"
+     ]
+    },
+    {
+     "name": "Kissflow Procurement Cloud",
+     "description": "Source-to-pay procurement suite built on the same platform.",
+     "capabilities": [
+      "Purchase requests and orders",
+      "Vendor management",
+      "Invoice approvals"
+     ]
+    },
+    {
+     "name": "Kissflow AI",
+     "description": "Generative AI assistance for building forms, workflows and apps from natural-language prompts.",
+     "capabilities": [
+      "Prompt-to-app generation",
+      "Form field suggestions",
+      "Workflow drafting"
+     ]
+    }
+   ],
+   "primary_category": "process_automation_lowcode_rules",
+   "categories": [
+    "process_automation_lowcode_rules"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://kissflow.com (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal low-code vendor; per tagging rule it goes in process_automation_lowcode_rules whatever its insurance showcases. Founded 2012 as the Kissflow product of OrangeScape (founded 2004 by Suresh Sambandam). Headcount bin from memory, approximate. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2012
+  },
+  {
+   "cid": "c1598",
+   "name": "Klaim",
+   "website": "https://klaim.ai",
+   "status": "active",
+   "hq_city": "Dubai",
+   "hq_country": "United Arab Emirates",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed; reported $26M raise in 2025 (equity/debt split unverified)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI health-insurance claims analytics and instant claims-receivables funding for healthcare providers in the UAE and Saudi Arabia",
+   "problem": "GCC providers wait months for insurer and TPA reimbursements and lose revenue to rejections; Klaim scores claims, cuts denials and advances cash against approved claims",
+   "differentiators": "Pairs claims analytics (rejection prediction, resubmission) with embedded financing of insurer receivables, connected to GCC payer and TPA claims flows",
+   "unique_angle": "Claims rejection AI plus receivables financing for GCC providers",
+   "ai_approach": "ML models predicting claim rejection and payment timing, plus LLM/agentic tools for claim review and resubmission",
+   "delivery": "SaaS platform plus embedded financing (receivables purchase)",
+   "integrations": [
+    "UAE and KSA health insurers and TPAs",
+    "Provider HIS/RCM systems",
+    "Regulator e-claims platforms (e.g. DHA eClaimLink, NPHIES)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United Arab Emirates",
+    "Saudi Arabia",
+    "Middle East"
+   ],
+   "products": [
+    {
+     "name": "Klaim claims analytics / revenue cycle AI",
+     "description": "AI tooling that analyses provider health-insurance claims to predict rejections, flag errors and manage resubmissions to payers.",
+     "capabilities": [
+      "Claim rejection prediction",
+      "Pre-submission error detection",
+      "Denial and resubmission management",
+      "Payer performance analytics"
+     ]
+    },
+    {
+     "name": "Klaim claims financing",
+     "description": "Instant funding to providers against outstanding insurance claims, repaid when insurers and TPAs settle.",
+     "capabilities": [
+      "Receivables advance on submitted claims",
+      "Risk scoring of payer receivables",
+      "Collections tracking",
+      "Cash-flow dashboards for providers"
+     ]
+    }
+   ],
+   "primary_category": "payer_data_exchange_clearinghouses",
+   "categories": [
+    "payer_data_exchange_clearinghouses"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025",
+     "text": "Reported a $26M funding raise to expand AI claims and financing for GCC healthcare providers"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://klaim.ai (not fetched; network blocked)"
+   ],
+   "notes": "Scope concern: Klaim's customers are healthcare providers (provider-side revenue cycle and financing), not insurers. It sits in the payer-provider claims and payment flow, hence payer_data_exchange_clearinghouses. buyer health_payer is the closest facet value, but the real buyer is providers. Founders not confirmed. $26M taken from the batch one-liner; whether it is equity or debt is unverified, so total_raised_usd_m is left empty. Aliases Klaimee/Klaimy may be different entities. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "total_raised_text": "$26M reported (2025 round; may include debt)",
+   "last_round": {
+    "type": "Undisclosed (reported $26M raise)",
+    "amount_usd_m": 26,
+    "date": "2025",
+    "leads": []
+   }
+  },
+  {
+   "cid": "c1599",
+   "name": "Klimber",
+   "website": "https://www.klimber.com",
+   "status": "active",
+   "hq_city": "Buenos Aires",
+   "hq_country": "Argentina",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private insurtech (funding not verified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Digital life insurance distribution, online onboarding and embedded B2B2C platform for insurers and partners in Latin America",
+   "problem": "Life insurance penetration in Latin America is low and sales rely on agents and paper; Klimber lets insurers and partners sell simple life cover fully online in minutes",
+   "differentiators": "Fully digital life journey with instant online underwriting, offered both direct-to-consumer and white-label through banks, fintechs and retailers in several LatAm countries",
+   "unique_angle": "Digital-first life insurance distribution built for Latin America",
+   "ai_approach": "None material known; rules-based digital underwriting questionnaires",
+   "delivery": "Web and mobile D2C; white-label/API B2B2C platform",
+   "integrations": [
+    "Partner insurers' policy systems",
+    "Banks, fintechs and retailers (APIs)",
+    "Online payment gateways"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Argentina",
+    "Mexico",
+    "Colombia",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Klimber digital life insurance",
+     "description": "Online term life and related covers purchased in minutes with digital underwriting, issued with partner insurers.",
+     "capabilities": [
+      "Online quote and purchase",
+      "Digital health questionnaire underwriting",
+      "E-policy issuance",
+      "Online payment and self-service"
+     ]
+    },
+    {
+     "name": "Klimber B2B2C platform",
+     "description": "White-label and API platform letting insurers and non-insurance partners embed life insurance sales in their channels.",
+     "capabilities": [
+      "White-label life journeys",
+      "API integration for partners",
+      "Partner dashboards",
+      "Configurable products"
+     ]
+    }
+   ],
+   "primary_category": "life_new_business_distribution",
+   "categories": [
+    "life_new_business_distribution",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "embedded_partner"
+   ],
+   "lines": [
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.klimber.com (not fetched; network blocked)"
+   ],
+   "notes": "May act partly as a licensed digital broker selling direct to consumers (risk-bearing-adjacent); kept in scope for its B2B2C platform sold to insurers and partners. Founders, founding year (believed mid-2010s) and funding not confirmed. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1600",
+   "name": "Koala",
+   "website": "https://hikoala.co",
+   "status": "active",
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed startup (rounds not verified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Embedded travel-disruption and cancellation insurance, including parametric flight-delay compensation, sold through airlines, OTAs and travel brands",
+   "problem": "Travel brands earn little from legacy travel insurance and travellers hate slow claims; Koala embeds simple covers with automatic parametric payouts for delays and cancellations",
+   "differentiators": "Parametric triggers using flight data pay automatically without claims forms; API checkout integration and revenue share for travel sellers; backed by partner insurers",
+   "unique_angle": "Automatic parametric payouts embedded in travel checkouts",
+   "ai_approach": "None material confirmed; rules-based parametric triggers on flight-status data, possibly data-driven pricing",
+   "delivery": "API and white-label checkout widgets; managed program (MGA-like) with partner insurers",
+   "integrations": [
+    "Airline and OTA booking/checkout flows",
+    "Flight-status data feeds",
+    "Partner insurers"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "France",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Koala flight-delay (parametric) cover",
+     "description": "Embedded cover that automatically compensates travellers when a flight is delayed beyond a threshold, using flight-status data.",
+     "capabilities": [
+      "Parametric delay trigger",
+      "Automatic payout without claim form",
+      "Checkout embedding via API",
+      "Real-time flight monitoring"
+     ]
+    },
+    {
+     "name": "Koala cancellation insurance",
+     "description": "Embedded trip cancellation cover offered at booking by travel brands.",
+     "capabilities": [
+      "Cancellation for covered reasons",
+      "Digital claims",
+      "Configurable per partner"
+     ]
+    },
+    {
+     "name": "Koala partner platform",
+     "description": "API and dashboards that let travel sellers add, price and track insurance attachment and revenue.",
+     "capabilities": [
+      "Insurance API",
+      "Partner revenue reporting",
+      "Conversion analytics"
+     ]
+    }
+   ],
+   "primary_category": "embedded_insurance_iaas",
+   "categories": [
+    "embedded_insurance_iaas",
+    "parametric_platforms"
+   ],
+   "buyers": [
+    "embedded_partner",
+    "carrier_pc"
+   ],
+   "lines": [
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://hikoala.co (not fetched; network blocked)"
+   ],
+   "notes": "Runs as an intermediary/MGA-like distributor with partner insurers carrying the risk; in scope as embedded-insurance technology sold to travel brands. Founders, founding year (believed ~2019-2020) and funding not confirmed. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1601",
+   "name": "Kognitos",
+   "website": "https://www.kognitos.com",
+   "status": "active",
+   "hq_city": "San Jose",
+   "hq_country": "United States",
+   "founders": [
+    "Binny Gill"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed (Series A/B reported; amounts not verified)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "Neurosymbolic AI automation platform where business users write processes in plain English, marketed for insurance claims and back-office processing",
+   "problem": "RPA bots break on exceptions and need developers; insurers' claims and back-office processes stay manual. Kognitos automates them in English with conversational exception handling",
+   "differentiators": "English-as-code, neurosymbolic design to avoid LLM hallucination, built-in human-in-the-loop exception handling, and auditable process logic owned by business users",
+   "unique_angle": "English-language programs replacing RPA scripts, neurosymbolic to avoid hallucination",
+   "ai_approach": "Neurosymbolic: LLMs interpret natural-language process steps, executed by a deterministic symbolic engine with conversational exception handling",
+   "delivery": "Cloud SaaS",
+   "integrations": [
+    "Email and document repositories",
+    "ERP and CRM systems (SAP, Salesforce)",
+    "Microsoft 365",
+    "Core insurance systems via APIs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Kognitos platform",
+     "description": "Generative AI automation platform where processes are written and run in natural English.",
+     "capabilities": [
+      "Natural-language process authoring",
+      "Document understanding (invoices, claims, forms)",
+      "Conversational exception handling",
+      "Audit trail and process explainability",
+      "Integrations with enterprise systems"
+     ]
+    },
+    {
+     "name": "Kognitos insurance solutions",
+     "description": "Prebuilt automations for claims intake and processing, policy servicing and finance back-office work at insurers.",
+     "capabilities": [
+      "Claims document processing",
+      "Policy servicing tasks",
+      "Premium and invoice reconciliation",
+      "Human-in-the-loop review"
+     ]
+    }
+   ],
+   "primary_category": "process_automation_lowcode_rules",
+   "categories": [
+    "process_automation_lowcode_rules",
+    "agentic_ai_digital_workforce"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [],
+   "confidence": "medium",
+   "sources": [
+    "https://www.kognitos.com (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal automation platform (RPA alternative) with insurance showcases, so primary is process_automation_lowcode_rules and agentic_ai_digital_workforce is secondary. Founder Binny Gill (ex-Nutanix). Funding rounds and investors not verified, so left empty. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2020
+  },
+  {
+   "cid": "c1602",
+   "name": "Komodo Health",
+   "website": "https://www.komodohealth.com",
+   "status": "active",
+   "hq_city": "San Francisco",
+   "hq_country": "United States",
+   "founders": [
+    "Arif Nathoo",
+    "Web Sun"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Series D+",
+   "stage_raw": "Series E (2022)",
+   "investors": [
+    "Tiger Global",
+    "ICONIQ Growth",
+    "Andreessen Horowitz",
+    "Casdin Capital",
+    "Felicis Ventures",
+    "SVB Capital"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Healthcare Map de-identified patient-journey data and analytics, with payer offerings for payment integrity, network and population insights",
+   "problem": "Health plans lack a full view of members' care across payers and providers; Komodo's longitudinal data helps spot outlier billing, network gaps and cost drivers",
+   "differentiators": "One of the largest US de-identified patient-encounter datasets (hundreds of millions of patients), linked across payers, with analytics apps and GenAI query tools",
+   "unique_angle": "Cross-payer longitudinal patient-journey data at national scale",
+   "ai_approach": "ML analytics over claims data; MapAI GenAI assistant for natural-language querying of Healthcare Map",
+   "delivery": "SaaS platform (MapLab), data licensing, analytics applications",
+   "integrations": [
+    "Snowflake / cloud data sharing",
+    "Payer claims feeds",
+    "Life-science CRM systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Healthcare Map",
+     "description": "De-identified, longitudinal dataset of US patient encounters built from claims and other sources.",
+     "capabilities": [
+      "Patient-journey data across payers",
+      "Provider and site-of-care attribution",
+      "Cost and utilisation data",
+      "Regular refresh"
+     ]
+    },
+    {
+     "name": "MapLab",
+     "description": "Platform and app suite for analysing Healthcare Map data without heavy data engineering.",
+     "capabilities": [
+      "Cohort building",
+      "Provider and market analytics",
+      "Data science workspace",
+      "App marketplace"
+     ]
+    },
+    {
+     "name": "Sentinel",
+     "description": "Payer-facing analytics using Healthcare Map to detect fraud, waste, abuse and outlier provider behaviour.",
+     "capabilities": [
+      "Outlier provider detection",
+      "Cross-payer benchmarking",
+      "FWA lead generation"
+     ]
+    },
+    {
+     "name": "MapAI",
+     "description": "Generative AI assistant that answers healthcare data questions in natural language over Healthcare Map.",
+     "capabilities": [
+      "Natural-language queries",
+      "Automated insight generation",
+      "Analyst productivity"
+     ]
+    }
+   ],
+   "primary_category": "payer_data_exchange_clearinghouses",
+   "categories": [
+    "payer_data_exchange_clearinghouses",
+    "payment_integrity_fwa"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2022-03",
+     "text": "Raised $220M Series E led by Tiger Global and ICONIQ Growth at a $3.3B valuation"
+    },
+    {
+     "date": "2024",
+     "text": "Launched MapAI, a generative AI assistant over its Healthcare Map data"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.komodohealth.com (not fetched; network blocked)"
+   ],
+   "notes": "Revenue is mostly from life sciences; payers are a secondary market. kind changed from the batch's non_ai to ai_enabled_incumbent because of the MapAI GenAI product and ML analytics. Total raised (~$514M), investors and 2022 valuation are from memory and should be checked. Sentinel product name and payer FWA positioning are from memory. Headcount fell after 2023 layoffs; bin approximate. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2014,
+   "total_raised_usd_m": 514,
+   "total_raised_text": "~$514M",
+   "last_round": {
+    "type": "Series E",
+    "amount_usd_m": 220,
+    "date": "2022-03",
+    "leads": [
+     "Tiger Global",
+     "ICONIQ Growth"
+    ]
+   },
+   "valuation_usd_m": 3300
+  },
+  {
+   "cid": "c1603",
+   "name": "Korint",
+   "website": "https://www.korint.io",
+   "status": "active",
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Early-stage startup (funding not verified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "API-first, no-code SaaS core for insurers, MGAs and brokers: product configuration, policy and contract management, quote-and-bind",
+   "problem": "French and European MGAs and insurers are slowed by legacy policy systems and spreadsheets; Korint launches and runs products quickly on a configurable cloud core",
+   "differentiators": "No-code product configuration and API-first design for embedded and broker distribution, aimed at mid-size European MGAs and insurers",
+   "unique_angle": "French no-code insurance core aimed at MGAs and embedded programs",
+   "ai_approach": "None material known",
+   "delivery": "Cloud SaaS with APIs",
+   "integrations": [
+    "Payment providers",
+    "E-signature tools",
+    "Partner distribution channels via API",
+    "Accounting systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "France",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Korint platform",
+     "description": "Cloud insurance core for configuring products and managing policies and contracts end to end.",
+     "capabilities": [
+      "No-code product and pricing configuration",
+      "Quote, subscription and policy issuance",
+      "Contract lifecycle management (endorsements, renewals, cancellations)",
+      "Premium collection and accounting exports",
+      "APIs for embedded and broker distribution",
+      "Bordereaux and reporting for MGAs"
+     ]
+    }
+   ],
+   "primary_category": "composable_lowcode_core",
+   "categories": [
+    "composable_lowcode_core",
+    "mga_delegated_authority_admin"
+   ],
+   "buyers": [
+    "mga_mgu",
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "travel_pet_warranty"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.korint.io (not fetched; network blocked)"
+   ],
+   "notes": "Capability bullets reflect the stated positioning (policy and contract management core for insurers/MGAs) and are not verified on a fetched page. Founders, founding year and funding unknown. Lines are a guess at typical MGA lines. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1604",
+   "name": "Kota",
+   "website": "https://www.kota.io",
+   "status": "active",
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed (seed/Series A reported; not verified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Embedded employee-benefits platform giving employers health, pension and life cover from insurers via HRIS/payroll integrations and APIs",
+   "problem": "European employers struggle to offer and administer health, pension and life benefits across countries; insurers lack digital SME channels. Kota connects both through HR and payroll software",
+   "differentiators": "Embedded benefits infrastructure: insurer APIs plugged into HRIS and payroll platforms, so benefits enrollment and deductions are automated across several European countries",
+   "unique_angle": "Benefits embedded inside HR and payroll platforms across Europe",
+   "ai_approach": "None material known",
+   "delivery": "SaaS platform for employers; embedded API for HR/payroll partners",
+   "integrations": [
+    "HRIS platforms (e.g. Personio, HiBob)",
+    "Payroll providers",
+    "Health, pension and life insurers' APIs"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Ireland",
+    "United Kingdom",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Kota benefits platform",
+     "description": "Employer platform to offer, enroll and manage health insurance, pensions and life/income protection for employees.",
+     "capabilities": [
+      "Benefit plan selection and comparison",
+      "Employee enrollment and self-service",
+      "Automated payroll deductions",
+      "Multi-country benefit administration"
+     ]
+    },
+    {
+     "name": "Kota embedded benefits API",
+     "description": "API that lets HR, payroll and PEO/EOR platforms embed insurer-backed benefits in their products.",
+     "capabilities": [
+      "Embedded enrollment flows",
+      "Insurer connectivity",
+      "Eligibility and census sync",
+      "White-label options"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment",
+    "embedded_insurance_iaas"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "group_benefits",
+    "health_medical",
+    "annuities_retirement"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.kota.io (not fetched; network blocked)"
+   ],
+   "notes": "May act as a licensed intermediary placing employer benefits with insurers; in scope as a benefits admin and embedded-API platform. Founders, founding year and funding rounds not confirmed. HRIS partner names are illustrative from memory. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1605",
+   "name": "KYP.ai",
+   "website": "https://kyp.ai",
+   "status": "active",
+   "hq_country": "Poland",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Venture-backed startup (rounds not verified)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI process intelligence, task mining and productivity analytics, with insurance back-office use cases",
+   "problem": "Insurers cannot see how operations staff actually spend time across claims, policy servicing and back-office tasks, so automation and capacity decisions rely on guesswork",
+   "differentiators": "Combines task mining, process mining and workforce productivity analytics in one platform to find and size automation opportunities and track outcomes",
+   "unique_angle": "Productivity-360 view of knowledge work for automation discovery",
+   "ai_approach": "ML-based task and process mining from desktop activity data, with GenAI-generated insights and automation recommendations",
+   "delivery": "SaaS with desktop data-collection agents",
+   "integrations": [
+    "RPA platforms (UiPath, Microsoft Power Automate)",
+    "Desktop and enterprise applications",
+    "BI tools"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Europe",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "KYP.ai Productivity 360 platform",
+     "description": "Process intelligence platform that captures desktop activity to map processes, measure productivity and find automation opportunities.",
+     "capabilities": [
+      "Task mining",
+      "Process discovery and mining",
+      "Workforce productivity and capacity analytics",
+      "Automation opportunity identification and business cases",
+      "Benefit tracking after automation"
+     ]
+    }
+   ],
+   "primary_category": "process_automation_lowcode_rules",
+   "categories": [
+    "process_automation_lowcode_rules"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "commercial_pc",
+    "life"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://kyp.ai (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal process/task-mining vendor; per tagging rule tagged process_automation_lowcode_rules. Batch kind ai_native kept, though horizontal_enterprise is a reasonable alternative. HQ country from batch (Poland); the company may be registered in Germany (Frankfurt) with R&D in Poland, unverified. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1606",
+   "name": "Laiye",
+   "website": "https://laiye.com",
+   "status": "active",
+   "hq_city": "Beijing",
+   "hq_country": "China",
+   "founders": [
+    "Wang Guanchun",
+    "Hu Yiqing"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Series C",
+   "stage_raw": "Series C+ (2021); later rounds not verified",
+   "investors": [
+    "Cathay Innovation",
+    "Lightspeed China Partners"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "RPA, intelligent document processing and conversational AI for automating insurer back-office and customer processes in China, LatAm and beyond",
+   "problem": "Insurers handle high volumes of documents, claims and service requests manually across legacy systems; Laiye's bots, IDP and chatbots automate them",
+   "differentiators": "Full intelligent-automation stack (RPA, IDP, conversational AI, agents) with strong China base and LatAm reach through its Rocketbot acquisition",
+   "unique_angle": "Chinese intelligent-automation leader with LatAm footprint via Rocketbot",
+   "ai_approach": "RPA plus OCR/NLP document extraction, conversational AI and LLM-based agents",
+   "delivery": "On-premise and cloud software licences; SaaS",
+   "integrations": [
+    "Core insurance and legacy systems via UI automation",
+    "OCR engines",
+    "WeChat and messaging channels",
+    "Enterprise ERP/CRM"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "China",
+    "Latin America",
+    "Japan",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Laiye RPA (UiBot)",
+     "description": "Robotic process automation suite for building and running software bots.",
+     "capabilities": [
+      "Bot designer",
+      "Attended and unattended bots",
+      "Orchestration and monitoring"
+     ]
+    },
+    {
+     "name": "Laiye IDP",
+     "description": "Intelligent document processing for extracting data from forms, invoices, claims and IDs.",
+     "capabilities": [
+      "OCR and classification",
+      "Field extraction",
+      "Human validation"
+     ]
+    },
+    {
+     "name": "Laiye Conversational AI",
+     "description": "Chatbot and virtual agent platform for customer service and internal help desks.",
+     "capabilities": [
+      "Intent recognition",
+      "Multichannel chat",
+      "Knowledge base management"
+     ]
+    },
+    {
+     "name": "Laiye agentic automation platform",
+     "description": "LLM-based agents that orchestrate RPA, IDP and conversational components for end-to-end processes.",
+     "capabilities": [
+      "LLM agents",
+      "Process orchestration",
+      "Integration with bots and documents"
+     ]
+    },
+    {
+     "name": "Rocketbot",
+     "description": "Latin American RPA platform acquired by Laiye.",
+     "capabilities": [
+      "RPA for LatAm enterprises",
+      "Low-code bot design",
+      "Spanish-language ecosystem"
+     ]
+    }
+   ],
+   "primary_category": "process_automation_lowcode_rules",
+   "categories": [
+    "process_automation_lowcode_rules",
+    "document_ai_idp_horizontal",
+    "conversational_voice_ai_agents"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "life",
+    "health_medical",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2022",
+     "text": "Acquired Chilean RPA company Rocketbot to expand in Latin America"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://laiye.com (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal automation vendor; per tagging rule primary is process_automation_lowcode_rules. Funding history (Series C+ ~2021; investors) and Rocketbot deal date are from memory, so totals are left empty. Headcount bin approximate. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2015
+  },
+  {
+   "cid": "c1607",
+   "name": "Laker Software",
+   "status": "acquired",
+   "parent": "SS&C Technologies (claimed; unverified)",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Reportedly part of SS&C Health (unverified)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Pharmacy claims adjudication and benefit management software for PBMs and health plans",
+   "problem": "PBMs and plans need accurate real-time pharmacy claims adjudication, pricing and eligibility processing for prescription benefits",
+   "differentiators": "Specialist pharmacy-benefit adjudication engine; reportedly sits within SS&C Health's PBM technology portfolio",
+   "unique_angle": "Niche pharmacy claims adjudication engine",
+   "ai_approach": "None known; rules-based adjudication",
+   "delivery": "Licensed software / hosted platform (unverified)",
+   "integrations": [
+    "NCPDP pharmacy claims standards",
+    "PBM and health plan eligibility systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Laker pharmacy claims adjudication system",
+     "description": "Software that adjudicates and prices pharmacy claims for PBMs and health plans.",
+     "capabilities": [
+      "Real-time NCPDP claims adjudication",
+      "Benefit and formulary configuration",
+      "Pharmacy pricing and network rules",
+      "Eligibility and accumulator processing"
+     ]
+    }
+   ],
+   "primary_category": "pharmacy_benefit_tech",
+   "categories": [
+    "pharmacy_benefit_tech"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "Batch record (no website; network blocked)"
+   ],
+   "notes": "Very little verifiable information. The batch says it is claimed to be part of SS&C Health; ownership, HQ and current status are unverified and the name may be a stale or legacy brand. Capability bullets are generic to pharmacy adjudication engines. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  },
+  {
+   "cid": "c1608",
+   "name": "Level AI",
+   "website": "https://thelevel.ai",
+   "status": "active",
+   "hq_city": "Mountain View",
+   "hq_country": "United States",
+   "founders": [
+    "Ashish Nagar"
+   ],
+   "employees_bin": "51-200",
+   "stage": "Series C",
+   "stage_raw": "Series C (2024)",
+   "investors": [
+    "Adams Street Partners",
+    "Battery Ventures",
+    "Eniac Ventures"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Contact-centre conversation intelligence: automated QA, real-time agent assist, VoC analytics and AI agents for insurers' and TPAs' service teams",
+   "problem": "Insurance contact centres manually QA only a small sample of calls and miss compliance and CX issues; Level AI scores every interaction and guides agents in real time",
+   "differentiators": "GenAI-native QA (QA-GPT) scoring 100% of interactions with semantic understanding, combined with live agent assist and customer-intent analytics on one platform",
+   "unique_angle": "Auto-QA on every conversation using semantic GenAI scoring",
+   "ai_approach": "LLM/NLP conversation understanding, speech analytics, real-time assist, and generative virtual agents",
+   "delivery": "Cloud SaaS",
+   "integrations": [
+    "Genesys",
+    "NICE CXone",
+    "Five9",
+    "Amazon Connect",
+    "Salesforce",
+    "Zendesk",
+    "Talkdesk"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "QA-GPT (Auto QA)",
+     "description": "Automated quality assurance that evaluates every call, chat and email against scorecards using GenAI.",
+     "capabilities": [
+      "100% interaction scoring",
+      "Custom scorecards",
+      "Compliance monitoring",
+      "Evaluator calibration"
+     ]
+    },
+    {
+     "name": "Real-time Agent Assist",
+     "description": "Live guidance for human agents during conversations.",
+     "capabilities": [
+      "Real-time prompts and knowledge retrieval",
+      "Script adherence",
+      "Automated call summaries"
+     ]
+    },
+    {
+     "name": "VoC Insights / Conversation analytics",
+     "description": "Analytics on customer intents, sentiment and drivers across all interactions.",
+     "capabilities": [
+      "Intent and topic discovery",
+      "Sentiment and churn signals",
+      "Root-cause analytics"
+     ]
+    },
+    {
+     "name": "Coaching and performance management",
+     "description": "Agent coaching workflows driven by QA and analytics findings.",
+     "capabilities": [
+      "Coaching sessions",
+      "Performance dashboards",
+      "Screen recording"
+     ]
+    },
+    {
+     "name": "AI virtual agents",
+     "description": "Generative AI agents that handle customer conversations autonomously and hand off to humans.",
+     "capabilities": [
+      "Autonomous chat/voice handling",
+      "Escalation to human agents",
+      "Knowledge-grounded responses"
+     ]
+    }
+   ],
+   "primary_category": "contact_center_agent_assist",
+   "categories": [
+    "contact_center_agent_assist",
+    "conversational_voice_ai_agents"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2024-08",
+     "text": "Raised $39.4M Series C led by Adams Street Partners"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://thelevel.ai (not fetched; network blocked)"
+   ],
+   "notes": "Horizontal contact-centre AI vendor (listed as an ontology example for contact_center_agent_assist); insurers and TPAs are one vertical among several. Funding totals and investors are from memory (Series B ~$20M led by Battery Ventures, 2022). Insurer customers not confirmed. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge.",
+   "founded": 2018,
+   "total_raised_usd_m": 73,
+   "total_raised_text": "~$73M",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 39.4,
+    "date": "2024-08",
+    "leads": [
+     "Adams Street Partners"
+    ]
+   }
+  },
+  {
+   "cid": "c1609",
+   "name": "Liablix",
+   "website": "https://www.liablix.com",
+   "status": "active",
+   "hq_country": "Italy",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Early-stage startup (funding not verified)",
+   "investors": [],
+   "kind": "ai_native",
+   "focus": "AI SaaS that reads road-accident claim documents and assesses liability shares for motor insurers and loss adjusters",
+   "problem": "Deciding fault in motor accident claims from accident reports, statements and photos is slow, inconsistent and drives disputes and recovery leakage",
+   "differentiators": "Specialised in liability attribution rather than damage estimating, trained on accident-report documents and road-traffic rules (e.g. Italian joint accident report)",
+   "unique_angle": "AI liability attribution for motor accident claims",
+   "ai_approach": "Document AI and NLP extraction from accident reports plus rules/ML reasoning over traffic-law scenarios to propose liability shares",
+   "delivery": "SaaS / API",
+   "integrations": [
+    "Claims management systems (unspecified)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Italy",
+    "Europe"
+   ],
+   "products": [
+    {
+     "name": "Liablix liability assessment",
+     "description": "AI service that extracts accident dynamics from claim documents and recommends liability allocation between parties.",
+     "capabilities": [
+      "Extraction from accident reports and statements",
+      "Accident dynamics reconstruction",
+      "Liability share recommendation with rationale",
+      "Consistency checks for adjusters"
+     ]
+    }
+   ],
+   "primary_category": "claims_decision_document_ai",
+   "categories": [
+    "claims_decision_document_ai",
+    "subrogation_litigation_legal_spend"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "personal_auto"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.liablix.com (not fetched; network blocked)"
+   ],
+   "notes": "Little verifiable information; city, founders and funding unknown. subrogation_litigation_legal_spend secondary because liability attribution drives inter-insurer recovery and disputes. WebFetch could not resolve any host in this session (company sites, lloyds.com and Wikipedia all blocked); profile built from batch data, ontology rules and model knowledge."
+  }
+ ]
+}

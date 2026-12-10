@@ -204,6 +204,9 @@ code { font-family: var(--font-mono); font-size: 12px; background: var(--surface
 details summary { cursor: pointer; font-weight: 600; }
 @media (max-width: 560px) { .bar-row { grid-template-columns: minmax(90px, 130px) 1fr 44px; } .kpi .v { font-size: 24px; } }
 @media (prefers-reduced-motion: no-preference) { .bar-fill { transition: width .3s ease; } }
+.chip.wrap { white-space: normal; max-width: 100%; }
+details.more { margin: 4px 0 8px; } details.more summary { cursor: pointer; font-size: 12.5px; color: var(--muted); }
+#domDetail .chip { white-space: normal; }
 </style>
 </head>
 <body>
@@ -448,7 +451,7 @@ const sortByRaised = (a, b) => scale(b) - scale(a) || a.name.localeCompare(b.nam
   ];
   $('#kpis').innerHTML = kpis.map(k => `<div class="kpi"><div class="v">${esc(k[0])}</div><div class="l">${esc(k[1])}</div></div>`).join('');
   $('#takeaways').innerHTML = (DATA.takeaways || []).map((t, i) => `<li><span class="b">${String(i + 1).padStart(2, '0')}</span><span>${esc(t)}</span></li>`).join('');
-  const drows = DATA.domains.map(d => ({ label: d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: `${d.count}` })).sort((a, b) => b.total - a.total);
+  const drows = DATA.domains.map(d => ({ label: d.short || d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: `${d.count}` })).sort((a, b) => b.total - a.total);
   barRows($('#domainBars'), drows, { onClick: r => { pendingDomain = r.id; location.hash = 'map'; } });
   barRows($('#kindBars'), s.by_kind.filter(r => r[1]).map(r => ({ label: kindName(r[0]), value: r[1], color: r[0] === 'ai_native' ? 'var(--ai)' : undefined })));
   barRows($('#buyerBars'), s.by_buyer.filter(r => r[1]).map(r => ({ label: r[0], value: r[1] })));
@@ -480,7 +483,7 @@ function ensureMap() {
 }
 function buildMap() {
   const data = { name: 'Insurance tech', kind: 'root', count: DATA.companies.length, children: DATA.domains.map(d => ({
-    name: d.name, id: d.id, kind: 'domain', color: d.color, count: d.count,
+    name: d.short || d.name, id: d.id, kind: 'domain', color: d.color, count: d.count,
     children: d.categories.map(c => ({ name: c.name, id: c.id, kind: 'cat', color: d.color, count: c.count, prim: c.primary_count })) })) };
   mapRoot = d3.hierarchy(data);
   mapRoot.descendants().forEach(n => { n._children = n.children; if (n.depth >= 1) n.children = null; });
@@ -494,7 +497,7 @@ function buildMap() {
     const hasCos = mapRoot.descendants().some(n => n.depth === 3);
     const W = (hasCos ? COL[3] + 260 : (mapRoot.descendants().some(n => n.depth === 2) ? COL[2] + 330 : COL[1] + 330));
     const H = Math.max(240, x1 - x0 + 50);
-    svg.attr('width', W).attr('height', H).attr('viewBox', `-16 ${x0 - 25} ${W} ${H}`);
+    svg.attr('width', W + 140).attr('height', H).attr('viewBox', `-156 ${x0 - 25} ${W + 140} ${H}`);
     const nodes = mapRoot.descendants(), links = mapRoot.links();
     gLinks.selectAll('path').data(links, l => l.target.data.id || l.target.data.cid || l.target.data.name)
       .join('path').attr('class', 'link').attr('stroke', l => l.target.data.color || 'var(--faint)')
@@ -513,7 +516,7 @@ function buildMap() {
       .attr('fill', n => (n._children && !n.children && n.data.kind !== 'co') || n.data.kind === 'cat' && !n.children ? (n.data.color || 'var(--ink)') : 'var(--surface)')
       .attr('stroke', n => n.data.color || 'var(--ink)').attr('stroke-width', 2);
     ns.select('text.lbl').attr('x', n => n.data.kind === 'root' ? -10 : 10).attr('text-anchor', n => n.data.kind === 'root' ? 'end' : 'start').text(n => n.data.kind === 'root' ? '' : n.data.name);
-    ns.select('text.cnt').attr('x', n => n.data.kind === 'root' ? 10 : 10 + labelWidth(n) + 6)
+    ns.select('text.cnt').attr('x', n => n.data.kind === 'root' ? -14 : 10 + labelWidth(n) + 6).attr('text-anchor', n => n.data.kind === 'root' ? 'end' : 'start')
       .text(n => n.data.kind === 'root' ? `Insurance tech · ${n.data.count}` : n.data.kind === 'co' ? (n.data.more ? '' : (n.data.meta || '')) : `${n.data.count}`)
       .attr('class', n => n.data.kind === 'root' ? 'cnt rootlbl' : 'cnt');
     ns.filter(n => n.data.kind === 'root').select('text.cnt').style('font-family', 'var(--font-display)').style('font-size', '15px').style('font-weight', '700').style('fill', 'var(--ink)');
@@ -564,7 +567,7 @@ function findOnMap(c) {
 }
 function renderPanelRoot() {
   const p = $('#mapPanel');
-  const rows = DATA.domains.map(d => ({ label: d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: String(d.count) })).sort((a, b) => b.total - a.total);
+  const rows = DATA.domains.map(d => ({ label: d.short || d.name, value: d.primary_count, total: d.count, color: d.color, id: d.id, valLabel: String(d.count) })).sort((a, b) => b.total - a.total);
   p.innerHTML = `<h3>${DATA.domains.length} workflow domains</h3><p class="def">Each domain is a family of insurance jobs. Companies often span several. Click a domain here or on the map.</p><div class="bars mini-cats" id="pRoot"></div>`;
   barRows($('#pRoot'), rows, { onClick: r => focusDomain(r.id) });
 }
@@ -602,9 +605,9 @@ function ensureOverlap() {
   let max = 1; ids.forEach(a => ids.forEach(b => { if (a !== b) max = Math.max(max, M[a][b]); }));
   const svg = d3.select('#heat').attr('width', W).attr('height', H).attr('viewBox', `0 0 ${W} ${H}`);
   ids.forEach((a, i) => {
-    svg.append('text').attr('class', 'lab').attr('x', left - 8).attr('y', top + i * cell + cell / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(domById.get(a).name);
-    svg.append('circle').attr('cx', left - 8 - 6 - measureText(domById.get(a).name)).attr('cy', top + i * cell + cell / 2).attr('r', 4).attr('fill', domById.get(a).color);
-    svg.append('text').attr('class', 'lab mono').attr('transform', `translate(${left + i * cell + cell / 2},${top - 8}) rotate(-50)`).text(a).style('font-family', 'var(--font-mono)').style('font-size', '10.5px');
+    svg.append('text').attr('class', 'lab').attr('x', left - 8).attr('y', top + i * cell + cell / 2).attr('dy', '0.32em').attr('text-anchor', 'end').text(domById.get(a).short || domById.get(a).name);
+    svg.append('circle').attr('cx', left - 8 - 6 - measureText(domById.get(a).short || domById.get(a).name)).attr('cy', top + i * cell + cell / 2).attr('r', 4).attr('fill', domById.get(a).color);
+    svg.append('text').attr('class', 'lab mono').attr('transform', `translate(${left + i * cell + cell / 2},${top - 8}) rotate(-50)`).text(domById.get(a).short || a).style('font-size', '11px');
     ids.forEach((b, j) => {
       const v = M[a][b];
       svg.append('rect').attr('class', 'bg').attr('x', left + j * cell).attr('y', top + i * cell).attr('width', cell).attr('height', cell);
@@ -621,7 +624,7 @@ function ensureOverlap() {
   barRows($('#crowded'), crowded.map(c => ({ label: c.name, value: c.primary_players, total: c.players, color: domColor(c.domain), id: c.id, valLabel: String(c.players) })), { onClick: r => openCat(r.id) });
   const niche = [...DATA.catRows].sort((a, b) => a.players - b.players).slice(0, 14);
   barRows($('#niche'), niche.map(c => ({ label: c.name, value: c.primary_players, total: c.players, color: domColor(c.domain), id: c.id, valLabel: String(c.players) })), { onClick: r => openCat(r.id) });
-  const aiRows = DATA.domains.map(d => ({ label: d.name, value: DATA.companies.filter(c => c.kind === 'ai_native' && c.domains.includes(d.id)).length, total: d.count, color: 'var(--ai)', ghostColor: d.color, id: d.id })).sort((a, b) => b.total - a.total);
+  const aiRows = DATA.domains.map(d => ({ label: d.short || d.name, value: DATA.companies.filter(c => c.kind === 'ai_native' && c.domains.includes(d.id)).length, total: d.count, color: 'var(--ai)', ghostColor: d.color, id: d.id })).sort((a, b) => b.total - a.total);
   barRows($('#aiByDomain'), aiRows.map(r => Object.assign(r, { valLabel: `${r.value}/${r.total}` })), { onClick: r => { pendingDomain = r.id; location.hash = 'map'; } });
   barRows($('#pairs'), DATA.pairs.slice(0, 14).map(p => ({ label: `${catName(p.a)} + ${catName(p.b)}`, value: p.count, color: domColor(catById.get(p.a)?.domain) })));
   const br = {}; DATA.companies.forEach(c => { const k = Math.min(c.categories.length, 10); br[k] = (br[k] || 0) + 1; });
@@ -741,13 +744,15 @@ function renderDomain(id) {
   $('#domNav').querySelectorAll('button').forEach(b => b.classed = null);
   $('#domNav').querySelectorAll('button').forEach(b => b.classList.toggle('on', b.dataset.id === id));
   const chips = arr => (arr || []).map(x => `<span class="chip">${esc(x)}</span>`).join('');
+  const head = x => { const s = String(x); const m = s.match(/^(.{3,60}?)(?::| — | - |\s\()/); return m ? m[1] : (s.length > 60 ? s.slice(0, 57) + '…' : s); };
+  const tchips = arr => (arr || []).map(x => `<span class="chip wrap" title="${esc(x)}">${esc(head(x))}</span>`).join('');
   const toolRows = (arr, ai) => (arr || []).map(t => `<div class="tt"><span class="ty">${esc(t.tool_type)}${ai && t.maturity ? ` <span class="pill ${t.maturity === 'widely adopted' ? 'ok' : t.maturity === 'early adoption' ? '' : 'low'}">${esc(t.maturity)}</span>` : ''}</span><span class="vs">${vendorChips(t.example_vendors)}</span></div>`).join('');
   const el = $('#domDetail');
   el.innerHTML = `<h2>${esc(d.name)}</h2><p class="sub" style="font-size:14px;color:var(--ink)">${esc(d.summary)}</p>
-    ${d.lines_of_business_notes ? `<p class="sub"><b>Across lines:</b> ${esc(d.lines_of_business_notes)}</p>` : ''}
+    ${d.lines_of_business_notes ? `<details class="more"><summary>How this differs by line of business</summary><p class="sub">${esc(d.lines_of_business_notes)}</p></details>` : ''}
     <div class="grid-3" style="gap:10px;margin:10px 0 14px">
-      <div><div class="group-label" style="margin-top:0">Who works here</div><div class="chips">${chips(d.roles)}</div></div>
-      <div><div class="group-label" style="margin-top:0">Managed by</div><div class="chips">${chips(d.kpis)}</div></div>
+      <div><div class="group-label" style="margin-top:0">Who works here</div><div class="chips">${tchips(d.roles)}</div></div>
+      <div><div class="group-label" style="margin-top:0">Managed by</div><div class="chips">${tchips(d.kpis)}</div></div>
       <div><div class="group-label" style="margin-top:0">Systems of record</div><div class="chips">${chips(d.systems_of_record)}</div></div>
     </div>
     <div class="group-label">The usual flow</div>

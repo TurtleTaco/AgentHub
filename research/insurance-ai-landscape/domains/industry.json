@@ -1,0 +1,2895 @@
+{
+ "domains": [
+  {
+   "id": "reinsurance_capital",
+   "name": "Reinsurance, catastrophe modelling & capital",
+   "summary": "Reinsurance is insurance for insurance companies. An insurer (the \"cedent\") pays reinsurers, or capital-market investors through cat bonds, to take part of its risk, so one hurricane or earthquake cannot wipe out its capital. To decide how much to buy, it uses catastrophe models (simulations of tens of thousands of synthetic disasters) and capital models (simulations of the whole balance sheet). Brokers and AM Best put global reinsurance capital at about $650-785bn at end-2025, and roughly a sixth to a fifth of that is \"alternative\" capital from investors. It decides how much property cover primary insurers can write in disaster-prone places, and how they meet solvency rules and keep their credit ratings.",
+   "roles": [
+    "Head of outwards (ceded) reinsurance / reinsurance buyer: designs and buys the insurer's reinsurance programme",
+    "Reinsurance broker (Aon, Guy Carpenter, Gallagher Re, Howden Re): runs the analytics, markets the deal, places shares with reinsurers",
+    "Reinsurance underwriter (at the reinsurer): prices and accepts treaty or facultative risk",
+    "Catastrophe modeller / exposure manager: runs cat models and tracks how much is insured in any one area (accumulations)",
+    "Pricing actuary: experience rating and treaty pricing",
+    "Capital modelling actuary and CRO (chief risk officer): economic and regulatory capital, risk appetite, ORSA",
+    "Reinsurance technical accountant: works out cessions, statements, settlements and collateral",
+    "Claims recoveries specialist: collects money owed by reinsurers after losses",
+    "ILS structurer / portfolio manager (insurance-linked securities): builds cat bonds or invests in them",
+    "Model validation / model risk manager: independent checks on cat and capital models"
+   ],
+   "kpis": [
+    "PML (probable maximum loss) at a return period, e.g. the 1-in-100 or 1-in-250-year loss",
+    "AAL (average annual loss): the expected yearly cat loss",
+    "TVaR (tail value at risk): average loss in the worst x% of simulated years",
+    "Solvency ratio (e.g. Solvency II coverage = own funds / SCR) and rating-agency capital adequacy (AM Best BCAR)",
+    "Cost of reinsurance: margin paid above modelled expected loss; rate on line = premium / limit",
+    "Capital relief per $ of reinsurance spend; net vs gross combined ratio volatility",
+    "Ceded premium ratio (share of premium paid away to reinsurers)",
+    "Recoveries collected, days to collect, reinsurance bad debt and counterparty credit exposure",
+    "Data quality score of exposure data; model run time",
+    "Cat bond spread (or multiple) over expected loss; issuance cost"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "name": "Exposure data capture and cleansing",
+     "what_happens": "The cedent pulls every insured location and policy from its policy systems and MGAs (managing general agents, outside firms that underwrite for it). For commercial property this arrives as SOVs (schedules of values: spreadsheets of buildings with address, value, construction and occupancy). The team geocodes the data, fills gaps and converts it to model formats (Moody's EDM, Oasis OED). Every later number depends on this data.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Exposure data management and geocoding",
+       "example_vendors": [
+        "Moody's RMS (Risk Modeler / ExposureIQ)",
+        "Verisk Touchstone",
+        "Precisely (geocoding)",
+        "Insurity SpatialKey"
+       ]
+      },
+      {
+       "tool_type": "Data integration / ETL and spreadsheets",
+       "example_vendors": [
+        "Microsoft Excel",
+        "Alteryx",
+        "Quantemplate",
+        "Snowflake"
+       ]
+      },
+      {
+       "tool_type": "Exposure data standards",
+       "example_vendors": [
+        "Oasis OED (Open Exposure Data)",
+        "ACORD",
+        "Moody's EDM format"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI cleansing, mapping and enrichment of SOVs and exposure data",
+       "example_vendors": [
+        "Archipelago",
+        "Moody's Risk Data Refinery",
+        "Supercede",
+        "Cytora"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Computer vision that reads property attributes (roof, construction) from aerial and satellite images",
+       "example_vendors": [
+        "CAPE Analytics (Moody's)",
+        "ZestyAI",
+        "Nearmap (incl. Betterview)"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Messy, inconsistent spreadsheets from brokers and MGAs",
+      "Missing construction, roof and year-built fields inflate model uncertainty",
+      "Weeks of manual mapping before each renewal",
+      "Different formats for Moody's vs Verisk models"
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Catastrophe modelling and accumulation management",
+     "what_happens": "Cat modellers run vendor models (software that simulates 10,000+ synthetic years of hurricanes, earthquakes, floods and so on, and for cyber, of systemic cyber events) against the portfolio. The output is an EP curve (exceedance probability: the chance that annual losses exceed $X), the AAL and the PML. The firm evaluates and validates the models, then adjusts the results into its own 'view of risk'. Exposure managers check accumulations (total insured value in one zone) against limits.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Vendor probabilistic catastrophe models",
+       "example_vendors": [
+        "Moody's RMS",
+        "Verisk (formerly AIR)",
+        "Karen Clark & Co",
+        "Cotality (formerly CoreLogic)",
+        "KatRisk",
+        "JBA Risk Management (flood)",
+        "Fathom (flood, Swiss Re)",
+        "CyberCube (cyber)"
+       ]
+      },
+      {
+       "tool_type": "Open / multi-model platforms",
+       "example_vendors": [
+        "Oasis Loss Modelling Framework",
+        "Moody's Intelligent Risk Platform",
+        "Verisk Synergy Studio (launched June 2026)",
+        "Nasdaq Risk Modelling for Catastrophes",
+        "Aon Impact Forecasting"
+       ]
+      },
+      {
+       "tool_type": "Accumulation mapping and GIS",
+       "example_vendors": [
+        "Insurity SpatialKey",
+        "Moody's ExposureIQ",
+        "Esri ArcGIS",
+        "Verisk Touchstone Re"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML-based hazard and peril models (wildfire, convective storm, cyclone, flood)",
+       "example_vendors": [
+        "Reask",
+        "Kettle",
+        "ZestyAI",
+        "Jupiter Intelligence"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "GenAI assistants and agent interfaces (e.g. MCP servers) on cat-model platforms",
+       "example_vendors": [
+        "Moody's Intelligent Risk Platform"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Vendor models disagree, sometimes by multiples",
+      "Compute cost and long run times",
+      "Secondary perils (wildfire, hail/convective storm, flood) are under-modelled but now drive big losses",
+      "Model version changes shift capital overnight",
+      "Climate trend not captured in historical-baseline models"
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Capital modelling and risk appetite",
+     "what_happens": "Actuaries feed cat EP curves, reserve risk, market risk and credit risk into an economic capital model (a Monte Carlo simulation of the whole balance sheet). It produces required capital under Solvency II SCR (solvency capital requirement, EU), NAIC RBC (US risk-based capital), BSCR (Bermuda) and rating-agency models. The board sets the risk appetite (e.g. 'a 1-in-200 loss must stay under X% of capital'), and that sets how much reinsurance to buy. In practice this step and step 4 run in a loop: each candidate structure is run back through the cat and capital models to measure its capital relief.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Economic capital / DFA (dynamic financial analysis) platforms",
+       "example_vendors": [
+        "WTW Igloo",
+        "Aon ReMetrica",
+        "Guy Carpenter MetaRisk",
+        "Moody's RiskIntegrity",
+        "Milliman Integrate",
+        "SAS Insurance Capital Management"
+       ]
+      },
+      {
+       "tool_type": "Economic scenario generators (simulated interest rates, inflation, markets)",
+       "example_vendors": [
+        "Moody's Scenario Generator",
+        "Conning GEMS",
+        "Ortec Finance"
+       ]
+      },
+      {
+       "tool_type": "Life actuarial projection engines",
+       "example_vendors": [
+        "FIS Prophet",
+        "Moody's AXIS",
+        "WTW RiskAgility FM",
+        "Milliman MG-ALFA"
+       ]
+      },
+      {
+       "tool_type": "Regulatory and rating-agency capital frameworks",
+       "example_vendors": [
+        "AM Best BCAR",
+        "S&P Global Ratings capital model",
+        "Solvency II standard formula",
+        "NAIC RBC",
+        "Bermuda BSCR (BMA)"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML proxy models to speed up nested stochastic capital runs",
+       "example_vendors": [
+        "Moody's",
+        "Milliman",
+        "WTW"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "GenAI drafting of ORSA (Own Risk and Solvency Assessment), board and regulator narratives",
+       "example_vendors": [
+        "Microsoft 365 Copilot",
+        "ChatGPT Enterprise (OpenAI)",
+        "Claude (Anthropic)",
+        "Workiva AI"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Runs take hours or days, too slow for what-if questions",
+      "Regulator approval and validation of internal models is heavy",
+      "Cat model and capital model outputs are hard to reconcile",
+      "Many different regimes (Solvency II, RBC, BSCR, rating agencies) to satisfy at once"
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Programme design, structuring and pricing",
+     "what_happens": "Buyer and broker analysts test structures. Quota share is proportional: cede a fixed % of premium and losses. Excess of loss (XL), per risk or per cat event, is non-proportional: the reinsurer pays above a retention up to a limit, sold in layers. Aggregate stop-loss caps total annual losses. They weigh cost (rate on line, margin over expected loss) against capital relief and earnings stability, often with optimisation tools that search for an efficient frontier of structures. Reinsurer actuaries price the same layers from the other side.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Treaty structuring and pricing analytics",
+       "example_vendors": [
+        "Verisk Analyze Re",
+        "Moody's RMS TreatyIQ",
+        "hyperexponential (hx Renew)",
+        "Guy Carpenter MetaRisk",
+        "Aon ReMetrica"
+       ]
+      },
+      {
+       "tool_type": "Reinsurance optimisation / efficient-frontier analysis (classical optimisation, not AI)",
+       "example_vendors": [
+        "Aon ReMetrica (optimiser)",
+        "Guy Carpenter MetaRisk",
+        "Verisk Analyze Re",
+        "Moody's RMS TreatyIQ"
+       ]
+      },
+      {
+       "tool_type": "Actuarial experience rating and reserving",
+       "example_vendors": [
+        "Microsoft Excel",
+        "WTW ResQ",
+        "Arius (Akur8, formerly Milliman)",
+        "R / Python"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML loss-trend and experience models deployed inside pricing platforms",
+       "example_vendors": [
+        "hyperexponential"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Heavy use of Excel, with slow turnaround on scenarios",
+      "Broker analytics can be opaque to the buyer",
+      "Hard to price casualty 'social inflation' (rising jury awards) and secondary perils",
+      "Too many structure combinations to test by hand"
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Marketing and placement (treaty and facultative)",
+     "what_happens": "The broker packages a submission and sends it to the market. A lead reinsurer quotes price and terms. The broker then sets firm order terms (FOTs), which the cedent authorises, and reinsurers write their shares ('lines'). If lines add up to more than 100%, each is 'signed down' pro rata. The cedent's reinsurance security committee checks each reinsurer's rating and may require collateral. Treaties cover a whole book automatically and renew on fixed dates: 1/1 (Europe and global), 4/1 (Japan), 6/1 (Florida), 7/1 (US, Australia). Reinsurers buy their own protection (retrocession) on the same calendar. Facultative cover is for a single large risk (e.g. a refinery) and is negotiated deal by deal.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Electronic placement and contract platforms",
+       "example_vendors": [
+        "Whitespace",
+        "PPL (Lloyd's market)",
+        "Supercede",
+        "Tremor (algorithmic smart-market placement)"
+       ]
+      },
+      {
+       "tool_type": "Broker analytics and submission portals",
+       "example_vendors": [
+        "Aon",
+        "Guy Carpenter",
+        "Gallagher Re",
+        "Howden Re"
+       ]
+      },
+      {
+       "tool_type": "Market intelligence and counterparty ratings",
+       "example_vendors": [
+        "Artemis",
+        "Reinsurance News",
+        "Guy Carpenter Rate-on-Line Index",
+        "AM Best ratings"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI ingestion, triage and summarisation of submissions (reinsurer side)",
+       "example_vendors": [
+        "Supercede",
+        "Nomad Data (Doc Chat)",
+        "V7 Go",
+        "Cytora"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "General GenAI assistants for renewal memos and market reports",
+       "example_vendors": [
+        "Microsoft 365 Copilot",
+        "ChatGPT Enterprise (OpenAI)",
+        "Claude (Anthropic)"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Renewal crunch: thousands of deals land in a few weeks",
+      "Reinsurers receive submissions in inconsistent formats, as PDFs and email",
+      "Capacity squeeze and price swings in hard markets",
+      "Facultative placement is still slow and manual"
+     ]
+    },
+    {
+     "n": 6,
+     "name": "Alternative capital and ILS execution",
+     "what_happens": "Alongside or instead of reinsurers, the cedent passes risk to investors through ILS (insurance-linked securities). Types: cat bonds (bonds that lose principal if a defined disaster happens); collateralised reinsurance; sidecars (investor vehicles that share a reinsurer's book); and ILWs (industry loss warranties, which pay on total industry loss). A cat bond is issued by an SPV (special purpose vehicle, usually in Bermuda, Cayman, Ireland or Singapore), either as a Rule 144A security sold to institutional investors or as a smaller private deal. A deal needs a structurer, a modelling agent for the risk analysis, a trigger (indemnity, industry index or parametric) and a collateral trust.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Modelling and calculation agents",
+       "example_vendors": [
+        "Verisk",
+        "Moody's RMS",
+        "Karen Clark & Co"
+       ]
+      },
+      {
+       "tool_type": "Industry loss indices for index triggers",
+       "example_vendors": [
+        "Verisk PCS (Property Claim Services)",
+        "PERILS AG"
+       ]
+      },
+      {
+       "tool_type": "Structuring and distribution desks",
+       "example_vendors": [
+        "Aon Securities",
+        "GC Securities (Guy Carpenter)",
+        "Swiss Re Capital Markets",
+        "Gallagher Securities"
+       ]
+      },
+      {
+       "tool_type": "Market data and deal tracking",
+       "example_vendors": [
+        "Artemis Deal Directory",
+        "Lane Financial",
+        "Bloomberg"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "Parametric trigger design using ML hazard models and satellite data",
+       "example_vendors": [
+        "Reask",
+        "ICEYE",
+        "Floodbase",
+        "Descartes Underwriting"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "GenAI review of offering circulars and deal documents",
+       "example_vendors": [
+        "Harvey",
+        "Luminance",
+        "Nomad Data"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "High fixed issuance and legal costs",
+      "Basis risk: index or parametric payouts may not match actual losses",
+      "Bottleneck at modelling agents",
+      "Collateral trapped for months after an event"
+     ]
+    },
+    {
+     "n": 7,
+     "name": "Binding, contract wording and booking",
+     "what_happens": "Agreed terms go into a slip or contract (in London, the MRC, or Market Reform Contract). Key clauses: the hours clause (how long one 'event' lasts), reinstatements (restoring used limit for extra premium) and exclusions (cyber, communicable disease). Contract-certainty rules require all terms to be agreed before inception, with full documentation issued promptly afterwards. The deal is then booked into the reinsurance admin system.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Standard wordings and clause libraries",
+       "example_vendors": [
+        "Lloyd's Market Association (LMA) clauses",
+        "BRMA clauses (US)",
+        "Whitespace / PPL MRC templates"
+       ]
+      },
+      {
+       "tool_type": "Document management and e-signature",
+       "example_vendors": [
+        "iManage",
+        "DocuSign",
+        "Microsoft SharePoint"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "LLM contract review and clause comparison (year-on-year wording drift, coverage gaps)",
+       "example_vendors": [
+        "Nomad Data (Doc Chat)",
+        "Sirion (Eigen Technologies)",
+        "Luminance",
+        "Microsoft 365 Copilot"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Wording ambiguities only surface after a big loss, which leads to disputes",
+      "Clauses drift year to year without anyone noticing",
+      "Manual re-keying from slip to admin system",
+      "Late signing and documentation"
+     ]
+    },
+    {
+     "n": 8,
+     "name": "Reinsurance administration and accounting",
+     "what_happens": "Technical accountants work out cessions (which policies and claims fall into which treaty) and issue statements. They process bordereaux (periodic premium and claim listings, usually spreadsheets), settle balances and track reinsurer credit ratings and collateral (trust funds, letters of credit), which in the US determines statutory credit for reinsurance (Schedule F). They also report under IFRS 17, US GAAP and statutory rules. The admin system connects policy, claims and the general ledger.",
+     "non_ai_tools": [
+      {
+       "tool_type": "P&C reinsurance administration systems",
+       "example_vendors": [
+        "SAP FS-RI",
+        "Sapiens ReinsurancePro / ReinsuranceMaster",
+        "Verisk Specialty Business Solutions (ex-Sequel)",
+        "Duck Creek Reinsurance Management",
+        "Guidewire"
+       ]
+      },
+      {
+       "tool_type": "Life reinsurance administration",
+       "example_vendors": [
+        "TAI",
+        "Sapiens",
+        "SAP FS-RI"
+       ]
+      },
+      {
+       "tool_type": "Accounting messaging and market settlement",
+       "example_vendors": [
+        "ACORD / Ruschlikon standards",
+        "Velonetic (London market processing)",
+        "Whitespace"
+       ]
+      },
+      {
+       "tool_type": "General ledger, IFRS 17 sub-ledger and RPA (robotic process automation)",
+       "example_vendors": [
+        "SAP",
+        "Oracle",
+        "Aptitude Software",
+        "UiPath"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI extraction and validation of bordereaux and technical accounts against treaty terms",
+       "example_vendors": [
+        "Nomad Data",
+        "AI Insurance",
+        "V7 Go",
+        "Quantemplate"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Bordereaux arrive in dozens of formats",
+      "Reconciliation breaks between cedent, broker and reinsurer",
+      "Legacy or mainframe admin systems and spreadsheet workarounds",
+      "IFRS 17 complexity",
+      "Disputed or unpaid recoverables"
+     ]
+    },
+    {
+     "n": 9,
+     "name": "Event response, claims and recoveries",
+     "what_happens": "Before and after a disaster, modellers produce early loss estimates from forecast tracks, vendor event response and industry loss indices, while satellite and aerial imagery maps the damage. Claims teams add up losses per event, notify reinsurers and collect recoveries. What they learn feeds model calibration, the next renewal and capital, which takes the loop back to step 1.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Industry loss and event-response estimates",
+       "example_vendors": [
+        "Verisk PCS",
+        "PERILS AG",
+        "Karen Clark & Co",
+        "Moody's RMS Event Response",
+        "Verisk ALERT"
+       ]
+      },
+      {
+       "tool_type": "Claims systems",
+       "example_vendors": [
+        "Guidewire ClaimCenter",
+        "Duck Creek Claims",
+        "Sapiens"
+       ]
+      },
+      {
+       "tool_type": "Aerial and satellite imagery",
+       "example_vendors": [
+        "Nearmap",
+        "Vexcel",
+        "EagleView",
+        "Vantor (formerly Maxar Intelligence)"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI damage assessment from satellite and aerial imagery",
+       "example_vendors": [
+        "ICEYE",
+        "McKenzie Intelligence Services",
+        "CAPE Analytics (Moody's)",
+        "Nearmap AI"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "AI weather-forecast models used for pre-landfall loss estimates and live cat trading",
+       "example_vendors": [
+        "Google DeepMind (Weather Lab cyclone model)",
+        "ECMWF AIFS"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "AI matching of claims to treaties to find missed recoveries",
+       "example_vendors": [
+        "Nomad Data",
+        "AI Insurance"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Early estimates are highly uncertain",
+      "Event-definition (hours clause) disputes",
+      "Loss creep: estimates keep rising for months",
+      "Slow collections and reinsurer credit risk"
+     ]
+    }
+   ],
+   "systems_of_record": [
+    "Reinsurance administration system (SAP FS-RI, Sapiens, Verisk SBS / Sequel, Duck Creek, TAI for life)",
+    "Policy and claims administration (Guidewire, Duck Creek, Sapiens)",
+    "Cat-model platform and exposure databases (Moody's Intelligent Risk Platform / RiskLink EDM, Verisk Touchstone / Synergy Studio, Oasis)",
+    "Economic capital model (WTW Igloo, Aon ReMetrica, Guy Carpenter MetaRisk, Moody's RiskIntegrity)",
+    "General ledger and IFRS 17 sub-ledger (SAP, Oracle)",
+    "Electronic placement and contract record (Whitespace, PPL MRC)",
+    "Collateral trust accounts and ILS deal documents (trustee banks)"
+   ],
+   "data_inputs": [
+    "SOVs (schedules of values) and policy-level exposure data",
+    "Loss history and loss development triangles",
+    "Premium and claims bordereaux",
+    "Vendor cat-model event sets and hazard data",
+    "Economic scenario generator outputs (rates, inflation, markets)",
+    "Reinsurance market pricing and rate-on-line data",
+    "Counterparty credit ratings (AM Best, S&P)",
+    "Industry loss indices (PCS, PERILS) and post-event satellite footprints",
+    "Treaty wordings, slips and endorsements",
+    "Regulatory and rating-agency capital rules"
+   ],
+   "adoption_facts": [
+    "2025: a record $25.6bn of cat bonds issued across 122 deals, and the outstanding cat bond market ended the year at a record $61.3bn (Artemis, Jan 2026). Swiss Re counts $24.7bn of 2025 issuance.",
+    "End-2025: global reinsurer capital hit a record $785bn, with alternative (ILS) capital at $136bn, up 18% (Aon, 2026).",
+    "End-2025: dedicated reinsurance capital rose from $607bn to $663bn, and alternative capital is near 20% of the total (AM Best and Guy Carpenter, 2026).",
+    "Oct 2025: in a survey of 220+ P&C executives, 41% rated stochastic cat models the most accurate risk-prediction tool vs 20% for AI; 61% said the industry is not adapting fast enough to climate risk (ZestyAI).",
+    "Nov 2024: about 1 in 4 insurers use AI for severe convective storm risk and 18% for wildfire (ZestyAI survey).",
+    "2025: about two-thirds of 347 European insurers surveyed use generative AI, mostly still in pilots (EIOPA market-wide study, as summarised by WTW, Apr 2026).",
+    "2025: AI/ML use grew vs 2023 among 49 EMEA insurers, but GenAI/LLMs are mostly in anti-money-laundering and customer-experience models, not core risk or capital models (Deloitte EMEA Model Risk Management survey).",
+    "Dec 2024: Moody's Intelligent Risk Platform grew from 250 to 350+ customers; in 2025 it added access to 300+ Oasis models alongside 400+ Moody's RMS models (Moody's, vendor claim).",
+    "Jun 2026: Verisk made Synergy Studio, its new cloud-native cat-modelling platform, available from 15 June 2026 (previewed in Mar 2026 as bringing together 110+ cat models). Its re-engineered US hurricane model is available only on Synergy Studio, and clients are migrating in phases (Verisk press release; actuary.info).",
+    "Sep 2024: Akur8 bought Milliman's Arius P&C reserving software (about 150 clients and 1,500+ users), combining pricing and reserving on one platform (Reinsurance News).",
+    "Vendor claim: more than 90% of the top-ceding North American life insurers use TAI for life reinsurance administration (SourceForge listing, undated).",
+    "2025: reinsurance software market estimated at $3.8bn, growing about 9.6% a year to 2034 (single research firm, cited by Guideflow; treat as an estimate)."
+   ],
+   "lines_of_business_notes": "P&C personal: property cat risk dominates (Florida hurricane, California wildfire). Mostly cat XL bought at the 6/1 and 1/1 renewals, plus state backstops (e.g. the Florida Hurricane Catastrophe Fund); the largest users of cat bonds. P&C commercial/specialty: per-risk XL plus facultative for large single risks (energy, aviation, marine), often placed at Lloyd's. Cyber is a growing treaty and cat-bond class, modelled with specialist cyber cat models. Casualty quota shares are long-tail (claims paid over many years) and exposed to social inflation. SOV data quality is the main headache. Life & annuity: mortality/longevity reinsurance (YRT = yearly renewable term, coinsurance) and asset-intensive deals, often via Bermuda vehicles. Admin runs on TAI or SAP; capital on Prophet or AXIS; cat models matter little apart from pandemic. Health: smaller; mainly HMO/provider excess-of-loss reinsurance and reinsurance of the carriers that write medical stop-loss for self-funded employer plans (the stop-loss policy itself is primary insurance). Reinsurance: reinsurers run the same cat and capital models from the selling side, buy retrocession (reinsurance for reinsurers), sponsor sidecars and manage third-party ILS funds. (Line-of-business detail draws on general domain knowledge, unsourced.)",
+   "sources": [
+    "https://www.artemis.bm/news/catastrophe-bond-market-records-that-were-broken-in-2025/",
+    "https://www.artemis.bm/news/catastrophe-bond-market-records-2025/",
+    "https://www.artemis.bm/news/alternative-ils-reinsurance-capital-grew-18-to-136bn-in-2025-aon/",
+    "https://www.reinsurancene.ws/new-highs-for-traditional-alternative-takes-global-reinsurer-capital-to-record-785bn-aon/",
+    "https://www.reinsurancene.ws/reinsurance-capital-hit-record-663bn-in-2025-as-cat-risk-budgets-fall-am-best-and-guy-carpenter/",
+    "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/alternative-capital-nears-20-of-global-reinsurance-guy-carpenter-says-575050.aspx",
+    "https://www.ajg.com/gallagherre/news-and-insights/reinsurance-market-report-results-for-full-year-2025/",
+    "https://www.reinsurancene.ws/most-insurance-leaders-say-industry-isnt-adapting-fast-enough-to-climate-risk-zestyai/",
+    "https://www.reinsurancene.ws/ai-adoption-in-insurance-grows-amid-rising-extreme-weather-risks-zestyai/",
+    "https://www.wtwco.com/en-cm/insights/2026/04/the-impact-of-generative-ai-on-insurance-analytics-8-perspectives-from-eiopas-market-wide-study",
+    "https://www.deloitte.com/content/dam/assets-zone2/dk/en/docs/generic/2025/2025-emea-model-risk-management-insurers.pdf",
+    "https://www.insurancebusinessmag.com/reinsurance/news/breaking-news/ai-adoption-soars-in-reinsurance--but-governance-still-lags-553565.aspx",
+    "https://www.genevaassociation.org/sites/default/files/2025-10/gen_ai_report_0110.pdf",
+    "https://www.moodys.com/web/en/us/insights/insurance/enhancing-model-choice-operational-efficiency-with-moodys-intelligent-risk-platform-oasis-saas.html",
+    "https://www.moodys.com/web/en/us/insights/insurance/reflecting-on-2024-key-successes-moodys-intelligent-risk-platform.html",
+    "https://www.moodys.com/web/en/us/insights/insurance/the-next-chapter-of-insurance-risk-analytics-building-an-intent-driven-platform-for-the-agentic-era.html",
+    "https://actuary.info/insights/verisk-synergy-studio-cat-modeling-cloud",
+    "https://www.verisk.com/company/newsroom/verisk-redefines-u.s.-hurricane-risk-modeling-with-reengineered-tropical-cyclone-model-delivered-on-its-new-synergy-studio-platform/",
+    "https://www.reinsurancene.ws/akur8-enhances-its-actuarial-capabilities-through-arius-acquisition/",
+    "https://www.businesswire.com/news/home/20251001760322/en/Vantor-Rebrands-from-Maxar-Intelligence-Unveils-AI-Powered-Platform",
+    "https://www.verisk.com/newsroom/verisk-names-tim-rayner-president-of-specialty-business-solutions/",
+    "https://www.guideflow.com/blog/reinsurance-software",
+    "https://sourceforge.net/software/product/TAI",
+    "https://www.sourceforge.net/software/product/Verisk-Sequel",
+    "https://sourceforge.net/software/product/TreatyIQ/",
+    "https://www.v7labs.com/blog/best-reinsurance-software-automation-platforms",
+    "https://www.nomad-data.com/doc-chat/automated-treaty-review-using-ai-to-analyze-facultative-and-treaty-reinsurance-contracts-in-minutes-reinsurance-analyst-c8cdb",
+    "https://aiinsurance.io/use-cases/reinsurance-software",
+    "https://web3.arxiv.org/pdf/2511.08082",
+    "https://milliman.com/en-gb/insurance/capital-management",
+    "https://www.sas.com/en_ie/software/solution-for-solvency-ii.html",
+    "https://www.celent.com/insights/374437282",
+    "NOTE: the session's network policy blocked page fetches for en.wikipedia.org, artemis.bm, insurancebusinessmag.com and v7labs.com, so no full pages were read. The facts above come from the 7 web-search result summaries. Process steps, jargon definitions, the treaty renewal calendar and many vendor examples (e.g. SAP FS-RI, Igloo, ReMetrica, Reask, Kettle, Archipelago, ICEYE, Whitespace, Velonetic) come from the author's own domain knowledge and are not tied to a source here.",
+    "REVIEWER NOTE: the Akur8/Arius, Maxar-to-Vantor and Verisk Synergy Studio launch corrections were confirmed by web search (Sep 2024, Oct 2025 and Jun 2026 respectively). Search also found no sign that Verisk has sold Specialty Business Solutions (ex-Sequel). The reviewer's page fetches were blocked (actuary.info and vendor sites). These additions come from reviewer domain knowledge and are not tied to a source here: Betterview as part of Nearmap; CyberCube, Tremor and Descartes Underwriting; ECMWF AIFS and Google DeepMind's cyclone model; Guy Carpenter MetaRisk as a DFA platform; and the FOT/signing-down, SPV and Schedule F wording."
+   ]
+  },
+  {
+   "id": "finance_compliance",
+   "name": "Finance, actuarial reserving, risk & compliance",
+   "summary": "This is the insurer's back office. It estimates how much the company will owe on claims and policies it has already sold (reserves, usually the largest liability on the balance sheet), closes the books, plans and forecasts results, and reports the same results under several accounting rulebooks (IFRS 17, US GAAP, statutory). It also shows regulators it holds enough capital, keeps the company inside consumer-protection law, and proves its numbers to internal and external auditors. It matters because a 1-2% change in reserve estimates can swing reported profit sharply, and capital ratios decide whether a regulator lets the insurer keep writing business.",
+   "roles": [
+    "CFO (chief financial officer) and Controller: own the close and the external reports",
+    "Chief Actuary / Appointed Actuary: in the US, signs the annual Statement of Actuarial Opinion (SAO) saying reserves are adequate (P&C); life insurers file an actuarial opinion and memorandum",
+    "Reserving actuaries (P&C) and valuation actuaries (life): build reserve estimates",
+    "Financial / statutory reporting accountants: prepare GAAP, IFRS 17 and NAIC filings",
+    "FP&A (financial planning and analysis) team: plans, forecasts and variance analysis",
+    "Investment accountants and ALM (asset-liability management) team",
+    "Tax analysts: premium tax and income tax provision",
+    "CRO (chief risk officer) and ERM (enterprise risk management) team: capital models and ORSA",
+    "Chief Compliance Officer and market-conduct / regulatory compliance analysts",
+    "Model risk management (MRM) / model validation team, AI governance lead",
+    "SOX / internal-controls team and internal audit, plus outside auditors and consulting actuaries (Big 4, Milliman, WTW, Oliver Wyman)"
+   ],
+   "kpis": [
+    "Prior-year reserve development: how much past reserve estimates had to be raised (adverse) or released (favorable)",
+    "Days to close (time to finish the monthly or quarterly books)",
+    "Loss ratio / combined ratio (P&C): claims plus expenses as a % of earned premium",
+    "CSM (contractual service margin) balance and release: unearned profit under IFRS 17",
+    "Capital ratios: NAIC RBC (risk-based capital) ratio in the US, SCR coverage ratio under Solvency II (EU) / Solvency UK",
+    "Forecast accuracy: actual results versus plan and latest forecast",
+    "Filing timeliness and accuracy: late filings, restatements, audit adjustments",
+    "Internal-control deficiencies (SOX / NAIC Model Audit Rule material weaknesses and significant deficiencies)",
+    "Regulatory findings and fines from market-conduct exams; NAIC complaint index",
+    "Model validation backlog and the number of models flagged high-risk",
+    "Finance cost as % of premium; net investment yield"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "name": "Gather and reconcile source data",
+     "what_happens": "Finance and actuarial teams pull data from operational systems into a warehouse and an insurance subledger (a detailed accounting book that sits below the general ledger). The data covers written and earned premium (written is what was charged; earned is the share of the coverage period already elapsed), claim payments, case reserves (the adjuster's estimate for each open claim), reinsurance cessions (risk passed to reinsurers) and expenses. The totals are then reconciled back to the source systems.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Insurance accounting subledger",
+       "example_vendors": [
+        "Aptitude Software (Accounting Hub / Fynapse)",
+        "SAP FPSL (Financial Products Subledger)",
+        "Oracle Financial Services insurance accounting",
+        "FIS Insurance Accounting Suite"
+       ]
+      },
+      {
+       "tool_type": "Data warehouse / lakehouse and ETL (extract-transform-load)",
+       "example_vendors": [
+        "Snowflake",
+        "Databricks",
+        "Microsoft Azure / Fabric",
+        "Informatica (now part of Salesforce)"
+       ]
+      },
+      {
+       "tool_type": "Spreadsheets, end-user computing and self-service data prep",
+       "example_vendors": [
+        "Microsoft Excel",
+        "Alteryx"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML data-quality and anomaly detection on finance feeds",
+       "example_vendors": [
+        "Informatica CLAIRE (Informatica now part of Salesforce)",
+        "Databricks",
+        "Ataccama",
+        "Anomalo"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Intelligent document processing (IDP) for bordereaux (periodic spreadsheet reports from MGAs/coverholders and cedants)",
+       "example_vendors": [
+        "Cytora (acquired by Applied Systems, 2025)",
+        "Hyperscience",
+        "Instabase",
+        "Sirion (formerly Eigen Technologies, acquired 2024)"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Dozens of legacy policy systems left over from acquisitions",
+      "Actuarial and accounting data sit at different levels of detail",
+      "Manual Excel bridges between systems",
+      "Third-party and reinsurance data arrive late and messy"
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Actuarial reserving and valuation",
+     "what_happens": "In P&C, actuaries arrange claims into loss development triangles (a grid of how each accident year's claims grow over time). Methods such as chain-ladder and Bornhuetter-Ferguson then estimate IBNR (incurred but not reported: claims that have happened but are not yet known or fully valued). Health insurers set IBNR mainly with completion factors. In life and annuity, cash-flow projection models value future obligations using mortality, lapse and interest-rate assumptions. US life companies also follow principle-based reserving: VM-20 for life insurance, VM-21 for variable annuities, and VM-22 for non-variable annuities (effective 2026 with a phase-in to 2029). A reserving committee picks the booked figure. Each year the appointed actuary signs the SAO (P&C) or the actuarial opinion and memorandum (life).",
+     "non_ai_tools": [
+      {
+       "tool_type": "P&C reserving software",
+       "example_vendors": [
+        "WTW ResQ",
+        "Arius (Akur8, acquired from Milliman 2024)",
+        "Insureware ICRFS-Plus",
+        "LCP InsurSight",
+        "open-source chainladder (Python/R)"
+       ]
+      },
+      {
+       "tool_type": "Life/annuity actuarial projection platforms",
+       "example_vendors": [
+        "Moody's AXIS",
+        "FIS Prophet",
+        "WTW RiskAgility FM",
+        "Milliman MG-ALFA / Integrate",
+        "Aon PathWise",
+        "Slope Software"
+       ]
+      },
+      {
+       "tool_type": "Distributed computing for model runs",
+       "example_vendors": [
+        "Microsoft Azure",
+        "AWS",
+        "Milliman Integrate cloud"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "Machine-learning-assisted reserving (auto method selection, early warning of reserve deterioration)",
+       "example_vendors": [
+        "WTW ResQ Machine-led Reserving (launched late 2024)",
+        "LCP InsurSight",
+        "Akur8 (combining Arius reserving with its ML pricing engine)",
+        "DataRobot"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "GenAI coding and documentation copilots for actuarial models",
+       "example_vendors": [
+        "Microsoft 365 Copilot",
+        "GitHub Copilot",
+        "ChatGPT Enterprise"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Model runs take hours to days, which squeezes close timelines",
+      "Heavy judgment in assumption-setting is hard to audit",
+      "Long-tail lines (liability, workers' comp) take years to settle",
+      "ML reserving is still treated as experimental by many actuaries (CAS, 2025)"
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Investment accounting and ALM",
+     "what_happens": "Insurers invest the float (premium held until claims are paid). Investment accountants record holdings, income and credit-loss allowances (CECL in US GAAP, the current expected credit loss model). They also prepare NAIC Schedule D (the bond listing in the statutory statement) and track NAIC designations (credit grades that drive capital charges). The ALM team checks that asset cash flows match liability cash flows across economic scenarios.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Insurance investment accounting platforms",
+       "example_vendors": [
+        "Clearwater Analytics",
+        "SS&C (Singularity / PAM)",
+        "BlackRock Aladdin",
+        "SimCorp (Deutsche Börse)",
+        "FIS Investment Accounting Manager"
+       ]
+      },
+      {
+       "tool_type": "Economic scenario generators (ESG) and ALM models",
+       "example_vendors": [
+        "Moody's Scenario Generator",
+        "Conning GEMS",
+        "Ortec Finance",
+        "Milliman",
+        "WTW"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "GenAI copilots inside investment platforms (portfolio Q&A, reporting)",
+       "example_vendors": [
+        "BlackRock Aladdin Copilot",
+        "Clearwater (CWAN GenAI)"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Document extraction for private and alternative investments (capital calls, statements)",
+       "example_vendors": [
+        "Canoe Intelligence",
+        "Clearwater",
+        "Instabase"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Growing private-credit allocations are hard to price and to classify for capital",
+      "Holdings must be reported under several bases (GAAP, statutory, IFRS 9)",
+      "Investment data has to be reconciled with custodians and outside managers"
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Financial close and consolidation",
+     "what_happens": "Each month or quarter, accountants post reserve, investment and reinsurance journal entries, reconcile balance-sheet accounts, eliminate intercompany balances and consolidate many legal entities. They then produce management reports with explanations for variances against plan. Reinsurance accounting (ceded premium, recoveries) is a large sub-process of its own.",
+     "non_ai_tools": [
+      {
+       "tool_type": "ERP / general ledger",
+       "example_vendors": [
+        "SAP S/4HANA",
+        "Oracle Fusion Cloud ERP",
+        "Workday Financials",
+        "Microsoft Dynamics 365"
+       ]
+      },
+      {
+       "tool_type": "Close management and account reconciliation",
+       "example_vendors": [
+        "BlackLine",
+        "Trintech (Cadency)",
+        "FloQast",
+        "Oracle ARCS"
+       ]
+      },
+      {
+       "tool_type": "Consolidation and CPM (corporate performance management)",
+       "example_vendors": [
+        "OneStream",
+        "Oracle FCCS",
+        "CCH Tagetik (Wolters Kluwer)",
+        "SAP S/4HANA Group Reporting"
+       ]
+      },
+      {
+       "tool_type": "Reinsurance administration and accounting",
+       "example_vendors": [
+        "SAP FS-RI",
+        "Sapiens ReinsurancePro"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI transaction matching and anomaly flagging in reconciliations",
+       "example_vendors": [
+        "BlackLine",
+        "Trintech",
+        "FloQast",
+        "Oracle"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "GenAI finance assistants and agents (variance commentary, journal-entry prep)",
+       "example_vendors": [
+        "Microsoft 365 Copilot finance agents (formerly Copilot for Finance)",
+        "SAP Joule",
+        "Oracle AI agents",
+        "Workday Illuminate agents"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "AI invoice capture and AP (accounts payable) automation",
+       "example_vendors": [
+        "Coupa",
+        "Basware",
+        "SAP Concur",
+        "Tipalti"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Close waits on actuarial results (reserves are the last big number)",
+      "Many manual top-side adjustments and Excel reconciliations",
+      "Many legal entities and currencies",
+      "SOX (Sarbanes-Oxley) controls documentation load"
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Planning, forecasting and performance management",
+     "what_happens": "The FP&A team builds the annual plan and rolling forecasts of premium, losses, expenses, reinsurance cost, investment income and capital. It compares closed actuals with plan and forecast and explains the gaps to management and the board. The plan feeds capital planning, ORSA projections, rating-agency discussions and reinsurance and catastrophe budgets.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Planning, budgeting and forecasting (CPM / FP&A) platforms",
+       "example_vendors": [
+        "Anaplan",
+        "Workday Adaptive Planning",
+        "Oracle EPM Planning",
+        "OneStream",
+        "Board"
+       ]
+      },
+      {
+       "tool_type": "Spreadsheets and BI dashboards",
+       "example_vendors": [
+        "Microsoft Excel",
+        "Microsoft Power BI",
+        "Tableau"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML forecasting and GenAI planning assistants (driver-based forecasts, scenario Q&A, variance narratives)",
+       "example_vendors": [
+        "Anaplan PlanIQ / CoPlanner",
+        "OneStream SensibleAI",
+        "Workday Illuminate",
+        "Pigment"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Plans are often built bottom-up in spreadsheets by line and region",
+      "Loss-ratio and reserve assumptions in the plan drift away from the actuarial view",
+      "Catastrophe and reserve volatility make forecasts unreliable",
+      "Frequent reforecasts compete with the close for the same people"
+     ]
+    },
+    {
+     "n": 6,
+     "name": "Multi-GAAP reporting: IFRS 17, US GAAP LDTI, statutory",
+     "what_happens": "The same economics are reported under several rulebooks. IFRS 17 is the global standard, used in most non-US markets and effective 2023. It groups contracts into portfolios, profitability groups and annual cohorts and tracks the CSM, the unearned profit released over time. US insurers report under US GAAP instead. LDTI (long-duration targeted improvements, a US GAAP update for life and annuity) took effect in 2023 for SEC filers other than smaller reporting companies, and in 2025 for all others. P&C and other short-duration writers publish US GAAP claims-development disclosures (ASU 2015-09). US statutory accounting (SAP) is a conservative basis used by state regulators. Teams then produce disclosures, the 10-K and the annual report.",
+     "non_ai_tools": [
+      {
+       "tool_type": "IFRS 17 / LDTI calculation and reporting engines",
+       "example_vendors": [
+        "SAP FPSL",
+        "Moody's RiskIntegrity IFRS 17",
+        "SAS Solution for IFRS 17 / LDTI",
+        "Oracle IFRS 17",
+        "FIS Prophet (IFRS 17 / LDTI calculations)",
+        "WTW Unify",
+        "Aptitude"
+       ]
+      },
+      {
+       "tool_type": "Disclosure management and financial reporting",
+       "example_vendors": [
+        "Workiva",
+        "Donnelley Financial (ActiveDisclosure)",
+        "CCH Tagetik",
+        "insightsoftware (Certent)"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "GenAI drafting and tie-out of disclosures and narrative reports",
+       "example_vendors": [
+        "Workiva AI",
+        "Donnelley Financial",
+        "Microsoft 365 Copilot"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Three or more sets of books for one business",
+      "IFRS 17 projects took years and large budgets; the actuarial-to-finance handoff is still fragile",
+      "Results are hard to explain to investors (CSM, cohorts)",
+      "The audit trail must run from model output to the journal entry"
+     ]
+    },
+    {
+     "n": 7,
+     "name": "Capital, solvency and regulatory financial filings",
+     "what_happens": "In the US, insurers file NAIC quarterly and annual statements (standard regulatory financial statements sent to the NAIC and each state). They calculate RBC, submit an ORSA (own risk and solvency assessment: a self-assessment of risk and capital), and groups file the NAIC Group Capital Calculation. In the EU, Solvency II requires an SCR (solvency capital requirement) under the standard formula or an approved internal model. It also requires QRTs (quantitative reporting templates) filed in XBRL (a machine-readable reporting format) and a public SFCR (solvency and financial condition report). Since end-2024 the UK runs its own version, Solvency UK. Other regimes include Bermuda's BSCR, Japan's new economic-value solvency ratio (from fiscal 2025) and the IAIS Insurance Capital Standard for internationally active groups (adopted Dec 2024). Capital models also feed reinsurance purchasing and rating agencies (e.g., AM Best BCAR).",
+     "non_ai_tools": [
+      {
+       "tool_type": "NAIC statutory statement software (NAIC-approved vendors)",
+       "example_vendors": [
+        "Sovos Statutory Reporting (formerly Wings; Sovos also absorbed Booke & Company)",
+        "Financial Software Innovations (FSI)",
+        "AM Best"
+       ]
+      },
+      {
+       "tool_type": "Solvency II / Solvency UK QRT and XBRL reporting",
+       "example_vendors": [
+        "Regnology (formerly BearingPoint RegTech; Abacus)",
+        "Nasdaq AxiomSL",
+        "Milliman VEGA",
+        "SAS Solution for Solvency II",
+        "Broadridge",
+        "Workiva"
+       ]
+      },
+      {
+       "tool_type": "Economic capital and catastrophe models",
+       "example_vendors": [
+        "WTW Igloo",
+        "Aon ReMetrica",
+        "Moody's (incl. RMS cat models)",
+        "Verisk Extreme Event Solutions (formerly AIR Worldwide)",
+        "Karen Clark & Company (KCC)",
+        "Milliman"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "GenAI regulatory Q&A and drafting of ORSA/SFCR narratives",
+       "example_vendors": [
+        "Microsoft 365 Copilot",
+        "Workiva AI"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Hundreds of templates with strict validation rules and deadlines",
+      "Internal models need regulator approval and ongoing validation",
+      "Each country adds its own templates",
+      "Capital figures depend on long chains of actuarial runs"
+     ]
+    },
+    {
+     "n": 8,
+     "name": "Premium tax and income tax",
+     "what_happens": "Insurers pay state premium tax, a tax on premiums written, commonly around 1.5-3% with outliers above and below. In many states it replaces state corporate income tax; in others it comes on top. Tax teams file in every state, pay quarterly estimates and compute retaliatory tax: if an out-of-state insurer's home state would tax a comparable insurer more heavily, the host state charges the difference. They also handle guaranty-fund assessments and fire-marshal and municipal taxes. Surplus lines taxes are usually remitted by the surplus lines broker. The income tax provision is computed during the quarterly close, before external reports are final. It follows insurance-specific rules such as discounted loss reserves for tax, plus newer regimes: the US 15% corporate alternative minimum tax (from 2023), the OECD Pillar Two global minimum tax (from 2024) and Bermuda's 15% corporate income tax (from 2025).",
+     "non_ai_tools": [
+      {
+       "tool_type": "Premium tax compliance software",
+       "example_vendors": [
+        "Sovos (premium tax)",
+        "TriTech Premium Pro",
+        "NAIC OPTins (filing portal)"
+       ]
+      },
+      {
+       "tool_type": "Income tax provision and returns",
+       "example_vendors": [
+        "CSC Corptax for Insurance",
+        "Thomson Reuters ONESOURCE / GoSystem Tax RS",
+        "Wolters Kluwer CCH",
+        "insightsoftware Longview Tax"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI tax research and memo assistants",
+       "example_vendors": [
+        "Thomson Reuters CoCounsel",
+        "Bloomberg Tax AI",
+        "Wolters Kluwer CCH AnswerConnect",
+        "Blue J"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "50+ jurisdictions with different forms, rates and credits",
+      "Retaliatory tax math is complex",
+      "Many municipal taxes (e.g., Kentucky, Louisiana)",
+      "Data must tie to the statutory statement",
+      "Pillar Two and Bermuda CIT add new global-minimum-tax data and calculations"
+     ]
+    },
+    {
+     "n": 9,
+     "name": "Regulatory compliance and market conduct",
+     "what_happens": "Market conduct means how the insurer treats consumers. Compliance teams handle rate and form filings through SERFF (the NAIC's electronic filing system), producer (agent) licensing and appointments, and advertising review. They also handle complaints, claims-timeliness rules, annuity suitability and best-interest rules (NAIC Model #275), privacy and cybersecurity rules (e.g., NY DFS Part 500), and sanctions/AML screening (anti-money laundering, mainly for life and annuity). They answer state market-conduct exams and file the MCAS (Market Conduct Annual Statement).",
+     "non_ai_tools": [
+      {
+       "tool_type": "GRC (governance, risk and compliance) platforms",
+       "example_vendors": [
+        "Archer",
+        "ServiceNow IRM",
+        "MetricStream",
+        "IBM OpenPages",
+        "Diligent"
+       ]
+      },
+      {
+       "tool_type": "Producer licensing and compliance",
+       "example_vendors": [
+        "Vertafore Sircon",
+        "AgentSync",
+        "NIPR (National Insurance Producer Registry)"
+       ]
+      },
+      {
+       "tool_type": "Regulatory filing systems",
+       "example_vendors": [
+        "SERFF (NAIC)",
+        "NAIC MCAS portal"
+       ]
+      },
+      {
+       "tool_type": "Sanctions / AML screening",
+       "example_vendors": [
+        "LexisNexis Bridger",
+        "LSEG World-Check",
+        "Dow Jones Risk & Compliance",
+        "Moody's"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI regulatory change management / horizon scanning",
+       "example_vendors": [
+        "CUBE",
+        "Compliance.ai (Archer)",
+        "Ascent RegTech",
+        "Thomson Reuters Regulatory Intelligence"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "AI review of marketing and customer communications",
+       "example_vendors": [
+        "Saifr",
+        "Red Oak",
+        "Smarsh"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "ML name matching and entity resolution for sanctions/AML",
+       "example_vendors": [
+        "LexisNexis Risk Solutions",
+        "Quantexa",
+        "Moody's"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Rules differ by state; regulatory change never stops",
+      "Exam data requests are manual and slow to answer",
+      "Complaint data is scattered across channels",
+      "Licensing errors lead to fines"
+     ]
+    },
+    {
+     "n": 10,
+     "name": "Model risk management and AI governance",
+     "what_happens": "Teams keep an inventory of every model (actuarial, pricing, capital, AI). Each gets independent validation, change control (SOX for models that feed the financial statements) and documentation. AI governance has been added on top. The NAIC Model Bulletin (Dec 2023) asks insurers for a written AI program and oversight of third-party vendors. Colorado's SB21-169 regulations require testing of life insurers' use of external consumer data for unfair discrimination and are being extended to auto and health. NY DFS issued Circular Letter 7 in 2024. The EU AI Act treats life and health pricing and risk-assessment AI as high-risk. A May 2026 provisional EU 'Digital Omnibus' deal moves those obligations from Aug 2026 to Dec 2027.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Model inventory and model risk management (MRM) platforms",
+       "example_vendors": [
+        "SAS Model Risk Management",
+        "IBM OpenPages MRG",
+        "ServiceNow",
+        "Archer",
+        "Yields.io (Chiron)"
+       ]
+      },
+      {
+       "tool_type": "Model version control and governed actuarial environments",
+       "example_vendors": [
+        "Git / GitHub",
+        "Milliman Integrate",
+        "WTW Unify",
+        "FIS Prophet"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI governance platforms (software for governing AI: inventory, risk tiering, automated monitoring, audit evidence)",
+       "example_vendors": [
+        "Monitaur",
+        "Credo AI",
+        "IBM watsonx.governance",
+        "ModelOp",
+        "Holistic AI",
+        "ValidMind"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Bias / unfair-discrimination testing tools",
+       "example_vendors": [
+        "Solas AI",
+        "Monitaur",
+        "Holistic AI"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Model inventories are incomplete; EUC (end-user computing) spreadsheets behave like hidden models",
+      "Vendor AI is a black box but still must be governed",
+      "Rules differ across states and countries",
+      "Validation capacity cannot keep up with the number of new GenAI use cases"
+     ]
+    },
+    {
+     "n": 11,
+     "name": "Internal controls (SOX / NAIC MAR), internal and external audit",
+     "what_happens": "SEC-registered insurers test and certify internal control over financial reporting under SOX 404. The NAIC Model Audit Rule (MAR) requires audited statutory statements and audit committees, plus a management report on internal controls for insurers with roughly US$500m+ of premium. The controls team documents and tests key controls each year. Internal audit reviews processes, and the external auditor (usually a Big 4 firm, with its own actuaries) audits the financial statements. Reserves are typically the top critical audit matter.",
+     "non_ai_tools": [
+      {
+       "tool_type": "SOX / controls management and audit management platforms",
+       "example_vendors": [
+        "AuditBoard",
+        "Workiva",
+        "Archer",
+        "ServiceNow IRM",
+        "Diligent (HighBond)"
+       ]
+      },
+      {
+       "tool_type": "Audit evidence and data analytics",
+       "example_vendors": [
+        "DataSnipper",
+        "Microsoft Excel",
+        "Alteryx"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI-assisted controls testing, evidence matching and audit workpaper drafting",
+       "example_vendors": [
+        "AuditBoard AI",
+        "DataSnipper",
+        "Workiva AI",
+        "Big 4 GenAI audit platforms (KPMG Clara, EY Helix / EY.ai, Deloitte Omnia, PwC Aura)"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Control testing still relies on manual sampling and screenshots",
+      "Evidence is spread across many systems and spreadsheets",
+      "Reserve and model controls are judgment-heavy and hard to test",
+      "Two overlapping regimes (SOX and MAR) for many US groups"
+     ]
+    }
+   ],
+   "systems_of_record": [
+    "General ledger / ERP (SAP S/4HANA, Oracle Fusion, Workday)",
+    "Insurance accounting subledger (Aptitude, SAP FPSL, Oracle, FIS)",
+    "Actuarial modeling platforms (Moody's AXIS, FIS Prophet, WTW ResQ/RiskAgility, Arius)",
+    "Investment accounting system (Clearwater, SS&C, BlackRock Aladdin, SimCorp)",
+    "Planning / CPM platform (Anaplan, Workday Adaptive Planning, OneStream)",
+    "Statutory statement software plus NAIC electronic filing (Sovos, FSI)",
+    "IFRS 17 / LDTI engine and disclosure platform (SAP FPSL, Moody's, SAS, Workiva)",
+    "GRC platform, SOX controls platform and model inventory (Archer, ServiceNow, MetricStream, AuditBoard)",
+    "SERFF for rate and form filings",
+    "Finance data warehouse (Snowflake, Databricks)"
+   ],
+   "data_inputs": [
+    "Premium written and earned, by policy and line, from policy administration systems",
+    "Claim payments, case reserves and claim counts (the raw material for loss triangles)",
+    "Reinsurance treaties, cessions, recoveries and cedant bordereaux",
+    "Actuarial assumptions: mortality, morbidity, lapse, expenses, discount rates",
+    "Economic scenarios and market data (yield curves, spreads, equity paths)",
+    "Investment holdings, transactions and custodian statements",
+    "GL trial balances, expense allocations, intercompany data",
+    "Plans, budgets and forecasts by line, region and legal entity",
+    "Regulatory templates and taxonomies (NAIC annual statement blanks, EIOPA XBRL taxonomy)",
+    "Complaints, licensing, filing and exam data for market conduct",
+    "Model inventory metadata, validation results, AI use-case registers",
+    "Control matrices, test results and audit evidence"
+   ],
+   "adoption_facts": [
+    "2025, Gartner: 59% of CFOs and senior finance leaders (cross-industry, n=183) say their teams use AI; knowledge management (49%) and AP automation (37%) lead the use cases.",
+    "2025, NAIC: 84% of health insurers (93 companies surveyed Nov 2024-Jan 2025) use AI/ML in some capacity; nearly one-third do not regularly test models for bias.",
+    "2025, Quarles / S&P Global / Fenwick: about 24 US jurisdictions had adopted the NAIC Model Bulletin on insurers' use of AI systems (issued Dec 2023), with more added late 2025 (e.g., Hawaii, Dec 2025).",
+    "Early 2025, IFoA GenAI Working Party: Microsoft Copilot is the main GenAI tool allowed in actuarial workplaces, cited by 63% of UK actuarial respondents.",
+    "2025, KPMG Canada GenAI survey: insurers lead financial services in advanced GenAI adoption; 30% report full integration across core operations.",
+    "2026, Grant Thornton AI Impact Survey: 38% of insurance leaders named finance and accounting as the function most in need of more AI focus.",
+    "Late 2024, WTW: launched ResQ Machine-led Reserving. A 2025 CAS (Casualty Actuarial Society) article still described ML reserving as experimental but gaining adopters.",
+    "Spring 2026, SOA Member AI Survey (964 actuaries): reported AI adoption among actuaries rose substantially compared with the inaugural Summer 2025 survey.",
+    "Vendor consolidation: Akur8 bought the Arius reserving software from Milliman (Sept 2024) to combine ML pricing and reserving; Sirion bought IDP vendor Eigen Technologies (June 2024); Applied Systems bought GenAI intake vendor Cytora (Sept 2025).",
+    "7 May 2026, EU: Parliament and Council reached a provisional Digital Omnibus deal delaying AI Act obligations for stand-alone (Annex III) high-risk systems, which include life/health insurance pricing and risk assessment, from 2 Aug 2026 to 2 Dec 2027 (formal adoption to be confirmed).",
+    "Regulatory timelines (author knowledge, not separately sourced): IFRS 17 effective Jan 2023; LDTI effective 2023 for SEC filers other than smaller reporting companies and 2025 for others; NY DFS Circular Letter 7 on AI in underwriting and pricing issued July 2024; Solvency UK replaced Solvency II in the UK from 31 Dec 2024; VM-22 principle-based reserving for non-variable annuities effective 2026 with a three-year phase-in."
+   ],
+   "lines_of_business_notes": "P&C personal: short-tail, high-volume lines; reserves come mostly from triangles, so ML reserving and automation fit best. P&C commercial/specialty: long-tail lines (liability, workers' comp, E&S) with volatile reserves and a lot of judgment; Lloyd's/London market adds its own reporting and depends heavily on bordereaux. Life & annuity: the heaviest actuarial modeling (AXIS/Prophet, VM-20/21/22); hardest hit by LDTI and IFRS 17; ALM, investment accounting (private credit), annuity best-interest rules and AML/sanctions matter most. Health: very short-tail claims, with IBNR set by completion factors; ACA MLR (medical loss ratio) rebate reporting and NAIC health statement blanks; the highest reported AI use in NAIC surveys. Reinsurance: reserves depend on lagged cedant data; heavy Solvency II/Solvency UK, Bermuda BSCR and collateral reporting; Bermuda's 15% corporate income tax (from 2025) reshapes tax work; IFRS 17 treats reinsurance held separately; capital and cat models are central.",
+   "sources": [
+    "https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025",
+    "https://content.naic.org/article/naic-survey-reveals-majority-health-insurers-embrace-ai",
+    "https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf",
+    "https://www.quarles.com/newsroom/publications/nearly-half-of-states-have-now-adopted-naic-model-bulletin-on-insurers-use-of-ai",
+    "https://www.fenwick.com/insights/publications/tracking-the-evolution-of-ai-insurance-regulation",
+    "https://www.spglobal.com/market-intelligence/en/news-insights/articles/2025/10/naic-membership-divided-on-developing-ai-model-law-disclosure-standard-93800064",
+    "https://ifoagenai.substack.com/p/generative-ai-in-the-actuarial-profession",
+    "https://www.soa.org/resources/research-reports/2025/ai-member-survey-summer-2025/",
+    "https://www.soa.org/globalassets/assets/files/resources/research-report/2026/soa-member-ai-survey/2026-10-ai-semi-annual-survey.pdf",
+    "https://kpmg.com/ca/en/insights/2026/02/generative-ai-adoption-in-canadian-financial-services.html",
+    "https://grantthornton.com/insights/articles/insurance/2026/insurance-cfos-are-your-finance-workflows-ai-ready",
+    "https://www.pwc.com/gx/en/industries/financial-services/insurance/insurance-finance-reinvented.html",
+    "https://library.ey.com/story/ey-2026-global-insurance-cfo-study/page/1",
+    "https://www.bcg.com/publications/2023/ifrs-17-requires-new-data-technology-strategies",
+    "https://www.fisglobal.com/-/media/fisglobal/files/PDF/brochure/FIS-Insurance-Accounting-Suite-Brochure.pdf",
+    "https://www.oracle.com/financial-services/analytics/ifrs-17/ifrs-17-leader",
+    "https://wtwco.com/en-us/solutions/products/resq-machine-led-reserving",
+    "https://www.lcp.com/us/insurance-consulting/insursight",
+    "https://ar.casact.org/the-ai-moment-in-insurance-how-actuaries-are-grappling-with-the-future/",
+    "https://www.risk.net/asset-management/insurance/2434406/best-regulatory-reporting-software-bearingpoint",
+    "https://ae.milliman.com/Products/VEGA",
+    "https://www.broadridge.com/campaign/a-comprehensive-and-flexible-solution-for-solvency-ii-reporting",
+    "https://sovos.com/taxapedia/solutions/statutory-reporting-insurance/",
+    "https://content.naic.org/industry_filing_participation_vendors.htm",
+    "https://content.naic.org/industry/optins",
+    "https://tritechsoft.com/?p=5628",
+    "https://corptax.com/insurance/",
+    "https://www.reinsurancene.ws/akur8-enhances-its-actuarial-capabilities-through-arius-acquisition/",
+    "https://www.globenewswire.com/news-release/2025/09/09/3147130/27604/en/Applied-Systems-Acquires-Cytora.html",
+    "https://techcrunch.com/2024/06/06/sirion-now-valued-around-1b-acquires-eigen-in-enterprise-ai-tooling-consolidation-play/",
+    "https://www.gibsondunn.com/eu-ai-act-omnibus-agreement-postponed-high-risk-deadlines-and-other-key-changes/",
+    "https://www.hoganlovells.com/en/publications/eu-legislators-agree-to-delay-for-highrisk-ai-rules",
+    "Method note: page fetches (WebFetch) were blocked in this environment, both in the original draft and in this review (e.g., soa.org, bcg.com, substack.com, wtwco.com, naic.org, gartner.com could not be reached). Facts therefore come from search-result summaries of the URLs above. The review confirmed four things by search: Sovos Statutory Reporting is the former Wings, the Akur8/Arius deal (Sept 2024), the Applied/Cytora (Sept 2025) and Sirion/Eigen (June 2024) deals, and the May 2026 EU AI Act omnibus deal. Process descriptions, most vendor names, vendor renames not listed above (e.g., Regnology, Verisk Extreme Event Solutions, Informatica/Salesforce) and regulatory dates not tied to a URL come from general industry knowledge and are unsourced. The ResQ Machine-led Reserving launch date and the 2025-2026 survey statistics were not re-verified."
+   ]
+  },
+  {
+   "id": "health_payer_ops",
+   "name": "Health insurance (payer) operations",
+   "summary": "Health insurers (\"payers\") take premiums from employers, individuals and governments (Medicare, Medicaid) and pay doctors, hospitals and pharmacies for their members' care. In practice the business is very large-scale transaction processing: billions of claims a year. Profit depends on two things: keeping medical costs in check and keeping admin costs low, because the law makes plans spend at least 80-85 cents of every premium dollar on care (the \"medical loss ratio\"; some states set higher floors for Medicaid plans). In the US, total health spending was about $4.9T in 2023 and roughly $5.3T in 2024 (CMS national health expenditure data, from background knowledge), so even small accuracy gains are worth billions.",
+   "roles": [
+    "Enrollment & eligibility specialist: loads member files, fixes eligibility errors",
+    "Provider network manager / contract negotiator: sets prices with hospitals and doctor groups",
+    "Credentialing specialist: checks providers' licenses and sanctions",
+    "Underwriter / product manager: quotes and prices employer groups and stop-loss, designs plan benefits",
+    "Benefit configuration analyst: turns plan documents into rules in the claims system",
+    "Claims examiner / processor: works 'pended' claims (claims the system could not pay automatically)",
+    "Utilization management (UM) nurse: reviews prior-authorization requests against clinical criteria",
+    "Medical director: the physician who must sign medical-necessity denials",
+    "Care manager (RN or social worker): coaches high-risk members",
+    "Risk adjustment coder (often a certified CRC): confirms diagnosis codes in medical charts",
+    "Payment integrity analyst / SIU investigator (special investigations unit, i.e. the fraud team)",
+    "Quality / Stars analyst: tracks HEDIS measures and Medicare Star Ratings",
+    "Member services representative: call center for benefits and claim status",
+    "Pharmacist / formulary manager: sits on the P&T (pharmacy and therapeutics) committee",
+    "Actuary / healthcare economist: prices premiums, prepares Medicare Advantage bids, estimates IBNR (incurred-but-not-reported claims)",
+    "Compliance officer: CMS, state and HIPAA rules"
+   ],
+   "kpis": [
+    "Medical loss ratio (MLR): share of premium spent on care. ACA minimum is 80% (individual/small group) or 85% (large group); Medicare Advantage also uses 85%",
+    "Admin cost PMPM (per member per month)",
+    "Auto-adjudication / first-pass rate: share of claims paid with no human touch",
+    "Claims turnaround and prompt-pay compliance (state deadlines for clean claims)",
+    "Claims payment accuracy / financial accuracy",
+    "Prior auth turnaround (CMS deadlines for MA, Medicaid and CHIP: 72h urgent / 7 days standard from 2026), auto-approval rate, overturn rate on appeal",
+    "Payment integrity savings and ROI (dollars avoided or recovered vs vendor fees)",
+    "Risk score (RAF) accuracy and RADV audit error rate",
+    "Medicare Star Rating (4+ stars earns bonus payments) and HEDIS quality scores",
+    "Member experience: CAHPS survey scores, NPS, call average handle time, first-call resolution",
+    "Provider directory accuracy and network adequacy",
+    "Pharmacy: drug cost PMPM, generic dispensing rate, rebate yield"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "name": "Network contracting & provider data",
+     "what_happens": "Before a plan is sold, the payer builds a 'network', meaning the doctors and hospitals members can use at contracted prices. It negotiates fee schedules (often set as a % of Medicare rates) or value-based contracts (shared savings or risk). It credentials providers (verifies licenses, board certification and sanctions, re-checked roughly every 3 years). It also maintains the provider directory members use.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Contract modeling & reimbursement pricing engines",
+       "example_vendors": [
+        "Cognizant TriZetto NetworX",
+        "HealthEdge Source (formerly Burgess)",
+        "Optum",
+        "Gainwell"
+       ]
+      },
+      {
+       "tool_type": "Credentialing & provider data management",
+       "example_vendors": [
+        "CAQH ProView",
+        "symplr",
+        "HealthStream (VerityStream / CredentialStream)",
+        "Availity"
+       ]
+      },
+      {
+       "tool_type": "Network adequacy / geo-access analysis",
+       "example_vendors": [
+        "Quest Analytics",
+        "Optum"
+       ]
+      },
+      {
+       "tool_type": "Price-transparency rate benchmarking (from public machine-readable files)",
+       "example_vendors": [
+        "Turquoise Health",
+        "Serif Health"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML provider-directory accuracy / roster data cleansing",
+       "example_vendors": [
+        "HiLabs",
+        "Veda Data Solutions",
+        "Ribbon Health (H1)",
+        "CAQH"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Automated credentialing (verification bots + ML)",
+       "example_vendors": [
+        "Medallion",
+        "Verifiable",
+        "Andros",
+        "Assured"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "AI contract and rate analytics (extract terms, model rate scenarios)",
+       "example_vendors": [
+        "Clarify Health",
+        "Turquoise Health",
+        "Cognizant"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Directories are often inaccurate. The No Surprises Act (2022) requires verifying them every 90 days",
+      "Provider data arrives as spreadsheets/rosters in inconsistent formats",
+      "Credentialing backlogs can delay new providers by months"
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Product design, pricing, underwriting & benefit configuration",
+     "what_happens": "Product teams and actuaries design each plan (deductibles, copays, covered services, network tier, drug formulary) and price premiums from past claims plus expected cost trend. Fully insured commercial and ACA rates are filed with state regulators. Medicare Advantage plans submit a bid and plan benefit package to CMS by the first Monday in June for the following year. Medicaid plans receive state-set capitation rates certified as actuarially sound. Large employer groups are underwritten on their own claims history, while ACA individual and small-group prices may vary only by age, tobacco, area and family size. Self-funded employers buy stop-loss cover. Once plans are sold, benefit configuration analysts translate plan documents (Summary of Benefits and Coverage, Evidence of Coverage) into rules in the claims system before Jan 1, and member materials are produced.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Actuarial pricing, trend and bid models (and actuarial consultants)",
+       "example_vendors": [
+        "Milliman (Health Cost Guidelines, MedInsight)",
+        "Optum",
+        "SAS",
+        "Wakely",
+        "Oliver Wyman"
+       ]
+      },
+      {
+       "tool_type": "Group quoting, rating & broker distribution",
+       "example_vendors": [
+        "Salesforce",
+        "Ideon",
+        "Majesco"
+       ]
+      },
+      {
+       "tool_type": "Benefit configuration in the core admin system",
+       "example_vendors": [
+        "Cognizant TriZetto Facets / QNXT",
+        "HealthEdge HealthRules Payer",
+        "Epic Tapestry"
+       ]
+      },
+      {
+       "tool_type": "Member document generation (SBC, EOC, ANOC, ID cards)",
+       "example_vendors": [
+        "Messagepoint",
+        "Smart Communications",
+        "OpenText Exstream",
+        "Quadient"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML group health and stop-loss underwriting",
+       "example_vendors": [
+        "Gradient AI"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "GenAI benefit-configuration and plan-document assistants (read plan documents, draft configuration, compare plan years)",
+       "example_vendors": [
+        "Cognizant (TriZetto AI Gateway)",
+        "HealthEdge",
+        "Messagepoint"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "MA bids and commercial rate filings rely on claims data that is already 1-2 years old",
+      "Utilization and specialty/GLP-1 drug trend outran pricing in 2024-25, squeezing margins at several large insurers (background knowledge)",
+      "Hundreds of plan variants must be configured and tested before Jan 1 each year"
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Enrollment, eligibility & premium billing",
+     "what_happens": "Members arrive through several channels: employer groups (EDI 834 enrollment files), ACA exchanges, Medicare Advantage (enrollment confirmed with CMS) or state Medicaid files. Ops loads and reconciles the files, issues ID cards and bills premiums. For self-funded employers, where the payer only administers the plan (ASO), it bills admin fees instead. It also answers providers' real-time eligibility checks (EDI 270/271).",
+     "non_ai_tools": [
+      {
+       "tool_type": "Core admin processing system (CAPS: master system for members, benefits, providers, claims)",
+       "example_vendors": [
+        "Cognizant TriZetto Facets / QNXT",
+        "HealthEdge HealthRules Payer",
+        "Epic Tapestry (provider-sponsored plans)",
+        "Gainwell (state Medicaid MMIS)",
+        "Plexis / HealthAxis"
+       ]
+      },
+      {
+       "tool_type": "EDI gateways & clearinghouses",
+       "example_vendors": [
+        "Edifecs (Cotiviti)",
+        "Availity",
+        "Optum (Change Healthcare)",
+        "Smart Data Solutions"
+       ]
+      },
+      {
+       "tool_type": "Exchange / Medicare enrollment & premium billing",
+       "example_vendors": [
+        "Softheon",
+        "Convey Health Solutions",
+        "HealthEdge"
+       ]
+      },
+      {
+       "tool_type": "Broker / sales CRM",
+       "example_vendors": [
+        "Salesforce",
+        "Microsoft Dynamics 365",
+        "Pega"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "Intelligent document processing (OCR + ML on paper applications and forms)",
+       "example_vendors": [
+        "Hyperscience",
+        "ABBYY",
+        "Google Document AI",
+        "Indico Data"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "ML identity resolution / master data matching (duplicate members, file discrepancies)",
+       "example_vendors": [
+        "Verato",
+        "Informatica (CLAIRE; now Salesforce)",
+        "Reltio"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "GenAI virtual assistants for eligibility and benefit questions",
+       "example_vendors": [
+        "Salesforce Agentforce",
+        "Google Cloud Contact Center AI",
+        "Microsoft (Nuance)",
+        "Amazon Connect"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Eligibility errors cascade into wrongly denied or wrongly paid claims",
+      "Retroactive terminations force claim reprocessing and clawbacks",
+      "Medicaid redeterminations (2023-24 'unwinding') caused mass churn",
+      "The July 2025 federal budget law (OBBBA) adds Medicaid work requirements and 6-monthly redeterminations for expansion adults from about the end of 2026, which means more churn (background knowledge)"
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Prior authorization (PA) & utilization management (UM)",
+     "what_happens": "For costly care (MRI, surgery, specialty drugs, inpatient stays), the provider asks permission first. UM nurses check the request against medical-necessity criteria. A denial must be made by a physician or other appropriate clinician, usually a medical director. Inpatient stays get 'concurrent review' while the patient is admitted. Many plans delegate imaging, oncology and similar areas to specialty benefit managers. Under CMS rule 0057-F, MA, Medicaid and CHIP plans must decide in 72h (urgent) or 7 days (standard) and publicly report PA metrics from 2026, and FHIR prior-auth APIs (also required for exchange plans) are due from 2027. Separately, CMS's WISeR model (from Jan 2026) has tech vendors run AI-assisted prior authorization for selected services in traditional Medicare in six states.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Clinical criteria content (medical-necessity guidelines)",
+       "example_vendors": [
+        "Optum InterQual",
+        "MCG Health"
+       ]
+      },
+      {
+       "tool_type": "UM / authorization workflow platforms",
+       "example_vendors": [
+        "HealthEdge GuidingCare",
+        "ZeOmega Jiva",
+        "Zyter|TruCare",
+        "Salesforce Health Cloud",
+        "Pega",
+        "Medecision"
+       ]
+      },
+      {
+       "tool_type": "Provider portals & electronic PA (ePA) exchange",
+       "example_vendors": [
+        "Availity",
+        "Optum (Change Healthcare)",
+        "CoverMyMeds",
+        "Surescripts"
+       ]
+      },
+      {
+       "tool_type": "Outsourced specialty benefit managers",
+       "example_vendors": [
+        "Evolent",
+        "EviCore (Cigna)",
+        "Carelon (Elevance)"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI PA auto-approval: reads clinical notes, matches criteria, approves; routes possible denials to clinicians",
+       "example_vendors": [
+        "Cohere Health",
+        "Availity (AuthAI)",
+        "Anterior",
+        "Humata Health",
+        "Basys.ai"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Criteria automation built into guideline tools",
+       "example_vendors": [
+        "Optum InterQual AutoReview",
+        "MCG Cite AutoAuth"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Predictive concurrent review (inpatient level-of-care / length-of-stay prediction)",
+       "example_vendors": [
+        "Xsolis",
+        "Optum"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Heavy provider burden. Faxes and phone calls are still common",
+      "Public and legal backlash over algorithmic denials (2023 suits over UnitedHealth/naviHealth nH Predict and Cigna PxDx)",
+      "States such as California (SB 1120, 2024) require a physician, not an algorithm, to make medical-necessity denials",
+      "KFF: MA insurers denied 7.7% of ~53M PA requests in 2024 (up from 6.4% in 2023). Only 11.5% of denials were appealed, but 80.7% of appeals were partly or fully overturned",
+      "CMS's WISeR model pays vendors a share of averted spending, which drew criticism and a House bill to repeal it (Nov 2025)"
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Claims intake & adjudication",
+     "what_happens": "Providers submit claims (EDI 837 via a clearinghouse; paper forms are scanned and OCR'd). The claims engine checks eligibility, benefits, authorization and coding edits. It then prices the claim against the contract and computes member cost-share (deductible, copay). Clean claims pay automatically (auto-adjudication). The rest 'pend' for examiners. Payment goes to the provider with a remittance (EDI 835), and the member gets an EOB (explanation of benefits).",
+     "non_ai_tools": [
+      {
+       "tool_type": "CAPS claims engines",
+       "example_vendors": [
+        "Cognizant TriZetto Facets / QNXT",
+        "HealthEdge HealthRules Payer",
+        "Epic Tapestry",
+        "Gainwell (Medicaid MMIS)"
+       ]
+      },
+      {
+       "tool_type": "Code groupers & pricers (DRG/APC, Medicare pricers)",
+       "example_vendors": [
+        "Solventum (formerly 3M HIS)",
+        "Optum EASYGroup",
+        "HealthEdge Source"
+       ]
+      },
+      {
+       "tool_type": "Claims intake: clearinghouse and paper-to-EDI conversion",
+       "example_vendors": [
+        "Availity",
+        "Optum (Change Healthcare)",
+        "Smart Data Solutions"
+       ]
+      },
+      {
+       "tool_type": "Out-of-network repricing / cost management",
+       "example_vendors": [
+        "Claritev (formerly MultiPlan)",
+        "Zelis",
+        "Optum"
+       ]
+      },
+      {
+       "tool_type": "Provider payment & remittance",
+       "example_vendors": [
+        "Zelis",
+        "ECHO Health",
+        "InstaMed (J.P. Morgan)"
+       ]
+      },
+      {
+       "tool_type": "RPA bots (rules-based) for pended-claim rework",
+       "example_vendors": [
+        "UiPath",
+        "Automation Anywhere",
+        "Microsoft Power Automate",
+        "Blue Prism (SS&C)"
+       ]
+      },
+      {
+       "tool_type": "Claims processing BPO (outsourcing)",
+       "example_vendors": [
+        "Cognizant",
+        "Conduent",
+        "Sagility",
+        "Genpact",
+        "EXL"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML / agentic AI for pend triage and resolution (predict pend reason, route, auto-resolve)",
+       "example_vendors": [
+        "UiPath",
+        "Pega",
+        "Automation Anywhere",
+        "Cognizant"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Intelligent document processing for paper claims and attachments",
+       "example_vendors": [
+        "Smart Data Solutions",
+        "Hyperscience",
+        "ABBYY"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "GenAI examiner copilots & benefit-configuration assistants (plan docs to system rules, pend explanations)",
+       "example_vendors": [
+        "Cognizant (TriZetto AI Gateway)",
+        "HealthEdge",
+        "EXL",
+        "Sagility"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Benefit configuration mistakes cause systematic mispayments",
+      "Legacy (often mainframe) claims systems are slow to change",
+      "Prompt-pay laws impose interest penalties on late claims",
+      "The Feb 2024 Change Healthcare cyberattack disrupted claims flows nationwide",
+      "No Surprises Act independent dispute resolution (IDR) volume for out-of-network claims far exceeds forecasts, and providers win most disputes (background knowledge)"
+     ]
+    },
+    {
+     "n": 6,
+     "name": "Payment integrity & fraud, waste and abuse (FWA)",
+     "what_happens": "This step catches overpayments before payment (prepay) or recovers them afterward (postpay). Work includes code-editing rules (bundling, NCCI edits), DRG validation (checking the hospital billed the right diagnosis group), itemized bill review, and COB (coordination of benefits: which insurer pays first). It also covers subrogation (recovering costs from an at-fault third party) and fraud investigations by the SIU. Vendors are often paid a % of savings.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Rules-based claim code-editing engines",
+       "example_vendors": [
+        "Optum",
+        "Lyric (formerly ClaimsXten)",
+        "Cotiviti",
+        "Zelis"
+       ]
+      },
+      {
+       "tool_type": "Recovery services: COB, subrogation, audits (contingency fee)",
+       "example_vendors": [
+        "Gainwell (HMS)",
+        "Machinify (Rawlings, Performant)",
+        "Optum (Equian)",
+        "Cotiviti"
+       ]
+      },
+      {
+       "tool_type": "SIU case management",
+       "example_vendors": [
+        "Pega",
+        "Salesforce"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML anomaly detection for FWA (provider outliers, billing schemes)",
+       "example_vendors": [
+        "Codoxo",
+        "SAS",
+        "Shift Technology",
+        "Alivia Analytics",
+        "Optum"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "AI/NLP prepay clinical review (DRG validation, itemized bills, medical records)",
+       "example_vendors": [
+        "Machinify",
+        "Cotiviti",
+        "Alaffia Health",
+        "Codoxo",
+        "Optum"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Prepay holds and record requests anger providers",
+      "Several vendors chase the same dollars; contingency fees draw scrutiny",
+      "Fraud is estimated at about 3% (some estimates up to 10%) of US health spending (NHCAA, from background knowledge)"
+     ]
+    },
+    {
+     "n": 7,
+     "name": "Risk adjustment & quality reporting (Stars/HEDIS)",
+     "what_happens": "In Medicare Advantage (and Medicaid managed care), the government pays plans more for sicker members. In the ACA market, risk adjustment instead moves money from plans with healthier members to plans with sicker ones. In MA the payment is based on documented diagnoses grouped into HCCs (hierarchical condition categories). Plans pull medical charts, code diagnoses, run in-home health assessments and submit encounter data. CMS RADV audits (risk adjustment data validation) claw back payments for diagnoses the charts do not support. Plans also report HEDIS quality measures, which feed Medicare Star Ratings and bonus payments.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Medical record retrieval",
+       "example_vendors": [
+        "Datavant (Ciox)",
+        "Reveleer",
+        "Episource"
+       ]
+      },
+      {
+       "tool_type": "HEDIS quality-measure engines (NCQA-certified) & Stars analytics",
+       "example_vendors": [
+        "Inovalon",
+        "Cotiviti",
+        "Optum"
+       ]
+      },
+      {
+       "tool_type": "Encounter data submission to CMS/states",
+       "example_vendors": [
+        "Edifecs (Cotiviti)",
+        "Inovalon",
+        "Gainwell"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "NLP/AI-assisted coding & chart review (find and confirm HCC diagnoses)",
+       "example_vendors": [
+        "Datavant (formerly Apixio)",
+        "Episource",
+        "Reveleer",
+        "Optum",
+        "Cotiviti"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "ML 'suspecting' and care-gap prediction (likely undocumented conditions, open quality gaps)",
+       "example_vendors": [
+        "Inovalon",
+        "Cotiviti",
+        "Arcadia",
+        "Innovaccer"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "AI audit-defense / two-way review (flag unsupported codes for deletion)",
+       "example_vendors": [
+        "RAAPID",
+        "Reveleer",
+        "Datavant (formerly Apixio)"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "CMS expanded RADV in May 2025 to audit every eligible MA contract each year",
+      "A federal court in Texas vacated CMS's 2023 RADV rule in Humana's lawsuit (Sept 2025), which clouds extrapolated clawbacks (background knowledge, not verified this session)",
+      "The CMS V28 risk model (phased in 2024-26) removed about 2,000 diagnosis codes from payment (background knowledge)",
+      "Chart retrieval from provider offices is slow and costly",
+      "DOJ False Claims Act scrutiny of aggressive coding"
+     ]
+    },
+    {
+     "n": 8,
+     "name": "Care management, member services & appeals",
+     "what_happens": "Models rank members by risk. Nurses and social workers then manage high-risk members: chronic disease, post-discharge transitions, maternity, behavioral health. Outreach teams close care gaps (e.g. overdue screenings). The member services call center handles benefit, claim-status and ID-card calls. A separate grievances & appeals (G&A) team handles complaints and disputed denials under strict regulatory deadlines.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Care management platforms",
+       "example_vendors": [
+        "HealthEdge GuidingCare",
+        "ZeOmega Jiva",
+        "Salesforce Health Cloud",
+        "Medecision",
+        "Innovaccer"
+       ]
+      },
+      {
+       "tool_type": "Actuarial / statistical risk groupers (case-mix and cost prediction)",
+       "example_vendors": [
+        "Johns Hopkins ACG System",
+        "Milliman (MARA)"
+       ]
+      },
+      {
+       "tool_type": "Contact center & CRM",
+       "example_vendors": [
+        "Genesys",
+        "NICE",
+        "Salesforce",
+        "Microsoft Dynamics 365"
+       ]
+      },
+      {
+       "tool_type": "Grievance & appeals workflow",
+       "example_vendors": [
+        "Pega",
+        "Salesforce",
+        "HealthEdge"
+       ]
+      },
+      {
+       "tool_type": "Digital member engagement / outreach",
+       "example_vendors": [
+        "HealthEdge Wellframe",
+        "Icario",
+        "mPulse"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML predictive risk stratification (who needs outreach, rising-risk detection)",
+       "example_vendors": [
+        "Innovaccer",
+        "Arcadia",
+        "Optum",
+        "Lightbeam Health",
+        "Health Catalyst"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "GenAI agent-assist & call summarization in member/provider call centers",
+       "example_vendors": [
+        "NICE",
+        "Genesys",
+        "Google Cloud Contact Center AI",
+        "Microsoft (Nuance)",
+        "Salesforce"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "GenAI care-manager copilots & AI voice agents for outreach",
+       "example_vendors": [
+        "Innovaccer",
+        "Hippocratic AI",
+        "Salesforce Agentforce",
+        "Microsoft"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Members are hard to reach (stale phone numbers and addresses)",
+      "Care managers spend much of their time on documentation",
+      "Low enrollment in programs blunts savings",
+      "Appeals volume rises as PA scrutiny grows"
+     ]
+    },
+    {
+     "n": 9,
+     "name": "Pharmacy benefits (PBM)",
+     "what_happens": "Most payers outsource drugs to a PBM (pharmacy benefit manager). The largest PBMs are owned by insurers: CVS Caremark (CVS/Aetna), Express Scripts (Cigna) and OptumRx (UnitedHealth); Elevance runs CarelonRx. The PBM adjudicates pharmacy claims in real time at the counter (NCPDP standard, sub-second). It manages the formulary (the covered-drug list and its cost tiers), drug PA and step therapy (try a cheaper drug first), negotiates manufacturer rebates, and runs specialty pharmacy. The Big 3 PBMs handle roughly 80% of US prescriptions (FTC interim report, July 2024, from background knowledge).",
+     "non_ai_tools": [
+      {
+       "tool_type": "Pharmacy benefit managers",
+       "example_vendors": [
+        "CVS Caremark",
+        "Express Scripts (Evernorth)",
+        "OptumRx",
+        "CarelonRx",
+        "Prime Therapeutics",
+        "Navitus"
+       ]
+      },
+      {
+       "tool_type": "Pharmacy claims adjudication platforms",
+       "example_vendors": [
+        "Judi Health (formerly Capital Rx; Judi platform)",
+        "MedImpact",
+        "Abarca",
+        "SS&C Health (formerly DST/Argus)",
+        "Prime Therapeutics"
+       ]
+      },
+      {
+       "tool_type": "Drug data compendia & formulary tools",
+       "example_vendors": [
+        "First Databank",
+        "Medi-Span (Wolters Kluwer)",
+        "Gold Standard (Elsevier)"
+       ]
+      },
+      {
+       "tool_type": "Drug electronic prior authorization",
+       "example_vendors": [
+        "CoverMyMeds (McKesson)",
+        "Surescripts"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI drug-PA automation (auto-approve from EHR data)",
+       "example_vendors": [
+        "CoverMyMeds",
+        "Surescripts",
+        "Banjo Health",
+        "Optum"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "ML drug-spend forecasting, specialty/GLP-1 management & pharmacy FWA",
+       "example_vendors": [
+        "Archimedes",
+        "Evernorth",
+        "OptumRx",
+        "Codoxo"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Opaque rebates and spread pricing (FTC scrutiny, lawsuits)",
+      "Surging GLP-1 and specialty drug costs",
+      "Split medical vs pharmacy benefit: infused drugs are billed on medical claims",
+      "The IRA Part D redesign (2025 $2,000 out-of-pocket cap) shifted more cost to plans"
+     ]
+    }
+   ],
+   "systems_of_record": [
+    "Core admin processing system (CAPS): Cognizant TriZetto Facets / QNXT, HealthEdge HealthRules Payer, Epic Tapestry (provider-sponsored plans), Gainwell / Conduent MMIS (Medicaid), plus many homegrown mainframe systems",
+    "Provider data management / credentialing database (often CAQH-fed)",
+    "UM and care management platform (e.g. HealthEdge GuidingCare, ZeOmega Jiva)",
+    "PBM pharmacy claims platform (usually at the outsourced PBM)",
+    "EDI gateway / transaction hub (e.g. Edifecs, now part of Cotiviti)",
+    "Enterprise claims data warehouse / lakehouse (Snowflake, Databricks, Teradata)",
+    "CRM / contact center (Salesforce Health Cloud, Microsoft Dynamics)",
+    "CMS-facing records: MARx enrollment, encounter data (EDS), risk-score reports"
+   ],
+   "data_inputs": [
+    "HIPAA EDI X12 transactions: 834 enrollment, 270/271 eligibility, 278 prior auth, 837 claims, 276/277 claim status, 835 remittance",
+    "NCPDP pharmacy claims",
+    "HL7 FHIR APIs: Patient Access (first required by CMS-9115-F in 2021), plus Provider Access, Payer-to-Payer and Prior Auth APIs added by CMS-0057-F (due Jan 2027)",
+    "Medical records and clinical notes (PDFs, faxes, EHR extracts)",
+    "Codes: ICD-10-CM diagnoses, CPT/HCPCS procedures, DRGs, NDC drug codes",
+    "Provider contracts, fee schedules, rosters",
+    "Clinical criteria (InterQual, MCG)",
+    "Hospital ADT feeds (admit/discharge/transfer alerts), lab results",
+    "CMS files: MARx enrollment, monthly membership reports, risk scores",
+    "Social determinants (SDOH) data, price-transparency machine-readable files"
+   ],
+   "adoption_facts": [
+    "2025, NAIC Health AI/ML survey (93 health insurers, 16 states): 84% use AI/ML in some form, and 92% use, plan or explore it. A May 2025 NAIC memo lists claims adjudication (62%) and prior authorization (29%) among use areas. Nearly one-third do not regularly test models for bias",
+    "2026, HealthEdge Payer Survey: 94% of payers are live with or actively adopting AI; 47% report widespread or departmental use. Claims processing and member engagement tie as the top uses",
+    "May 2026, Innovaccer survey of 63 health-insurer leaders: nearly 80% prefer vendor-built AI over building in-house",
+    "2026, Cotiviti/MedCity Healthcare AI Readiness Index (n=70, directional): fewer than 40% of payer/provider organizations have detailed policies governing employee use of GenAI",
+    "2026, Bain Provider & Payer Healthcare IT Survey (n=303): payer tech investment is concentrated in utilization management/care coordination, member navigation and claims processing",
+    "June 2025, AHIP pledge: major plans committed to answer 80% of electronic PA requests with complete documentation in real time by 2027. AHIP's 2026 progress update reported 68% of electronic approvals happening in real time",
+    "May 2025, CMS: RADV audits expanded to all eligible MA contracts (~550 vs ~60/yr), with coders growing from 40 to ~2,000 and technology used to flag unsupported diagnoses",
+    "Nov 2025, CMS WISeR model: six technology vendors (Cohere Health, Genzeon, Humata Health, Innovaccer, Virtix Health, Zyter) were selected to run AI-assisted prior authorization in traditional Medicare in TX, NJ, OK, OH, WA and AZ from Jan 2026. They are paid a share of averted spending, adjusted for performance",
+    "Mar 2025, Cotiviti completed its acquisition of Edifecs (reported ~$3.05B), combining payment integrity/quality analytics with EDI and interoperability",
+    "Sept 2024, Datavant acquired Apixio's risk-adjustment and value-based platform (the Apixio brand is being retired); Apixio's payment-integrity unit had gone to Machinify",
+    "Oct 2025, Machinify (New Mountain Capital) closed its ~$670M acquisition of Performant. The combined payment-integrity firm serves 75+ health plans covering 170M+ lives",
+    "Jan 2025, KFF analysis (background knowledge): MA insurers made ~50M PA determinations in 2023, denied 6.4%, and about 82% of appealed denials were overturned",
+    "KFF analysis of 2024 data: MA insurers made nearly 53M PA determinations, denied 4.1M (7.7%), 11.5% of denials were appealed and 80.7% of appeals were partly or fully overturned"
+   ],
+   "lines_of_business_notes": "Health vs other lines: health claims are high-frequency and low-severity (billions a year), priced off pre-negotiated provider contracts and mostly auto-adjudicated. P&C instead relies on adjusters for each loss; life & annuity has few claims and the work centers on underwriting and policy admin. Within health: commercial fully insured (the payer bears the risk; state-regulated). Self-funded employer/ASO (the payer acts as a TPA, third-party administrator, and bears no claim risk; ERISA-governed). ACA individual (exchange enrollment, budget-neutral risk adjustment transfers between plans). Medicare Advantage (CMS rules, annual bids, HCC risk adjustment, Star Ratings, RADV audits; the most AI-intensive segment). Medicaid managed care (state contracts, state MMIS systems, redeterminations). Links to the risk-transfer market: stop-loss insurance bought by self-funded employers, plus HMO and provider-excess reinsurance. Scope is US-centric; single-payer countries run very different operations.",
+   "sources": [
+    "https://content.naic.org/article/naic-survey-reveals-majority-health-insurers-embrace-ai",
+    "https://content.naic.org/sites/default/files/inline-files/Health%20Survey%20Memo%20to%20BDAIWG%2005092025%20-%20Final.pdf",
+    "https://www.kff.org/patient-consumer-protections/regulation-of-ai-in-prior-authorization-and-claims-review-a-look-at-federal-and-state-consumer-protections",
+    "https://www.kff.org/medicare/medicare-advantage-insurers-made-nearly-53-million-prior-authorization-determinations-in-2024/",
+    "https://healthedge.com/resources/blog/ai-in-2026-are-health-plans-and-members-aligned-on-the-future",
+    "https://innovaccer.com/resources/news/nearly-80-of-health-plans-now-prefer-vendor-built-ai-over-in-house-innovaccer-survey-finds",
+    "https://www.fiercehealthcare.com/payers/nearly-80-payers-prefer-vendor-built-ai-solutions-innovaccer",
+    "https://www.insurancebusinessmag.com/us/news/benefits/most-health-plans-use-ai-but-few-have-policies-to-govern-it-589022.aspx",
+    "https://www.bain.com/tr/insights/healthcare-it-investment-stability-and-growth-in-the-face-of-saaspocalypse-fears/",
+    "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/intelligent-payer-advantage.pdf",
+    "https://www.ey.com/en_us/insights/strategy/agentic-enterprise-antidote-to-health-insurer-model",
+    "https://www.cms.gov/files/document/fact-sheet-cms-interoperability-and-prior-authorization-final-rule-cms-0057-f.pdf",
+    "https://www.healthcaredive.com/news/cms-final-prior-authorization-rule-payer-deadline/704721/",
+    "https://www.cms.gov/priorities/innovation/files/wiser-provider-fact-sheet.pdf",
+    "https://www.techtarget.com/revcyclemanagement/feature/Meet-the-6-vendors-participating-in-the-CMS-WISeR-Model",
+    "https://www.axios.com/2025/06/23/health-insurers-simplify-pre-approvals",
+    "https://techtarget.com/healthcarepayers/news/366642461/Payers-promise-standardized-electronic-prior-auths",
+    "https://www.ajmc.com/view/faq-prior-authorization-reform-will-changes-go-far-enough-by-2027-",
+    "https://www.cms.gov/newsroom/press-releases/cms-rolls-out-aggressive-strategy-enhance-and-accelerate-medicare-advantage-audits",
+    "https://ascopost.com/articles/2025/07-july/medicare-advantage-audits-are-expanding/",
+    "https://www.towardshealthcare.com/insights/us-healthcare-payers-core-administrative-processing-solutions-market-sizing",
+    "https://www.fiercehealthcare.com/health-tech/machinify-closes-670m-acquisition-performant-healthcare-broaden-its-reach",
+    "https://www.fiercehealthcare.com/health-tech/new-mountain-capital-acquire-ai-company-machinify-form-5b-medical-payments-powerhouse",
+    "https://www.cotiviti.com/press-release/cotiviti-completes-acquisition-of-edifecs",
+    "https://app.mergerlinks.com/transactions/2024-09-10-apixio-ai-powered-connected-care-platform",
+    "https://businesswire.com/news/home/20250306073605/en/Datavant-Unveils-Enhanced-Clinical-Insights-Platform-to-Transform-Data-Intelligence-for-Payers-and-Providers",
+    "https://www.fiercehealthcare.com/payers/judi-health-rebrands-pbm-arm-judi-rx-unveils-judi-care-unit",
+    "NOTE: Page fetches were blocked by this session's network allowlist (content.naic.org and healthedge.com did not resolve), so per the sandbox guidance no further fetches were attempted. Figures above come from the summaries returned by 7 web searches, not from reading the full pages.",
+    "NOTE (review pass): 4 further web searches confirmed the Datavant-Apixio deal, Cotiviti-Edifecs completion, the Capital Rx to Judi Health rebrand, KFF 2024 prior-auth figures and the WISeR vendor list. WebFetch spot-checks were blocked (healthcaredive.com, cms.gov and healthaxisgroup.com not on the allowlist).",
+    "NOTE (background knowledge, not fetched this session): $4.9T US health spend 2023 and ~$5.3T 2024 (CMS NHE); MLR thresholds (ACA); KFF Jan 2025 MA prior-auth denial/appeal stats; FTC July 2024 PBM interim report (~80% Big-3 share); NHCAA fraud estimate; CMS V28 code removals; IRA Part D $2,000 cap; Sept 2025 court vacatur of the 2023 RADV rule; OBBBA Medicaid work requirements; H1-Ribbon Health and Salesforce-Informatica deals; most vendor-to-category mappings and maturity labels are analyst judgment."
+   ]
+  },
+  {
+   "id": "data_it",
+   "name": "Data, technology & operations platforms",
+   "summary": "This is the insurer's back office and machine room: the core systems, data platforms, integrations, automation and outsourced staff that issue policies, collect premium (the price of cover), pay claims and report to regulators. Insurers mostly process data and paper, so this spending is a big part of the expense ratio (non-claim costs, roughly 25-30% of premium in P&C, the property and casualty lines). Gartner forecast global insurance IT spending at about $228-231B in 2025 (the figure differs between forecast editions). Many carriers (insurance companies) still run core systems that are decades old, so modernisation, cloud, data and GenAI programmes take most of the budget.",
+   "roles": [
+    "CIO / CTO: owns the IT budget, architecture and vendor strategy",
+    "Chief Data & Analytics Officer (CDAO), and increasingly a Chief AI Officer",
+    "Enterprise architect: maps the application estate and plans what to retire",
+    "Core platform product owner / configuration analyst: sets up products, rates and rules in the policy, billing and claims systems",
+    "Integration / API engineer",
+    "Data engineer and BI (business intelligence) developer",
+    "Data scientist / ML engineer (works with actuaries, the statisticians who price risk and set reserves)",
+    "Cloud / platform engineer and SRE (site reliability engineer)",
+    "Automation CoE (centre of excellence) lead and RPA developer",
+    "Operations manager: policy servicing, claims admin, premium accounting",
+    "Vendor / sourcing manager: manages SIs (systems integrators) and BPO contracts",
+    "CISO and model-risk / AI governance officer",
+    "BPO delivery lead, often offshore at a provider"
+   ],
+   "kpis": [
+    "IT spend as % of premium (roughly 3-4% for many carriers; author's estimate, not sourced)",
+    "Run vs change ratio: share of IT budget spent on keeping the lights on vs new capability",
+    "Expense ratio: non-claim costs divided by premium",
+    "Straight-through processing (STP) rate: share of transactions finished with no human touch",
+    "Speed to market: weeks to launch or change a product or rate",
+    "Cost per policy / cost per claim handled",
+    "Document touchless rate and field-extraction accuracy",
+    "Data quality scores and days to close monthly or statutory reporting",
+    "% of workloads on cloud / SaaS; number of legacy systems decommissioned",
+    "System availability and MTTR (mean time to restore after an outage)",
+    "Automation hours saved / FTE (full-time-equivalent) capacity released",
+    "BPO SLA (service level agreement) adherence and cost per transaction",
+    "GenAI use cases in production and measured value delivered"
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "name": "Plan: strategy, budget and sourcing",
+     "what_happens": "Leadership sets the IT budget and splits it between 'run' (keep systems alive) and 'change' (new capability). They then decide to build, buy (packaged/SaaS) or outsource. Analyst firms and sourcing advisors shape vendor shortlists and contract terms.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Enterprise architecture / application portfolio management",
+       "example_vendors": [
+        "SAP LeanIX",
+        "Ardoq",
+        "ServiceNow SPM",
+        "Bizzdesign"
+       ]
+      },
+      {
+       "tool_type": "Insurance-tech research and vendor evaluation",
+       "example_vendors": [
+        "Celent",
+        "Datos Insights",
+        "Gartner",
+        "Forrester"
+       ]
+      },
+      {
+       "tool_type": "Sourcing / outsourcing advisory",
+       "example_vendors": [
+        "ISG",
+        "Everest Group",
+        "Avasant",
+        "Deloitte"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "GenAI-assisted portfolio and architecture analysis (summarises the app estate, flags redundancy)",
+       "example_vendors": [
+        "SAP LeanIX AI",
+        "ServiceNow Now Assist",
+        "Ardoq AI"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Tech debt eats most of the budget",
+      "Dozens of overlapping systems left over from M&A",
+      "Hard to prove AI ROI (IBM 2026: only 12% of insurers see high returns)"
+     ]
+    },
+    {
+     "n": 2,
+     "name": "Capture: ingest and digitise documents and data",
+     "what_happens": "Paper, PDFs, emails and spreadsheets arrive. Examples: broker submissions (requests for commercial cover), ACORD forms (industry-standard insurance forms), loss runs (a client's claims history), medical records, claim photos and repair invoices. Capture tools digitise them. IDP (intelligent document processing) then classifies each document and extracts its fields, and humans review items the model is unsure about. Outbound documents (policies, letters) come from CCM tools.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Enterprise content management (ECM): stores documents linked to a policy or claim",
+       "example_vendors": [
+        "Hyland OnBase",
+        "OpenText",
+        "IBM FileNet",
+        "Box"
+       ]
+      },
+      {
+       "tool_type": "Capture / OCR / digital mailroom",
+       "example_vendors": [
+        "Tungsten Automation (ex-Kofax)",
+        "ABBYY",
+        "Iron Mountain"
+       ]
+      },
+      {
+       "tool_type": "Customer communications management (CCM): generates policy documents and letters",
+       "example_vendors": [
+        "Smart Communications",
+        "Quadient Inspire",
+        "OpenText Exstream",
+        "Messagepoint"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "ML-based IDP: classification and extraction",
+       "example_vendors": [
+        "Hyperscience",
+        "Indico Data",
+        "ABBYY Vantage",
+        "Instabase"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "LLM document understanding: summarising claim files and medical records, extracting from messy submissions",
+       "example_vendors": [
+        "Wisedocs",
+        "Roots Automation",
+        "Cytora",
+        "Amazon Bedrock Data Automation",
+        "Google Document AI",
+        "Microsoft Azure AI Content Understanding"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Endless broker-specific formats, poor scans, handwriting",
+      "Accuracy thresholds still force human review",
+      "Compliance worries (49% of claims professionals cite regulatory risk; Wisedocs/ALM 2025)",
+      "Extracted data often never flows back into core systems"
+     ]
+    },
+    {
+     "n": 3,
+     "name": "Transact: run the core systems",
+     "what_happens": "The 'core' is the transaction backbone. The policy administration system (PAS) quotes, issues, endorses (changes mid-term) and renews policies. The rating engine computes premium, billing invoices and collects it, and the claims system records and pays losses. Analysts configure products and rules for each state or country.",
+     "non_ai_tools": [
+      {
+       "tool_type": "P&C core suites (policy, billing, claims)",
+       "example_vendors": [
+        "Guidewire",
+        "Duck Creek",
+        "Sapiens",
+        "Majesco",
+        "Insurity",
+        "OneShield"
+       ]
+      },
+      {
+       "tool_type": "Cloud-native / API-first core, popular with MGAs (managing general agents) and new products",
+       "example_vendors": [
+        "Socotra",
+        "EIS",
+        "BriteCore",
+        "Instanda"
+       ]
+      },
+      {
+       "tool_type": "Life & annuity policy admin",
+       "example_vendors": [
+        "Sapiens ALIS",
+        "FIS Compass",
+        "Oracle OIPA",
+        "DXC Assure",
+        "Equisoft"
+       ]
+      },
+      {
+       "tool_type": "Health payer core (claims adjudication: deciding what a health claim pays)",
+       "example_vendors": [
+        "Cognizant TriZetto (Facets, QNXT)",
+        "HealthEdge",
+        "Oracle Health Insurance"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "GenAI copilots and AI features built into core suites (summaries, next-best-action, rule authoring)",
+       "example_vendors": [
+        "Guidewire",
+        "Duck Creek",
+        "Sapiens",
+        "Majesco",
+        "BriteCore"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Legacy on-premise cores still dominate: 71-79% of insurers rely mainly on them (Majesco survey, vendor-sponsored). Mainframe/COBOL is still common, especially in life",
+      "Product or rate changes take months",
+      "Several PAS per insurer after acquisitions",
+      "Costly upgrades and vendor lock-in"
+     ]
+    },
+    {
+     "n": 4,
+     "name": "Connect: integration and APIs",
+     "what_happens": "Core systems exchange data with agent and broker portals, comparison sites, payment providers, reinsurers (insurers' insurers) and regulators. They also pull third-party data such as vehicle history, property attributes and credit-based insurance scores. Links are APIs, event streams, nightly batch files and industry standards (ACORD messages; HIPAA X12 EDI in health).",
+     "non_ai_tools": [
+      {
+       "tool_type": "API management and iPaaS (integration platform as a service)",
+       "example_vendors": [
+        "MuleSoft (Salesforce)",
+        "Boomi",
+        "Microsoft Azure Integration Services",
+        "Google Apigee",
+        "IBM webMethods"
+       ]
+      },
+      {
+       "tool_type": "Event streaming / messaging",
+       "example_vendors": [
+        "Confluent (Kafka; IBM since 2026)",
+        "IBM MQ",
+        "AWS EventBridge/Kinesis"
+       ]
+      },
+      {
+       "tool_type": "Insurance data exchange and third-party data providers",
+       "example_vendors": [
+        "Verisk",
+        "LexisNexis Risk Solutions",
+        "Cotality (ex-CoreLogic)",
+        "Ivans"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AI-assisted integration building (field mapping, API and flow generation)",
+       "example_vendors": [
+        "MuleSoft (Agentforce/Einstein)",
+        "Boomi AI",
+        "Workato AI"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "Agent connectivity: MCP (Model Context Protocol) servers and AI gateways that let LLM agents call insurer systems and data",
+       "example_vendors": [
+        "MCP (open standard created by Anthropic; Linux Foundation Agentic AI Foundation since Dec 2025)",
+        "Kong AI Gateway",
+        "Azure API Management AI gateway",
+        "Verisk (data exposed to AI platforms)"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Point-to-point 'spaghetti' integrations",
+      "Overnight batch delays",
+      "Each new distribution partner needs custom work",
+      "Data standards differ between partners"
+     ]
+    },
+    {
+     "n": 5,
+     "name": "Automate: RPA, low-code and workflow",
+     "what_happens": "Where systems don't talk, staff re-key data between screens ('swivel-chair' work). An automation CoE builds RPA bots (software that mimics clicks and keystrokes), BPM/workflow (business process management that routes tasks) and low-code apps. These chase documents, move data and handle exceptions.",
+     "non_ai_tools": [
+      {
+       "tool_type": "RPA (robotic process automation)",
+       "example_vendors": [
+        "UiPath",
+        "Automation Anywhere",
+        "Microsoft Power Automate",
+        "SS&C Blue Prism"
+       ]
+      },
+      {
+       "tool_type": "Low-code / BPM / case management",
+       "example_vendors": [
+        "Pega",
+        "Appian",
+        "ServiceNow",
+        "Unqork",
+        "OutSystems"
+       ]
+      },
+      {
+       "tool_type": "Process and task mining (finds automation candidates from system logs)",
+       "example_vendors": [
+        "Celonis",
+        "SAP Signavio",
+        "UiPath Process Mining"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "Agentic automation: LLM agents that plan and act across systems, with human sign-off",
+       "example_vendors": [
+        "UiPath Agentic Automation",
+        "Pega GenAI/Agentic",
+        "Microsoft Copilot Studio",
+        "ServiceNow AI Agents",
+        "Automation Anywhere"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Bots break when screens change",
+      "Bot sprawl and maintenance cost",
+      "Automates broken processes instead of fixing them",
+      "Regulated decisions still need accountable human review (ISG 2026)"
+     ]
+    },
+    {
+     "n": 6,
+     "name": "Analyse: data platform, reporting and analytics",
+     "what_happens": "Policy, claims, billing and external data are copied into a central warehouse or lakehouse (data lake plus warehouse) and modelled. The data then feeds management dashboards, actuarial pricing and reserving, and statutory reporting: NAIC statements in the US, Solvency II in the EU/UK and IFRS 17 accounting. It also trains predictive models.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Cloud data warehouse / lakehouse",
+       "example_vendors": [
+        "Snowflake",
+        "Databricks",
+        "Microsoft Fabric",
+        "Google BigQuery",
+        "Amazon Redshift"
+       ]
+      },
+      {
+       "tool_type": "Data integration, quality, master data and governance",
+       "example_vendors": [
+        "Informatica (Salesforce)",
+        "Fivetran and dbt Labs (merger announced Oct 2025)",
+        "Collibra",
+        "Alation",
+        "Reltio"
+       ]
+      },
+      {
+       "tool_type": "Insurance-specific data products from core vendors",
+       "example_vendors": [
+        "Guidewire Data Platform",
+        "Duck Creek Clarity",
+        "Sapiens DataPlatform"
+       ]
+      },
+      {
+       "tool_type": "Actuarial modelling and IFRS 17 / Solvency II calculation engines",
+       "example_vendors": [
+        "FIS Prophet",
+        "Moody's AXIS / RiskIntegrity",
+        "WTW (RiskAgility FM, ResQ, Radar)",
+        "Milliman (Integrate, Arius)"
+       ]
+      },
+      {
+       "tool_type": "BI and regulatory / IFRS 17 reporting",
+       "example_vendors": [
+        "Microsoft Power BI",
+        "Tableau",
+        "Qlik",
+        "SAP FPSL",
+        "Workiva"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "Predictive ML / data-science platforms for pricing, fraud and retention models",
+       "example_vendors": [
+        "SAS",
+        "Databricks",
+        "DataRobot",
+        "H2O.ai",
+        "Amazon SageMaker AI"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "Natural-language 'ask your data' BI copilots",
+       "example_vendors": [
+        "Power BI / Fabric Copilot",
+        "Snowflake Cortex",
+        "Databricks Genie",
+        "ThoughtSpot"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Data scattered across many legacy systems",
+      "Conflicting definitions (what counts as a 'policy')",
+      "Slow month-end and statutory close",
+      "Poor data quality blocks AI"
+     ]
+    },
+    {
+     "n": 7,
+     "name": "Apply AI: enterprise GenAI platform and governance",
+     "what_happens": "Insurers build a central, governed GenAI platform. It gives secure LLM access, RAG (retrieval-augmented generation: the model looks up policy wordings or guidelines before answering), agent frameworks, guardrails, logging and model-risk review. Employee assistants usually come first, then domain apps such as submission triage and claim summaries.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Model risk management / GRC (governance, risk, compliance)",
+       "example_vendors": [
+        "ServiceNow IRM",
+        "Archer",
+        "IBM OpenPages",
+        "ValidMind"
+       ]
+      },
+      {
+       "tool_type": "Data governance, privacy and access control",
+       "example_vendors": [
+        "Microsoft Purview",
+        "Collibra",
+        "OneTrust",
+        "BigID"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "Foundation-model platforms (cloud LLM access)",
+       "example_vendors": [
+        "Microsoft Foundry (incl. Azure OpenAI)",
+        "Amazon Bedrock",
+        "Google Vertex AI",
+        "Anthropic Claude",
+        "OpenAI"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "Employee GenAI assistants",
+       "example_vendors": [
+        "Microsoft 365 Copilot",
+        "ChatGPT Enterprise",
+        "Claude",
+        "Google Gemini Enterprise"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Insurer 'AI hubs' and agent platforms built with partners",
+       "example_vendors": [
+        "Palantir AIP (AIG)",
+        "Publicis Sapient (AXA AI hub)",
+        "EXL EXLerate.AI",
+        "Accenture"
+       ],
+       "maturity": "pilot/emerging"
+      },
+      {
+       "tool_type": "AI governance / monitoring tools",
+       "example_vendors": [
+        "IBM watsonx.governance",
+        "Credo AI",
+        "Monitaur",
+        "Holistic AI"
+       ],
+       "maturity": "pilot/emerging"
+      }
+     ],
+     "pain_points": [
+      "Pilots rarely scale (Bain 2025: 78% use GenAI, 4% scaled)",
+      "Regulation: EU AI Act treats life/health pricing and underwriting AI as high-risk; many US states adopted the NAIC AI bulletin",
+      "Hallucination, explainability, inference cost",
+      "Data readiness"
+     ]
+    },
+    {
+     "n": 8,
+     "name": "Modernise: core replacement, cloud migration, legacy code",
+     "what_happens": "Multi-year programmes replace or re-platform legacy core and data systems. The main moves are switching to SaaS core (vendor-hosted, continuously updated), moving data centres to public cloud, converting mainframe COBOL, migrating decades of policy data and retiring old systems. An SI usually leads.",
+     "non_ai_tools": [
+      {
+       "tool_type": "Hyperscale public cloud",
+       "example_vendors": [
+        "AWS",
+        "Microsoft Azure",
+        "Google Cloud",
+        "Oracle Cloud",
+        "IBM Cloud"
+       ]
+      },
+      {
+       "tool_type": "Systems integrators / IT services",
+       "example_vendors": [
+        "Accenture",
+        "Capgemini",
+        "Cognizant",
+        "TCS",
+        "Infosys"
+       ]
+      },
+      {
+       "tool_type": "Insurance-specialist SIs and Big Four core-implementation practices",
+       "example_vendors": [
+        "ValueMomentum",
+        "Coforge",
+        "Sollers Consulting",
+        "EY",
+        "Deloitte"
+       ]
+      },
+      {
+       "tool_type": "Mainframe and legacy platforms",
+       "example_vendors": [
+        "IBM Z",
+        "Kyndryl",
+        "Rocket Software (incl. ex-Micro Focus COBOL tools)",
+        "Broadcom Mainframe Software",
+        "BMC"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "GenAI coding assistants for developers",
+       "example_vendors": [
+        "GitHub Copilot",
+        "Amazon Q Developer",
+        "Claude Code",
+        "Cursor",
+        "OpenAI Codex"
+       ],
+       "maturity": "widely adopted"
+      },
+      {
+       "tool_type": "GenAI legacy-code understanding and conversion (e.g. COBOL to Java, auto-documentation)",
+       "example_vendors": [
+        "AWS Transform",
+        "IBM watsonx Code Assistant for Z",
+        "Mechanical Orchard",
+        "Accenture accelerators"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Core replacements run 3-7+ years and often overrun (author's knowledge)",
+      "Paying for old and new systems in parallel",
+      "Converting decades of policy data",
+      "Scarce COBOL skills"
+     ]
+    },
+    {
+     "n": 9,
+     "name": "Run and outsource: IT operations, security and BPO",
+     "what_happens": "IT keeps systems up and secure through incident management, monitoring, patching and cyber defence. In-house or outsourced BPO (business process outsourcing) teams, often offshore, handle policy servicing, claims admin, premium accounting and contact centres under SLAs. Life insurers often outsource closed blocks (old policies no longer sold) to TPAs (third-party administrators).",
+     "non_ai_tools": [
+      {
+       "tool_type": "IT service management (ITSM)",
+       "example_vendors": [
+        "ServiceNow",
+        "BMC Helix",
+        "Atlassian Jira Service Management"
+       ]
+      },
+      {
+       "tool_type": "Observability and security operations",
+       "example_vendors": [
+        "Datadog",
+        "Dynatrace",
+        "Splunk (Cisco)",
+        "CrowdStrike",
+        "Palo Alto Networks"
+       ]
+      },
+      {
+       "tool_type": "Insurance BPO / ITO providers",
+       "example_vendors": [
+        "EXL",
+        "Genpact",
+        "WNS (Capgemini)",
+        "Cognizant",
+        "Infosys BPM",
+        "ReSource Pro"
+       ]
+      },
+      {
+       "tool_type": "Life & annuity TPAs / closed-block administrators",
+       "example_vendors": [
+        "Infosys McCamish",
+        "Zinnia",
+        "DXC",
+        "Andesa",
+        "Diligenta (TCS)"
+       ]
+      }
+     ],
+     "ai_tools": [
+      {
+       "tool_type": "AIOps: anomaly detection and incident triage",
+       "example_vendors": [
+        "Dynatrace Davis AI",
+        "ServiceNow Now Assist",
+        "Splunk ITSI",
+        "BigPanda",
+        "PagerDuty"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "AI-led BPO platforms run by providers for claims and policy operations",
+       "example_vendors": [
+        "EXL EXLerate.AI",
+        "Cognizant Automated Insurance Operations",
+        "WNS SKENSE",
+        "Genpact"
+       ],
+       "maturity": "early adoption"
+      },
+      {
+       "tool_type": "Contact-centre AI: agent assist and voicebots",
+       "example_vendors": [
+        "Genesys",
+        "NICE",
+        "Google Cloud Customer Engagement Suite (ex-CCAI)",
+        "Five9",
+        "Parloa",
+        "OpenAI Realtime API (e.g. Travelers claim assistant)"
+       ],
+       "maturity": "early adoption"
+      }
+     ],
+     "pain_points": [
+      "Legacy outages and ransomware risk",
+      "Know-how locked inside vendor staff",
+      "AI erodes the labour-arbitrage BPO model; pricing shifting to outcome-based",
+      "Customer-facing AI less mature (EIOPA 2026: 36% of GenAI use cases)"
+     ]
+    }
+   ],
+   "systems_of_record": [
+    "Policy administration system (PAS): the master record of each policy, its coverages and changes",
+    "Rating engine / rate tables",
+    "Billing and premium accounting",
+    "Claims management system",
+    "Health: payer core / claims adjudication platform; Life: policy admin, often on a mainframe",
+    "Reinsurance administration (e.g. SAP FS-RI, Sapiens ReinsurancePro)",
+    "Enterprise content management (document repository)",
+    "Data warehouse / lakehouse (the 'single source' for reporting)",
+    "General ledger / ERP (SAP, Oracle, Workday)",
+    "CRM and agent/broker portals (e.g. Salesforce, Microsoft Dynamics)",
+    "Master data management (customer/party, product)",
+    "ITSM CMDB (configuration management database of IT assets)"
+   ],
+   "data_inputs": [
+    "Broker submissions and applications (ACORD forms, emails, PDFs, spreadsheets)",
+    "Loss runs and schedules of values (lists of insured properties and their values)",
+    "Bordereaux: periodic spreadsheets of policies and claims sent by MGAs and coverholders",
+    "Claim documents, photos, repair estimates, medical records and bills",
+    "Third-party data: motor vehicle records, credit-based insurance scores, property data (Verisk, LexisNexis, Cotality)",
+    "Telematics and IoT data (driving behaviour, sensors)",
+    "Health EDI transactions (X12 837 claims, 835 remittances)",
+    "Transactional policy, billing and claims records from core systems",
+    "Reference content: policy forms, rate filings, underwriting guidelines",
+    "IT logs, tickets and monitoring telemetry"
+   ],
+   "adoption_facts": [
+    "Gartner (2025): global insurance IT spending forecast to rise 7.9% in 2025 to $227.7B; a later 1Q25 update (May 2025) projected +8.8% to $230.7B (figures differ by forecast edition).",
+    "Gartner (2025): public cloud's share of insurers' cloud addressable market forecast to grow from 59% in 2025 to 72% in 2029.",
+    "Celent (2025, North America P&C): up to 60% of insurers planned 2025 data investments, including reporting and GenAI.",
+    "Celent (2026 outlook): insurers expected to see the largest IT budget rises among financial institutions, +13.8% life and +12.9% P&C.",
+    "Majesco survey (2025, vendor-sponsored): 71-79% of insurers still rely mainly on legacy on-premise core; only 24-30% use core cloud solutions.",
+    "Guidewire FY2025 results (Sept 2025): total ARR (subscription and support, not cloud-only) passed $1B, at $1,041M, up 19% in constant currency; 19 core cloud deals in Q4, including Liberty Mutual moving ClaimCenter to the cloud and making a ten-year commitment to PolicyCenter on Guidewire Cloud.",
+    "Bain & Company (2025): 78% of 81 P&C insurers use GenAI in some form, but only 4% have scaled it across the organisation.",
+    "EIOPA survey (Feb 2026): 64% of insurers' GenAI use cases are internal (document analysis, coding assistants, data extraction, decision support); 36% customer-facing and less mature.",
+    "Moody's (2026): about two-thirds of 58 North American insurers had multiple AI applications in production; 75% of P&C insurers/reinsurers use AI in production in operations.",
+    "IBM Institute for Business Value (2026): 89% of insurers with >$10B premium have production AI vs 49% of those under $5B; only 12% report high returns.",
+    "Allianz signed a global partnership with Anthropic (Jan 2026); AIG is building multi-agent underwriting with Palantir and Anthropic; Travelers launched an agentic AI voice claim assistant built with OpenAI for auto first notice of loss (Feb 2026); Zurich rolled an internal GenAI assistant out to 50,000+ employees (various press, 2025-2026).",
+    "Insurance BPO market estimated at about $6.9-7.8B in 2025 (Global Market Insights: $7.5B), with P&C about 41-44% of it; Cognizant launched an AI-driven Automated Insurance Operations platform in April 2025."
+   ],
+   "lines_of_business_notes": "P&C personal (home, auto): high-volume and standardised. Furthest along on SaaS core, APIs, STP and contact-centre AI. P&C commercial/specialty: document-heavy (submissions, bordereaux, SOVs), so IDP and GenAI extraction pay off most. The London market is digitising through Lloyd's Blueprint Two and its Core Data Record. Life & annuity: policies last decades and often sit on mainframe admin systems. Closed blocks are frequently outsourced to TPAs, and legacy-code conversion matters most here. Health: very high claim volumes over X12 EDI; payer cores such as Facets and HealthEdge; HIPAA privacy rules; heavy BPO and clearinghouse use (Availity, Optum). Reinsurance: few, large data exchanges (bordereaux, ACORD messages, catastrophe-model data) and smaller IT estates (SAP FS-RI, Sapiens). Data ingestion and analytics matter more there than front-office systems.",
+   "sources": [
+    "https://www.gartner.com/en/documents/6065363 (Gartner insurance IT spending forecast abstracts; figures as reported in search summaries; a later 1Q25 update abstract gives +8.8% to $230.7B)",
+    "https://datos-insights.com/blog/property-casualty-insurer-it-budget-priorities-2025/",
+    "https://www.celent.com/insights/it-spending-in-pc-insurance-2025-asia-pacific-edition",
+    "https://finance.yahoo.com/sectors/technology/articles/financial-institutions-face-rising-budgets-114857620.html (Celent 2026 IT budgets)",
+    "https://www.forrester.com/blogs/predictions-2025-insurance",
+    "https://www.majesco.com/blog/state-of-core-solutions-transition/",
+    "https://www.businesswire.com/news/home/20250515038158/en/Insurers-Flock-to-Guidewire-Cloud-for-Core-Modernization (ISG)",
+    "https://www.gartner.com/en/documents/6965066 (Gartner MQ SaaS P&C core platforms, NA, 2025)",
+    "https://www.sec.gov/Archives/edgar/data/1528396/000152839625000213/gwreex991earningsrelease73.htm (Guidewire FY2025)",
+    "https://www.guidewire.com/about/press-center/press-releases/20250904/guidewire-announces-fourth-quarter-and-fiscal-year-2025-financial-results (Guidewire FY2025: total ARR $1,041M)",
+    "https://www.fool.com/data-news/2025/09/05/guidewire-cloud-arr-tops-1-billion (headline says 'cloud ARR'; the company figure is total ARR)",
+    "https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents",
+    "https://investor.travelers.com/newsroom/press-releases/news-details/2026/Travelers-Launches-Industry-Leading-Agentic-AI-Claim-Assistant-Developed-with-OpenAI/default.aspx",
+    "https://www.insurancebusinessmag.com/asia/news/breaking-news/most-pandc-insurers-still-dabbling-in-generative-ai-bain-and-company-560263.aspx (Bain)",
+    "https://www.dlapiper.com/en/insights/publications/law-in-tech/2026/eiopa-survey-on-genai-and-insurance",
+    "https://www.insurancebusinessmag.com/us/news/technology/ai-now-mainstream-at-north-american-insurers-but-few-can-prove-the-payoff-moodys-593989.aspx",
+    "https://riskandinsurance.com/only-12-of-insurers-are-cashing-in-on-a-i-but-they-are-pulling-far-ahead/ (IBM IBV)",
+    "https://www.deloitte.com/content/websites/us/en/insights/industry/financial-services/scaling-gen-ai-insurance.html",
+    "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-us/insights/insurance/documents/ey-genai-in-insurance-spring-2025-survey-summary-and-findings.pdf",
+    "https://www.ciodive.com/news/allianz-anthropic-global-partnership-insurance/809250/",
+    "https://emarketer.com/content/openai-deal-travelers-customer-service-modernization",
+    "https://insurancetimes.co.uk/news/zurich-well-positioned-with-launch-of-updated-ai-platform/1451394.article",
+    "https://www.reinsurancene.ws/axa-partners-with-publicis-sapient-to-deploy-standardised-global-ai-hub-at-scale/",
+    "https://www.reinsurancene.ws/verisk-expands-insurance-intelligence-access-across-ai-platforms/",
+    "https://www.carriermanagement.com/features/2025/04/30/293453.htm (IDP in underwriting)",
+    "https://www.claimsjournal.com/thought-leadership/wisedocs/2026/04/27/337130.htm (Wisedocs/ALM claims AI survey)",
+    "https://www.gminsights.com/industry-analysis/insurance-bpo-market",
+    "https://www.mordorintelligence.com/industry-reports/insurance-bpo-services-industry",
+    "https://avasant.com/?p=156752 (Avasant P&C BPT RadarView 2025)",
+    "Method note: the original author used all 7 web searches. WebFetch could not reach the publisher hosts (DNS blocked for insurancebusinessmag.com, majesco.com, riskandinsurance.com), so figures come from search-result summaries, not full reports, and should be re-checked against the originals. Vendor-to-tool-type mappings, IT spend % of premium, run/change ratios, programme durations and corporate events (Kofax renamed Tungsten Automation, WNS acquired by Capgemini in 2025, CoreLogic renamed Cotality) come from the author's own knowledge and are unsourced here. Reviewer pass: 4 web searches confirmed the Gartner forecast editions, IBM's Confluent acquisition closing (Mar 2026), the Guidewire FY2025 ARR definition and the Travelers/OpenAI claim assistant (Feb 2026). WebFetch to sec.gov and emarketer.com was DNS-blocked. These further corrections come from reviewer knowledge, not checked in this pass: Rocket Software's 2024 purchase of OpenText's Micro Focus mainframe/COBOL business, MCP's move to the Linux Foundation (Dec 2025), Salesforce-Informatica (closed Nov 2025), the Fivetran-dbt Labs merger announcement (Oct 2025), and the added vendors."
+   ]
+  }
+ ],
+ "cross": {}
+}
