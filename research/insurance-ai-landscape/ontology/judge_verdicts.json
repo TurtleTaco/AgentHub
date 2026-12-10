@@ -1,0 +1,170 @@
+[
+ {
+  "judge": "judge:outsider",
+  "scores": [
+   {
+    "proposal": "value_chain",
+    "coverage": 8,
+    "navigability": 7,
+    "exclusivity": 7,
+    "balance": 7,
+    "analysis_value": 6,
+    "total": 35,
+    "notes": "Cleanest left-to-right story and tight includes/excludes, but L&A is scattered across five domains, health payer and employer benefits share one 9-category domain, casualty medical is a separate claims domain, and personal-lines consumer data hides inside a 'Commercial & SME' category. Capacity marketplaces, CCM/e-sign/portals and FNOL/claims-AI overlap."
+   },
+   {
+    "proposal": "buyer_job",
+    "coverage": 7,
+    "navigability": 8,
+    "exclusivity": 6,
+    "balance": 7,
+    "analysis_value": 8,
+    "total": 36,
+    "notes": "'Bought by X' domain definitions are the most outsider-friendly, and L&A, group benefits and health payer are visible. Weak spots: no home for personal-lines consumer/driver/vehicle data, specialty lines parked under P&C underwriting, e-sign and training in odd domains, one mega casualty-medical category, chat-vs-voice split, Gradient/Sixfold/Zinnia/Nayya in three or four categories."
+   },
+   {
+    "proposal": "problem_cluster",
+    "coverage": 9,
+    "navigability": 7,
+    "exclusivity": 6,
+    "balance": 7,
+    "analysis_value": 9,
+    "total": 38,
+    "notes": "Only proposal grounded in label counts; every segment label has an explicit home (personal-lines data, specialty lines, cross-functional agentic AI, consulting/training) and the ai_modality facet plus property/climate domain give the richest heatmaps. Costs: pricing buried under 'reinsurance', claims TPAs hidden in BPO, one data/cloud/rules catch-all, placeholder '(n/a)' examples and several triple-homed vendors."
+   }
+  ],
+  "winner": "problem_cluster",
+  "graft": [
+   "From buyer_job: prefix every problem_cluster domain def with the 'Bought by <role>: the jobs of ...' sentence (e.g. health_payer_ops, group_benefits, reinsurance_capital) so an outsider learns who inside an insurer owns each area.",
+   "From value_chain/buyer_job: add claims_pc.claims_tpa_adjusting_services (Sedgwick, Crawford, Gallagher Bassett, CorVel, Davies, IA firms, CAT field services), lifting claims TPAs out of data_it.bpo_tpa_outsourcing.",
+   "From buyer_job primary_region / value_chain region_focus: add a region facet; the label set is full of regional cuts (regional core - uk/europe/latam/apac/nordics, broker management canada/germany/netherlands).",
+   "From buyer_job: replace data_it.data_integration_cloud_rules with data_platforms_analytics (warehouses, data models, MDM, BI, NL analytics) and low_code_bpm_rules_engines/integration (iPaaS, ACORD standards, generic rules engines); park hyperscalers in a value_chain-style enterprise_cloud_platforms category.",
+   "From buyer_job: add group_benefits.benefits_broker_agency_tools (AgencyBloc, BenefitPoint, Benelinx, broker renewal/RFP automation) so group_quoting_underwriting_renewal is carrier-side only.",
+   "From buyer_job: adopt billing_payments.agency_payments_trust_accounting (ePayPolicy, Ascend, Comulate) as the single home for agency receivables, instead of splitting them between agency_broker_management and premium_billing_payments.",
+   "From value_chain genai_agent_platforms: copy the tie-break rule 'use only when the one-liner names three or more functions or none' into data_it.agentic_ai_digital_workforce, and its explicit excludes pointing to claims_decision_ai_automation, broker_agent_ai_sales_automation, conversational_voice_ai_agents.",
+   "From value_chain loss_control_inspection_verification: house COI tracking and insurance-verification networks (TrustLayer, Evident, SmartCompliance) in property_climate.inspection_loss_control (risk operations) rather than finance_compliance.filings_tax_certificate_compliance."
+  ],
+  "must_fix": [
+   "Remove placeholder examples: 'Smart Communications (n/a)' in market_conduct_complaints, 'Quantemplate (n/a)' in crm_marketing_retention, 'Sixfold (n/a)' and 'Fenris (n/a)' in agentic_ai_digital_workforce, 'EvolutionIQ (n/a)' in benefits_data_exchange; replace with real vendors or drop.",
+   "data_it.data_integration_cloud_rules is a catch-all (data platforms + cloud + iPaaS + standards bodies + BI + rules engines + MLOps + generic analytics); split into at least data/analytics, integration/standards/rules, and cloud/infrastructure.",
+   "Claims TPAs and independent adjusters (Sedgwick, Crawford, Gallagher Bassett, CorVel) sit in data_it.bpo_tpa_outsourcing; anyone navigating claims_pc cannot find the largest claims-services players. Add a claims_pc TPA/adjusting category and narrow bpo_tpa_outsourcing to non-claims outsourcing.",
+   "Triple-homed example vendors break exclusivity: Concirrus (commercial_risk_data_enrichment, exposure_accumulation_management, marine_aviation_surety_specialty), Nayya (broker_agent_ai_sales_automation, group_quoting_underwriting_renewal, employee_decision_support), EvolutionIQ (fnol_intake_claims_documents, claims_decision_ai_automation, absence_disability_leave), Cytora and Planck (submission_intake_ai and underwriting_workbench_decisioning), Sprout.ai (fnol and claims_fraud_analytics). Pick one primary category each and add the deciding rule to the excludes.",
+   "Capacity marketplaces are claimed by both distribution.mga_program_enablement ('capacity platforms and marketplaces for MGAs') and reinsurance_capital.reinsurance_placement_risk_exchanges ('capacity marketplaces and risk exchanges for carriers and MGAs'); assign Stere, Capacity Place and similar to one and cross-reference.",
+   "Agency payments/trust accounting is listed in both distribution.agency_broker_management ('agency payments and trust accounting') and core_admin_billing.premium_billing_payments ('agency bill/trust reconciliation'); choose one home.",
+   "group_benefits.group_quoting_underwriting_renewal mixes carrier group underwriting with benefits-broker agency management systems and Medicare/health quoting for agents; move broker AMS to a broker-tools category and send Medicare agent quoting consistently to lead_gen_consumer_marketplaces or life_new_business_distribution (currently it could land in three places).",
+   "Pricing (Earnix, Akur8, hyperexponential, WTW Radar) is hidden in the tenth domain 'Actuarial pricing, reinsurance & capital'; an outsider looking for how insurers set prices at the start of the value chain will not find it. Either order domains in value-chain sequence with this domain directly after underwriting_pc, or split pricing_profitability_analytics and reserving_capital_modelling back into a front-of-chain 'Product, pricing & actuarial' domain and rename the rest 'Reinsurance & capital'."
+  ]
+ },
+ {
+  "judge": "judge:tagger",
+  "scores": [
+   {
+    "proposal": "value_chain",
+    "coverage": 9,
+    "navigability": 8,
+    "exclusivity": 8,
+    "balance": 8,
+    "analysis_value": 7,
+    "total": 40,
+    "notes": "Most consistent cross-referenced excludes; one home per problem (no tier, modality or SI-vs-IT-services splits), chat+voice merged, explicit '3+ stages' rule for agentic AI. Weaknesses: L&A scattered across five domains, health payer and employer benefits share one 9-category domain, enterprise_cloud/data_platforms act as sinks, a few duplicated examples (Sprout.ai, Kalepa, Unqork)."
+   },
+   {
+    "proposal": "buyer_job",
+    "coverage": 8,
+    "navigability": 7,
+    "exclusivity": 6,
+    "balance": 7,
+    "analysis_value": 8,
+    "total": 36,
+    "notes": "Buyer-aligned domains make L&A, group and health visible; useful region facet. Tagging agreement suffers: tier-1 vs regional core, voice vs chat, composable/config/rating/MGA-core four-way split, SI vs IT services judged from one-liners; casualty medical is one ~70-vendor lump; examples recur in 2-4 categories (Sixfold, Gradient AI, Cytora, Zinnia, Nayya)."
+   },
+   {
+    "proposal": "problem_cluster",
+    "coverage": 9,
+    "navigability": 7,
+    "exclusivity": 7,
+    "balance": 7,
+    "analysis_value": 8,
+    "total": 38,
+    "notes": "Data-driven, explicit on odd labels; strong ai_modality facet, specialty_lines and property_climate homes, single life-UW home. Costs: pricing merged into reinsurance domain, claims TPAs folded into BPO, data_integration_cloud_rules is a catch-all, Medicare tools have three homes, '(n/a)' placeholder examples and vendors listed 3-4 times (EvolutionIQ, Concirrus, Nayya) signal unresolved boundaries."
+   }
+  ],
+  "winner": "value_chain",
+  "graft": [
+   "Promote a life_annuity domain (buyer_job life_annuity_pensions / problem_cluster life_annuity): move distribution.life_annuity_sales_tools, underwriting_life_health.{life_accelerated_uw, medical_evidence_data, medical_records_ai, life_health_risk_analytics} into it, and split policy_admin_billing.la_group_core_admin into la_policy_admin and pensions_retirement_admin; add problem_cluster's inforce_servicing_life_claims for the life/beneficiary half of absence_disability_life_claims.",
+   "Split health_benefits_admin into health_payer and group_benefits domains (buyer_job/problem_cluster): divide member_employee_engagement into member_engagement_cx (payer) and employee_decision_support (employer); move underwriting_life_health.group_benefits_quoting_uw and the leave/disability half of absence_disability_life_claims (as absence_disability_leave) into group_benefits; add problem_cluster group_insurance_core_admin for FINEOS/EIS/Majesco L&AH group cores.",
+   "Adopt problem_cluster's optional ai_modality facet (document_extraction, computer_vision_imagery, conversational_voice, agentic_workflow, predictive_ml_scoring, genai_copilot, graph) so document-AI and voice-AI heatmaps across functions exist without technology categories.",
+   "Adopt buyer_job's optional primary_region facet (north_america, uk_ireland, europe, apac, india, latam, mea, global); dozens of discovery labels are regional (regional core - uk/europe/latam/apac, broker management canada/germany/netherlands/belgium).",
+   "Add problem_cluster's personal_lines_consumer_vehicle_data category to underwriting_pc (LexisNexis, Verisk, TransUnion, Carfax, S&P Global Mobility, driver/MVR and VIN data, rating-content consortia); value_chain currently scatters these across commercial_risk_data_enrichment and auto_claims_supply_chain.",
+   "Add problem_cluster's payer_data_exchange_clearinghouses (Availity, Change Healthcare, InstaMed, Zelis, Komodo, Turquoise, FHIR/interop) under the health payer domain; value_chain buries clearinghouses in health_payer_core_admin, payer payments in disbursements_claims_payouts and healthcare data in risk_adjustment_quality.",
+   "Adopt mga_program_enablement (buyer_job mga_program_capacity_services / problem_cluster mga_program_enablement) for fronting carriers, capacity marketplaces, MGA-in-a-box and incubators (Clear Blue, Obsidian, Concert, Stere, Capacity Place, Accelerant); remove fronting from ils_capital_fronting and program-launch services from mga_delegated_authority_platforms so ILS+captives and MGA policy admin each stay single-purpose.",
+   "Split niche_line_admin_platforms along problem_cluster specialty_lines: title_escrow_tech (12 labels: DataTrace, Doma, Endpoint, Qualia) and warranty_protection_admin (14 labels: Asurion, After, Clyde, Extend, PCMI) as separate categories, keeping travel/pet/pre-need/surety/cargo together; also take buyer_job's training_knowledge_certification so CII, A.D. Banker, AdjusterPro, The Institutes leave producer_licensing_compensation_training."
+  ],
+  "must_fix": [
+   "policy_admin_billing.la_group_core_admin lumps three buyers (individual L&A PAS like Oracle OIPA/ALIP, pension administration like Aquila Heywood/Sagitec, group benefits cores like FINEOS) and claims_benefits_casualty.absence_disability_life_claims lumps employer leave software (AbsenceSoft, Cocoon) with life beneficiary servicing (Benekiva); L&A has no coherent home and a tagger cannot tell which half a one-liner belongs to. Split as per grafts 1-2.",
+   "health_benefits_admin (9 categories) mixes health-plan buyers with employer/broker buyers: member_employee_engagement merges payer member portals (League, Healthmine) with employer decision support (Jellyvision, Brite); benefits_enrollment_administration absorbs HRIS, COBRA, HSA/FSA, ICHRA, multiemployer, global benefits and outsourcing. Split the domain and the engagement category; define ben-admin vs voluntary/worksite by a single rule (enrollment system of record = ben-admin).",
+   "Duplicated examples expose fuzzy boundaries: Sprout.ai in fnol_intake_triage and claims_ai_automation_agents; Kalepa in submission_intake_idp and uw_workbench_decisioning; Unqork in automation_lowcode_bpm and digital_portals_engagement. Add decision rules (intake/extraction before the decision = intake category; FNOL = capture channel, claims_ai = post-FNOL handling; horizontal low-code = automation_lowcode_bpm regardless of showcased use) and dedupe examples to one category each.",
+   "Includes-text overlaps: claims_fraud_analytics claims 'image and metadata fraud detection on claims photos' while media_voice_forensics claims 'photo/video/document tamper and deepfake detection for claims'; pricing_optimisation_analytics claims 'telematics-derived scores sold as pricing analytics' while telematics_connected_insurance claims 'driving-score analytics'; ccm_documents_esign holds e-sign while agency_broker_management_systems includes 'agency systems bundled with e-signature'. Give image forensics wholly to media_voice_forensics, all driving-behaviour scoring to telematics, and e-sign to ccm_documents_esign.",
+   "data_it.enterprise_cloud_platforms is a catch-all (hyperscalers + ERP + CRM platform layer + ECM + cybersecurity + mainframe modernisation + nCino); it_services_si includes 'digital adoption tooling' (Whatfix, a software product). Tighten enterprise_cloud to hyperscalers/industry clouds/infrastructure, move digital adoption to automation_lowcode_bpm, send cybersecurity-for-insurer-IT and nCino to unmapped, and state the rule 'low-code platform sold as an insurance core = pc_core_suites, otherwise automation_lowcode_bpm'.",
+   "Three categories act as default sinks for vague AI/analytics one-liners: data_platforms_analytics_bi ('generic insurance analytics vendors without a single-stage focus', 'insurance analytics AI start-ups spanning functions'), genai_agent_platforms ('AI digital-workforce vendors with no single-stage focus', 'AI services firms building bespoke insurance AI') and life_health_risk_analytics. Write one explicit routing rule: multi-function AI product = genai_agent_platforms; non-AI data/BI infrastructure = data_platforms_analytics_bi; bespoke AI services = it_services_si; anything else goes to the named stage or unmapped.",
+   "Fronting/capacity/MGA-in-a-box has two homes: reinsurance_capital.ils_capital_fronting (fronting carriers, capacity platforms for MGAs, captives, ILS marketplaces) and policy_admin_billing.mga_delegated_authority_platforms ('MGA-in-a-box and program-launch services'). ils_capital_fronting also mixes three unrelated vendor types with different buyers (ILS funds, MGAs, corporates). Consolidate MGA enablement into one category (graft 7) and leave ILS + captives together.",
+   "producer_licensing_compensation_training mixes licensing SaaS (AgentSync), commission systems (Comissio) and training providers/professional bodies (CII, A.D. Banker, Rhoads) that are a different vendor type; and carrier-level CRM/marketing/retention has no home except distribution.agency_crm_marketing_engagement, which forces Salesforce FSC/Vlocity, Zelros-style retention AI and CDPs under 'agency' tooling. Split out training (buyer_job training_knowledge_certification) and add a crm_marketing_retention category under customer_service for carrier-side CRM, marketing automation and churn analytics."
+  ]
+ },
+ {
+  "judge": "judge:analyst",
+  "scores": [
+   {
+    "proposal": "value_chain",
+    "coverage": 8,
+    "navigability": 7,
+    "exclusivity": 7,
+    "balance": 7,
+    "analysis_value": 6,
+    "total": 35,
+    "notes": "Clean left-to-right spine and precise excludes, but L&A is invisible (scattered as categories), health payer and employer benefits share one 9-cat domain, and claims_benefits_casualty mixes WC medical, employer leave and life claims. niche_line_admin_platforms and enterprise_cloud_platforms are mixed bags; it_services_si and pc_core_suites are the fattest buckets. Heatmap would blur payer vs employer buyers."
+   },
+   {
+    "proposal": "buyer_job",
+    "coverage": 8,
+    "navigability": 8,
+    "exclusivity": 6,
+    "balance": 7,
+    "analysis_value": 7,
+    "total": 36,
+    "notes": "Buyer framing is the most readable and L&A, group benefits and health payer are first-class domains. But casualty_medical_management (~70 vendors) and fnol_intake_triage_automation are catch-alls; specialty lines sit under P&C underwriting, e-signature under policy admin, training under compliance; billing_payments is a thin domain; Ascend, Sixfold, Socotra, Zipari, Nayya each appear in 2-3 categories."
+   },
+   {
+    "proposal": "problem_cluster",
+    "coverage": 9,
+    "navigability": 7,
+    "exclusivity": 7,
+    "balance": 8,
+    "analysis_value": 9,
+    "total": 40,
+    "notes": "Label-count-driven cuts give the most insightful map: property_climate cross-cuts UW/claims/reinsurance, specialty_lines homes title/warranty/parametric/travel/pet/crop, personal-lines data, casualty medical split, SI vs IT services, explicit horizontal homes, ai_modality facet instead of AI domains. Weak: pricing hidden under a reinsurance-named domain, data_integration_cloud_rules grab bag, two categories mixing carrier and broker buyers."
+   }
+  ],
+  "winner": "problem_cluster",
+  "graft": [
+   "From buyer_job: split voice from chat — replace conversational_voice_ai_agents (est. ~3%, second-largest category) with voice_ai_agents and conversational_ai_chat; this also lets the AI-native vs incumbent view isolate the voice-agent wave.",
+   "From buyer_job: add distribution_connectivity_apis (IVANS, ACORD ADEPT, Polaris, Zywave Connectivity) as its own category and shrink quoting_rating_connectivity back to comparative rating / quote-bind / E&S marketplaces.",
+   "From buyer_job: add benefits_broker_agency_tools (AgencyBloc, BenefitPoint, Benelinx, broker renewal/RFP automation) to group_benefits so group_quoting_underwriting_renewal holds only carrier/GA-side quoting, underwriting and stop-loss tools.",
+   "From buyer_job: add composable_lowcode_core (Innoveo, Unqork insurance, EasySend, Insly, Openkoda) to core_admin_billing instead of splitting low-code cores between regional_midmarket_core and portals_apps_digital_journeys.",
+   "From value_chain and buyer_job: restore a product_pricing home — either a small domain (pricing_profitability_analytics + rating_product_configuration + telematics_connected_mobility) or rename reinsurance_capital to 'Pricing, actuarial, reinsurance & capital' with pricing listed first, so Earnix/Akur8/hyperexponential are findable.",
+   "From value_chain: give medical records AI (DigitalOwl, Litegy, MediScan, Wisedocs, ~12 labels) one named category or explicit primary-home rule instead of splitting it between life_underwriting_evidence_automation and injury_medical_management.",
+   "From value_chain: add certificate-of-insurance tracking and insurance verification (TrustLayer, Evident, SmartCompliance, Mueller) to inspection_loss_control's includes, as value_chain's loss_control_inspection_verification does; currently they have no stated home.",
+   "From buyer_job: split consulting_training_talent into consulting_actuarial_advisory (Oliver Wyman, Capco, Milliman advisory) and training_knowledge_certification (A.D. Banker, AdjusterPro, CII), which are different buyers and different ai_posture profiles."
+  ],
+  "must_fix": [
+   "data_integration_cloud_rules is a catch-all (data platforms + hyperscalers + iPaaS + ACORD standards + rules engines): split into data_platforms_analytics_bi and integration_cloud_standards, and move business rules/decision engines into process_automation_lowcode_rpa.",
+   "group_quoting_underwriting_renewal mixes carrier quoting/underwriting (ThreeFlow, Limelight) with benefits agency management systems and broker renewal AI (two different buyers); move broker/GA tooling to a benefits_broker_agency_tools category.",
+   "quoting_rating_connectivity bundles comparative raters, E&S marketplaces, agency-carrier connectivity, appetite directories, broker placement analytics and broker trading platforms; carve out connectivity/standards and move placement analytics to broker_agent_ai_sales_automation.",
+   "Navigability of pricing: Earnix/Akur8 (pricing_profitability_analytics) live in a domain titled 'Actuarial pricing, reinsurance & capital' while rating engines live in core_admin_billing; rename the domain so pricing leads, or move pricing beside rating in a product_pricing domain, and cross-reference both ways.",
+   "Overlap between embedded_insurance_iaas and specialty_lines: travel distribution APIs (Amadeus, battleface) sit in travel_pet_niche_personal and mobile microinsurance distributors (BIMA, PasarPolis) in both embedded_insurance_iaas and crop_agri_microinsurance; state the rule 'distribution of a niche line -> distribution domain; administration/underwriting platform for it -> specialty_lines' in both includes/excludes.",
+   "inspection_loss_control mixes property inspection with vehicle inspection (Rede Vistorias, also claimed by auto_claims_supply_chain) and workplace-safety analytics (CompScience); keep it property/workplace pre-loss only, send vehicle inspection to auto_damage_ai_estimating or auto_claims_supply_chain, and add COI tracking/insurance verification explicitly.",
+   "Duplicate examples reveal soft boundaries: Cytora and Planck in submission_intake_ai / underwriting_workbench_decisioning / commercial_risk_data_enrichment; Concirrus in commercial_risk_data_enrichment and exposure_accumulation_management; Noyo and Ideon in group_quoting_underwriting_renewal and benefits_data_exchange; DigitalOwl in two domains. Add a primary-product rule, remove the bogus 'EvolutionIQ (n/a)' example, and fold benefits_data_exchange into benefits_admin_enrollment if it has fewer than ~8 vendors.",
+   "Guard the two cross-functional AI categories (agentic_ai_digital_workforce, document_ai_idp_horizontal) and payer_core_admin_enrollment (which also absorbs payer regulatory compliance tooling and payer actuarial tools) against becoming dumping grounds: require a documented 'serves 2+ functions with no primary' test for the AI categories, and move payer compliance/actuarial tooling to regulatory_change_grc and reserving_capital_modelling respectively."
+  ]
+ }
+]

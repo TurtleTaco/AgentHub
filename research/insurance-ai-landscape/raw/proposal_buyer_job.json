@@ -1,0 +1,1789 @@
+{
+ "lens": "buyer_job",
+ "rationale": "Built from WHO inside an insurer signs the purchase order and the JOB they need done, then folded those jobs into a value-chain spine an outsider can follow. Buyer map -> domain: Chief Actuary/Chief Product Officer -> product_pricing; Chief Distribution Officer / agency & broker principals -> distribution; CUO (P&C) -> underwriting_pc; Head of Life & Annuity operations -> life_annuity_pensions (new, pulled out of domains13 underwriting_life + policy_admin + claims_life_health so L&A is visible); Head of Group Benefits at a carrier plus benefits brokers/TPAs -> group_benefits (new, replaces the benefits half of claims_life_health); health-plan COO/CMO/CFO -> health_payer (new; health adjudication, payment integrity, UM, risk adjustment, PBM were buried in claims_life_health/fraud_siu); COO/Head of Operations -> policy_admin_core; CFO/Head of Billing -> billing_payments; Head of Claims (P&C) -> claims_pc; SIU director -> fraud_siu; CMO/Head of Customer Service -> customer_engagement; CRO/Head of Reinsurance -> reinsurance_capital; CFO/CCO/General Counsel -> finance_compliance; CIO/CDO -> data_it_services. 11 of the 13 original ids survive (underwriting_life and claims_life_health are dissolved into the three new LoB-visible domains; finance_compliance and data_it_services are renamed from finance_compliance/data_it for clarity). Giant buckets are split by the sub-job: core systems into tier-1 suites / regional-midmarket PAS / MGA-specialty cores / composable low-code cores; claims AI into FNOL-triage automation / auto damage estimating / auto supply chain / property claims AI / casualty medical management; document AI into submission-intake IDP (UW), horizontal IDP (IT), life evidence (L&A), litigation records (claims); distribution tech into eight sub-jobs; data providers into property, commercial, cyber, climate, telematics, fraud consortia, provider data, life evidence; IT services into SI, broad IT services, BPO, consulting. Largest expected category is it_services_digital_engineering at roughly 4-5% of companies; telematics_ubi_programs, embedded_insurance_platforms, benefits_administration_enrollment, agency_broker_management_systems and payment_integrity_fwa each ~2-3%. Facets are orthogonal and never used as categories: ai_posture (required list), buyer_type, line_of_business, delivery_model (my choice; needed to separate data providers, services and software that share one job), plus an optional primary_region because many discovery labels were regional. Risk-bearing entities (AI-native carriers, MGAs, brokerages) are not vendors; they are listed as unmapped unless they license a platform, in which case they are tagged to the platform category with the mga_program_admin buyer facet.",
+ "domains": [
+  {
+   "id": "product_pricing",
+   "name": "Product design, actuarial & pricing",
+   "def": "Bought by the Chief Actuary and Chief Product Officer: the jobs of modelling risk, setting and filing prices, configuring and launching products, and watching portfolio profitability.",
+   "categories": [
+    {
+     "id": "actuarial_modelling_reserving",
+     "name": "Actuarial modelling & reserving",
+     "def": "Software, data and specialist advice actuaries use to build valuation, projection, reserving and loss-development models.",
+     "includes": "Life and P&C actuarial modelling platforms, loss reserving software, actuarial valuation engines (incl. IFRS 17/LDTI calculation kernels), actuarial automation, actuarial data sets, actuarial consultancies whose primary offer is modelling.",
+     "excludes": "Capital/solvency simulation bought by the CRO (reinsurance_capital/capital_modelling_alm); statutory and IFRS 17 disclosure/reporting workflow (finance_compliance/financial_reporting_statutory); production rating engines and ML price optimisation (pricing_rating_engines).",
+     "examples": [
+      "Moody's AXIS (GGY)",
+      "FIS Prophet",
+      "Milliman Arius",
+      "Insureware ICRFS",
+      "PolySystems"
+     ]
+    },
+    {
+     "id": "pricing_rating_engines",
+     "name": "Rating engines & ML pricing",
+     "def": "Engines and ML tools that compute premiums in production, optimise price and demand, and supply the rating content behind them.",
+     "includes": "Carrier rating engines and rating-as-a-service, transparent ML pricing/rate-modelling, price optimisation and demand modelling, competitive rate intelligence and filing-rate data, loss-cost and rating-content advisory bureaus, AutoML platforms whose insurance pitch is pricing.",
+     "excludes": "Agent-side comparative raters (distribution/comparative_rating_quote_bind); product configuration without a rating core (product_configuration_launch); telematics scoring (telematics_ubi_programs); actuarial model building (actuarial_modelling_reserving).",
+     "examples": [
+      "Akur8",
+      "Earnix",
+      "hyperexponential",
+      "CGI Ratabase",
+      "Quadrant Information Services",
+      "ISO/Verisk rating content"
+     ]
+    },
+    {
+     "id": "product_configuration_launch",
+     "name": "Product configuration & launch platforms",
+     "def": "No/low-code tooling that lets product teams define, test and launch insurance products and pricing logic as APIs without rebuilding the core.",
+     "includes": "Spreadsheet-to-API pricing converters, product configuration studios, rating/product launch APIs for MGAs and carriers, product-rules authoring outside the PAS.",
+     "excludes": "Full policy administration systems that happen to be configurable (policy_admin_core); enterprise rules engines sold horizontally (data_it_services/low_code_bpm_rules_engines).",
+     "examples": [
+      "Coherent Spark",
+      "Swallow",
+      "Joshu",
+      "raterSpot",
+      "Contemi Seamless Insure"
+     ]
+    },
+    {
+     "id": "portfolio_profitability_analytics",
+     "name": "Portfolio & profitability analytics",
+     "def": "Analytics that show product and underwriting leaders where the book is making or losing money and how to steer appetite and mix.",
+     "includes": "Portfolio and capital-allocation analytics for (re)insurers, profit-leakage and pricing-leakage AI, appetite and mix analytics, P&C or life book-of-business performance analytics.",
+     "excludes": "Exposure accumulation (reinsurance_capital/exposure_management); generic BI (data_it_services/data_platforms_analytics); claims-only analytics (claims_pc).",
+     "examples": [
+      "Soteris",
+      "Allocation.Space",
+      "Gradient AI (pricing analytics)",
+      "Quantemplate"
+     ]
+    },
+    {
+     "id": "telematics_ubi_programs",
+     "name": "Telematics, UBI & connected-vehicle data",
+     "def": "Driving-behaviour and connected-vehicle data, apps and program management that let insurers price and run usage-based auto products.",
+     "includes": "Consumer UBI telematics platforms and apps, fleet/video telematics feeding commercial auto programs, OEM connected-car data exchanges and marketplaces, telematics hardware/dongles, driving scores and crash-detection data used primarily for pricing or program management.",
+     "excludes": "Crash-detection-to-FNOL workflow sold to claims (claims_pc/fnol_intake_triage_automation); vehicle valuation and repair data (claims_pc); embedded motor distribution (distribution).",
+     "examples": [
+      "Cambridge Mobile Telematics",
+      "Arity",
+      "Amodo",
+      "Geotab",
+      "High Mobility",
+      "Caruso"
+     ]
+    },
+    {
+     "id": "parametric_emerging_products",
+     "name": "Parametric & emerging-risk product platforms",
+     "def": "Technology that designs, triggers and administers parametric, micro, crop and other new-form products that insurers put on their paper.",
+     "includes": "Parametric platforms and trigger data (weather, flood, travel disruption), crop and agri parametric platforms, microinsurance program design tech, AI-risk and other novel-product builders working with carriers.",
+     "excludes": "ILS and cat-bond trading venues (reinsurance_capital/ils_captives_alternative_capital); pure embedded distribution of conventional products (distribution/embedded_insurance_platforms); weather data sold for underwriting (underwriting_pc/climate_weather_esg_analytics).",
+     "examples": [
+      "Arbol",
+      "Blink Parametric",
+      "Floodbase",
+      "IBISA",
+      "Hillridge",
+      "Descartes Underwriting"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "distribution",
+   "name": "Distribution, agency & broker tech",
+   "def": "Bought by the Chief Distribution Officer, agency owners, brokers and MGA principals: the jobs of finding customers, quoting and binding, running an agency, embedding cover in other channels, paying producers and keeping them licensed.",
+   "categories": [
+    {
+     "id": "agency_broker_management_systems",
+     "name": "Agency & broker management systems",
+     "def": "Systems of record that run an insurance agency or brokerage: clients, policies, documents, accounting and renewals.",
+     "includes": "P&C and multi-line AMS, broker management systems (UK, Canada, DACH, Benelux, etc.), wholesale/MGA agency management, agency accounting, broker trading platforms whose core is book management.",
+     "excludes": "Benefits-broker-specific agency systems (group_benefits/benefits_broker_agency_tools); horizontal CRM adopted by agencies (customer_engagement/insurance_crm_marketing_retention); MGA policy admin cores (policy_admin_core/mga_specialty_london_core).",
+     "examples": [
+      "Applied Epic",
+      "Vertafore AMS360",
+      "EZLynx",
+      "Acturis",
+      "Novidea",
+      "Hawksoft"
+     ]
+    },
+    {
+     "id": "comparative_rating_quote_bind",
+     "name": "Comparative rating, quote & bind",
+     "def": "Tools that let agents, brokers or wholesalers get multiple carrier quotes and bind cover, for personal, commercial, E&S or specialty lines.",
+     "includes": "Personal and commercial comparative raters, commercial quote/bind APIs and marketplaces, E&S/digital wholesale quoting, surety bond quoting marketplaces, broker submission-to-market platforms, ancillary and specialty quoting portals.",
+     "excludes": "Carrier-side rating engines (product_pricing/pricing_rating_engines); life/annuity quoting and illustrations (life_annuity_pensions); group/benefits quoting (group_benefits); embedded checkout APIs (embedded_insurance_platforms).",
+     "examples": [
+      "EZLynx Rating",
+      "Tarmika",
+      "Semsee",
+      "bolt (Bolttech US)",
+      "BondExchange",
+      "IBQ Systems"
+     ]
+    },
+    {
+     "id": "embedded_insurance_platforms",
+     "name": "Embedded & white-label distribution",
+     "def": "Platforms and APIs that let non-insurance brands, software platforms and travel/retail/mobility partners sell insurance at the point of need.",
+     "includes": "Embedded insurance orchestration APIs and gateways, white-label quote-and-buy front ends, insurance-as-a-service distribution infrastructure, travel/pet/device/mobility embedded programs, B2B2C and affinity program platforms, microinsurance distribution apps.",
+     "excludes": "Warranty/service-contract administration (policy_admin_core/warranty_service_contract_admin); fronting paper and capacity (mga_program_capacity_services); parametric product builders (product_pricing/parametric_emerging_products); carrier-agency connectivity (distribution_connectivity_apis).",
+     "examples": [
+      "Cover Genius",
+      "Qover",
+      "bolttech",
+      "Buddy",
+      "Pattern Insurance",
+      "Companjon",
+      "battleface"
+     ]
+    },
+    {
+     "id": "lead_gen_sales_enablement",
+     "name": "Lead generation, marketplaces & sales enablement",
+     "def": "Services that bring prospects to carriers and agents, or help captive and independent sales forces sell more.",
+     "includes": "Consumer lead and call marketplaces, online aggregators/marketplaces (motor, health, Medicare), agent sales engagement and activity tools, appetite directories and market-finder tools, broker placement analytics, agency retention analytics.",
+     "excludes": "CRM and marketing automation (customer_engagement/insurance_crm_marketing_retention); AMS (agency_broker_management_systems); life agent illustration tools (life_annuity_pensions).",
+     "examples": [
+      "EverQuote",
+      "MediaAlpha",
+      "Zebra",
+      "Vymo",
+      "InsuranceDekho",
+      "Huize"
+     ]
+    },
+    {
+     "id": "broker_agency_ai_automation",
+     "name": "Broker & agency AI copilots",
+     "def": "AI assistants and agents that do the document-heavy back-office work of brokers and agencies: policy checking, proposals, servicing, renewals and submissions.",
+     "includes": "Broker copilots, agency servicing AI agents and voice agents sold to agencies, AI renewal/RFP automation for brokers, broker operating systems built around AI, AI quote comparison for agents.",
+     "excludes": "Carrier-side submission intake (underwriting_pc/submission_intake_idp); horizontal insurer GenAI platforms (data_it_services/genai_agentic_platforms); AI-native brokerages that are intermediaries, not vendors (unmapped).",
+     "examples": [
+      "Bind AI",
+      "Coverflow",
+      "Fulcrum",
+      "Sixfold (broker)",
+      "Mea Platform",
+      "Indemn"
+     ]
+    },
+    {
+     "id": "producer_licensing_compensation",
+     "name": "Producer licensing, appointments & commissions",
+     "def": "Software and services that keep producers licensed and appointed and calculate and pay their commissions.",
+     "includes": "Producer licensing and appointment compliance SaaS, licensing data and transaction services, producer CE compliance tracking, commission management, producer compensation and reconciliation, agency commission tracking.",
+     "excludes": "Payment rails for commission payouts (billing_payments/claims_disbursements_payouts); corporate compliance training (finance_compliance/training_knowledge_certification); agency payments/trust accounting (billing_payments).",
+     "examples": [
+      "AgentSync",
+      "Sircon (Vertafore)",
+      "Producerflow",
+      "Comissio",
+      "Commission Tracker",
+      "NIPR"
+     ]
+    },
+    {
+     "id": "mga_program_capacity_services",
+     "name": "MGA, program & delegated-authority infrastructure",
+     "def": "Infrastructure that lets MGAs, program administrators and coverholders launch and run programs: capacity, fronting, incubation and bordereaux/binder management.",
+     "includes": "Fronting carriers and hybrid capacity providers selling to MGAs, capacity marketplaces, MGA incubators and MGA-in-a-box services, delegated authority and bordereaux processing platforms, binder management, coverholder reporting.",
+     "excludes": "MGA policy administration cores (policy_admin_core/mga_specialty_london_core); reinsurance placement (reinsurance_capital); the MGAs themselves as risk-takers (unmapped unless licensing tech).",
+     "examples": [
+      "Clear Blue",
+      "Obsidian",
+      "Stere",
+      "Capacity Place",
+      "Bindercloud",
+      "Mission Underwriters",
+      "Brisc AI"
+     ]
+    },
+    {
+     "id": "distribution_connectivity_apis",
+     "name": "Carrier-agency connectivity & data standards",
+     "def": "Networks, standards bodies and API layers that move policy, quote and download data between carriers, agents, brokers and third parties.",
+     "includes": "Carrier-agency download and appetite networks, industry data standards and messaging (ACORD-type), open-insurance data APIs, insurance middleware/API platforms for distribution, broker-carrier submission exchanges built as utilities.",
+     "excludes": "Embedded checkout APIs for non-insurance brands (embedded_insurance_platforms); enterprise iPaaS (data_it_services/low_code_bpm_rules_engines); benefits EDI (group_benefits/benefits_administration_enrollment).",
+     "examples": [
+      "IVANS",
+      "ACORD ADEPT",
+      "Polaris UK",
+      "Zywave Connectivity",
+      "Ascend (connectivity)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "underwriting_pc",
+   "name": "P&C underwriting & risk intelligence",
+   "def": "Bought by the P&C Chief Underwriting Officer: the jobs of getting submissions in, understanding the risk with external data, deciding and binding, across personal, commercial and specialty lines.",
+   "categories": [
+    {
+     "id": "submission_intake_idp",
+     "name": "Submission intake & document extraction",
+     "def": "AI that turns broker emails, ACORD forms, SOVs and loss runs into structured, triaged submissions for commercial and specialty underwriters.",
+     "includes": "Commercial submission intake automation, SOV and loss-run extraction, email/attachment parsing for underwriting, submission triage and appetite matching, submission operations BPO.",
+     "excludes": "Horizontal IDP sold across functions (data_it_services/document_ai_idp); broker-side submission tooling (distribution/broker_agency_ai_automation); claims document AI (claims_pc).",
+     "examples": [
+      "SortSpoke",
+      "Cytora (intake)",
+      "InEvo AI",
+      "Kalepa",
+      "Federato (intake)",
+      "EdgeVerve XtractEdge"
+     ]
+    },
+    {
+     "id": "underwriting_workbench_decisioning",
+     "name": "Underwriting workbench & decisioning",
+     "def": "Workstations, rules and AI agents that let underwriters assess, price-refer and decide risks in one place.",
+     "includes": "Underwriting workbenches (standalone or core-adjacent), underwriting rules and decisioning engines, AI underwriting agents and copilots for P&C, automated small-commercial underwriting, pricing/underwriting workbenches for specialty.",
+     "excludes": "Life/health underwriting automation (life_annuity_pensions); full PAS suites (policy_admin_core); horizontal rules engines (data_it_services/low_code_bpm_rules_engines).",
+     "examples": [
+      "Federato",
+      "Send Technology",
+      "AdvantageGo (workbench)",
+      "Insillion",
+      "CHSI Connections",
+      "Sixfold"
+     ]
+    },
+    {
+     "id": "property_risk_intelligence",
+     "name": "Property risk data & imagery",
+     "def": "Address-level property characteristics, imagery and inspections that tell underwriters what a building is, its condition and its hazards.",
+     "includes": "Aerial/satellite imagery AI, property condition and roof AI, property records and permits data, replacement-cost valuation, geocoding and address/parcel data, hazard data (flood, wildfire, crime) at address level, field inspection and loss-control survey management, drone inspection for underwriting.",
+     "excludes": "Catastrophe loss models (reinsurance_capital/cat_modelling); forward-looking climate scoring (climate_weather_esg_analytics); property claims imagery (claims_pc/property_claims_ai).",
+     "examples": [
+      "Cape Analytics",
+      "Betterview",
+      "Nearmap",
+      "ATTOM",
+      "e2Value",
+      "Addresscloud",
+      "Risk Control Technologies"
+     ]
+    },
+    {
+     "id": "commercial_risk_data",
+     "name": "Commercial & specialty risk data",
+     "def": "Data and enrichment about businesses and specialty exposures (marine, fleet, liability) that underwriters pull to assess commercial risks.",
+     "includes": "Business data enrichment and firmographics for underwriting, online/social risk scoring, commercial risk digitisation, marine/cargo and aviation exposure data, vessel/fleet behaviour analytics, OSINT for underwriting, COI and insurance verification networks.",
+     "excludes": "Cyber scanning data (cyber_risk_quantification); property attributes (property_risk_intelligence); fraud investigative OSINT (fraud_siu).",
+     "examples": [
+      "Carpe Data",
+      "Convr",
+      "Cytora",
+      "Planck",
+      "Concirrus",
+      "Windward",
+      "TrustLayer"
+     ]
+    },
+    {
+     "id": "cyber_risk_quantification",
+     "name": "Cyber risk data & quantification",
+     "def": "Outside-in scanning, threat data and financial quantification that let insurers underwrite and manage cyber portfolios.",
+     "includes": "Cyber risk ratings and scanning for insurers, cyber risk quantification, cyber underwriting platforms, security data licensed to cyber carriers, cyber MGAs that license their risk platform to other insurers.",
+     "excludes": "Cyber catastrophe/accumulation models (reinsurance_capital/cat_modelling); insurers' own IT security (data_it_services); cyber MGAs that only bear risk (unmapped).",
+     "examples": [
+      "BitSight",
+      "SecurityScorecard",
+      "CyberCube (quantification)",
+      "Kovrr",
+      "Coalition Control",
+      "At-Bay"
+     ]
+    },
+    {
+     "id": "climate_weather_esg_analytics",
+     "name": "Climate, weather & ESG analytics",
+     "def": "Forward-looking climate, weather and ESG data that underwriting and portfolio teams use to price and select risk and meet sustainability duties.",
+     "includes": "Climate risk analytics and physical-risk scoring, climate scenario data, weather and hazard data feeds, satellite/geospatial climate data, ESG scoring and controversy data for underwriting and investment screening, insurance ESG reporting tools.",
+     "excludes": "Probabilistic cat models producing EP curves (reinsurance_capital/cat_modelling); address-level property attributes (property_risk_intelligence); parametric triggers (product_pricing/parametric_emerging_products).",
+     "examples": [
+      "Jupiter Intelligence",
+      "Bellwether",
+      "Clarity AI",
+      "MSCI ESG",
+      "RepRisk",
+      "Tomorrow.io"
+     ]
+    },
+    {
+     "id": "specialty_niche_lines_tech",
+     "name": "Specialty & niche line platforms (title, surety, pet, travel)",
+     "def": "Underwriting and operating platforms built for a single niche line where the workflow is unlike mainstream P&C.",
+     "includes": "Title plant data and instant title underwriting, digital title and escrow platforms, surety bond issuance and management software, pet and travel insurance administration platforms, marine and aviation specialty platforms, London market specialty underwriting AI.",
+     "excludes": "Pet/travel embedded distribution (distribution/embedded_insurance_platforms); specialty cores for Lloyd's syndicates (policy_admin_core/mga_specialty_london_core); specialty data (commercial_risk_data).",
+     "examples": [
+      "DataTrace",
+      "Doma",
+      "Endpoint",
+      "Bond-Pro",
+      "Propeller",
+      "Companion Protect",
+      "Aquarium Software"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "life_annuity_pensions",
+   "name": "Life, annuity & retirement operations",
+   "def": "Bought by the head of life & annuity operations and the chief life underwriter: the jobs of gathering medical evidence, underwriting applicants, illustrating and issuing policies, administering in-force and pension books, and paying beneficiaries.",
+   "categories": [
+    {
+     "id": "life_underwriting_evidence_data",
+     "name": "Life & health underwriting evidence & data",
+     "def": "Medical, prescription, lab and consumer data and the services that collect and summarise it for life, disability and health underwriters.",
+     "includes": "Paramed exam and lab networks, APS/EHR retrieval and aggregation, Rx and clinical history data, MIB-type data consortia for life, consumer and credit-based mortality data, medical record AI used for underwriting, EHR access networks used by life insurers.",
+     "excludes": "Medical record AI used for claims and litigation (claims_pc/litigation_legal_records); rules and workbench software (life_underwriting_automation); health payer clinical data (health_payer).",
+     "examples": [
+      "ExamOne",
+      "APPS",
+      "MIB Group",
+      "Milliman IntelliScript",
+      "Human API",
+      "DigitalOwl (UW)",
+      "Clareto"
+     ]
+    },
+    {
+     "id": "life_underwriting_automation",
+     "name": "Life & health underwriting automation",
+     "def": "Rules engines, workbenches and AI that let life, disability and individual health insurers underwrite faster and with less fluid testing.",
+     "includes": "Accelerated/automated life underwriting engines, L&A underwriting workbenches and rules engines, AI risk-class decisioning, reinsurer-provided underwriting manuals and engines, life underwriting analytics.",
+     "excludes": "Evidence data and retrieval (life_underwriting_evidence_data); group/stop-loss underwriting (group_benefits/group_quoting_core_admin); P&C workbenches (underwriting_pc).",
+     "examples": [
+      "Swiss Re Magnum",
+      "Munich Re ALLFINANZ",
+      "Lapetus",
+      "Verisk FAST (UW)",
+      "UnderwriteMe",
+      "Sureify (UW)"
+     ]
+    },
+    {
+     "id": "life_new_business_illustrations",
+     "name": "Life & annuity new business, quoting & illustrations",
+     "def": "Point-of-sale tools for life and annuity distribution: quoting, illustrations, e-applications and the BGA/agent platforms that run them.",
+     "includes": "Illustration software, term and annuity quoting engines, e-app and new-business platforms, BGA/IMO platforms, life and annuity digital distribution platforms, Medicare/life agent tools, funeral-home preneed planning and sales software.",
+     "excludes": "Policy administration (life_annuity_policy_admin); P&C comparative raters (distribution); benefits enrollment (group_benefits).",
+     "examples": [
+      "iPipeline",
+      "Ebix WinFlex",
+      "Compulife",
+      "illustrate inc",
+      "Zinnia (new business)",
+      "Everdays",
+      "Hexure"
+     ]
+    },
+    {
+     "id": "life_annuity_policy_admin",
+     "name": "Life & annuity policy administration",
+     "def": "Core systems and tech-enabled TPAs that administer in-force life, annuity, long-term care and individual health policies.",
+     "includes": "Life/annuity PAS, closed-block administration platforms, L&A TPA platforms, life calculation engines, life and pensions platforms in Europe/Nordics/APAC, insurer tech arms selling life cores.",
+     "excludes": "Pension scheme administration (pensions_retirement_admin); group benefits cores (group_benefits/group_quoting_core_admin); P&C cores (policy_admin_core).",
+     "examples": [
+      "Oracle OIPA",
+      "Accenture ALIP",
+      "Zinnia",
+      "FIS",
+      "msg life",
+      "CalcFocus",
+      "Equisoft"
+     ]
+    },
+    {
+     "id": "pensions_retirement_admin",
+     "name": "Pensions & retirement administration",
+     "def": "Platforms and outsourcers administering pension schemes, retirement plans and annuity payout books for insurers and scheme providers.",
+     "includes": "Pension administration software, retirement and annuity payout administration, pension admin BPO, absence-and-pension combined administrators in Europe, decumulation platforms.",
+     "excludes": "Individual annuity policy admin inside a life PAS (life_annuity_policy_admin); employer benefits enrollment (group_benefits).",
+     "examples": [
+      "Aquila Heywood",
+      "Procentia",
+      "Sagitec",
+      "FNZ (pensions)",
+      "Bravura"
+     ]
+    },
+    {
+     "id": "life_claims_policyholder_servicing",
+     "name": "Life claims, beneficiary & policyholder servicing",
+     "def": "Software that pays death, maturity and living-benefit claims and keeps life policyholders engaged and in force.",
+     "includes": "Life claims and beneficiary servicing platforms, life policyholder engagement and servicing apps, lapse and retention analytics for life, life servicing portals, unclaimed-benefit matching for life insurers.",
+     "excludes": "Disability and absence claims (group_benefits/absence_disability_management); health claims (health_payer); generic portals (customer_engagement).",
+     "examples": [
+      "Benekiva",
+      "Sureify",
+      "Atidot",
+      "Zinnia (servicing)",
+      "Sapiens (life claims)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "group_benefits",
+   "name": "Group & employee benefits",
+   "def": "Bought by the head of group benefits at a carrier, benefits brokers, TPAs and employer sponsors: the jobs of quoting and enrolling groups, administering benefits, helping employees choose, managing leave and disability, and controlling self-funded costs.",
+   "categories": [
+    {
+     "id": "benefits_administration_enrollment",
+     "name": "Benefits administration & enrollment",
+     "def": "Platforms that enroll employees, maintain eligibility and move census and enrollment data between employers, brokers and carriers.",
+     "includes": "Benefits administration and enrollment platforms, HRIS with carrier connectivity, benefits EDI/API data exchange, COBRA and ACA administration, consumer-directed accounts (HSA/FSA/HRA) administration, ICHRA platforms, multiemployer/Taft-Hartley administration, carrier-owned ben-admin.",
+     "excludes": "Carrier group core/quoting (group_quoting_core_admin); employee decision guidance (employee_decision_support); health-plan member enrollment and billing (health_payer/payer_core_admin_enrollment_billing).",
+     "examples": [
+      "Businessolver",
+      "bswift",
+      "Employee Navigator",
+      "Noyo",
+      "Alegeus",
+      "Rippling (benefits)",
+      "Take Command"
+     ]
+    },
+    {
+     "id": "group_quoting_core_admin",
+     "name": "Group quoting, underwriting & carrier core",
+     "def": "Carrier-side systems for quoting, underwriting, issuing and administering group life, disability, dental, vision, supplemental and stop-loss products.",
+     "includes": "Group insurance core administration suites, group and small-group quoting/proposal tools, group underwriting workbenches and AI, stop-loss quoting and underwriting tools, renewal automation for carriers.",
+     "excludes": "Employer-side enrollment (benefits_administration_enrollment); broker renewal tools (benefits_broker_agency_tools); stop-loss analytics for TPAs/employers (stop_loss_self_funded_analytics).",
+     "examples": [
+      "FINEOS",
+      "Majesco L&AH",
+      "EIS (group)",
+      "Vericred/Ideon",
+      "Benefitfocus (carrier)",
+      "Gradient AI (group UW)"
+     ]
+    },
+    {
+     "id": "benefits_broker_agency_tools",
+     "name": "Benefits broker & general agency tools",
+     "def": "Agency management, renewal and automation tooling built for employee-benefits brokers and general agencies.",
+     "includes": "Benefits agency management systems, benefits broker CRM/renewal workflow, AI benefits operations and renewal/RFP automation for brokers, general agency automation, broker-distributed benefits platforms in Europe/UK.",
+     "excludes": "P&C AMS (distribution/agency_broker_management_systems); employer-facing ben-admin (benefits_administration_enrollment); commission systems (distribution/producer_licensing_compensation).",
+     "examples": [
+      "AgencyBloc",
+      "BenefitPoint",
+      "Benelinx",
+      "Nayya (broker)",
+      "ThreeFlow",
+      "Automated Group Benefits"
+     ]
+    },
+    {
+     "id": "employee_decision_support",
+     "name": "Employee decision support & benefits communication",
+     "def": "Tools that explain benefits to employees, recommend plans and guide them through enrollment and use.",
+     "includes": "Benefits decision-support engines, conversational benefits guides, benefits communication platforms, AI benefits assistants, benefits navigation for employees.",
+     "excludes": "Health-plan member navigation sold to payers (health_payer/member_engagement_cx); enrollment systems of record (benefits_administration_enrollment).",
+     "examples": [
+      "Jellyvision ALEX",
+      "Brite",
+      "Nayya",
+      "BenefitElect AskAiva",
+      "Flimp"
+     ]
+    },
+    {
+     "id": "voluntary_worksite_benefits",
+     "name": "Voluntary & worksite benefits platforms",
+     "def": "Enrollment technology, marketplaces and data for voluntary, worksite and gig-economy benefits sold at the workplace.",
+     "includes": "Voluntary benefits enrollment platforms and enrollment-services firms, voluntary benefits marketplaces, voluntary benefits market data, gig/portable benefits platforms, flexible benefits platforms (MENA/Asia).",
+     "excludes": "Core ben-admin (benefits_administration_enrollment); carrier voluntary product cores (group_quoting_core_admin).",
+     "examples": [
+      "Selerix",
+      "Common Census",
+      "Hodges-Mace (Alight)",
+      "Corestream",
+      "Benefitfocus Marketplace"
+     ]
+    },
+    {
+     "id": "absence_disability_management",
+     "name": "Absence, leave & disability management",
+     "def": "Software and services that manage leave, disability and accommodation cases and return employees to work.",
+     "includes": "Leave and absence management SaaS, absence/disability TPAs, disability claims systems and AI, return-to-work and vocational programs, disability case management, injury triage sold to disability/absence carriers.",
+     "excludes": "Workers comp medical management (claims_pc/casualty_medical_management); life death claims (life_annuity_pensions); payroll-only HRIS.",
+     "examples": [
+      "AbsenceSoft",
+      "Cocoon",
+      "Presagia",
+      "Sedgwick (absence)",
+      "ClaimVantage",
+      "Tilt"
+     ]
+    },
+    {
+     "id": "stop_loss_self_funded_analytics",
+     "name": "Self-funded plan, stop-loss & benefits analytics",
+     "def": "Analytics that help employers, TPAs, stop-loss carriers and advisers price, model and contain the cost of self-funded health plans.",
+     "includes": "Employer health-plan analytics, stop-loss predictive analytics and quoting data, provider-discount and network analysis for stop-loss, self-funded cost containment analytics, health-plan actuarial tools for benefits advisers.",
+     "excludes": "Payer payment integrity (health_payer/payment_integrity_fwa); payer quality/risk adjustment (health_payer/care_quality_risk_adjustment); TPA core admin (health_payer/payer_core_admin_enrollment_billing).",
+     "examples": [
+      "Artemis Health",
+      "Benefits Science Technologies",
+      "Deerhold PRIZM",
+      "Optum Group Risk Analytics",
+      "Springbuk",
+      "Handl Health"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "health_payer",
+   "name": "Health payer operations",
+   "def": "Bought by health-plan, Medicare Advantage, Medicaid and health-TPA executives: the jobs of enrolling and billing members, adjudicating and paying medical claims correctly, managing utilisation and care, running pharmacy benefits, maintaining provider networks and engaging members.",
+   "categories": [
+    {
+     "id": "payer_core_admin_enrollment_billing",
+     "name": "Payer core administration, enrollment & premium billing",
+     "def": "Core administration platforms and tech-enabled services that run a health plan or health TPA: enrollment, eligibility, benefits configuration, premium billing and claims operations.",
+     "includes": "Health payer core admin suites, TPA/self-funded administration platforms, Medicare Advantage administration services, exchange and Medicaid enrollment technology, health-plan premium billing, payer BPaaS/BPO, payer tech platforms licensed from other plans.",
+     "excludes": "Employer ben-admin (group_benefits); clearinghouses (health_claims_adjudication_exchange); P&C/life cores (policy_admin_core, life_annuity_pensions).",
+     "examples": [
+      "HealthEdge",
+      "HealthAxis",
+      "PLEXIS",
+      "VBA",
+      "ikaSystems",
+      "Advantasure",
+      "+Oscar"
+     ]
+    },
+    {
+     "id": "health_claims_adjudication_exchange",
+     "name": "Health claims adjudication, editing & clearinghouses",
+     "def": "Networks and AI that receive, edit, adjudicate and settle medical claims between providers and payers.",
+     "includes": "Payer-provider clearinghouses and eligibility networks, claims editing engines, health claims adjudication AI and automation, medical e-billing and provider payment platforms, health claims exchanges in Asia and India.",
+     "excludes": "Post-adjudication audit and FWA (payment_integrity_fwa); prior authorisation (utilization_management_prior_auth); casualty medical bill review for WC/auto (claims_pc/casualty_medical_management).",
+     "examples": [
+      "Availity",
+      "Change Healthcare (Optum)",
+      "Zelis (payments)",
+      "Medi Assist",
+      "Smart Data Solutions",
+      "Anomaly (adjudication)"
+     ]
+    },
+    {
+     "id": "payment_integrity_fwa",
+     "name": "Payment integrity & provider FWA",
+     "def": "Pre- and post-payment analytics, audits and recovery that stop improper medical payments and detect provider fraud, waste and abuse.",
+     "includes": "Pre-payment claim review AI, itemised bill audit, payment accuracy prediction, coordination of benefits and health payer subrogation, FWA case management, DRG/clinical validation audits, recovery services for payers.",
+     "excludes": "P&C claims fraud analytics (fraud_siu); casualty medical bill review (claims_pc); claims editing inside adjudication (health_claims_adjudication_exchange).",
+     "examples": [
+      "Cotiviti",
+      "Alaffia Health",
+      "Alivia Analytics",
+      "Codoxo",
+      "HealthLock",
+      "Lyric (ClaimsXten)",
+      "Machinify"
+     ]
+    },
+    {
+     "id": "utilization_management_prior_auth",
+     "name": "Utilisation management & prior authorisation",
+     "def": "Clinical criteria, workflow and AI that decide whether care is medically necessary before or during treatment.",
+     "includes": "Prior authorisation workflow and AI for payers, utilisation review and specialty benefits management services, clinical criteria content, electronic prior-auth networks, appeals workflow.",
+     "excludes": "Workers comp utilisation review and IME (claims_pc/casualty_medical_management); PBM prior auth (pharmacy_benefit_tech); care management after approval (care_quality_risk_adjustment).",
+     "examples": [
+      "EviCore",
+      "Cohere Health",
+      "Agadia PAHub",
+      "HealthHelp",
+      "InterQual (Change/Optum)",
+      "Itiliti Health"
+     ]
+    },
+    {
+     "id": "care_quality_risk_adjustment",
+     "name": "Care management, quality & risk adjustment",
+     "def": "Platforms that manage member care, close quality gaps (HEDIS/Stars) and capture risk-adjustment revenue for health plans.",
+     "includes": "Care management and population health platforms, HEDIS/quality measurement and analytics, risk adjustment coding and analytics, clinical AI licensed to plans, value-based care analytics sold to payers.",
+     "excludes": "Member rewards and engagement (member_engagement_cx); provider credentialing (provider_data_network_mgmt); employer analytics (group_benefits/stop_loss_self_funded_analytics).",
+     "examples": [
+      "Altruista GuidingCare",
+      "Innovaccer",
+      "Arcadia",
+      "Astrata",
+      "Applied Research Works Cozeva",
+      "Edifecs (risk adj)"
+     ]
+    },
+    {
+     "id": "pharmacy_benefit_tech",
+     "name": "Pharmacy benefit technology",
+     "def": "Claims platforms, formulary tools and transparency networks that run pharmacy benefits for health plans and PBMs.",
+     "includes": "PBM claims adjudication platforms and PBM services sold to plans, PBM prior authorisation and appeals workflow, real-time prescription benefit and price transparency, formulary and rebate analytics, pharmacy network management.",
+     "excludes": "Workers comp PBMs (claims_pc/casualty_medical_management); medical claims adjudication (health_claims_adjudication_exchange).",
+     "examples": [
+      "Abarca Health",
+      "Agadia",
+      "Arrive Health",
+      "Capital Rx (Judi)",
+      "RxSense",
+      "SmithRx"
+     ]
+    },
+    {
+     "id": "provider_data_network_mgmt",
+     "name": "Provider data, credentialing & network management",
+     "def": "Data and workflow that keep provider directories accurate, credential providers and build and monitor adequate networks.",
+     "includes": "Provider data management and directories, credentialing (CVO) automation, network development and adequacy monitoring, provider network data APIs, provider contracting and price transparency data.",
+     "excludes": "Casualty/WC PPO networks (claims_pc/casualty_medical_management); dental/vision ancillary carrier networks (group_benefits/group_quoting_core_admin).",
+     "examples": [
+      "Andros",
+      "CertifyOS",
+      "Assured",
+      "LexisNexis Provider Data",
+      "Quest Analytics",
+      "Turquoise Health"
+     ]
+    },
+    {
+     "id": "member_engagement_cx",
+     "name": "Member engagement, portals & navigation",
+     "def": "Digital front doors, rewards, navigation and service tools that health plans use to engage members and improve experience scores.",
+     "includes": "Member portals and apps, digital front doors, member rewards and Stars-improvement engagement, member navigation and decision support sold to plans, health-plan CX and contact-centre services, health payer AI service agents.",
+     "excludes": "Employer-side benefits decision support (group_benefits/employee_decision_support); horizontal CCaaS (customer_engagement); care management (care_quality_risk_adjustment).",
+     "examples": [
+      "League",
+      "Healthmine",
+      "b.well",
+      "Zipari",
+      "Icario",
+      "mPulse"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "policy_admin_core",
+   "name": "Policy administration & core systems (P&C)",
+   "def": "Bought by the COO and CIO together: the job of issuing, endorsing, renewing and documenting policies on a core system of record, and administering adjacent product books such as warranties.",
+   "categories": [
+    {
+     "id": "core_suites_tier1",
+     "name": "Tier-1 core suites (global)",
+     "def": "Full policy-billing-claims suites sold to large and upper-mid P&C carriers in multiple regions.",
+     "includes": "Global core suite vendors and their cloud platforms and marketplaces, holding groups of multiple core vendors, enterprise cores with P&C and L&A editions when the P&C business is primary.",
+     "excludes": "Regional or small-carrier PAS (core_pas_regional_midmarket); MGA/London cores (mga_specialty_london_core); the SIs that implement them (data_it_services/core_implementation_si).",
+     "examples": [
+      "Guidewire",
+      "Duck Creek",
+      "Sapiens",
+      "Majesco P&C",
+      "Insurity",
+      "EIS",
+      "DXC Assure"
+     ]
+    },
+    {
+     "id": "core_pas_regional_midmarket",
+     "name": "Regional & mid-market policy administration",
+     "def": "Policy, billing and claims cores built for small and mid-size carriers or for a specific country or region.",
+     "includes": "Cloud-native mid-market cores, country-specific cores (UK, Nordics, DACH, LatAm, APAC, MEA, India), small-vendor PAS, insurer technology arms selling their core to peers, offshore core vendors, cores for mutuals and pools.",
+     "excludes": "Tier-1 global suites (core_suites_tier1); life cores (life_annuity_pensions); MGA-first cores (mga_specialty_london_core).",
+     "examples": [
+      "BriteCore",
+      "CodeObjects",
+      "Insurance Systems Inc",
+      "Tia Technology",
+      "Keylane",
+      "Sistran",
+      "ZA Tech"
+     ]
+    },
+    {
+     "id": "mga_specialty_london_core",
+     "name": "MGA, specialty & London market cores",
+     "def": "Policy administration, rating and trading platforms built for MGAs, coverholders, program administrators and London market/specialty carriers.",
+     "includes": "MGA-focused policy admin and rating platforms, MGA/wholesale program management systems, London market and specialty underwriting-to-policy platforms, delegated authority policy platforms, specialty/reinsurance combined cores.",
+     "excludes": "Capacity, fronting and bordereaux services (distribution/mga_program_capacity_services); P&C carrier cores (core_pas_regional_midmarket); reinsurance administration (reinsurance_capital).",
+     "examples": [
+      "Ignite Systems",
+      "ParaCode",
+      "PolicyFlow",
+      "Instanda",
+      "Morning Data",
+      "Sequel (Verisk)",
+      "Socotra (MGA)"
+     ]
+    },
+    {
+     "id": "composable_lowcode_core",
+     "name": "Composable & no-code insurance platforms",
+     "def": "API-first, no/low-code platforms that let insurers assemble policy, quoting, servicing and claims journeys around or instead of a legacy core.",
+     "includes": "No-code insurance application platforms, composable digital cores and orchestration layers, digital journey and digital forms builders for insurers, core-adjacent digital engagement layers, insurance orchestration SaaS.",
+     "excludes": "Horizontal low-code/BPM not insurance-specific (data_it_services/low_code_bpm_rules_engines); product-only configuration (product_pricing/product_configuration_launch); customer portals as a product (customer_engagement/portals_digital_experience).",
+     "examples": [
+      "Innoveo Skye",
+      "Unqork (insurance)",
+      "EasySend",
+      "Socotra",
+      "Zipari (digital)",
+      "Cleva"
+     ]
+    },
+    {
+     "id": "forms_esignature_digital_completion",
+     "name": "E-signature, forms & digital completion",
+     "def": "Agreement, form and signature tools used to complete applications, endorsements, claims forms and agent onboarding digitally.",
+     "includes": "E-signature and agreement platforms, insurance-specific e-sign and forms, digital completion and identity-bound signing, trust services used by insurers, forms libraries and digital intake forms.",
+     "excludes": "Outbound customer correspondence/CCM (customer_engagement/ccm_customer_communications); identity verification for fraud (fraud_siu/application_identity_fraud).",
+     "examples": [
+      "DocuSign",
+      "Adobe Acrobat Sign",
+      "Namirial",
+      "OneSpan",
+      "Smart Communications (forms)",
+      "FormAssembly"
+     ]
+    },
+    {
+     "id": "warranty_service_contract_admin",
+     "name": "Warranty & service-contract administration",
+     "def": "Administration, claims and analytics platforms for extended warranties, device protection and service contracts underwritten on insurer or obligor paper.",
+     "includes": "Warranty and ESC administration/TPA platforms, device protection administration, warranty analytics and registration, embedded product protection platforms operated by administrators, warranty claims AI.",
+     "excludes": "Embedded insurance orchestration for conventional cover (distribution/embedded_insurance_platforms); auto claims supply chain (claims_pc).",
+     "examples": [
+      "Asurion",
+      "After, Inc.",
+      "Clyde",
+      "PCMI",
+      "Mulberry",
+      "Extend"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "billing_payments",
+   "name": "Billing, payments & premium finance",
+   "def": "Bought by the CFO, head of billing and treasury: the jobs of billing and collecting premium, financing it, paying claims and vendors, and moving money between carriers, agencies and insureds.",
+   "categories": [
+    {
+     "id": "billing_engines",
+     "name": "Billing engines & self-service",
+     "def": "Standalone or core-adjacent systems that generate invoices, manage installment plans, and reconcile premium receivables.",
+     "includes": "Carrier and TPA billing engines, agency-bill and direct-bill management, billing self-service portals, billing-and-premium-finance combined software, health-plan premium billing when sold to P&C/life too.",
+     "excludes": "Payment acceptance rails (premium_payments_collections); billing modules inside core suites (policy_admin_core); health payer premium billing (health_payer).",
+     "examples": [
+      "Majesco Billing",
+      "Duck Creek Billing",
+      "Dyad ALIS",
+      "Veritable",
+      "ePayPolicy Finance"
+     ]
+    },
+    {
+     "id": "premium_payments_collections",
+     "name": "Premium payments, collections & payment orchestration",
+     "def": "Payment acceptance, orchestration and collections tooling that gets premium from insureds and partners into the insurer.",
+     "includes": "Insurance bill-pay platforms, payment orchestration and gateways used by insurers, recurring premium collection, open banking and direct debit for insurance, collections and dunning automation, payments embedded in broker platforms.",
+     "excludes": "Outbound claims payouts (claims_disbursements_payouts); premium finance lending (premium_finance); agency receivables (agency_payments_trust_accounting).",
+     "examples": [
+      "ACI Speedpay",
+      "One Inc (inbound)",
+      "Paymentus",
+      "Checkout.com",
+      "Blink Payment",
+      "GoCardless (insurance)"
+     ]
+    },
+    {
+     "id": "claims_disbursements_payouts",
+     "name": "Claims disbursements & payouts",
+     "def": "Digital disbursement rails that pay claimants, vendors, bodyshops and beneficiaries fast and compliantly.",
+     "includes": "Claims payout platforms, virtual card and push-to-card payouts, digital check APIs, disbursement orchestration for claims/refunds/commissions, banking-as-a-service for insurer payouts, health payer claims payments when the vendor is payments-first.",
+     "excludes": "Inbound premium (premium_payments_collections); medical e-billing networks (health_payer); commission calculation (distribution/producer_licensing_compensation).",
+     "examples": [
+      "One Inc ClaimsPay",
+      "VPay (Optum)",
+      "Checkbook",
+      "DisburseCloud",
+      "Edenred Pay",
+      "Vitesse PSP"
+     ]
+    },
+    {
+     "id": "premium_finance",
+     "name": "Premium finance",
+     "def": "Lenders and software that finance insurance premiums for commercial and personal insureds through agents and brokers.",
+     "includes": "Premium finance companies, premium funding platforms with broker integration, premium finance software and quoting, pay-by-month financing embedded in agency platforms.",
+     "excludes": "Payment plan features of billing engines (billing_engines); consumer BNPL not insurance-focused.",
+     "examples": [
+      "IPFS",
+      "AFCO",
+      "Ascend",
+      "Arteva Funding",
+      "BankDirect Capital Finance",
+      "Input 1"
+     ]
+    },
+    {
+     "id": "agency_payments_trust_accounting",
+     "name": "Agency payments & trust accounting",
+     "def": "Payment and accounting tools built for agencies, MGAs and wholesalers to collect from clients, remit to carriers and reconcile trust accounts.",
+     "includes": "Agency receivables and payment platforms, carrier remittance and trust accounting, agency-client payment apps, commission reconciliation when bundled with payments.",
+     "excludes": "Carrier billing (billing_engines); commission calculation systems (distribution/producer_licensing_compensation); AMS accounting modules (distribution/agency_broker_management_systems).",
+     "examples": [
+      "ePayPolicy",
+      "Ascend (agency payments)",
+      "GloveBox (payments)",
+      "Comulate",
+      "Payrix (insurance)"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "claims_pc",
+   "name": "P&C claims",
+   "def": "Bought by the P&C head of claims and claims operations: the jobs of taking first notice, triaging, estimating damage, managing repair and medical supply chains, controlling litigation, recovering from third parties and paying fairly and fast.",
+   "categories": [
+    {
+     "id": "claims_core_systems",
+     "name": "Claims management systems & RMIS",
+     "def": "Systems of record for P&C, workers comp, TPA and self-insured claims handling, including risk management information systems.",
+     "includes": "Standalone claims administration systems, WC claims systems, TPA and independent-adjuster claims platforms, RMIS and claims tracking for self-insureds and pools, certificate-of-insurance tracking inside RMIS, claims platforms for pet/travel/specialty TPAs.",
+     "excludes": "Claims modules of core suites (policy_admin_core); health claims adjudication (health_payer); FNOL and AI automation layers (fnol_intake_triage_automation).",
+     "examples": [
+      "Snapsheet (claims mgmt)",
+      "Origami Risk",
+      "Riskonnect",
+      "ClaimPilot",
+      "Cloud Claims (APP Tech)",
+      "Five Sigma",
+      "Shift (claims)"
+     ]
+    },
+    {
+     "id": "fnol_intake_triage_automation",
+     "name": "FNOL, triage & agentic claims automation",
+     "def": "AI and digital intake that captures first notice, triages severity, extracts claim data and executes claims workflow steps autonomously.",
+     "includes": "Conversational and voice FNOL agents, crash-detection-to-FNOL, agentic claims automation and digital workforces, claims document AI and extraction, claims predictive analytics (severity, litigation propensity), straight-through processing engines, warranty/pet claims AI when generic.",
+     "excludes": "Vehicle damage estimating from photos (auto_damage_estimating_ai); property imagery (property_claims_ai); fraud scoring (fraud_siu); horizontal IDP (data_it_services/document_ai_idp).",
+     "examples": [
+      "Liberate",
+      "Insured.io",
+      "Agentech",
+      "Curant.ai",
+      "Sprout.ai",
+      "Gradient AI (claims)",
+      "Charlee.ai"
+     ]
+    },
+    {
+     "id": "auto_damage_estimating_ai",
+     "name": "Auto damage estimating, valuation & appraisal",
+     "def": "Photo/video damage AI, estimating platforms, valuation data and virtual appraisal that settle vehicle physical-damage claims.",
+     "includes": "AI photo-based damage assessment, collision estimating platforms and repair-cost databases, vehicle valuation and total-loss valuation data, virtual and desk appraisal tools, vehicle inspection networks and apps, motor claims apps.",
+     "excludes": "Repair, parts, glass, rental and salvage networks (auto_claims_supply_chain); telematics crash data (product_pricing/telematics_ubi_programs); fraud image forensics (fraud_siu/media_document_forensics).",
+     "examples": [
+      "CCC Intelligent Solutions",
+      "Tractable",
+      "Solera Audatex/Qapter",
+      "Mitchell",
+      "DAT Group",
+      "Click-Ins",
+      "Rede Vistorias"
+     ]
+    },
+    {
+     "id": "auto_claims_supply_chain",
+     "name": "Auto claims supply chain (repair, parts, glass, rental, salvage, roadside)",
+     "def": "Networks and platforms that manage the physical fulfilment of an auto claim from tow to repair to salvage.",
+     "includes": "Managed repair networks and accident management, parts procurement and recycled parts, glass claims networks, rental/replacement vehicle integration, total-loss salvage auctions and remarketing, roadside assistance and dispatch, courtesy-car and mobility services.",
+     "excludes": "Estimating and valuation software (auto_damage_estimating_ai); property repair networks (property_claims_ai).",
+     "examples": [
+      "Copart",
+      "IAA",
+      "Belron",
+      "LYNX Services",
+      "Enterprise ARMS",
+      "Agero",
+      "Innovation Group",
+      "PartsTrader"
+     ]
+    },
+    {
+     "id": "property_claims_ai",
+     "name": "Property claims AI, inspection & repair",
+     "def": "Imagery, measurement, virtual inspection and contractor-network tools that assess and repair property damage after a loss.",
+     "includes": "Property claims imagery and AI damage detection, interior/exterior measurement from phone or drone, virtual inspection and claims video, property claims workflow and estimating, managed property repair and contractor networks, CAT response field tools.",
+     "excludes": "Underwriting-time property imagery (underwriting_pc/property_risk_intelligence); auto (auto_*); water/weather data (underwriting_pc).",
+     "examples": [
+      "Hover",
+      "Plnar",
+      "Xactware/Verisk (claims)",
+      "Sedgwick Repair Solutions",
+      "Crawford Contractor Connection",
+      "EagleView (claims)",
+      "Livegenic"
+     ]
+    },
+    {
+     "id": "casualty_medical_management",
+     "name": "Casualty & workers comp medical management",
+     "def": "Bill review, networks, utilisation review, pharmacy and clinical services that control medical cost on workers comp, auto injury and liability claims.",
+     "includes": "WC/auto medical bill review software and services, casualty PPO and specialty/ancillary provider networks, IME and peer review, nurse case management and injury triage/telehealth for WC, WC pharmacy benefit management, Medicare Secondary Payer/MSA compliance, bodily-injury settlement analytics.",
+     "excludes": "Health-plan payment integrity and UM (health_payer); disability/absence programs (group_benefits/absence_disability_management); medical record retrieval and AI for litigation (litigation_legal_records).",
+     "examples": [
+      "Enlyte/Mitchell (casualty)",
+      "Conduent Strataware",
+      "CompIQ",
+      "Coventry WC Services",
+      "One Call",
+      "ExamWorks",
+      "myMatrixx",
+      "Gould & Lamb"
+     ]
+    },
+    {
+     "id": "litigation_legal_records",
+     "name": "Litigation management, legal spend & medical records",
+     "def": "Tools and services that manage claims litigation, control defence spend and retrieve and summarise records for contested claims.",
+     "includes": "Legal bill review and e-billing, enterprise legal/litigation management for claims, coverage and legal AI, record retrieval services, medical record AI summarisation and chronologies for claims and defence, medico-legal reporting, litigation analytics.",
+     "excludes": "Medical records for life underwriting (life_annuity_pensions/life_underwriting_evidence_data); BI settlement valuation (casualty_medical_management); SIU investigation (fraud_siu).",
+     "examples": [
+      "Bottomline Legal Spend",
+      "Mitratech Acuity ELM",
+      "Wolters Kluwer LegalVIEW",
+      "ABI Document Support",
+      "Lexitas",
+      "DigitalOwl (claims)",
+      "EvenUp"
+     ]
+    },
+    {
+     "id": "subrogation_recovery",
+     "name": "Subrogation & recovery",
+     "def": "Analytics, platforms and outsourced services that identify and recover money from third parties responsible for a loss.",
+     "includes": "Subrogation opportunity AI, subrogation workflow platforms, outsourced subrogation and recovery services, inter-insurer recovery networks and arbitration tooling, salvage recovery analytics.",
+     "excludes": "Health payer COB/subrogation (health_payer/payment_integrity_fwa); total-loss salvage sales (auto_claims_supply_chain).",
+     "examples": [
+      "Ajira AI",
+      "InsurAnalytics",
+      "Verisk Subrogation",
+      "Arbitration Forums",
+      "Praxis Consulting"
+     ]
+    },
+    {
+     "id": "claims_tpa_adjusting_services",
+     "name": "Claims TPAs, adjusting & field services",
+     "def": "Outsourced claims handling, independent adjusting, loss adjusting and field inspection services bought by carriers, MGAs and self-insureds.",
+     "includes": "Claims TPAs, independent and loss adjusting firms, field inspection and claims verification networks, delegated-authority claims handling, AI-native TPAs, claims BPO for London market and specialty.",
+     "excludes": "Claims software with no service (claims_core_systems); health TPAs (health_payer); absence TPAs (group_benefits).",
+     "examples": [
+      "Sedgwick",
+      "Crawford & Company",
+      "Gallagher Bassett",
+      "Davies",
+      "Insoore",
+      "Snapsheet (services)",
+      "Assured Claims"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fraud_siu",
+   "name": "Fraud, SIU & financial crime",
+   "def": "Bought by the SIU director, head of fraud and the financial-crime compliance officer: the jobs of scoring claims and applications for fraud, verifying identities, screening sanctions, investigating with shared data and proving manipulated evidence.",
+   "categories": [
+    {
+     "id": "claims_fraud_analytics",
+     "name": "Claims fraud detection & analytics",
+     "def": "Scoring engines and enterprise fraud platforms that flag suspicious P&C and life claims for investigation.",
+     "includes": "Claims fraud scoring and AI, enterprise fraud platforms spanning claims and underwriting, autonomous fraud detection, claims fraud analytics bundled with data (credit bureaus), warranty/motor fraud analytics.",
+     "excludes": "Health provider FWA (health_payer/payment_integrity_fwa); application-stage fraud and identity (application_identity_fraud); image/document forensics (media_document_forensics).",
+     "examples": [
+      "Shift Technology",
+      "FRISS",
+      "SAS Fraud",
+      "Daisy Intelligence",
+      "CRIF",
+      "Cogility"
+     ]
+    },
+    {
+     "id": "application_identity_fraud",
+     "name": "Identity verification & application fraud",
+     "def": "Tools that verify who the applicant or claimant is and detect misrepresentation and premium fraud at quote, bind and onboarding.",
+     "includes": "Identity verification and document authentication, KYC and client onboarding for insurers, application fraud analytics and data, rate evasion and premium leakage detection, synthetic identity detection.",
+     "excludes": "Sanctions/PEP screening (sanctions_aml_screening); e-signature (policy_admin_core); claims-stage fraud (claims_fraud_analytics).",
+     "examples": [
+      "Socure",
+      "Onfido (Entrust)",
+      "Jumio",
+      "LexisNexis Risk (identity)",
+      "Verisk (rate evasion)",
+      "Mitek"
+     ]
+    },
+    {
+     "id": "sanctions_aml_screening",
+     "name": "Sanctions, AML & compliance screening",
+     "def": "Screening data and engines that keep insurers compliant with sanctions, anti-money-laundering and PEP rules across customers, claimants and payees.",
+     "includes": "Sanctions and watchlist screening, AML transaction monitoring for life/annuity, PEP and adverse media data, compliance screening platforms, statutory AML reporting when screening-led.",
+     "excludes": "Identity proofing (application_identity_fraud); regulatory change management (finance_compliance/regulatory_change_grc).",
+     "examples": [
+      "ComplyAdvantage",
+      "Dow Jones Risk & Compliance",
+      "LexisNexis Bridger",
+      "Napier AI",
+      "Fenergo"
+     ]
+    },
+    {
+     "id": "siu_case_management_investigation",
+     "name": "SIU case management & investigative intelligence",
+     "def": "Workbenches, OSINT and link-analysis tools that SIU investigators use to run cases and uncover organised fraud networks.",
+     "includes": "SIU and investigation case management, OSINT and investigative data tools, link analysis and entity resolution, agentic claims investigation, surveillance and investigation services for insurers.",
+     "excludes": "Automated fraud scoring (claims_fraud_analytics); shared industry databases (fraud_data_consortia).",
+     "examples": [
+      "Case IQ",
+      "Polonious",
+      "FraudOps",
+      "Quantexa",
+      "Skopenow",
+      "Babel Street"
+     ]
+    },
+    {
+     "id": "fraud_data_consortia",
+     "name": "Fraud data consortia & claims history databases",
+     "def": "Industry-owned or shared databases of claims, policies and known fraud that insurers contribute to and query.",
+     "includes": "Anti-fraud agencies and data-sharing consortia, claims history and contributory databases, national fraud databases, life-insurance data consortia used for fraud, claims fraud data vendors.",
+     "excludes": "Proprietary scoring engines (claims_fraud_analytics); underwriting data consortia for life evidence (life_annuity_pensions); rating content bureaus (product_pricing).",
+     "examples": [
+      "NICB",
+      "Cifas",
+      "Insurance Fraud Bureau (UK)",
+      "ALFA",
+      "Datassur",
+      "Verisk ClaimSearch"
+     ]
+    },
+    {
+     "id": "media_document_forensics",
+     "name": "Media, document & voice forensics",
+     "def": "Forensic AI that detects manipulated photos, deepfakes, forged documents and deceptive voice in claims and applications.",
+     "includes": "Image and video manipulation detection, deepfake detection, document fraud and forgery detection, voice risk/stress analytics, metadata forensics for claims evidence.",
+     "excludes": "Damage estimation from photos (claims_pc/auto_damage_estimating_ai); identity document verification at onboarding (application_identity_fraud).",
+     "examples": [
+      "Attestiv",
+      "Resistant AI",
+      "Reality Defender",
+      "Clearspeed",
+      "Inscribe"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "customer_engagement",
+   "name": "Customer engagement, service & communications",
+   "def": "Bought by the CMO, head of customer service and head of digital: the jobs of answering customers across channels, automating conversations, sending compliant communications, giving policyholders self-service and keeping them.",
+   "categories": [
+    {
+     "id": "contact_center_ccaas_agent_assist",
+     "name": "Contact centre platforms & agent assist",
+     "def": "Cloud contact-centre, CPaaS and agent-augmentation platforms that run insurers' human service operations.",
+     "includes": "CCaaS and contact-centre software, CPaaS and business messaging infrastructure, real-time agent assist and knowledge, speech and conversation analytics and QA, agent desktops for insurance service, outsourced contact-centre services for insurers and payers.",
+     "excludes": "Fully automated voice agents (voice_ai_agents); chat/digital assistants (conversational_ai_chat); health-plan-specific member service (health_payer/member_engagement_cx).",
+     "examples": [
+      "Five9",
+      "Genesys",
+      "NICE",
+      "Content Guru",
+      "Observe.AI",
+      "Level AI",
+      "Twilio"
+     ]
+    },
+    {
+     "id": "voice_ai_agents",
+     "name": "Voice AI agents",
+     "def": "Autonomous AI phone agents that handle inbound and outbound insurance calls end to end.",
+     "includes": "AI voice agents for service, sales and claims status calls, conversational IVR replacement, voice AI infrastructure sold to insurers, voice agents for agencies.",
+     "excludes": "Human-agent assist (contact_center_ccaas_agent_assist); FNOL-specific voice agents (claims_pc/fnol_intake_triage_automation); chat-only assistants (conversational_ai_chat).",
+     "examples": [
+      "Liberate (voice)",
+      "Strada",
+      "Bland AI",
+      "Guava",
+      "PolyAI",
+      "Parloa"
+     ]
+    },
+    {
+     "id": "conversational_ai_chat",
+     "name": "Conversational AI & digital assistants",
+     "def": "Chat, messaging and multimodal virtual assistants that answer policyholder and agent questions and complete service transactions.",
+     "includes": "Enterprise conversational AI platforms with insurance deployments, insurance-specific chatbots, WhatsApp/SMS messaging automation, customer-service AI agents (text-first), SMB insurance messaging tools.",
+     "excludes": "Voice-first agents (voice_ai_agents); internal GenAI copilots for employees (data_it_services/genai_agentic_platforms); benefits decision chat (group_benefits/employee_decision_support).",
+     "examples": [
+      "Ada",
+      "Amelia",
+      "Kore.ai",
+      "botario",
+      "Hi Marley",
+      "Spixii"
+     ]
+    },
+    {
+     "id": "ccm_customer_communications",
+     "name": "Customer communications management (CCM)",
+     "def": "Platforms that compose, personalise, deliver and archive policy documents, correspondence and regulated communications.",
+     "includes": "CCM and output management, document generation and templating, interactive and video communications, communications outsourcing and print/mail for insurers and payers, digital delivery and e-presentment.",
+     "excludes": "E-signature and forms intake (policy_admin_core/forms_esignature_digital_completion); marketing automation (insurance_crm_marketing_retention); enterprise content management (data_it_services/document_ai_idp).",
+     "examples": [
+      "Smart Communications",
+      "Quadient Inspire",
+      "OpenText Exstream",
+      "Messagepoint",
+      "Doxee",
+      "Cincom Eloquence",
+      "Assentis"
+     ]
+    },
+    {
+     "id": "portals_digital_experience",
+     "name": "Policyholder portals, apps & digital experience",
+     "def": "Self-service portals, mobile apps and digital experience platforms through which policyholders and agency clients view, pay and manage cover.",
+     "includes": "Policyholder and agency-client portals and apps, digital experience platforms configured for insurance, no-code portal builders, digital customer service suites, insurer customer apps built by vendors.",
+     "excludes": "Health-plan member portals (health_payer/member_engagement_cx); composable cores that include portals (policy_admin_core/composable_lowcode_core); payments-only apps (billing_payments).",
+     "examples": [
+      "GloveBox",
+      "Liferay (insurance)",
+      "Backbase (insurance)",
+      "Zywave Client Cloud",
+      "DICEUS portals",
+      "Insly portals"
+     ]
+    },
+    {
+     "id": "insurance_crm_marketing_retention",
+     "name": "CRM, marketing automation & retention",
+     "def": "CRM, marketing and retention analytics that help insurers and agencies acquire, cross-sell and keep customers.",
+     "includes": "Insurance-vertical CRM and industry clouds, horizontal CRM/marketing automation widely adopted by agencies, retention and churn analytics, customer engagement and loyalty platforms, marketing data and personalisation for insurers.",
+     "excludes": "Lead marketplaces (distribution/lead_gen_sales_enablement); AMS (distribution/agency_broker_management_systems); CCM (ccm_customer_communications).",
+     "examples": [
+      "Salesforce Financial Services Cloud",
+      "HubSpot",
+      "Zoho (insurance)",
+      "Creatio",
+      "Microsoft Dynamics 365 (insurance)",
+      "Agency Zoom"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "reinsurance_capital",
+   "name": "Reinsurance, catastrophe & capital",
+   "def": "Bought by the Chief Risk Officer, head of reinsurance and the exposure management team: the jobs of modelling catastrophes, tracking accumulations, placing and administering reinsurance, accessing alternative capital and modelling solvency capital.",
+   "categories": [
+    {
+     "id": "cat_modelling",
+     "name": "Catastrophe modelling",
+     "def": "Probabilistic models and hosting platforms that estimate portfolio losses from natural, cyber and casualty catastrophes.",
+     "includes": "Natural catastrophe model vendors and platforms, peril-specific models (flood, hurricane, wildfire, quake), cyber and casualty catastrophe/accumulation models, multi-vendor model hosting marketplaces, cat model developers inside brokers sold to third parties.",
+     "excludes": "Forward-looking climate scoring for underwriting (underwriting_pc/climate_weather_esg_analytics); exposure data management (exposure_management); cyber underwriting scanning (underwriting_pc/cyber_risk_quantification).",
+     "examples": [
+      "Moody's RMS",
+      "Verisk Extreme Event Solutions (AIR)",
+      "KatRisk",
+      "Aon Impact Forecasting",
+      "CyberCube (cat)",
+      "Nasdaq ModEx",
+      "ARA HurLoss"
+     ]
+    },
+    {
+     "id": "exposure_management",
+     "name": "Exposure & accumulation management",
+     "def": "Systems that aggregate, geocode and monitor insured exposures so (re)insurers can see concentrations and manage capacity in real time.",
+     "includes": "Exposure management platforms for commercial and specialty (re)insurers, accumulation and clash analysis, SOV/exposure data enrichment for portfolio roll-up, marine and specialty exposure tracking, geocoding for exposure.",
+     "excludes": "Cat loss models (cat_modelling); address-level underwriting data (underwriting_pc/property_risk_intelligence); submission SOV extraction (underwriting_pc/submission_intake_idp).",
+     "examples": [
+      "AdvantageGo Exact",
+      "Moody's RMS ExposureIQ",
+      "Concirrus (exposure)",
+      "Insurity SpatialKey",
+      "Verisk Touchstone (exposure)"
+     ]
+    },
+    {
+     "id": "reinsurance_administration",
+     "name": "Reinsurance administration & contract systems",
+     "def": "Systems that administer ceded and assumed reinsurance: treaties, cessions, recoveries, bordereaux to reinsurers and contract records.",
+     "includes": "Outwards/inwards reinsurance administration, reinsurance contract and settlement software, reinsurer core systems, blockchain reinsurance contract platforms, reinsurance modules sold standalone.",
+     "excludes": "Placement marketplaces (reinsurance_placement_pricing); MGA bordereaux to carriers (distribution/mga_program_capacity_services); primary cores (policy_admin_core).",
+     "examples": [
+      "Sapiens ReinsuranceMaster",
+      "CenataSure",
+      "SICS (DXC)",
+      "Comtec TIS",
+      "ChainThat",
+      "Supercede (admin)"
+     ]
+    },
+    {
+     "id": "reinsurance_placement_pricing",
+     "name": "Reinsurance placement, broking & pricing tech",
+     "def": "Digital platforms and analytics used by cedents, reinsurance brokers and reinsurers to structure, price and place treaty and facultative reinsurance.",
+     "includes": "Reinsurance placement and submission platforms, treaty and facultative pricing tools, reinsurer underwriting technology, broker-built risk-transfer analytics, reinsurance program optimisation.",
+     "excludes": "Post-placement administration (reinsurance_administration); ILS trading venues (ils_captives_alternative_capital); cat models (cat_modelling).",
+     "examples": [
+      "Supercede",
+      "Bifrost",
+      "Tremor",
+      "Aon ReView",
+      "Guy Carpenter MetaRisk",
+      "Riskbook"
+     ]
+    },
+    {
+     "id": "ils_captives_alternative_capital",
+     "name": "ILS, captives & alternative risk transfer",
+     "def": "Technology and services that connect insurance risk to capital markets, captives and other alternative structures.",
+     "includes": "ILS and cat bond platforms, risk trading marketplaces, ILS fund administration software, captive management and domicile services, alternative risk transfer analytics, risk-transfer tokenisation.",
+     "excludes": "Parametric product platforms for insureds (product_pricing/parametric_emerging_products); fronting for MGAs (distribution/mga_program_capacity_services).",
+     "examples": [
+      "Akinova",
+      "Extraordinary Re",
+      "FundCalcs",
+      "Marsh Captive Solutions",
+      "Artex",
+      "Vesttoo (defunct)",
+      "Ledger Investing"
+     ]
+    },
+    {
+     "id": "capital_modelling_alm",
+     "name": "Capital modelling, ALM & solvency",
+     "def": "Simulation and risk-capital software that quantifies solvency capital, asset-liability mismatch and enterprise risk for (re)insurers.",
+     "includes": "Internal capital models, economic scenario generators, ALM and investment risk modelling, Solvency II/Bermuda/RBC capital calculation engines, enterprise risk modelling platforms.",
+     "excludes": "Regulatory report production and XBRL (finance_compliance/financial_reporting_statutory); pricing/reserving actuarial models (product_pricing/actuarial_modelling_reserving).",
+     "examples": [
+      "WTW Igloo",
+      "RPC Tyche",
+      "Moody's RiskIntegrity",
+      "Ultimate Risk Solutions",
+      "Conning GEMS",
+      "Aon ReMetrica"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finance_compliance",
+   "name": "Finance, regulatory compliance & governance",
+   "def": "Bought by the CFO, Chief Compliance Officer, General Counsel and head of L&D: the jobs of closing the books under IFRS 17/statutory rules, tracking and meeting regulation, handling complaints and market-conduct exams, filing rates and forms, governing models and AI, and keeping staff qualified.",
+   "categories": [
+    {
+     "id": "financial_reporting_statutory",
+     "name": "Financial, statutory & IFRS 17 reporting",
+     "def": "Finance systems that produce statutory, Solvency II, IFRS 17/LDTI and investment accounting reports and close the books.",
+     "includes": "Statutory and regulatory reporting software, Solvency II QRT and XBRL filing tools, IFRS 17/LDTI sub-ledgers and reporting, investment accounting for insurers, insurance ERP/general ledger, finance close and consolidation for insurers, statistical reporting to bureaus.",
+     "excludes": "Actuarial calculation kernels (product_pricing/actuarial_modelling_reserving); capital models (reinsurance_capital/capital_modelling_alm); rate/form filings (filings_premium_tax_compliance).",
+     "examples": [
+      "Regnology Abacus",
+      "Invoke",
+      "Workiva (insurance)",
+      "Clearwater Analytics",
+      "SS&C Singularity",
+      "Aptitude Software",
+      "addactis (reporting)"
+     ]
+    },
+    {
+     "id": "regulatory_change_grc",
+     "name": "Regulatory change management & GRC",
+     "def": "Platforms that track regulatory obligations, map them to controls and policies, and run enterprise risk and compliance programmes.",
+     "includes": "Regulatory change management and horizon scanning, regulatory intelligence for insurers, GRC and policy management suites, AI compliance automation and agents for insurers, health payer regulatory compliance tooling, third-party risk management.",
+     "excludes": "Sanctions screening (fraud_siu/sanctions_aml_screening); model/AI governance (model_risk_ai_governance); complaints handling (market_conduct_complaints).",
+     "examples": [
+      "4CRisk.ai",
+      "Ascent RegTech",
+      "Clausematch",
+      "Archer",
+      "MetricStream",
+      "Compliance.ai",
+      "Corlytics"
+     ]
+    },
+    {
+     "id": "market_conduct_complaints",
+     "name": "Market conduct, complaints & consumer-duty compliance",
+     "def": "Tools and services that handle complaints, monitor sales and advertising conduct, and manage market-conduct examinations.",
+     "includes": "Complaints management systems, market conduct examination and exam-support services, advertising and marketing compliance review, market conduct surveillance analytics, consumer duty/fair-value monitoring, regulator-facing exam consultancies.",
+     "excludes": "Producer licensing (distribution/producer_licensing_compensation); contact-centre QA (customer_engagement); horizontal GRC (regulatory_change_grc).",
+     "examples": [
+      "Examination Resources",
+      "INS Regulatory Insurance Services",
+      "Noble Consulting",
+      "Aptean Respond",
+      "Red Oak (ad compliance)",
+      "Smart Communications (complaints)"
+     ]
+    },
+    {
+     "id": "filings_premium_tax_compliance",
+     "name": "Rate/form filings, premium tax & statutory compliance services",
+     "def": "Software, data and services that get rates, forms and rules filed with regulators and keep premium tax, surplus lines and unclaimed property obligations met.",
+     "includes": "Rate/form/rule filing software and services, filing data and SERFF-adjacent infrastructure, advisory organisations supplying forms and loss costs with state filings, surplus lines and premium tax compliance, unclaimed property compliance, insurance verification compliance (state reporting).",
+     "excludes": "Rating content executed in rating engines (product_pricing/pricing_rating_engines); financial statements (financial_reporting_statutory).",
+     "examples": [
+      "AAIS",
+      "Perr&Knight",
+      "First Consulting & Administration",
+      "InsCipher",
+      "Sovos (premium tax)",
+      "Tritech (unclaimed property)"
+     ]
+    },
+    {
+     "id": "model_risk_ai_governance",
+     "name": "Model risk & AI governance",
+     "def": "Platforms that inventory, validate, monitor and document predictive and AI models to satisfy regulators, boards and NAIC/EU AI rules.",
+     "includes": "AI governance and assurance platforms targeting insurers, model risk management and validation, bias testing and fairness auditing, responsible-AI MLOps with governance focus, AI regulatory mapping (NAIC AI bulletin, EU AI Act, Colorado SB21-169).",
+     "excludes": "General ML platforms without governance focus (data_it_services/data_platforms_analytics); GRC without model focus (regulatory_change_grc).",
+     "examples": [
+      "Monitaur",
+      "Credo AI",
+      "ValidMind",
+      "Holistic AI",
+      "Fairly AI",
+      "IBM watsonx.governance"
+     ]
+    },
+    {
+     "id": "training_knowledge_certification",
+     "name": "Training, certification & professional knowledge",
+     "def": "Pre-licensing, continuing education, professional qualification and knowledge content for insurance staff, adjusters and producers.",
+     "includes": "Pre-licensing and CE training providers, adjuster training, professional bodies and designations, insurance knowledge/content platforms, compliance training for insurers, ESG training when insurance-focused.",
+     "excludes": "Producer CE compliance tracking software (distribution/producer_licensing_compensation); digital adoption tooling (data_it_services/low_code_bpm_rules_engines).",
+     "examples": [
+      "Kaplan Financial",
+      "A.D. Banker",
+      "AdjusterPro",
+      "Chartered Insurance Institute",
+      "The Institutes",
+      "ExamFX"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "data_it_services",
+   "name": "Data, automation & IT services",
+   "def": "Bought by the CIO, CDO and heads of operations transformation: the jobs of implementing and running systems, outsourcing processes, automating work, extracting data from documents, managing data and analytics, and deploying GenAI across the enterprise.",
+   "categories": [
+    {
+     "id": "it_services_digital_engineering",
+     "name": "IT services, digital engineering & consulting",
+     "def": "Broad IT services, digital engineering, cloud/infrastructure and advisory providers with a dedicated insurance practice.",
+     "includes": "Global and offshore IT services firms with insurance verticals, digital engineering and app development shops serving insurers, insurer tech arms selling IT services, cloud/infrastructure and managed services for insurers, cybersecurity services for insurers' own estate, insurance QA/testing services when part of broad IT services, insurance management/actuarial/technology consultancies and analyst firms whose deliverable is advice rather than software.",
+     "excludes": "Firms whose primary offer is core-system implementation (core_implementation_si); process outsourcing (insurance_bpo_outsourcing); actuarial software vendors (product_pricing/actuarial_modelling_reserving).",
+     "examples": [
+      "Cognizant",
+      "Endava",
+      "Globant",
+      "EPAM",
+      "Chinasoft International",
+      "Rishabh Software",
+      "Hexaware",
+      "Oliver Wyman",
+      "Capco",
+      "Datos Insights"
+     ]
+    },
+    {
+     "id": "core_implementation_si",
+     "name": "Core-system implementation & SI partners",
+     "def": "Systems integrators and specialist firms whose main business is implementing, upgrading, migrating and testing insurance core platforms.",
+     "includes": "Guidewire/Duck Creek/Sapiens/Majesco implementation partners, insurance-specialist SIs, data migration and conversion specialists, insurance QA and test automation software and services, core upgrade and cloud-migration specialists.",
+     "excludes": "Broad IT services where SI is one practice among many (it_services_digital_engineering); the core vendors themselves (policy_admin_core).",
+     "examples": [
+      "PwC (Guidewire)",
+      "Ernst & Young (Guidewire)",
+      "Coforge",
+      "Birlasoft",
+      "Exavalu",
+      "Sapiens Decision (services)",
+      "Qualitest (insurance)"
+     ]
+    },
+    {
+     "id": "insurance_bpo_outsourcing",
+     "name": "Insurance BPO & operations outsourcing",
+     "def": "Outsourcers that run insurance back-office processes (policy, billing, claims intake, new business, premium audit) for carriers, MGAs and payers.",
+     "includes": "P&C and L&A BPO, life & pensions closed-book administration outsourcing, health payer BPO/BPaaS, London market processing bureaus, submission and policy-checking operations BPO, offshore insurance BPO.",
+     "excludes": "Claims TPAs (claims_pc/claims_tpa_adjusting_services); contact-centre outsourcing (customer_engagement); SI (core_implementation_si).",
+     "examples": [
+      "Genpact",
+      "WNS",
+      "EXL",
+      "Covenir",
+      "Sagility",
+      "Startek",
+      "Patra"
+     ]
+    },
+    {
+     "id": "document_ai_idp",
+     "name": "Document AI, IDP & content management",
+     "def": "Horizontal intelligent document processing, OCR and content management platforms sold across insurance functions.",
+     "includes": "Enterprise IDP/OCR platforms, insurance-tuned IDP sold for claims, underwriting and policy together, email and unstructured data parsing infrastructure, document parsing for AI agents, enterprise content management used by insurers.",
+     "excludes": "Submission-intake IDP sold only to underwriting (underwriting_pc/submission_intake_idp); claims document AI (claims_pc/fnol_intake_triage_automation); medical record AI (claims_pc, life_annuity_pensions); CCM (customer_engagement).",
+     "examples": [
+      "ABBYY",
+      "Hyperscience",
+      "Instabase",
+      "Hyland OnBase",
+      "Kofax/Tungsten",
+      "Roots Automation (IDP)",
+      "Sensible"
+     ]
+    },
+    {
+     "id": "low_code_bpm_rules_engines",
+     "name": "Low-code, BPM, rules engines & integration",
+     "def": "Horizontal platforms for building workflow, decision logic, integrations and internal tools that insurers adopt across functions.",
+     "includes": "Low-code and no-code application platforms, BPM and process orchestration, case management platforms, business rules and decision management engines, iPaaS and integration platforms, digital adoption platforms, low-code internal tools.",
+     "excludes": "Insurance-specific composable cores (policy_admin_core/composable_lowcode_core); product configuration (product_pricing/product_configuration_launch); RPA and process mining (rpa_process_intelligence).",
+     "examples": [
+      "Appian",
+      "Pega",
+      "Camunda",
+      "Flowable",
+      "FICO Blaze/Platform",
+      "InRule",
+      "MuleSoft",
+      "Whatfix"
+     ]
+    },
+    {
+     "id": "rpa_process_intelligence",
+     "name": "RPA, process mining & task mining",
+     "def": "Automation bots and process/task intelligence that discover and automate repetitive insurer back-office work.",
+     "includes": "RPA and intelligent automation suites, agentic process automation from RPA vendors, process mining and process intelligence, task mining and workforce analytics, automation CoE services for insurers.",
+     "excludes": "BPM/orchestration and rules (low_code_bpm_rules_engines); insurance-specific agentic ops platforms (genai_agentic_platforms); IDP (document_ai_idp).",
+     "examples": [
+      "UiPath",
+      "Automation Anywhere",
+      "SS&C Blue Prism",
+      "Celonis",
+      "SAP Signavio",
+      "Apromore",
+      "Soroco"
+     ]
+    },
+    {
+     "id": "data_platforms_analytics",
+     "name": "Data platforms, analytics & BI",
+     "def": "Data management, analytics, BI and industry data models that give insurers a trusted, queryable view of their business.",
+     "includes": "Insurance data warehouses and data models, MDM and data quality for insurers, BI and visualisation adopted by insurers, insurance analytics AI and natural-language analytics, data APIs and connectivity infrastructure, ML platforms sold horizontally into insurers.",
+     "excludes": "Function-specific analytics (claims, pricing, fraud) which go to their domain; AI governance (finance_compliance/model_risk_ai_governance); GenAI agent platforms (genai_agentic_platforms).",
+     "examples": [
+      "Snowflake (insurance)",
+      "Databricks (insurance)",
+      "Informatica",
+      "Quaeris",
+      "Insurity Analytics",
+      "DataRobot (horizontal)",
+      "Perr&Knight Data"
+     ]
+    },
+    {
+     "id": "genai_agentic_platforms",
+     "name": "Insurance GenAI & agentic operations platforms",
+     "def": "Insurance-specific GenAI assistants and AI-agent platforms that span several functions rather than solving one department's job.",
+     "includes": "Multi-function insurance AI agent platforms (service + claims + underwriting), insurer GenAI assistants and copilots for employees, agentic back-office platforms for carriers and MGAs, digital-coworker vendors, LLM orchestration and model hosting positioned for insurance.",
+     "excludes": "Single-function AI (tag to the function: fnol_intake_triage_automation, broker_agency_ai_automation, voice_ai_agents, etc.); horizontal RPA vendors (rpa_process_intelligence); AI governance (finance_compliance).",
+     "examples": [
+      "Roots Automation",
+      "General Magic",
+      "Sixfold (multi-function)",
+      "Indico Data",
+      "EXL (EXLerate.AI)",
+      "Gradient AI (platform)",
+      "Simplifai"
+     ]
+    }
+   ]
+  }
+ ],
+ "facets": [
+  {
+   "id": "ai_posture",
+   "name": "AI posture",
+   "def": "How central AI is to the vendor's value proposition and identity; drives the AI-native vs incumbent bars.",
+   "values": [
+    {
+     "id": "ai_native",
+     "name": "AI-native",
+     "def": "Founded (typically 2015+) around ML/GenAI as the core product; would not exist without the model."
+    },
+    {
+     "id": "ai_enabled_incumbent",
+     "name": "AI-enabled incumbent",
+     "def": "Established insurance software, data or services vendor that has added AI features to a pre-existing product."
+    },
+    {
+     "id": "non_ai",
+     "name": "Non-AI",
+     "def": "Insurance-specific vendor whose offer is software, data or services with no material AI component."
+    },
+    {
+     "id": "horizontal_enterprise",
+     "name": "Horizontal enterprise platform",
+     "def": "Cross-industry software/cloud/CRM/RPA/CCaaS vendor with an insurance vertical or notable insurer adoption."
+    },
+    {
+     "id": "it_services",
+     "name": "IT services / BPO",
+     "def": "People-based implementation, engineering, outsourcing or consulting provider."
+    }
+   ]
+  },
+  {
+   "id": "buyer_type",
+   "name": "Primary buyer type",
+   "def": "The kind of organisation that signs the contract; multi-select allowed, first value is primary.",
+   "values": [
+    {
+     "id": "pc_carrier",
+     "name": "P&C carrier",
+     "def": "Personal, commercial or specialty property & casualty insurer."
+    },
+    {
+     "id": "life_annuity_carrier",
+     "name": "Life & annuity carrier",
+     "def": "Life, annuity, pensions or long-term care insurer."
+    },
+    {
+     "id": "health_payer",
+     "name": "Health payer",
+     "def": "Health plan, Medicare Advantage/Medicaid plan, health TPA or PBM."
+    },
+    {
+     "id": "group_benefits_carrier",
+     "name": "Group benefits carrier",
+     "def": "Insurer selling group life, disability, dental, vision, supplemental or stop-loss."
+    },
+    {
+     "id": "reinsurer",
+     "name": "Reinsurer / Lloyd's syndicate",
+     "def": "Reinsurance company, Lloyd's syndicate or ILS manager."
+    },
+    {
+     "id": "mga_program_admin",
+     "name": "MGA / program administrator / coverholder",
+     "def": "Delegated-authority underwriter without its own balance sheet."
+    },
+    {
+     "id": "broker_agency",
+     "name": "Broker / agency / wholesaler",
+     "def": "Retail or wholesale intermediary, including benefits brokers and BGAs."
+    },
+    {
+     "id": "tpa_claims_admin",
+     "name": "TPA / claims administrator",
+     "def": "Third-party claims or benefits administrator acting for carriers or self-insureds."
+    },
+    {
+     "id": "employer_sponsor",
+     "name": "Employer / plan sponsor",
+     "def": "Self-insured employer or benefits plan sponsor buying on its own account."
+    },
+    {
+     "id": "non_insurance_distributor",
+     "name": "Non-insurance distributor",
+     "def": "Retailer, OEM, bank, travel or software platform embedding insurance."
+    }
+   ]
+  },
+  {
+   "id": "line_of_business",
+   "name": "Line of business",
+   "def": "The insurance lines the product principally serves; multi-select, use multi_line when genuinely line-agnostic.",
+   "values": [
+    {
+     "id": "personal_auto",
+     "name": "Personal auto / motor"
+    },
+    {
+     "id": "homeowners_property",
+     "name": "Homeowners & personal property"
+    },
+    {
+     "id": "commercial_pc",
+     "name": "Commercial P&C (incl. SME)"
+    },
+    {
+     "id": "specialty_london",
+     "name": "Specialty & London market (marine, aviation, energy, E&S)"
+    },
+    {
+     "id": "cyber",
+     "name": "Cyber"
+    },
+    {
+     "id": "workers_comp",
+     "name": "Workers compensation"
+    },
+    {
+     "id": "life",
+     "name": "Individual life"
+    },
+    {
+     "id": "annuity_pensions",
+     "name": "Annuities, pensions & retirement"
+    },
+    {
+     "id": "group_benefits",
+     "name": "Group & voluntary benefits (life, disability, dental, vision)"
+    },
+    {
+     "id": "health_medical",
+     "name": "Health / medical"
+    },
+    {
+     "id": "niche_lines",
+     "name": "Niche lines (pet, travel, warranty, title, surety, crop, parametric)"
+    },
+    {
+     "id": "reinsurance",
+     "name": "Reinsurance & ILS"
+    },
+    {
+     "id": "multi_line",
+     "name": "Multi-line / line-agnostic"
+    }
+   ]
+  },
+  {
+   "id": "delivery_model",
+   "name": "Delivery model",
+   "def": "What the insurer actually receives; separates software, data, services and networks that solve the same job.",
+   "values": [
+    {
+     "id": "saas_software",
+     "name": "Software / SaaS",
+     "def": "Licensed or subscribed application the buyer operates."
+    },
+    {
+     "id": "api_infrastructure",
+     "name": "API / infrastructure",
+     "def": "Developer-facing API, embedded component or platform layer consumed programmatically."
+    },
+    {
+     "id": "data_provider",
+     "name": "Data / model provider",
+     "def": "Licensed data sets, scores, imagery or risk models."
+    },
+    {
+     "id": "managed_service_bpo",
+     "name": "Managed service / BPO / TPA",
+     "def": "People-delivered outcome: processing, adjusting, implementation, consulting."
+    },
+    {
+     "id": "network_marketplace",
+     "name": "Network / marketplace / consortium",
+     "def": "Multi-sided network, exchange, repair/provider network or industry-owned data consortium."
+    },
+    {
+     "id": "hardware_iot",
+     "name": "Hardware / IoT",
+     "def": "Physical devices (telematics dongles, dashcams, sensors, drones) with associated data."
+    },
+    {
+     "id": "risk_capacity",
+     "name": "Risk capacity / fronting",
+     "def": "Balance-sheet or paper provided to programs (fronting, hybrid carriers, MGA incubators)."
+    }
+   ]
+  },
+  {
+   "id": "primary_region",
+   "name": "Primary region (optional)",
+   "def": "Optional fifth facet: home market the vendor principally serves; many discovery labels were regional (UK core, Canada AMS, DACH broker platform).",
+   "values": [
+    {
+     "id": "north_america",
+     "name": "North America"
+    },
+    {
+     "id": "uk_ireland",
+     "name": "UK & Ireland / London market"
+    },
+    {
+     "id": "europe",
+     "name": "Continental Europe & Nordics"
+    },
+    {
+     "id": "apac",
+     "name": "Asia-Pacific"
+    },
+    {
+     "id": "india",
+     "name": "India"
+    },
+    {
+     "id": "latam",
+     "name": "Latin America"
+    },
+    {
+     "id": "mea",
+     "name": "Middle East & Africa"
+    },
+    {
+     "id": "global",
+     "name": "Global"
+    }
+   ]
+  }
+ ],
+ "unmapped_segments": [
+  "skip (placeholder row)",
+  "n/a (placeholder row)",
+  "startup (unclassified) - pitch-competition startups with no product evidence; hold until one-liner exists",
+  "lloyd's lab startup - cohort membership is not a job; re-tag each by its one-liner",
+  "insurance ai (yc) / startup (ai) / b2b insurtech / insurer services / insurance infrastructure - details too thin to assign",
+  "ai-native brokerage - intermediaries that bear/trade risk, not vendors to insurers; exclude or tag broker_agency buyer only if they license tech",
+  "ai-native carrier / ai-native mga / ai-first mga / tech-enabled mga / tech-enabled mga climate risk - risk-bearers, not vendors; exclude unless platform is licensed",
+  "insurance for ai risk / ai-agent risk / new products / ai risk new products - product MGAs (Armilla, Eventual); exclude as risk-bearers or park in parametric_emerging_products only if they sell tooling to carriers",
+  "ehr source system (Epic) - healthcare EHR vendor, not an insurance vendor; only life_underwriting_evidence_data via aggregators",
+  "environmental services (ATG remediation) - services to insureds, not to insurers",
+  "erp / accounting (Sage Intacct) - weak carrier evidence; horizontal ERP only if confirmed insurer finance use (financial_reporting_statutory)",
+  "horizontal fs platform (nCino) - banking platform, exclude",
+  "digital health / claims (MediBuddy) - digital healthcare provider; tag health_payer/payer_core_admin only for the TPA tooling",
+  "insurance esg / training - split: ESG analytics -> climate_weather_esg_analytics, training -> training_knowledge_certification",
+  "medicare distribution tech - mapped to lead_gen_sales_enablement with health_medical LoB but boundary with life_new_business (Medicare/life agent tools) is soft"
+ ]
+}
