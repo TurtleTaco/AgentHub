@@ -1,0 +1,1342 @@
+{
+ "searches_used": 3,
+ "fetches_used": 0,
+ "profiles": [
+  {
+   "cid": "c0251",
+   "name": "Lyric (formerly ClaimsXten)",
+   "website": "https://www.lyric.ai",
+   "status": "active",
+   "parent": "TPG Capital",
+   "hq_city": "",
+   "hq_country": "United States",
+   "founded": 2022,
+   "founders": [],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned carve-out (TPG Capital acquired ClaimsXten from Change Healthcare, Oct 2022, ~$2.2B)",
+   "total_raised_text": "n/a (PE carve-out; ~$2.2B purchase price)",
+   "last_round": {
+    "type": "PE buyout / carve-out",
+    "amount_usd_m": 2200,
+    "date": "2022-10",
+    "leads": [
+     "TPG Capital"
+    ]
+   },
+   "valuation_usd_m": 2200,
+   "investors": [
+    "TPG Capital"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Claims editing and payment accuracy software (ClaimsXten) for health plans, extended with AI clinical and coding review.",
+   "problem": "Health plans overpay or mis-pay medical claims; Lyric edits claims pre-payment so payers pay correctly the first time and avoid costly recoveries.",
+   "differentiators": "ClaimsXten is the most widely deployed payer claim-editing engine (decades of edit content, provider-transparent via Clear Claim Connection); now adding LLM-driven clinical and coding review.",
+   "unique_angle": "Incumbent claims-editing standard reborn as an AI payment-accuracy platform.",
+   "ai_approach": "Rules-based editing knowledge base plus ML/LLM clinical reasoning for pre-pay coding and DRG validation and edit recommendations.",
+   "delivery": "SaaS / hosted and on-prem claims editing engine integrated into payer adjudication; managed review services",
+   "integrations": [
+    "Payer core adjudication systems (Facets, QNXT, HealthEdge HealthRules, Amisys)",
+    "EDI 837 claim feeds",
+    "Provider portals"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "ClaimsXten",
+     "description": "Flagship pre-payment claims editing engine that applies clinical, coding and payment-policy rules inside payer adjudication.",
+     "capabilities": [
+      "Pre-pay claim editing (CPT/HCPCS, NCCI, modifiers, bundling)",
+      "Payer-configurable custom edit rules",
+      "History-based editing across claims",
+      "Edit content updated with regulatory and clinical policy",
+      "Professional and facility claims"
+     ]
+    },
+    {
+     "name": "Clear Claim Connection",
+     "description": "Provider-facing transparency tool that exposes the payer's edit logic so providers can check codes before billing.",
+     "capabilities": [
+      "Provider lookup of edit rationale",
+      "Reduces appeals and provider abrasion",
+      "Web portal integration"
+     ]
+    },
+    {
+     "name": "Lyric42 Payment Accuracy Platform",
+     "description": "Cloud platform unifying editing, clinical review and analytics for pre- and post-pay payment accuracy.",
+     "capabilities": [
+      "Unified pre-pay and post-pay workflow",
+      "Analytics on savings and edit performance",
+      "AI-assisted edit recommendations",
+      "Modular deployment alongside ClaimsXten"
+     ]
+    },
+    {
+     "name": "Lyric Clinical & Coding Review (Pre-Pay)",
+     "description": "AI-assisted clinical validation of complex claims (DRG, itemized bills, coding) before payment.",
+     "capabilities": [
+      "DRG and clinical validation",
+      "Itemized bill review",
+      "Coding accuracy review",
+      "Nurse/coder review workflow"
+     ]
+    }
+   ],
+   "primary_category": "payment_integrity_fwa",
+   "categories": [
+    "payment_integrity_fwa"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2022-10",
+     "text": "TPG completed the ~$2.2B acquisition of the ClaimsXten business from Change Healthcare (required for the UnitedHealth/Optum-Change merger).",
+     "url": ""
+    },
+    {
+     "date": "2023-02",
+     "text": "ClaimsXten Technologies rebranded as Lyric; Rajeev Ronanki (ex-Elevance) later named CEO in 2023.",
+     "url": ""
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.lyric.ai (fetch blocked by session network policy)",
+    "Own knowledge: TPG/Change Healthcare ClaimsXten divestiture and 2023 Lyric rebrand"
+   ],
+   "notes": "No pages could be fetched (network policy blocks external hosts). HQ city not confirmed; employee bin and product naming from memory. Not a VC-funded company; valuation reflects 2022 carve-out price."
+  },
+  {
+   "cid": "c0252",
+   "name": "Machinify",
+   "website": "https://www.machinify.com",
+   "status": "active",
+   "parent": "New Mountain Capital",
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "founded": 2016,
+   "founders": [
+    "Prasanna Ganesan"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-backed roll-up (New Mountain Capital); earlier Series A (2018)",
+   "total_raised_text": "Undisclosed (Series A ~$10M in 2018; subsequent New Mountain Capital majority investment)",
+   "last_round": {
+    "type": "Acquisition financing / PE",
+    "amount_usd_m": 670,
+    "date": "2025-10",
+    "leads": [
+     "New Mountain Capital"
+    ]
+   },
+   "investors": [
+    "New Mountain Capital",
+    "Battery Ventures",
+    "GV"
+   ],
+   "kind": "ai_native",
+   "focus": "AI payment integrity platform for health payers: claims editing, audit, COB/subrogation recovery and authorization automation.",
+   "problem": "Payers lose billions to improper payments and spend heavily on manual audit and recovery; Machinify automates detection pre- and post-pay at scale.",
+   "differentiators": "Combines an AI-native platform with the largest payment-integrity services books (Rawlings COB/subrogation, Apixio clinical NLP, Varis audit, Performant government recoveries) under one owner.",
+   "unique_angle": "New Mountain-built payment-integrity consolidator: AI platform plus Rawlings, Apixio, Varis, Performant.",
+   "ai_approach": "Machine learning and clinical NLP over claims and medical records to flag improper payments, predict audit yield and automate prior-auth and pricing decisions.",
+   "delivery": "SaaS platform plus contingency-fee managed services",
+   "integrations": [
+    "Payer core adjudication systems",
+    "Claims data feeds (837/835)",
+    "Medical record retrieval",
+    "CMS and state Medicaid programs (Performant)"
+   ],
+   "customers_named": [
+    "Centers for Medicare & Medicaid Services (CMS, via Performant RAC contracts)"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Machinify Payment Integrity Platform",
+     "description": "AI platform that reviews claims pre- and post-payment to find and prevent improper payments.",
+     "capabilities": [
+      "Pre-pay claim editing and flagging",
+      "Post-pay audit targeting",
+      "Savings analytics and case management",
+      "Configurable policy library"
+     ]
+    },
+    {
+     "name": "Machinify Audit",
+     "description": "AI-driven clinical and DRG audit of complex inpatient and outpatient claims.",
+     "capabilities": [
+      "DRG and clinical validation",
+      "Itemized bill review",
+      "Audit yield prediction",
+      "Nurse reviewer workflow"
+     ]
+    },
+    {
+     "name": "Machinify Pay",
+     "description": "Automated claims pricing and payment-accuracy engine applying contract and policy logic.",
+     "capabilities": [
+      "Contract-based repricing",
+      "Payment policy enforcement",
+      "Exception handling"
+     ]
+    },
+    {
+     "name": "Machinify Auth",
+     "description": "AI prior authorization and utilization management automation for payers.",
+     "capabilities": [
+      "Automated clinical criteria matching",
+      "Medical-record NLP",
+      "Auto-approval of clean requests",
+      "Reviewer queue prioritisation"
+     ]
+    },
+    {
+     "name": "Rawlings (COB & Subrogation Recovery)",
+     "description": "The Rawlings Group's coordination-of-benefits, subrogation and pharmacy recovery services for health plans.",
+     "capabilities": [
+      "Coordination of benefits identification",
+      "Subrogation and third-party liability recovery",
+      "Pharmacy and provider overpayment recovery",
+      "Contingency-fee services"
+     ]
+    },
+    {
+     "name": "Apixio Payment Integrity",
+     "description": "Clinical NLP and AI that reads medical records for payment integrity and risk adjustment use cases.",
+     "capabilities": [
+      "Medical record NLP",
+      "Clinical evidence extraction",
+      "Risk adjustment coding support",
+      "Chart review automation"
+     ]
+    },
+    {
+     "name": "Varis",
+     "description": "Payment integrity audit and recovery services and analytics.",
+     "capabilities": [
+      "Post-pay data mining",
+      "Complex claim audit",
+      "Provider recovery"
+     ]
+    },
+    {
+     "name": "Performant Healthcare",
+     "description": "Government and commercial recovery audit, eligibility-based (COB/MSP) and claims audit services.",
+     "capabilities": [
+      "CMS Recovery Audit Contractor services",
+      "Eligibility and MSP recoveries",
+      "Claims-based audit",
+      "Commercial payer audit"
+     ]
+    }
+   ],
+   "primary_category": "payment_integrity_fwa",
+   "categories": [
+    "payment_integrity_fwa",
+    "prior_auth_utilization_management",
+    "risk_adjustment_quality"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025-10",
+     "text": "Machinify completed its ~$670M acquisition of Nasdaq-listed Performant Healthcare; Performant CEO Simeon Kohl joined Machinify leadership under CEO David Pierre.",
+     "url": "https://www.businesswire.com/news/home/20251021569768/en"
+    },
+    {
+     "date": "2025-08",
+     "text": "New Mountain Capital combined Machinify, The Rawlings Group, Apixio's payment-integrity business and Varis under the Machinify brand and announced the Performant deal.",
+     "url": "https://www.fiercehealthcare.com/health-tech/machinify-closes-670m-acquisition-performant-healthcare-broaden-its-reach"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "Web search: Machinify completes acquisition of Performant Healthcare (BusinessWire, Fierce Healthcare, Dallas Innovates, Ropes & Gray)",
+    "https://www.machinify.com (fetch blocked by session network policy)"
+   ],
+   "notes": "Batch listed HQ as Palo Alto (original Machinify HQ); Dallas Innovates describes the combined company as Dallas-based, so HQ set to Dallas with uncertainty. Combined headcount and total funding not verified. Covers aliases Apixio and The Rawlings Group."
+  },
+  {
+   "cid": "c0253",
+   "name": "Majesco",
+   "website": "https://www.majesco.com",
+   "status": "active",
+   "parent": "Thoma Bravo",
+   "hq_city": "Morristown",
+   "hq_country": "United States",
+   "founded": 1982,
+   "founders": [
+    "Ashank Desai",
+    "Ketan Mehta",
+    "R. Sundar"
+   ],
+   "employees_bin": "1001-5000",
+   "employees_approx": 2500,
+   "stage": "Growth/PE",
+   "stage_raw": "Taken private by Thoma Bravo (Sept 2020, ~$729M); formerly NASDAQ: MJCO",
+   "total_raised_text": "n/a (formerly public; Thoma Bravo buyout ~$729M)",
+   "last_round": {
+    "type": "PE buyout",
+    "amount_usd_m": 729,
+    "date": "2020-09",
+    "leads": [
+     "Thoma Bravo"
+    ]
+   },
+   "valuation_usd_m": 729,
+   "investors": [
+    "Thoma Bravo"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Cloud core policy, billing, claims, distribution, digital and analytics platforms for P&C and L&AH/group insurers.",
+   "problem": "Carriers stuck on legacy cores cannot launch products or channels quickly; Majesco's SaaS cores and GenAI copilot speed product launch and operations.",
+   "differentiators": "Only tier-1 core vendor with both P&C and L&AH/group suites plus absence management (ClaimVantage), loss control (Utilant), enterprise rating (DRC) and group underwriting (Global IQX); Majesco Copilot GenAI embedded across suites.",
+   "unique_angle": "Dual P&C and group/L&AH SaaS core with embedded GenAI copilot.",
+   "ai_approach": "GenAI copilots (Majesco Copilot) for configuration, underwriting and claims assistance, plus ML analytics in Majesco Data & Analytics; rules-based core.",
+   "delivery": "Multi-tenant SaaS on Microsoft Azure (Majesco CloudInsurer); some legacy on-prem",
+   "integrations": [
+    "Microsoft Azure",
+    "Guidewire and Duck Creek (ClaimVantage/Loss Control 360 coexist)",
+    "Partner ecosystem via Majesco EcoExchange (LexisNexis, Verisk, Hyperscience, Snowflake, etc.)",
+    "ACORD standards"
+   ],
+   "customers_named": [
+    "Mutual of Omaha",
+    "Church Mutual",
+    "Pekin Insurance",
+    "MMG Insurance",
+    "Capitol Insurance Companies",
+    "Hastings Mutual"
+   ],
+   "geographies": [
+    "North America",
+    "United Kingdom",
+    "Asia Pacific"
+   ],
+   "products": [
+    {
+     "name": "Majesco P&C Core Suite",
+     "description": "Cloud policy, billing and claims administration suite for personal, commercial and specialty P&C carriers and MGAs.",
+     "capabilities": [
+      "Policy administration and product configuration",
+      "Billing and payments",
+      "Claims management",
+      "Reinsurance and bureau content",
+      "Pre-built lines of business content"
+     ]
+    },
+    {
+     "name": "Majesco L&AH Core Suite",
+     "description": "Group, voluntary and individual life, annuity and health policy, billing and claims platform.",
+     "capabilities": [
+      "Group and worksite benefits administration",
+      "Enrollment and billing",
+      "Claims for life, disability and supplemental",
+      "Individual life and annuity administration"
+     ]
+    },
+    {
+     "name": "Majesco Distribution Management",
+     "description": "Producer lifecycle platform for onboarding, licensing, appointments and compensation.",
+     "capabilities": [
+      "Producer onboarding and licensing compliance",
+      "Commission and incentive compensation",
+      "Hierarchy management",
+      "Producer portal"
+     ]
+    },
+    {
+     "name": "Majesco Digital1st",
+     "description": "Low-code digital experience platform for customer, agent and partner portals and apps.",
+     "capabilities": [
+      "Quote-and-buy journeys",
+      "Self-service portals",
+      "Agent/broker portal",
+      "Low-code app builder"
+     ]
+    },
+    {
+     "name": "Majesco Data & Analytics (Majesco Analytics Platform)",
+     "description": "Insurance data model, analytics and ML for operational and strategic insight.",
+     "capabilities": [
+      "Pre-built insurance data model",
+      "Dashboards and KPIs",
+      "Predictive ML models",
+      "Data lake integration"
+     ]
+    },
+    {
+     "name": "Majesco ClaimVantage",
+     "description": "Absence, disability and life claims and leave management platform acquired in 2020.",
+     "capabilities": [
+      "FMLA/state leave management",
+      "Short- and long-term disability claims",
+      "Life and supplemental claims",
+      "Integrated absence for employers and carriers"
+     ]
+    },
+    {
+     "name": "Majesco Loss Control 360 (Utilant)",
+     "description": "Loss control survey and inspection management platform.",
+     "capabilities": [
+      "Survey ordering and vendor management",
+      "Mobile inspection capture",
+      "Risk recommendations tracking",
+      "Underwriting integration"
+     ]
+    },
+    {
+     "name": "Majesco Enterprise Rating (DRC)",
+     "description": "Cloud rating engine from the Decision Research Corporation acquisition.",
+     "capabilities": [
+      "Standalone rating-as-a-service",
+      "Bureau content execution",
+      "Rate modelling and testing"
+     ]
+    },
+    {
+     "name": "Majesco Global IQX",
+     "description": "Group and voluntary benefits quoting, underwriting and renewal automation.",
+     "capabilities": [
+      "Group quoting and proposal",
+      "Underwriting workbench",
+      "Renewal automation",
+      "Broker/employer portals"
+     ]
+    },
+    {
+     "name": "Majesco Copilot",
+     "description": "GenAI assistant embedded across Majesco suites for business users.",
+     "capabilities": [
+      "Conversational configuration help",
+      "Underwriting and claims summarisation",
+      "Document and data queries",
+      "Workflow recommendations"
+     ]
+    }
+   ],
+   "primary_category": "pc_core_suites",
+   "categories": [
+    "pc_core_suites",
+    "group_insurance_core_admin",
+    "absence_disability_leave",
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "mga_mgu"
+   ],
+   "lines": [
+    "commercial_pc",
+    "homeowners_property",
+    "personal_auto",
+    "specialty_london_market",
+    "group_benefits",
+    "life",
+    "workers_comp"
+   ],
+   "news": [
+    {
+     "date": "2024",
+     "text": "Majesco launched Majesco Copilot (GenAI) across its suites and acquired Global IQX for group benefits quoting and underwriting.",
+     "url": ""
+    },
+    {
+     "date": "2023",
+     "text": "Majesco acquired Decision Research Corporation (DRC), adding a cloud enterprise rating engine.",
+     "url": ""
+    },
+    {
+     "date": "2020-09",
+     "text": "Thoma Bravo completed its take-private of Majesco (~$729M); Majesco acquired ClaimVantage the same year.",
+     "url": ""
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.majesco.com (fetch blocked by session network policy)",
+    "Own knowledge: Majesco corporate history, Thoma Bravo take-private, acquisitions of ClaimVantage, Utilant, DRC and Global IQX"
+   ],
+   "notes": "Well-known vendor; facts from memory. Founders listed are Mastek founders (Majesco spun out of Mastek in 2015). Acquisition dates for DRC and Global IQX approximate. Aliases ClaimVantage and Cover-All Technologies covered."
+  },
+  {
+   "cid": "c0254",
+   "name": "ManageMy",
+   "website": "https://www.managemy.com",
+   "status": "active",
+   "hq_city": "Charlotte",
+   "hq_country": "United States",
+   "founders": [
+    "Stephen Collins",
+    "Sean O'Connor",
+    "Gino Maccio",
+    "Sean Rowley"
+   ],
+   "employees_bin": "unknown",
+   "stage": "Series B",
+   "stage_raw": "Series B (Feb 2026, $20M, part of a $45M raise)",
+   "total_raised_text": "$45M raise announced Feb 2026 (including $20M Series B equity; earlier rounds undisclosed)",
+   "last_round": {
+    "type": "Series B",
+    "amount_usd_m": 20,
+    "date": "2026-02",
+    "leads": [
+     "Ventura Capital",
+     "OCVC"
+    ]
+   },
+   "investors": [
+    "Ventura Capital",
+    "OCVC",
+    "BNF"
+   ],
+   "kind": "ai_native",
+   "focus": "Intelligent orchestration platform for policyholder engagement, automated underwriting and claims decisioning across life, health and P&C.",
+   "problem": "Carriers' legacy cores make digital engagement and straight-through decisions slow; ManageMy layers an AI orchestration and engagement platform on top without core replacement.",
+   "differentiators": "Modular, core-agnostic orchestration spanning engagement, underwriting and claims across life, health and P&C; founded by ex-ReMark CEO; 45+ carriers and broker groups in North America.",
+   "unique_angle": "Core-agnostic AI orchestration layer spanning life, health and P&C.",
+   "ai_approach": "AI/ML and GenAI orchestration for automated underwriting decisions, claims triage and decisioning, and personalised policyholder engagement.",
+   "delivery": "SaaS, modular platform with APIs",
+   "integrations": [
+    "Carrier policy administration systems (core-agnostic)",
+    "Broker and agency systems",
+    "Payment and e-signature services"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "United Kingdom",
+    "Europe",
+    "Asia Pacific"
+   ],
+   "products": [
+    {
+     "name": "ManageMy Intelligent Orchestration Platform",
+     "description": "Modular platform orchestrating digital engagement, underwriting and claims workflows across carriers' existing systems.",
+     "capabilities": [
+      "Core-agnostic orchestration layer",
+      "Configurable journeys and workflows",
+      "AI decisioning services",
+      "Carrier and broker-group deployments"
+     ]
+    },
+    {
+     "name": "ManageMy Engage (policyholder engagement)",
+     "description": "White-label policyholder portal and app for self-service, servicing and cross-sell.",
+     "capabilities": [
+      "Policy self-service and payments",
+      "Personalised engagement and nudges",
+      "Omnichannel communications",
+      "Broker/agent co-branding"
+     ]
+    },
+    {
+     "name": "ManageMy Underwriting Automation",
+     "description": "Automated and accelerated underwriting across life, health and P&C products.",
+     "capabilities": [
+      "Rules and AI-driven underwriting decisions",
+      "Data enrichment and evidence ordering",
+      "Straight-through processing",
+      "Underwriter referral workflow"
+     ]
+    },
+    {
+     "name": "ManageMy Claims Decisioning",
+     "description": "Digital claims intake and automated decisioning.",
+     "capabilities": [
+      "Digital FNOL and document capture",
+      "AI claims triage and decisioning",
+      "Fast-track settlement",
+      "Adjuster workbench"
+     ]
+    }
+   ],
+   "primary_category": "composable_lowcode_core",
+   "categories": [
+    "composable_lowcode_core",
+    "portals_apps_digital_journeys",
+    "underwriting_workbench_decisioning",
+    "claims_decision_document_ai"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "carrier_pc",
+    "broker_agency"
+   ],
+   "lines": [
+    "life",
+    "health_medical",
+    "group_benefits",
+    "homeowners_property",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2026-02",
+     "text": "ManageMy raised $45M including a $20M Series B co-led by Ventura Capital and OCVC (Zilch co-founder Sean O'Connor's vehicle), with BNF and insurance strategics, to expand in North America, APAC and Europe.",
+     "url": "https://fintech.global/2026/02/11/insurtech-firm-managemy-secures-45m-to-drive-global-growth/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "Web search: ManageMy Raises $45 Million (PR Newswire, Feb 11 2026; IIReporter; FinTech Global; CB Insights)",
+    "https://www.managemy.com (fetch blocked by session network policy)"
+   ],
+   "notes": "Batch listed HQ as London (UK origin); Feb 2026 press release states global HQ in Charlotte, North Carolina, with a London presence (CB Insights lists Esher, UK). Module names are descriptive, not confirmed product names. Founding year and headcount unverified."
+  },
+  {
+   "cid": "c0255",
+   "name": "MCG Health",
+   "website": "https://www.mcg.com",
+   "status": "active",
+   "parent": "Hearst Health (Hearst)",
+   "hq_city": "Seattle",
+   "hq_country": "United States",
+   "founded": 1988,
+   "founders": [],
+   "employees_bin": "201-500",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Subsidiary of Hearst Health (acquired from Milliman in 2012)",
+   "total_raised_text": "n/a (corporate subsidiary)",
+   "last_round": {
+    "type": "Acquisition",
+    "date": "2012",
+    "leads": [
+     "Hearst"
+    ]
+   },
+   "investors": [
+    "Hearst"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Evidence-based care guidelines and utilization management software for health plans, plus ODG workers' comp treatment guidelines.",
+   "problem": "Payers need defensible, consistent medical-necessity decisions; MCG guidelines and UM tooling standardise reviews, speed authorizations and reduce provider disputes.",
+   "differentiators": "De facto industry standard clinical criteria used by most large US health plans and thousands of hospitals; shared guidelines align payer and provider; ODG dominates workers' comp UR.",
+   "unique_angle": "Payer-provider shared evidence-based guidelines spanning health and workers' comp.",
+   "ai_approach": "Primarily curated evidence-based content and rules; NLP (Indicia for Effective Focus) and automation (Cite AutoAuth) for documentation and auto-authorization.",
+   "delivery": "Licensed content and SaaS/web tools integrated into UM and care management systems",
+   "integrations": [
+    "UM/care management platforms (ZeOmega Jiva, Medecision Aerial, GuidingCare, Casenet, HealthEdge)",
+    "EHRs (Epic, Cerner/Oracle Health)",
+    "Prior-auth networks and payer portals",
+    "HL7/FHIR"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "MCG Care Guidelines",
+     "description": "Evidence-based clinical criteria across care settings used for utilization management and care planning.",
+     "capabilities": [
+      "Inpatient & Surgical Care",
+      "General Recovery Care and Recovery Facility Care",
+      "Ambulatory Care and Home Care",
+      "Behavioral Health Care",
+      "Chronic Care and Transitions of Care",
+      "Annual evidence updates"
+     ]
+    },
+    {
+     "name": "Cite AutoAuth",
+     "description": "Automates prior authorization by matching provider-submitted clinical documentation against MCG criteria.",
+     "capabilities": [
+      "Auto-approval of requests meeting criteria",
+      "Provider-facing documentation workflow",
+      "Reviewer routing of exceptions",
+      "Integration with payer UM systems"
+     ]
+    },
+    {
+     "name": "Cite Guideline Transparency / Cite for Collaborative Care",
+     "description": "Shares the payer's guidelines with providers and lets both parties collaborate on a case.",
+     "capabilities": [
+      "Provider access to payer criteria",
+      "Shared clinical documentation",
+      "Reduced peer-to-peer review"
+     ]
+    },
+    {
+     "name": "Indicia for Admission Documentation / Indicia for Effective Focus",
+     "description": "Documentation and NLP tools that surface relevant clinical indications from the record for reviews.",
+     "capabilities": [
+      "NLP highlighting of criteria-relevant evidence",
+      "Admission status documentation",
+      "Review time reduction"
+     ]
+    },
+    {
+     "name": "Informed by MCG / Interrater Reliability",
+     "description": "Benchmarking data and reviewer competency testing.",
+     "capabilities": [
+      "Length-of-stay and utilization benchmarks",
+      "Reviewer consistency assessment",
+      "Accreditation support (NCQA/URAC)"
+     ]
+    },
+    {
+     "name": "ODG by MCG",
+     "description": "Official Disability Guidelines for workers' comp and auto casualty: treatment, return-to-work and drug formulary.",
+     "capabilities": [
+      "Evidence-based treatment guidelines",
+      "Return-to-work duration benchmarks",
+      "State-adopted drug formulary",
+      "Claim severity and duration predictive tools"
+     ]
+    },
+    {
+     "name": "MCG Learning",
+     "description": "Training and certification for clinical reviewers using MCG guidelines.",
+     "capabilities": [
+      "Online courses",
+      "Certification programs"
+     ]
+    }
+   ],
+   "primary_category": "prior_auth_utilization_management",
+   "categories": [
+    "prior_auth_utilization_management",
+    "injury_medical_management",
+    "care_management_member_engagement"
+   ],
+   "buyers": [
+    "health_payer",
+    "tpa_adjuster",
+    "carrier_pc"
+   ],
+   "lines": [
+    "health_medical",
+    "workers_comp"
+   ],
+   "news": [
+    {
+     "date": "2017",
+     "text": "MCG acquired ODG (Work Loss Data Institute), adding workers' comp and disability guidelines.",
+     "url": ""
+    },
+    {
+     "date": "2012",
+     "text": "Hearst acquired Milliman Care Guidelines, which became MCG Health within Hearst Health.",
+     "url": ""
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.mcg.com (fetch blocked by session network policy)",
+    "Own knowledge: MCG/Hearst Health, ODG acquisition, product line"
+   ],
+   "notes": "Batch tagged non_ai; set to ai_enabled_incumbent because Cite AutoAuth and Indicia add NLP/automation to content products. ODG alias covered. Recent 2024-2026 news not verifiable without fetch."
+  },
+  {
+   "cid": "c0256",
+   "name": "MedeAnalytics",
+   "website": "https://medeanalytics.com",
+   "status": "active",
+   "parent": "Thoma Bravo",
+   "hq_city": "Richardson",
+   "hq_country": "United States",
+   "founded": 1994,
+   "founders": [
+    "Scott Hampel"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (Thoma Bravo acquired 2015)",
+   "total_raised_text": "Undisclosed (venture-backed pre-2015; Thoma Bravo buyout 2015)",
+   "last_round": {
+    "type": "PE buyout",
+    "date": "2015",
+    "leads": [
+     "Thoma Bravo"
+    ]
+   },
+   "investors": [
+    "Thoma Bravo"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Healthcare analytics and data-fabric platform for health plans, employers and providers: population, quality, cost and payment analytics.",
+   "problem": "Payers and self-funded employers cannot unify claims, clinical and eligibility data fast enough to manage cost and quality; MedeAnalytics delivers ready analytics on a governed data fabric.",
+   "differentiators": "Thirty years of payer and employer-reporting content on a modern data fabric (Mede/Fabric) with embedded ML and self-service BI.",
+   "unique_angle": "Payer analytics veteran rebuilt around a healthcare data fabric.",
+   "ai_approach": "Predictive ML models (risk, cost, utilization) and GenAI-assisted analytics on top of a cloud data fabric.",
+   "delivery": "SaaS analytics platform with data integration services",
+   "integrations": [
+    "Payer claims and eligibility systems",
+    "EHR/clinical data feeds",
+    "Snowflake and cloud data warehouses",
+    "HEDIS/quality engines"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Mede/Fabric (Health Fabric)",
+     "description": "Cloud healthcare data fabric that ingests, normalises and governs payer, provider and employer data.",
+     "capabilities": [
+      "Data ingestion and normalisation",
+      "Master data and identity resolution",
+      "Governance and lineage",
+      "APIs for downstream analytics"
+     ]
+    },
+    {
+     "name": "Mede/Analytics for Payers",
+     "description": "Analytics suite for health plans covering cost, utilization, quality and network performance.",
+     "capabilities": [
+      "Medical cost and utilization analytics",
+      "Provider performance and network analytics",
+      "Quality (HEDIS/Stars) analytics",
+      "Executive dashboards"
+     ]
+    },
+    {
+     "name": "Employer Reporting / Group Reporting",
+     "description": "Reporting for health plans to deliver cost and risk insight to self-funded employer groups and brokers.",
+     "capabilities": [
+      "Group-level cost and trend reporting",
+      "Stop-loss and high-cost claimant analysis",
+      "Plan design modelling",
+      "Broker/employer portals"
+     ]
+    },
+    {
+     "name": "Population Health & Value-Based Care Analytics",
+     "description": "Risk stratification and value-based contract performance analytics.",
+     "capabilities": [
+      "Risk scoring and stratification",
+      "Care gap identification",
+      "VBC contract tracking",
+      "Predictive cost models"
+     ]
+    }
+   ],
+   "primary_category": "payer_data_exchange_clearinghouses",
+   "categories": [
+    "payer_data_exchange_clearinghouses",
+    "self_funded_stoploss_analytics",
+    "risk_adjustment_quality"
+   ],
+   "buyers": [
+    "health_payer",
+    "benefits_admin"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2023",
+     "text": "MedeAnalytics launched its Health Fabric (Mede/Fabric) data platform and repositioned around data-fabric analytics.",
+     "url": ""
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://medeanalytics.com (fetch blocked by session network policy)",
+    "Own knowledge: MedeAnalytics history and Thoma Bravo ownership"
+   ],
+   "notes": "Primary category follows ontology rule that healthcare analytics platforms sold to payers sit in payer_data_exchange_clearinghouses; stop-loss/employer angle captured as secondary. Founder name and product names from memory."
+  },
+  {
+   "cid": "c0257",
+   "name": "Medecision",
+   "website": "https://www.medecision.com",
+   "status": "active",
+   "parent": "Health Care Service Corporation (HCSC)",
+   "hq_city": "Dallas",
+   "hq_country": "United States",
+   "founded": 1988,
+   "founders": [
+    "David St. Clair"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Subsidiary of HCSC (acquired 2008)",
+   "total_raised_text": "n/a (formerly NASDAQ-listed; acquired by HCSC in 2008)",
+   "last_round": {
+    "type": "Acquisition",
+    "date": "2008",
+    "leads": [
+     "Health Care Service Corporation"
+    ]
+   },
+   "investors": [
+    "Health Care Service Corporation"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Aerial care management, utilization management and population health platform for health plans.",
+   "problem": "Health plans run care, utilization and member programs on fragmented tools; Aerial unifies clinical workflows and data to coordinate care and control cost.",
+   "differentiators": "Long-standing Blues-centric care management platform owned by a large payer (HCSC), with integrated UM, CM and population health on a single data model and embedded MCG/InterQual criteria.",
+   "unique_angle": "Payer-owned care-management platform with proven Blues-scale deployments.",
+   "ai_approach": "Predictive ML risk stratification and analytics (Aerial Insights) plus rules-driven UM automation.",
+   "delivery": "Cloud SaaS platform with implementation services",
+   "integrations": [
+    "Payer core systems (claims, eligibility)",
+    "MCG and InterQual clinical criteria",
+    "HIE and EHR data via HL7/FHIR",
+    "Provider portals"
+   ],
+   "customers_named": [
+    "Health Care Service Corporation (Blue Cross and Blue Shield of IL, TX, OK, NM, MT)"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Aerial Care Management",
+     "description": "Case, disease and complex care management workflows for payer clinical teams.",
+     "capabilities": [
+      "Care plan creation and tracking",
+      "Assessments and interventions",
+      "Caseload management",
+      "Member and provider outreach"
+     ]
+    },
+    {
+     "name": "Aerial Utilization Management",
+     "description": "Prior authorization, concurrent and retrospective review workflow.",
+     "capabilities": [
+      "Authorization intake and routing",
+      "Clinical criteria integration",
+      "Letters and appeals",
+      "Regulatory turnaround tracking"
+     ]
+    },
+    {
+     "name": "Aerial Population Health & Insights",
+     "description": "Analytics and predictive models to stratify risk and target programs.",
+     "capabilities": [
+      "Risk stratification",
+      "Gap-in-care identification",
+      "Program outcome reporting",
+      "Predictive models"
+     ]
+    },
+    {
+     "name": "Aerial Member & Provider Engagement",
+     "description": "Portals and digital outreach that connect members and providers to care teams.",
+     "capabilities": [
+      "Member portal and messaging",
+      "Provider collaboration portal",
+      "Digital assessments"
+     ]
+    }
+   ],
+   "primary_category": "care_management_member_engagement",
+   "categories": [
+    "care_management_member_engagement",
+    "prior_auth_utilization_management"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2008",
+     "text": "Health Care Service Corporation acquired Medecision, making it a payer-owned care management vendor.",
+     "url": ""
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.medecision.com (fetch blocked by session network policy)",
+    "Own knowledge: Medecision/HCSC, Aerial platform"
+   ],
+   "notes": "Batch listed parent as null; HCSC ownership since 2008 is from memory and any later change of control (2024-2026) could not be verified. Headcount and recent news unverified."
+  },
+  {
+   "cid": "c0258",
+   "name": "Medi Assist Healthcare Services",
+   "website": "https://www.mediassist.in",
+   "status": "active",
+   "hq_city": "Bengaluru",
+   "hq_country": "India",
+   "founded": 2000,
+   "founders": [
+    "Vikram Jit Singh Chhatwal"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Public",
+   "stage_raw": "Listed on NSE/BSE (IPO January 2024, offer for sale ~INR 1,172 crore)",
+   "total_raised_text": "Pre-IPO rounds from Bessemer Venture Partners and Investcorp (undisclosed); IPO Jan 2024 was a pure offer for sale",
+   "last_round": {
+    "type": "IPO (offer for sale)",
+    "amount_usd_m": 141,
+    "date": "2024-01",
+    "leads": []
+   },
+   "investors": [
+    "Bessemer Venture Partners",
+    "Investcorp",
+    "Medimatter Health Management"
+   ],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Health insurance TPA and claims platform (MAtrix) processing cashless and reimbursement claims for Indian insurers, employers and members.",
+   "problem": "Indian health insurers and employers face slow, fraud-prone claims adjudication across thousands of hospitals; Medi Assist digitises and adjudicates claims at scale with AI.",
+   "differentiators": "India's largest and only listed health TPA, administering tens of millions of lives for most Indian insurers; proprietary MAtrix platform, large hospital network, and consolidation of Raksha, Medvantage and Paramount TPAs.",
+   "unique_angle": "Scale TPA whose MAtrix platform runs India's health claims flow.",
+   "ai_approach": "ML and document AI for claims adjudication, fraud detection and auto-approval of cashless pre-authorizations; rules engines for policy terms.",
+   "delivery": "Tech-enabled managed service (TPA) with platform, portals and apps for insurers, employers, hospitals and members",
+   "integrations": [
+    "Indian health insurers' policy systems",
+    "National Health Claims Exchange (NHCX)",
+    "Hospital information systems",
+    "Employer HR/benefits portals"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "India",
+    "United Kingdom",
+    "Middle East",
+    "Southeast Asia"
+   ],
+   "products": [
+    {
+     "name": "MAtrix",
+     "description": "Proprietary end-to-end health claims administration platform for cashless and reimbursement claims.",
+     "capabilities": [
+      "Pre-authorization and cashless adjudication",
+      "Reimbursement claims processing",
+      "Fraud, waste and abuse checks",
+      "Insurer and employer reporting",
+      "AI-assisted document digitisation"
+     ]
+    },
+    {
+     "name": "Medi Assist Member App & Portal",
+     "description": "Member-facing app for e-cards, network hospital search, claims submission and tracking.",
+     "capabilities": [
+      "Digital health cards",
+      "Hospital network search",
+      "Claim intimation and tracking",
+      "Wellness and OPD benefits"
+     ]
+    },
+    {
+     "name": "Corporate Benefits Administration",
+     "description": "Group health benefits administration for employers and their insurers.",
+     "capabilities": [
+      "Enrollment and endorsement management",
+      "Employer dashboards",
+      "Helpdesk and onboarding",
+      "Wellness programs"
+     ]
+    },
+    {
+     "name": "Hospital Network Management",
+     "description": "Contracted provider network with negotiated tariffs for cashless care.",
+     "capabilities": [
+      "Hospital empanelment",
+      "Tariff negotiation",
+      "Provider portal for pre-auth and billing"
+     ]
+    },
+    {
+     "name": "Mayfair We Care (International)",
+     "description": "UK-based international private medical insurance administration and assistance.",
+     "capabilities": [
+      "International claims administration",
+      "Medical assistance services",
+      "Multi-currency settlement"
+     ]
+    },
+    {
+     "name": "Raksha TPA / Paramount TPA (acquired)",
+     "description": "Acquired TPA businesses integrated onto Medi Assist's platform.",
+     "capabilities": [
+      "Additional insurer and retail portfolios",
+      "Government scheme administration",
+      "Regional hospital networks"
+     ]
+    }
+   ],
+   "primary_category": "payer_data_exchange_clearinghouses",
+   "categories": [
+    "payer_data_exchange_clearinghouses",
+    "payer_core_admin_enrollment",
+    "payment_integrity_fwa"
+   ],
+   "buyers": [
+    "health_payer",
+    "benefits_admin"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2024-12",
+     "text": "Medi Assist agreed to acquire Paramount Health Services & Insurance TPA (approx. INR 312 crore), its largest consolidation move; completion followed in 2025.",
+     "url": ""
+    },
+    {
+     "date": "2024-01",
+     "text": "Medi Assist listed on NSE and BSE after an IPO of about INR 1,172 crore (offer for sale by Bessemer, Investcorp and promoters).",
+     "url": ""
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.mediassist.in (fetch blocked by session network policy)",
+    "Own knowledge: Medi Assist IPO (Jan 2024), acquisitions of Medvantage, Mayfair We Care, Raksha and Paramount TPAs"
+   ],
+   "notes": "Ontology lists Medi Assist as an example under payer_data_exchange_clearinghouses (health claims exchanges in India), so primary follows that despite the TPA/people-based nature; batch kind ai_enabled_incumbent retained. IPO amount converted at ~INR 83/USD. Headcount after Paramount unverified."
+  },
+  {
+   "cid": "c0259",
+   "name": "MediaAlpha",
+   "website": "https://www.mediaalpha.com",
+   "status": "active",
+   "hq_city": "Los Angeles",
+   "hq_country": "United States",
+   "founded": 2011,
+   "founders": [
+    "Steve Yi",
+    "Eugene Nonko",
+    "Ambrose Wang"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Public",
+   "stage_raw": "Public (NYSE: MAX, IPO October 2020)",
+   "total_raised_text": "n/a (public; pre-IPO backing from White Mountains and Insignia Capital)",
+   "last_round": {
+    "type": "IPO",
+    "amount_usd_m": 176,
+    "date": "2020-10",
+    "leads": []
+   },
+   "investors": [
+    "White Mountains Insurance Group",
+    "Insignia Capital Group"
+   ],
+   "kind": "non_ai",
+   "focus": "Programmatic customer-acquisition exchange selling insurance clicks, calls and leads to carriers and agents.",
+   "problem": "Carriers and agents overspend on untargeted acquisition; MediaAlpha's transparent real-time exchange lets them bid for high-intent consumers by segment.",
+   "differentiators": "Largest transparent programmatic exchange for insurance customer acquisition (~$1B+ annual transaction value), with direct carrier demand integrations and partnerships with top comparison sites; White Mountains as anchor shareholder.",
+   "unique_angle": "Ad-tech style programmatic exchange purpose-built for insurance acquisition.",
+   "ai_approach": "Algorithmic real-time bidding, segmentation and pricing optimisation; no insurance-specific AI product.",
+   "delivery": "Marketplace / exchange platform with APIs and self-serve demand tools",
+   "integrations": [
+    "Carrier bidding and quoting APIs",
+    "Comparison sites and publisher partners",
+    "Agency CRMs and lead management systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "MediaAlpha Exchange",
+     "description": "Real-time programmatic marketplace for insurance clicks, calls and leads across P&C, health, life and travel.",
+     "capabilities": [
+      "Real-time bidding on consumer referrals",
+      "Segment-level targeting and pricing",
+      "Click, call and lead formats",
+      "Supply from publishers and carrier sites",
+      "Performance reporting and transparency"
+     ]
+    },
+    {
+     "name": "MediaAlpha for Agents",
+     "description": "Self-serve platform for insurance agents to buy targeted leads, clicks and calls.",
+     "capabilities": [
+      "Geographic and demographic targeting",
+      "Budget and bid controls",
+      "Lead and call routing",
+      "Agent dashboard"
+     ]
+    },
+    {
+     "name": "Private Exchanges / Monetisation Solutions",
+     "description": "White-label exchanges letting carriers and comparison sites monetise unconverted traffic.",
+     "capabilities": [
+      "Carrier-site traffic monetisation",
+      "Private marketplace configuration",
+      "Yield optimisation"
+     ]
+    }
+   ],
+   "primary_category": "lead_gen_consumer_marketplaces",
+   "categories": [
+    "lead_gen_consumer_marketplaces"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "broker_agency",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "health_medical",
+    "life",
+    "travel_pet_warranty"
+   ],
+   "news": [
+    {
+     "date": "2025-10",
+     "text": "MediaAlpha finalised a ~$45M settlement with the US FTC over health insurance advertising practices.",
+     "url": ""
+    },
+    {
+     "date": "2025-02",
+     "text": "Reported record 2024 revenue of about $865M driven by P&C carrier demand recovery.",
+     "url": ""
+    }
+   ],
+   "confidence": "high",
+   "sources": [
+    "https://www.mediaalpha.com (fetch blocked by session network policy)",
+    "Own knowledge: MediaAlpha IPO, founders, FTC settlement, 2024 results"
+   ],
+   "notes": "Ontology lists MediaAlpha as an example of lead_gen_consumer_marketplaces. Headcount approximate (roughly 200-250 per public filings). IPO proceeds figure approximate."
+  },
+  {
+   "cid": "c0260",
+   "name": "MedRisk",
+   "website": "https://www.medrisknet.com",
+   "status": "active",
+   "parent": "CVC Capital Partners",
+   "hq_city": "King of Prussia",
+   "hq_country": "United States",
+   "founded": 1994,
+   "founders": [
+    "Shelley Boyce"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (CVC Capital Partners majority since 2021; Carlyle minority)",
+   "total_raised_text": "n/a (PE-owned)",
+   "last_round": {
+    "type": "Acquisition (bolt-on)",
+    "amount_usd_m": 240,
+    "date": "2024-09",
+    "leads": [
+     "MedRisk / CVC Capital Partners"
+    ]
+   },
+   "investors": [
+    "CVC Capital Partners",
+    "The Carlyle Group"
+   ],
+   "kind": "non_ai",
+   "focus": "Managed physical medicine network, telerehab and casualty bill review (StrataCare/Strataware) for workers' comp and auto payers.",
+   "problem": "WC and auto payers overpay for fragmented physical therapy and medical bills; MedRisk steers injured workers to a managed PT network and reprices bills with Strataware.",
+   "differentiators": "Largest managed physical medicine network in workers' comp combined with the Strataware bill review platform acquired from Conduent, offering clinical and cost management in one vendor.",
+   "unique_angle": "PT network leader turned bill-review software owner via Conduent casualty deal.",
+   "ai_approach": "Rules-based bill review and fee-schedule repricing; scheduling and clinical analytics; no material AI product.",
+   "delivery": "Managed service network plus licensed bill review software and services",
+   "integrations": [
+    "Claims systems of carriers and TPAs",
+    "Fee schedules and PPO networks",
+    "Pharmacy and ancillary vendors",
+    "EDI medical bills"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Managed Physical Medicine Network",
+     "description": "National network of physical, occupational and chiropractic providers with scheduling and clinical oversight for injured workers.",
+     "capabilities": [
+      "Provider network and scheduling",
+      "Clinical oversight and peer review",
+      "Outcome and duration tracking",
+      "Savings reporting"
+     ]
+    },
+    {
+     "name": "Telerehab",
+     "description": "Virtual physical therapy delivery for workers' comp claimants.",
+     "capabilities": [
+      "Video PT sessions",
+      "Home exercise programs",
+      "Adherence tracking"
+     ]
+    },
+    {
+     "name": "StrataCare / Strataware Bill Review",
+     "description": "Workers' comp and auto casualty medical bill review software and services acquired from Conduent.",
+     "capabilities": [
+      "Fee schedule and UCR repricing",
+      "PPO network application",
+      "Bill review automation and rules",
+      "Provider payment and EOR generation",
+      "Analytics and compliance reporting"
+     ]
+    },
+    {
+     "name": "Casualty Claims Solutions Services",
+     "description": "Outsourced bill review and medical cost management services for carriers, TPAs and self-insureds.",
+     "capabilities": [
+      "Full-service bill review",
+      "Nurse review and clinical audit",
+      "Mailroom and intake (via Conduent partnership)"
+     ]
+    }
+   ],
+   "primary_category": "medical_bill_review_casualty_networks",
+   "categories": [
+    "medical_bill_review_casualty_networks",
+    "injury_medical_management"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "workers_comp",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2024-09",
+     "text": "MedRisk completed its $240M acquisition of Conduent's Casualty Claims Solutions business (workers' comp and auto bill review plus Strataware software), folded into its StrataCare brand.",
+     "url": "https://medrisknet.com/medrisk-completes-acquisition-of-casualty-claims-solutions-business-from-conduent"
+    },
+    {
+     "date": "2024-05",
+     "text": "MedRisk agreed to purchase Conduent's casualty claims business for $240M in cash.",
+     "url": "https://www.businesswire.com/news/home/20240503781613/en/MedRisk-Agrees-to-Purchase-Casualty-Claims-Solutions-Business-from-Conduent"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "Web search: MedRisk / Conduent Casualty Claims Solutions acquisition (BusinessWire May 2024; Conduent 8-K; MedRisk news Sept 2024)",
+    "https://www.medrisknet.com (fetch blocked by session network policy)"
+   ],
+   "notes": "Acquisition facts confirmed via search; ownership (CVC/Carlyle), founder and headcount from memory. Strataware is now marketed under StrataCare."
+  }
+ ]
+}

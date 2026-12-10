@@ -1,0 +1,1376 @@
+{
+ "searches_used": 3,
+ "fetches_used": 0,
+ "profiles": [
+  {
+   "cid": "c0001",
+   "name": "AAIS (American Association of Insurance Services)",
+   "website": "https://www.aaisonline.com",
+   "status": "active",
+   "hq_city": "Lisle",
+   "hq_country": "United States",
+   "founded": 1936,
+   "founders": [],
+   "employees_bin": "51-200",
+   "stage": "Non-profit/Mutual",
+   "stage_raw": "Member-owned, not-for-profit advisory organization",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Advisory-organization policy forms, rules, loss costs, statistical reporting and filings for P&C carriers, plus the openIDL data network",
+   "problem": "Carriers lack scale to draft compliant forms, develop loss costs and file in every state; AAIS does the drafting, actuarial and filing work once for all members",
+   "differentiators": "Member-owned non-profit alternative to Verisk/ISO; flexible, modular programs for small and mid-size carriers; pioneered blockchain-based regulatory data sharing (openIDL)",
+   "unique_angle": "Only member-owned US rating/forms bureau; openIDL regulatory data network",
+   "ai_approach": "None material; openIDL is a distributed-ledger/data-standards network, not an AI product",
+   "delivery": "Membership subscription; content delivered via AAISdirect portal and licensed to core/rating vendors; openIDL as a hosted data network",
+   "integrations": [
+    "Guidewire",
+    "Duck Creek",
+    "Majesco",
+    "Insurity",
+    "Sapiens",
+    "ISCS/other rating engines licensing AAIS content",
+    "NAIC / state regulators (statistical reporting)",
+    "Linux Foundation (openIDL)"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "AAIS Personal Lines Programs",
+     "description": "Advisory forms, rules and loss costs for homeowners, dwelling, personal auto, personal umbrella and personal inland marine.",
+     "capabilities": [
+      "Homeowners and dwelling fire forms and rules",
+      "Personal auto program",
+      "Personal umbrella",
+      "Loss costs and rating rules",
+      "State-by-state filings on behalf of members"
+     ]
+    },
+    {
+     "name": "AAIS Commercial Lines Programs",
+     "description": "Commercial property, liability, auto, BOP, umbrella and inland marine programs including the Commercial Output Program (COP).",
+     "capabilities": [
+      "Businessowners (BOP) program",
+      "Commercial Output Program for property",
+      "Commercial general liability and commercial auto",
+      "Artisan and contractors programs",
+      "Commercial inland marine"
+     ]
+    },
+    {
+     "name": "AAIS Farm & Agricultural Programs",
+     "description": "Farmowners and Agricultural Output Program (AgOP) forms and rules for farm and ranch risks.",
+     "capabilities": [
+      "Farmowners package",
+      "Agricultural Output Program",
+      "Farm liability and farm property forms"
+     ]
+    },
+    {
+     "name": "Cannabis Business Owners Policy (CannaBOP)",
+     "description": "First advisory cannabis-business owners program, filed in several US states.",
+     "capabilities": [
+      "Property and liability forms for cannabis operators",
+      "State-specific filings",
+      "Underwriting rules and loss costs"
+     ]
+    },
+    {
+     "name": "AAIS Flood Program",
+     "description": "Private flood forms and rules for personal and commercial flood.",
+     "capabilities": [
+      "Private flood standalone and endorsement forms",
+      "Rating rules",
+      "Filing support"
+     ]
+    },
+    {
+     "name": "openIDL (open Insurance Data Link)",
+     "description": "Distributed-ledger data-sharing network, now hosted at the Linux Foundation, that lets carriers meet statistical and regulatory reporting without surrendering raw data.",
+     "capabilities": [
+      "Harmonized data standard for stat reporting",
+      "Carrier-controlled nodes with permissioned extraction",
+      "Regulator data calls answered from aggregated results",
+      "Open-source governance"
+     ]
+    },
+    {
+     "name": "AAISdirect",
+     "description": "Member web portal for accessing programs, forms, filings and bulletins.",
+     "capabilities": [
+      "Form and manual lookup",
+      "Filing status tracking",
+      "Program bulletins and circulars"
+     ]
+    },
+    {
+     "name": "Bureau Services / Statistical Reporting",
+     "description": "Statistical agent and reporting services that satisfy state data-call requirements for member carriers.",
+     "capabilities": [
+      "Statistical plan maintenance",
+      "Data submission to regulators",
+      "Compliance support"
+     ]
+    }
+   ],
+   "primary_category": "rating_product_configuration",
+   "categories": [
+    "rating_product_configuration",
+    "filings_premium_tax_compliance"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2022-01",
+     "text": "Werner Kruck named President and CEO, succeeding Ed Kelly"
+    },
+    {
+     "date": "2021",
+     "text": "openIDL moved to the Linux Foundation as an open-source project after its 2018 launch with IBM",
+     "url": "https://openidl.org"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: aaisonline.com, openidl.org (fetch blocked in this session)"
+   ],
+   "notes": "Website not reachable in this session (network policy); profile from knowledge. Advisory organization rather than a vendor: tagged as rating-content bureau per ontology rule (rating content bureaus -> rating_product_configuration). Headcount approximate; AAIS reports roughly 700 member companies."
+  },
+  {
+   "cid": "c0002",
+   "name": "Abarca Health",
+   "website": "https://www.abarcahealth.com",
+   "status": "active",
+   "hq_city": "San Juan",
+   "hq_country": "United States",
+   "founded": 2005,
+   "founders": [
+    "Jason Borschow"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Unknown",
+   "stage_raw": "Privately held (founder-led); 2026 strategic combination with LucyRx under Healthcare Revolution Partners announced",
+   "investors": [],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Technology-led pharmacy benefit management: Darwin claims-adjudication platform plus PBM services for health plans",
+   "problem": "Health plans on legacy PBM stacks get opaque pricing, slow benefit changes and poor member experience; Abarca offers transparent, configurable adjudication and analytics",
+   "differentiators": "Owns its modern adjudication engine (Darwin) rather than renting one; ~99% health-plan client base; transparent pass-through model; outcome-guarantee programs",
+   "unique_angle": "Puerto Rico-born PBM with proprietary Darwin adjudication platform",
+   "ai_approach": "Predictive ML and analytics inside Darwin (Darwin Healthcare Intelligence) for utilization, adherence and cost forecasting; rules-based adjudication core",
+   "delivery": "Full-service PBM and platform-as-a-service (SaaS adjudication) for health plans",
+   "integrations": [
+    "Pharmacy networks and switches (NCPDP)",
+    "Health plan core admin systems",
+    "Rebate aggregators",
+    "CMS Medicare Part D reporting"
+   ],
+   "customers_named": [
+    "Triple-S Salud",
+    "Blue Cross & Blue Shield of Rhode Island"
+   ],
+   "geographies": [
+    "United States",
+    "Puerto Rico"
+   ],
+   "products": [
+    {
+     "name": "Darwin",
+     "description": "Cloud-based pharmacy benefit claims-adjudication and administration platform launched in 2018.",
+     "capabilities": [
+      "Real-time pharmacy claims adjudication",
+      "Configurable benefit design and formulary management",
+      "Clinical edits and prior authorization",
+      "Member and pharmacy eligibility",
+      "Reporting and compliance (Medicare Part D, Medicaid, commercial)"
+     ]
+    },
+    {
+     "name": "Darwin Healthcare Intelligence",
+     "description": "Analytics and AI layer on Darwin for utilization, trend and member insights.",
+     "capabilities": [
+      "Predictive cost and utilization analytics",
+      "Member adherence insights",
+      "Plan performance dashboards"
+     ]
+    },
+    {
+     "name": "Assura",
+     "description": "Value-based drug pricing program that guarantees outcomes or refunds on selected high-cost therapies.",
+     "capabilities": [
+      "Outcome-based financial guarantees",
+      "Manufacturer contracting",
+      "Plan risk protection on specialty drugs"
+     ]
+    },
+    {
+     "name": "PBM services",
+     "description": "Full-service pharmacy benefit management: network, rebates, clinical programs and member service.",
+     "capabilities": [
+      "Pharmacy network contracting",
+      "Rebate management",
+      "Clinical programs and formulary consulting",
+      "Member call center and digital tools"
+     ]
+    }
+   ],
+   "primary_category": "pharmacy_benefit_tech",
+   "categories": [
+    "pharmacy_benefit_tech"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2026-06",
+     "text": "Abarca Health and LucyRx announce strategic combination; both to become wholly owned subsidiaries of Healthcare Revolution Partners, with Darwin as the core technology foundation",
+     "url": "https://www.fiercehealthcare.com/payers/pbm-industry-shifts-lucyrx-and-abarca-health-merge-build-scale"
+    },
+    {
+     "date": "2018-04",
+     "text": "Abarca launches Darwin, its next-generation PBM platform",
+     "url": "https://www.prnewswire.com/news-releases/abarca-launches-darwin-a-smarter-pbm-platform-300635843.html"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.fiercehealthcare.com/payers/pbm-industry-shifts-lucyrx-and-abarca-health-merge-build-scale",
+    "https://www.managedhealthcareexecutive.com/view/4-things-to-know-about-the-abarca-lucyrx-merger",
+    "https://www.cbinsights.com/company/abarca",
+    "memory: abarcahealth.com"
+   ],
+   "notes": "No disclosed funding rounds or investors found; company appears founder/family-owned. Merger with LucyRx (2026) may not have closed; parent left null until confirmed. HQ city given as San Juan (Puerto Rico, a US territory). Customer names from memory, medium confidence."
+  },
+  {
+   "cid": "c0003",
+   "name": "ABBYY",
+   "website": "https://www.abbyy.com",
+   "status": "active",
+   "hq_city": "Austin",
+   "hq_country": "United States",
+   "founded": 1989,
+   "founders": [
+    "David Yang"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "Majority growth investment from Marlin Equity Partners (2021)",
+   "last_round": {
+    "type": "Growth / PE majority investment",
+    "date": "2021-05",
+    "leads": [
+     "Marlin Equity Partners"
+    ]
+   },
+   "investors": [
+    "Marlin Equity Partners"
+   ],
+   "kind": "horizontal_enterprise",
+   "focus": "Intelligent document processing (Vantage, FlexiCapture) and process intelligence (Timeline) used for claims, underwriting and onboarding documents",
+   "problem": "Insurers drown in unstructured claims forms, ACORDs, loss runs, medical records and correspondence; manual keying is slow and error-prone",
+   "differentiators": "30+ years of OCR heritage, pre-trained document skills marketplace, low-code skill designer, process mining tied to document flows, deep RPA/BPM partner ecosystem",
+   "unique_angle": "Purpose-built AI 'skills' marketplace for insurance document types",
+   "ai_approach": "OCR, computer vision, NLP and LLM-based document extraction and classification; process mining and task mining analytics",
+   "delivery": "Cloud SaaS (Vantage), on-prem/hybrid (FlexiCapture), APIs, marketplace connectors",
+   "integrations": [
+    "UiPath",
+    "Blue Prism (SS&C)",
+    "Automation Anywhere",
+    "Pega",
+    "Appian",
+    "Microsoft Power Automate",
+    "ServiceNow",
+    "Salesforce",
+    "SAP"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "North America",
+    "Europe",
+    "Asia-Pacific",
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "ABBYY Vantage",
+     "description": "Cloud-native intelligent document processing platform with pre-trained and trainable document 'skills'.",
+     "capabilities": [
+      "Pre-trained skills for invoices, IDs, claims and insurance forms",
+      "Low-code skill designer and training",
+      "Classification and extraction with LLM/ML models",
+      "Human-in-the-loop verification",
+      "Marketplace connectors to RPA/BPM"
+     ]
+    },
+    {
+     "name": "ABBYY FlexiCapture",
+     "description": "Enterprise capture and data extraction platform for high-volume, on-prem or hybrid document processing.",
+     "capabilities": [
+      "Fixed and semi-structured form capture",
+      "Mailroom and distributed capture",
+      "Validation rules and export to core systems",
+      "Scales to millions of pages"
+     ]
+    },
+    {
+     "name": "ABBYY Timeline",
+     "description": "Process intelligence platform combining process mining, task mining and simulation.",
+     "capabilities": [
+      "Process discovery from system logs",
+      "Task mining of desktop work",
+      "Bottleneck and compliance analytics",
+      "Prediction and simulation of process changes"
+     ]
+    },
+    {
+     "name": "ABBYY Proof of Identity",
+     "description": "Identity document verification and onboarding automation.",
+     "capabilities": [
+      "ID document capture and authentication",
+      "Facial matching and liveness",
+      "Data extraction for onboarding"
+     ]
+    },
+    {
+     "name": "ABBYY FineReader PDF",
+     "description": "Desktop OCR and PDF editing software.",
+     "capabilities": [
+      "OCR in 190+ languages",
+      "PDF editing and comparison",
+      "Document conversion"
+     ]
+    },
+    {
+     "name": "ABBYY Document AI API / Mobile Capture",
+     "description": "Developer APIs and mobile SDKs for embedding capture and extraction in insurer apps.",
+     "capabilities": [
+      "Mobile photo capture of documents",
+      "REST APIs for extraction",
+      "Embeddable SDKs"
+     ]
+    }
+   ],
+   "primary_category": "document_ai_idp_horizontal",
+   "categories": [
+    "document_ai_idp_horizontal",
+    "process_automation_lowcode_rules",
+    "application_identity_fraud"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "commercial_pc",
+    "homeowners_property",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2021-05",
+     "text": "Marlin Equity Partners makes a majority growth investment in ABBYY"
+    },
+    {
+     "date": "2025",
+     "text": "ABBYY launches Document AI API and LLM-powered extraction in Vantage"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: abbyy.com, Wikipedia (fetch blocked in this session)"
+   ],
+   "notes": "Company founded in Moscow in 1989; corporate HQ moved to the US (Milpitas, then Austin). Headcount estimate ~1,000; bin may be 1001-5000 depending on source. No specific insurer customer names confirmed."
+  },
+  {
+   "cid": "c0004",
+   "name": "Accenture",
+   "website": "https://www.accenture.com",
+   "status": "active",
+   "hq_city": "Dublin",
+   "hq_country": "Ireland",
+   "founded": 1989,
+   "founders": [],
+   "employees_bin": "10001+",
+   "employees_approx": 779000,
+   "stage": "Public",
+   "stage_raw": "Public (NYSE: ACN)",
+   "investors": [],
+   "kind": "it_services",
+   "focus": "Insurance consulting, core-system implementation, operations outsourcing and the ALIP life/annuity policy administration platform",
+   "problem": "Carriers need to modernise legacy cores, scale GenAI and run operations cheaper; Accenture supplies the people, platforms and BPO to do it at global scale",
+   "differentiators": "Largest insurance SI bench (Guidewire, Duck Creek, Salesforce), owns ALIP PAS, GenAI 'AI Refinery' and industry data assets, global delivery network",
+   "unique_angle": "Only global SI that also owns a tier-1 life/annuity PAS",
+   "ai_approach": "GenAI and agentic AI services (AI Refinery, partnerships with NVIDIA, Microsoft, AWS, Google); ML analytics embedded in ALIP and claims offerings",
+   "delivery": "Consulting and SI projects, managed services/BPO, ALIP as hosted/cloud platform",
+   "integrations": [
+    "Guidewire",
+    "Duck Creek Technologies",
+    "Salesforce",
+    "Microsoft Azure",
+    "AWS",
+    "Google Cloud",
+    "SAP",
+    "ServiceNow",
+    "Pega",
+    "Workday"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Accenture Life Insurance & Annuity Platform (ALIP)",
+     "description": "Cloud-hosted policy administration system for individual life, annuity and group products (origin: NaviSys, acquired 2006).",
+     "capabilities": [
+      "New business and underwriting workflow",
+      "Policy issue and in-force administration",
+      "Claims and disbursements",
+      "Product configuration and rapid launch",
+      "Agent and customer portals",
+      "Hosted on cloud with managed services"
+     ]
+    },
+    {
+     "name": "Accenture Insurance Consulting & Strategy",
+     "description": "Strategy, operating-model and transformation advisory for P&C, life and health insurers.",
+     "capabilities": [
+      "Core modernisation roadmaps",
+      "GenAI value cases",
+      "Distribution and customer strategy",
+      "M&A and cost transformation"
+     ]
+    },
+    {
+     "name": "Core Systems Implementation (Guidewire, Duck Creek, Salesforce)",
+     "description": "System-integration practices implementing leading P&C and life platforms.",
+     "capabilities": [
+      "Guidewire Cloud implementations",
+      "Duck Creek OnDemand programs",
+      "Data migration and testing",
+      "Managed application services"
+     ]
+    },
+    {
+     "name": "Accenture Insurance Operations (BPO)",
+     "description": "Outsourced policy servicing, new business, claims support and finance operations for insurers.",
+     "capabilities": [
+      "Policy and claims back-office processing",
+      "Contact centre operations",
+      "Finance and accounting services",
+      "Automation-led delivery"
+     ]
+    },
+    {
+     "name": "Accenture AI Refinery / GenAI for Insurance",
+     "description": "Agentic AI platform and accelerators tailored for underwriting, claims and service use cases.",
+     "capabilities": [
+      "Pre-built insurance AI agents",
+      "Model orchestration across LLM vendors",
+      "Responsible AI governance",
+      "Data foundation on cloud"
+     ]
+    },
+    {
+     "name": "Accenture Claims & Underwriting Solutions",
+     "description": "Proprietary accelerators and analytics for claims automation and underwriting workbenches layered on partner cores.",
+     "capabilities": [
+      "Claims analytics and leakage detection",
+      "Underwriting workbench accelerators",
+      "Document AI for submissions and claims"
+     ]
+    }
+   ],
+   "primary_category": "it_services_si",
+   "categories": [
+    "it_services_si",
+    "la_policy_admin",
+    "bpo_outsourcing"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2025-09",
+     "text": "Accenture reports FY2025 revenue of about $69.7B with roughly 779,000 employees; continued expansion of GenAI bookings"
+    },
+    {
+     "date": "2016-08",
+     "text": "Accenture spun out Duck Creek Technologies with Apax Partners, retaining a stake (fully exited later)"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: accenture.com, Accenture FY2025 results (fetch blocked in this session)"
+   ],
+   "notes": "Founded as Andersen Consulting (1989), renamed Accenture in 2001; incorporated in Ireland since 2009. Aliases in batch include NaviSys (ALIP's origin). Headcount and revenue from memory of FY2025 reporting."
+  },
+  {
+   "cid": "c0005",
+   "name": "Acturis",
+   "website": "https://www.acturis.com",
+   "status": "active",
+   "parent": "Astorg",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2000,
+   "founders": [
+    "Theo Duchen",
+    "David McDonald"
+   ],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-owned (Astorg majority since 2019; previously Summit Partners)",
+   "last_round": {
+    "type": "PE buyout",
+    "date": "2019-07",
+    "leads": [
+     "Astorg"
+    ]
+   },
+   "investors": [
+    "Astorg",
+    "Summit Partners"
+   ],
+   "kind": "non_ai",
+   "focus": "Multi-tenant cloud policy administration, e-trading and broker management for UK/European brokers, MGAs and insurers",
+   "problem": "Brokers and insurers re-key quotes across disconnected systems; Acturis gives one shared platform where products are traded electronically end to end",
+   "differentiators": "Single multi-tenant platform shared by thousands of brokers and dozens of insurers; largest UK commercial e-trading hub; group of regional cores (ICE, NIS) and US submission tech (Broker Buddha)",
+   "unique_angle": "Shared broker-insurer e-trading network with one codebase",
+   "ai_approach": "Largely rules and workflow; selective document and submission automation via Broker Buddha; no material ML in core",
+   "delivery": "Multi-tenant SaaS with insurer e-trading connections and APIs",
+   "integrations": [
+    "Insurer extranets and e-trade APIs (Aviva, AXA, Allianz, RSA, Zurich, Hiscox etc.)",
+    "Polaris imarket",
+    "Comparison sites",
+    "Accounting and payment providers",
+    "Document and e-signature tools"
+   ],
+   "customers_named": [
+    "Aviva",
+    "AXA UK",
+    "Allianz UK",
+    "Zurich",
+    "Hiscox"
+   ],
+   "geographies": [
+    "United Kingdom",
+    "Ireland",
+    "Germany",
+    "France",
+    "Nordics",
+    "Canada",
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Acturis Platform (Broker)",
+     "description": "Cloud broker management and policy administration system for commercial and personal lines brokers.",
+     "capabilities": [
+      "Client and policy management",
+      "Commercial e-trading with multiple insurers",
+      "Document production and workflow",
+      "Accounting and credit control",
+      "MI and reporting"
+     ]
+    },
+    {
+     "name": "Acturis Insurer / MGA solutions",
+     "description": "Product and rating configuration for insurers and MGAs to distribute and administer products through the Acturis network.",
+     "capabilities": [
+      "Product builder and rating",
+      "Delegated-authority administration",
+      "Bordereaux and reporting",
+      "Direct and broker channel distribution"
+     ]
+    },
+    {
+     "name": "ICE InsureTech (ICE Policy, ICE Claims, ICE Billing)",
+     "description": "UK insurer core suite acquired in 2021 for policy, claims and billing administration.",
+     "capabilities": [
+      "Policy administration",
+      "Claims management",
+      "Billing and collections",
+      "Digital portals"
+     ]
+    },
+    {
+     "name": "Nordic Insurance Software (NIS)",
+     "description": "Danish broker and insurer platform acquired in 2019 serving the Nordics.",
+     "capabilities": [
+      "Broker management",
+      "Insurer policy admin",
+      "Nordic market integrations"
+     ]
+    },
+    {
+     "name": "Broker Buddha",
+     "description": "US digital submission and renewal platform acquired by Acturis, automating commercial application intake for agencies.",
+     "capabilities": [
+      "Smart digital applications replacing ACORD forms",
+      "Renewal automation",
+      "E-signature and client portal",
+      "Submission packaging to carriers"
+     ]
+    },
+    {
+     "name": "Policy Works (Canada)",
+     "description": "Canadian commercial lines broker platform acquired in 2018.",
+     "capabilities": [
+      "Commercial quoting and policy admin",
+      "Carrier connectivity",
+      "Document management"
+     ]
+    }
+   ],
+   "primary_category": "agency_broker_management",
+   "categories": [
+    "agency_broker_management",
+    "comparative_rating_quote_bind",
+    "regional_midmarket_core",
+    "broker_agent_ai_sales_automation"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2023",
+     "text": "Acturis acquires US digital submission platform Broker Buddha"
+    },
+    {
+     "date": "2021",
+     "text": "Acturis acquires UK core platform vendor ICE InsureTech"
+    },
+    {
+     "date": "2019-07",
+     "text": "Astorg acquires majority stake in Acturis from Summit Partners"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: acturis.com, trade press on Astorg/ICE/Broker Buddha deals (fetch blocked in this session)"
+   ],
+   "notes": "Insurer 'customers' listed are e-trading insurers connected to the platform rather than licensees. Acquisition dates from memory; Broker Buddha appears as an alias in the batch and as an ontology example under broker_agent_ai_sales_automation. Headcount approximately 1,000; bin could be 1001-5000."
+  },
+  {
+   "cid": "c0006",
+   "name": "Adacta",
+   "website": "https://www.adacta-fintech.com",
+   "status": "active",
+   "hq_city": "Ljubljana",
+   "hq_country": "Slovenia",
+   "founded": 1989,
+   "founders": [],
+   "employees_bin": "201-500",
+   "employees_approx": 350,
+   "stage": "Growth/PE",
+   "stage_raw": "Growth investment from Volpi Capital (2021)",
+   "last_round": {
+    "type": "PE growth investment",
+    "date": "2021-08",
+    "leads": [
+     "Volpi Capital"
+    ]
+   },
+   "investors": [
+    "Volpi Capital"
+   ],
+   "kind": "non_ai",
+   "focus": "AdInsure: single core platform for policy, claims, billing and reinsurance across life and non-life insurers in Europe",
+   "problem": "Mid-size European insurers run separate ageing cores per line; AdInsure replaces them with one configurable platform and faster product launches",
+   "differentiators": "One codebase covering life and non-life, strong CEE/Adriatic footprint, low-code product configuration, cloud deployment, implementation by own teams",
+   "unique_angle": "Unified life and non-life core from a CEE specialist",
+   "ai_approach": "Mostly rules and configuration; emerging AI assistants for configuration and document handling, not core to the offering",
+   "delivery": "Cloud or on-prem licensed platform with implementation services",
+   "integrations": [
+    "Payment and banking systems",
+    "Document management and CCM",
+    "Reinsurance and accounting systems",
+    "Partner portals via APIs"
+   ],
+   "customers_named": [
+    "Zavarovalnica Triglav",
+    "Generali (CEE units)",
+    "Croatia osiguranje",
+    "Prva Group",
+    "EazyInsure"
+   ],
+   "geographies": [
+    "Central and Eastern Europe",
+    "Adriatic region",
+    "Western Europe",
+    "Nordics"
+   ],
+   "products": [
+    {
+     "name": "AdInsure Non-Life",
+     "description": "Policy, product, billing and claims administration for P&C insurers.",
+     "capabilities": [
+      "Product configuration studio",
+      "Quote, policy issuance and endorsements",
+      "Claims management and reserving",
+      "Billing and collections",
+      "Reinsurance ceding"
+     ]
+    },
+    {
+     "name": "AdInsure Life",
+     "description": "Core administration for life, pension and health products.",
+     "capabilities": [
+      "Life policy administration and underwriting workflow",
+      "Benefit and fund management",
+      "Claims and maturity processing",
+      "Commission management"
+     ]
+    },
+    {
+     "name": "AdInsure Reinsurance",
+     "description": "Treaty and facultative ceding module integrated with the core.",
+     "capabilities": [
+      "Treaty setup and cession calculation",
+      "Facultative placement tracking",
+      "Reinsurance accounting"
+     ]
+    },
+    {
+     "name": "AdInsure Digital & Portals",
+     "description": "Agent, broker and customer portals plus API layer for digital distribution.",
+     "capabilities": [
+      "Agent and broker portals",
+      "Customer self-service",
+      "Open APIs for partners"
+     ]
+    },
+    {
+     "name": "AdInsure Cloud / Implementation services",
+     "description": "Managed cloud hosting and implementation, migration and support services.",
+     "capabilities": [
+      "Cloud hosting",
+      "Data migration",
+      "Upgrades and support"
+     ]
+    }
+   ],
+   "primary_category": "regional_midmarket_core",
+   "categories": [
+    "regional_midmarket_core",
+    "la_policy_admin"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2025-06",
+     "text": "EazyInsure goes live on AdInsure",
+     "url": "https://www.adacta-fintech.com/news"
+    },
+    {
+     "date": "2021-08",
+     "text": "Volpi Capital invests in Adacta to accelerate growth (Carlsquare advised)",
+     "url": "https://carlsquare.com/operations/carlsquare-advised-adacta-fintech-on-its-investment-from-volpi-capital/"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://mergr.com/company/adacta",
+    "https://carlsquare.com/operations/carlsquare-advised-adacta-fintech-on-its-investment-from-volpi-capital/",
+    "https://www.adacta-fintech.com/news",
+    "memory"
+   ],
+   "notes": "Founded year refers to the Adacta IT group (1989); the fintech/insurance entity was later carved out. Customer names from memory (medium confidence). Employee count of 350+ from a 2021-era announcement."
+  },
+  {
+   "cid": "c0007",
+   "name": "Adcubum",
+   "website": "https://www.adcubum.com",
+   "status": "active",
+   "parent": "Helsana",
+   "hq_city": "Zurich",
+   "hq_country": "Switzerland",
+   "founded": 1997,
+   "founders": [],
+   "employees_bin": "201-500",
+   "employees_approx": 400,
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Acquired by Helsana from TA Associates (July 2025)",
+   "last_round": {
+    "type": "Acquisition",
+    "date": "2025-07",
+    "leads": [
+     "Helsana"
+    ]
+   },
+   "investors": [
+    "TA Associates (former majority owner)"
+   ],
+   "kind": "non_ai",
+   "focus": "adcubum SYRIUS modular core for policy, claims and billing at health, accident and P&C insurers in Switzerland and Germany",
+   "problem": "Swiss/German health and accident insurers need a core that handles mandatory and supplementary health (KVG/VVG), UVG accident and P&C products with high straight-through processing",
+   "differentiators": "Deep Swiss health-insurance regulatory coverage, high automation rates in benefits processing, modular cloud-enabled architecture, large installed base among Swiss health insurers",
+   "unique_angle": "De facto standard core for Swiss health insurers",
+   "ai_approach": "Rules-based automation; limited ML features for claims checking; no material AI positioning",
+   "delivery": "Licensed modular platform, on-prem or cloud-enabled, with implementation partners",
+   "integrations": [
+    "Swiss health data exchange (SASIS, Tarifpool)",
+    "Payment and banking",
+    "Document management and output management",
+    "Partner portals and APIs"
+   ],
+   "customers_named": [
+    "Helsana",
+    "Swica",
+    "Visana",
+    "Sympany",
+    "Gothaer"
+   ],
+   "geographies": [
+    "Switzerland",
+    "Germany",
+    "Croatia (development centre)"
+   ],
+   "products": [
+    {
+     "name": "adcubum SYRIUS Health",
+     "description": "Core for mandatory and supplementary health insurance: products, policies, premiums and benefits.",
+     "capabilities": [
+      "Policy and premium administration (KVG/VVG)",
+      "Benefits/claims processing with automated checks",
+      "Provider invoice handling",
+      "Regulatory reporting"
+     ]
+    },
+    {
+     "name": "adcubum SYRIUS Accident (UVG)",
+     "description": "Administration and claims module for occupational and non-occupational accident insurance.",
+     "capabilities": [
+      "Accident policy administration",
+      "Daily allowance and benefit calculation",
+      "Case management"
+     ]
+    },
+    {
+     "name": "adcubum SYRIUS P&C",
+     "description": "Policy, claims and billing for property and casualty lines.",
+     "capabilities": [
+      "Product configuration",
+      "Policy issuance and endorsements",
+      "Claims handling",
+      "Billing and collections"
+     ]
+    },
+    {
+     "name": "adcubum SYRIUS Partner & Billing",
+     "description": "Shared partner management, collection and disbursement components across lines.",
+     "capabilities": [
+      "Customer/partner master data",
+      "Billing, dunning and payments",
+      "Commission handling"
+     ]
+    }
+   ],
+   "primary_category": "regional_midmarket_core",
+   "categories": [
+    "regional_midmarket_core",
+    "payer_core_admin_enrollment"
+   ],
+   "buyers": [
+    "health_payer",
+    "carrier_pc"
+   ],
+   "lines": [
+    "health_medical",
+    "workers_comp",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2025-07",
+     "text": "Helsana acquires Adcubum from TA Associates; Adcubum to remain an independent company with 400+ staff in Switzerland, Germany and Croatia",
+     "url": "https://tech11.com/hubfs/Press/20250714_MM_Helsana_Adcubumpdf.pdf?hsLang=de"
+    },
+    {
+     "date": "2025-09",
+     "text": "Helsana appoints new board members at Adcubum; operational management unchanged",
+     "url": "https://www.cbinsights.com/company/adcubum"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://tech11.com/hubfs/Press/20250714_MM_Helsana_Adcubumpdf.pdf?hsLang=de",
+    "https://www.cbinsights.com/company/adcubum",
+    "https://www.ta.com/portfolio/investments/adcubum/",
+    "memory"
+   ],
+   "notes": "Batch left parent empty; search confirms Helsana ownership since July 2025. Company originally founded in St. Gallen; HQ now Zurich. Customer list from memory (medium); Helsana is both owner and customer."
+  },
+  {
+   "cid": "c0008",
+   "name": "ADDACTIS Group",
+   "website": "https://www.addactis.com",
+   "status": "active",
+   "hq_city": "Lyon",
+   "hq_country": "France",
+   "founded": 1993,
+   "founders": [],
+   "employees_bin": "201-500",
+   "stage": "Unknown",
+   "stage_raw": "Privately held (management-owned, merged with Forsides in 2021)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "Actuarial software (modeling, reserving, pricing, Solvency II, IFRS 17) and actuarial consulting for insurers and reinsurers",
+   "problem": "Actuarial teams struggle to produce auditable reserves, capital and IFRS 17 numbers on spreadsheets; ADDACTIS gives governed software plus expert support",
+   "differentiators": "Combines software suite with 200+ consulting actuaries; strong in French-speaking and Southern European markets and LatAm; Solvency II and IFRS 17 specialisation",
+   "unique_angle": "Actuarial boutique that productised its reserving and Solvency tooling",
+   "ai_approach": "Statistical and actuarial models; some ML in pricing (GLM/GBM) tooling; no GenAI positioning",
+   "delivery": "Licensed desktop/server software and cloud options, plus consulting and outsourcing",
+   "integrations": [
+    "Data warehouses and actuarial data marts",
+    "Excel/R/Python workflows",
+    "General ledger and reporting systems for IFRS 17"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "France",
+    "Belgium",
+    "Spain",
+    "Italy",
+    "Latin America",
+    "Middle East and Africa"
+   ],
+   "products": [
+    {
+     "name": "addactis IBNRS",
+     "description": "Non-life reserving software for best-estimate and stochastic claims reserving.",
+     "capabilities": [
+      "Chain-ladder and stochastic methods",
+      "Best estimate and risk margin",
+      "Audit trail and reporting",
+      "Scenario comparison"
+     ]
+    },
+    {
+     "name": "addactis Modeling",
+     "description": "Actuarial projection and modeling platform for life and non-life cash-flow modeling.",
+     "capabilities": [
+      "Cash-flow projection",
+      "Solvency II balance sheet and SCR",
+      "IFRS 17 measurement (BBA, PAA, VFA)",
+      "Stochastic scenarios"
+     ]
+    },
+    {
+     "name": "addactis Pricing",
+     "description": "Pricing analytics and model-building tool for non-life technical pricing.",
+     "capabilities": [
+      "GLM and machine-learning pricing",
+      "Portfolio segmentation",
+      "Rate deployment outputs"
+     ]
+    },
+    {
+     "name": "addactis Solvency / Pillar 3 Reporting",
+     "description": "Regulatory reporting software for Solvency II QRTs and narrative reports.",
+     "capabilities": [
+      "QRT production and validation",
+      "XBRL filing",
+      "Workflow and controls"
+     ]
+    },
+    {
+     "name": "addactis IFRS 17",
+     "description": "Engine for IFRS 17 contractual service margin and disclosures.",
+     "capabilities": [
+      "CSM roll-forward",
+      "Grouping and onerous contract tests",
+      "Accounting postings and disclosures"
+     ]
+    },
+    {
+     "name": "Actuarial consulting and outsourcing",
+     "description": "Actuarial function outsourcing, reserving reviews, Solvency II and IFRS 17 advisory.",
+     "capabilities": [
+      "Actuarial function holder services",
+      "Reserving and capital reviews",
+      "Regulatory implementation projects",
+      "Training"
+     ]
+    }
+   ],
+   "primary_category": "reserving_capital_modelling",
+   "categories": [
+    "reserving_capital_modelling",
+    "financial_regulatory_reporting",
+    "actuarial_consulting_advisory",
+    "pricing_profitability_analytics"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "reinsurer"
+   ],
+   "lines": [
+    "commercial_pc",
+    "personal_auto",
+    "life",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2021",
+     "text": "ADDACTIS and Belgian actuarial firm Forsides combine to form a 400-person actuarial software and consulting group"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "memory: addactis.com (fetch blocked in this session)"
+   ],
+   "notes": "Batch gives HQ as Paris; group historically headquartered near Lyon with a Paris office, so HQ is uncertain. Product names (IBNRS, Modeling, Pricing) and the Forsides merger from memory; ownership not confirmed."
+  },
+  {
+   "cid": "c0009",
+   "name": "adesso insurance solutions GmbH",
+   "website": "https://www.adesso-insurance-solutions.de",
+   "status": "active",
+   "parent": "adesso SE",
+   "hq_city": "Aachen",
+   "hq_country": "Germany",
+   "founded": 2017,
+   "founders": [],
+   "employees_bin": "201-500",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Wholly owned subsidiary of adesso SE (listed, Frankfurt)",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "in|sure Ecosphere: policy, claims, collection/disbursement and commission administration suite for German life, health and P&C insurers",
+   "problem": "German insurers run decades-old host systems that block product launches and digital service; in|sure offers modern, modular replacements with migration know-how",
+   "differentiators": "Backed by adesso SE's 10,000-person IT services group, modular standard software covering life, private health and P&C, strong German regulatory fit, migration track record",
+   "unique_angle": "Product arm of a major German IT services group",
+   "ai_approach": "Rules and workflow automation; AI document and process features delivered via adesso group's AI practice rather than the core products",
+   "delivery": "Licensed on-prem or cloud-hosted standard software with adesso implementation services",
+   "integrations": [
+    "SAP FS-CD and general ledger",
+    "Output management/CCM",
+    "GDV data standards and BiPRO",
+    "Partner and broker portals",
+    "adesso group services"
+   ],
+   "customers_named": [
+    "Gothaer",
+    "Hallesche (ALH Gruppe)",
+    "Barmenia"
+   ],
+   "geographies": [
+    "Germany",
+    "Austria",
+    "Switzerland"
+   ],
+   "products": [
+    {
+     "name": "in|sure PSLife",
+     "description": "Policy administration system for life and pension insurers.",
+     "capabilities": [
+      "Product configuration for life, pension and bAV",
+      "Policy issue and in-force administration",
+      "Benefit and surrender calculation",
+      "Portfolio migration"
+     ]
+    },
+    {
+     "name": "in|sure Health",
+     "description": "Policy and benefits administration for private health insurers.",
+     "capabilities": [
+      "Tariff and policy administration",
+      "Benefit/claims processing",
+      "Provider invoice checking",
+      "Automated straight-through processing"
+     ]
+    },
+    {
+     "name": "in|sure Claims",
+     "description": "Claims management for P&C and composite insurers.",
+     "capabilities": [
+      "FNOL to settlement workflow",
+      "Reserving and payments",
+      "Partner and fraud checks"
+     ]
+    },
+    {
+     "name": "in|sure Collphir",
+     "description": "Collection and disbursement (In-/Exkasso) system for all lines.",
+     "capabilities": [
+      "Premium billing and collection",
+      "Dunning",
+      "Disbursement and payment matching",
+      "SEPA and bank interfaces"
+     ]
+    },
+    {
+     "name": "in|sure Commission",
+     "description": "Commission and remuneration management for sales partners.",
+     "capabilities": [
+      "Commission calculation",
+      "Clawback and advances",
+      "Hierarchy management",
+      "Statements"
+     ]
+    },
+    {
+     "name": "in|sure Partner",
+     "description": "Central partner and customer master data management.",
+     "capabilities": [
+      "Partner data hub",
+      "Address and duplicate management",
+      "Consent management"
+     ]
+    }
+   ],
+   "primary_category": "la_policy_admin",
+   "categories": [
+    "la_policy_admin",
+    "regional_midmarket_core",
+    "payer_core_admin_enrollment",
+    "billing_payments_disbursements"
+   ],
+   "buyers": [
+    "carrier_life_annuity",
+    "health_payer",
+    "carrier_pc"
+   ],
+   "lines": [
+    "life",
+    "health_medical",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2017",
+     "text": "adesso bundles its insurance standard software into adesso insurance solutions GmbH"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "memory: adesso-insurance-solutions.de, adesso SE annual reports (fetch blocked in this session)"
+   ],
+   "notes": "Product names (PSLife, Health, Claims, Collphir, Commission, Partner) and customer names from memory; founding year of the GmbH approximate. Parent adesso SE is public (Frankfurt), hence stage Subsidiary/Acquired."
+  },
+  {
+   "cid": "c0010",
+   "name": "Adobe",
+   "website": "https://www.adobe.com",
+   "status": "active",
+   "hq_city": "San Jose",
+   "hq_country": "United States",
+   "founded": 1982,
+   "founders": [
+    "John Warnock",
+    "Charles Geschke"
+   ],
+   "employees_bin": "10001+",
+   "employees_approx": 30000,
+   "stage": "Public",
+   "stage_raw": "Public (NASDAQ: ADBE)",
+   "investors": [],
+   "kind": "horizontal_enterprise",
+   "focus": "Acrobat Sign e-signature, Document Cloud and Experience Cloud with insurance solutions for enrollment, quotes, claims and policyholder journeys",
+   "problem": "Insurers lose customers in paper-based, disconnected quote, enrollment and claims experiences; Adobe digitises forms, signatures and personalised journeys",
+   "differentiators": "Market-leading PDF/e-sign stack, enterprise forms (AEM Forms) and a full marketing/CX cloud with real-time CDP and GenAI content tooling, deep compliance features",
+   "unique_angle": "Owns both the document/e-sign layer and the customer-experience cloud",
+   "ai_approach": "Adobe Sensei and Firefly GenAI, AI Assistant in Acrobat and Experience Cloud, Agent Orchestrator for agentic customer-experience tasks",
+   "delivery": "Cloud SaaS with APIs and connectors; enterprise licensing",
+   "integrations": [
+    "Salesforce",
+    "Microsoft 365 and Dynamics",
+    "ServiceNow",
+    "Workday",
+    "SAP",
+    "Guidewire (via partners)",
+    "Snowflake",
+    "AWS and Azure"
+   ],
+   "customers_named": [
+    "Prudential Financial",
+    "Liberty Mutual",
+    "Nationwide"
+   ],
+   "geographies": [
+    "Global"
+   ],
+   "products": [
+    {
+     "name": "Adobe Acrobat Sign",
+     "description": "Enterprise e-signature service used for applications, policy delivery, claims releases and agent agreements.",
+     "capabilities": [
+      "Legally binding e-signatures with audit trail",
+      "Workflow and bulk send",
+      "Identity authentication options",
+      "Integrations with CRM, HR and core systems",
+      "Compliance (21 CFR Part 11, eIDAS)"
+     ]
+    },
+    {
+     "name": "Adobe Experience Manager Forms",
+     "description": "Adaptive, responsive digital forms and document generation for enrollment, quotes and claims.",
+     "capabilities": [
+      "Adaptive forms with pre-fill",
+      "Correspondence and document generation",
+      "Forms-as-a-service and automated document processing",
+      "Integration with Acrobat Sign"
+     ]
+    },
+    {
+     "name": "Adobe Experience Manager Sites",
+     "description": "Content management for insurer websites and agent portals.",
+     "capabilities": [
+      "Headless and hybrid CMS",
+      "Personalised content",
+      "Multi-brand and multi-site management"
+     ]
+    },
+    {
+     "name": "Adobe Real-Time CDP",
+     "description": "Customer data platform unifying policyholder profiles for personalisation.",
+     "capabilities": [
+      "Unified B2C/B2B profiles",
+      "Audience segmentation",
+      "Consent and governance",
+      "Activation to channels"
+     ]
+    },
+    {
+     "name": "Adobe Journey Optimizer",
+     "description": "Omnichannel journey orchestration for onboarding, renewal and claims communications.",
+     "capabilities": [
+      "Real-time journey triggers",
+      "Email, push, SMS and in-app",
+      "Decisioning and offers"
+     ]
+    },
+    {
+     "name": "Adobe Customer Journey Analytics / Adobe Analytics",
+     "description": "Cross-channel analytics for digital quote and service funnels.",
+     "capabilities": [
+      "Cross-channel analysis",
+      "Attribution",
+      "AI-driven insights"
+     ]
+    },
+    {
+     "name": "Adobe Target",
+     "description": "A/B testing and AI personalisation for quote and self-service experiences.",
+     "capabilities": [
+      "Experimentation",
+      "Automated personalisation",
+      "Recommendations"
+     ]
+    },
+    {
+     "name": "Adobe Marketo Engage",
+     "description": "B2B marketing automation used by brokers, group benefits and commercial insurers.",
+     "capabilities": [
+      "Lead management",
+      "Account-based marketing",
+      "Nurture campaigns"
+     ]
+    },
+    {
+     "name": "Adobe Workfront",
+     "description": "Work management for marketing and content operations.",
+     "capabilities": [
+      "Project and resource management",
+      "Review and approval workflows"
+     ]
+    },
+    {
+     "name": "Adobe GenStudio / Firefly",
+     "description": "GenAI content supply chain for compliant marketing creative.",
+     "capabilities": [
+      "Generative content creation",
+      "Brand and compliance guardrails",
+      "Content performance"
+     ]
+    },
+    {
+     "name": "Adobe Acrobat / Document Cloud",
+     "description": "PDF creation, editing and AI Assistant for document-heavy insurance workflows.",
+     "capabilities": [
+      "PDF tooling and APIs (PDF Services)",
+      "AI Assistant summarisation and Q&A",
+      "Document security"
+     ]
+    }
+   ],
+   "primary_category": "ccm_documents_esign",
+   "categories": [
+    "ccm_documents_esign",
+    "crm_marketing_retention",
+    "portals_apps_digital_journeys"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "carrier_life_annuity",
+    "health_payer"
+   ],
+   "lines": [
+    "life",
+    "personal_auto",
+    "homeowners_property"
+   ],
+   "news": [
+    {
+     "date": "2025-03",
+     "text": "Adobe unveils Experience Platform Agent Orchestrator and agentic AI for customer experience at Adobe Summit"
+    },
+    {
+     "date": "2024-12",
+     "text": "Adobe reports FY2024 revenue of about $21.5B"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "memory: adobe.com, business.adobe.com insurance solutions, Adobe FY2024 10-K (fetch blocked in this session)"
+   ],
+   "notes": "Horizontal vendor; only insurance-relevant products listed. Insurer customer names from memory of Adobe case studies/Summit speakers (medium confidence). Headcount approximately 30,700 at FY2024."
+  }
+ ]
+}

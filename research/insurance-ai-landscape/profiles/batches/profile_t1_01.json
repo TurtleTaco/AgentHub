@@ -1,0 +1,1274 @@
+{
+ "searches_used": 3,
+ "fetches_used": 12,
+ "profiles": [
+  {
+   "cid": "c0011",
+   "name": "AdvantageGo",
+   "website": "https://www.advantagego.com",
+   "status": "active",
+   "parent": "Coforge",
+   "hq_city": "London",
+   "hq_country": "United Kingdom",
+   "founded": 2017,
+   "founders": [],
+   "employees_bin": "201-500",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Business unit of Coforge (NSE: COFORGE), formerly NIIT Insurance Technologies; brand launched 2017",
+   "investors": [],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Exposure management, underwriting workbench and London-market policy administration software for commercial and specialty (re)insurers and Lloyd's syndicates.",
+   "problem": "Specialty carriers and syndicates cannot see portfolio accumulations in real time or move submissions from triage to bound policy without re-keying across legacy systems.",
+   "differentiators": "Deep Lloyd's/London-market pedigree (Subscribe and Exact are long-standing syndicate systems), geospatial exposure analytics tied to cat-model partners, backed by Coforge's delivery scale.",
+   "unique_angle": "London-market native stack spanning exposure, underwriting and policy admin",
+   "ai_approach": "ML-assisted submission triage and data enrichment in the underwriting workbench; geospatial analytics and event-response modelling in exposure; mostly rules and analytics.",
+   "delivery": "SaaS (cloud-hosted) and on-prem deployments; Coforge implementation services",
+   "integrations": [
+    "Moody's RMS Risk Modeler",
+    "Insurdata",
+    "Lloyd's market messaging / ACORD standards",
+    "Snowflake-style data warehouses",
+    "Core PAS and bordereaux feeds"
+   ],
+   "customers_named": [
+    "Hiscox",
+    "Beazley",
+    "Tokio Marine Kiln",
+    "Markel International",
+    "Chaucer",
+    "Hamilton"
+   ],
+   "geographies": [
+    "United Kingdom / Lloyd's market",
+    "Europe",
+    "North America",
+    "Bermuda",
+    "Asia-Pacific"
+   ],
+   "products": [
+    {
+     "name": "AdvantageGo Exposure (Enterprise Exposure Management)",
+     "description": "Real-time exposure and accumulation management platform for commercial and specialty portfolios.",
+     "capabilities": [
+      "Geospatial accumulation and clash analytics",
+      "SOV ingestion and cleansing",
+      "Event response and live cat footprints",
+      "Reinsurance and treaty exposure roll-up",
+      "Integration with cat models (Moody's RMS)"
+     ]
+    },
+    {
+     "name": "AdvantageGo Underwriting",
+     "description": "Underwriting workbench that takes commercial and specialty submissions from intake to quote and bind.",
+     "capabilities": [
+      "Submission triage and appetite scoring",
+      "Third-party data enrichment",
+      "Pricing and referral workflow",
+      "Portfolio-aware decision support",
+      "Broker and underwriter collaboration"
+     ]
+    },
+    {
+     "name": "Exact",
+     "description": "Policy administration system for London market and specialty insurers and MGAs.",
+     "capabilities": [
+      "Policy, endorsement and renewal processing",
+      "Technical accounting and bordereaux",
+      "Lloyd's and company-market messaging",
+      "Multi-currency, multi-territory"
+     ]
+    },
+    {
+     "name": "Subscribe",
+     "description": "Underwriting and policy administration system used by Lloyd's managing agents for subscription-market business.",
+     "capabilities": [
+      "Risk capture and slip processing",
+      "Signing and settlement messaging",
+      "Claims recording",
+      "Regulatory and Lloyd's reporting"
+     ]
+    }
+   ],
+   "primary_category": "exposure_accumulation_management",
+   "categories": [
+    "exposure_accumulation_management",
+    "mga_delegated_authority_admin",
+    "underwriting_workbench_decisioning"
+   ],
+   "buyers": [
+    "reinsurer",
+    "carrier_pc",
+    "mga_mgu"
+   ],
+   "lines": [
+    "specialty_london_market",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2024-09",
+     "text": "AdvantageGo and Moody's deepen partnership to integrate Moody's RMS Risk Modeler with AdvantageGo Exposure (approximate date, from memory)."
+    },
+    {
+     "date": "2020-08",
+     "text": "Parent NIIT Technologies rebrands as Coforge; AdvantageGo continues as its insurance software brand."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.advantagego.com (fetch blocked by session network policy)",
+    "Memory: Coforge annual reports and AdvantageGo press releases"
+   ],
+   "notes": "Alias 'Sapiens AdvantageGo' in the batch is wrong: AdvantageGo is owned by Coforge, not Sapiens. Founded year refers to the 2017 brand launch; the underlying London-market systems date to NIIT Insurance Technologies (and earlier Room Solutions/Exact). Employee bin is an estimate for the business unit. Customer list from memory of public case studies; verify. All web fetches were blocked in this session."
+  },
+  {
+   "cid": "c0012",
+   "name": "Advantmed",
+   "website": "https://www.advantmed.com",
+   "status": "active",
+   "hq_city": "Santa Ana",
+   "hq_country": "United States",
+   "founded": 2005,
+   "founders": [],
+   "employees_bin": "1001-5000",
+   "stage": "Unknown",
+   "stage_raw": "Privately held; no disclosed institutional rounds",
+   "investors": [],
+   "kind": "ai_enabled_incumbent",
+   "focus": "Risk adjustment, medical record retrieval, NLP-assisted coding, HEDIS quality and member/provider engagement services for health plans.",
+   "problem": "Medicare Advantage, ACA and Medicaid plans under-capture diagnoses and quality measures, losing risk-adjusted revenue and Stars performance while chart chases burden providers.",
+   "differentiators": "End-to-end retrieval-to-submission service model with proprietary Elevate platform, large offshore coding workforce, NCQA-certified HEDIS measures and in-home assessment capability.",
+   "unique_angle": "Tech-enabled full-service risk adjustment and quality vendor",
+   "ai_approach": "NLP and machine learning on charts to suspect and validate HCC codes and abstract HEDIS measures; human coders in the loop.",
+   "delivery": "Managed service with SaaS platform (Elevate) access",
+   "integrations": [
+    "EHR and HIE connections for chart retrieval",
+    "CMS RAPS/EDS encounter submission",
+    "Health plan claims and eligibility feeds",
+    "NCQA HEDIS measure engine"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Elevate Platform",
+     "description": "Advantmed's analytics and workflow platform that orchestrates risk adjustment and quality programs.",
+     "capabilities": [
+      "Suspect analytics and chase list prioritisation",
+      "Retrieval and coding workflow tracking",
+      "Encounter submission and reconciliation",
+      "Program reporting dashboards"
+     ]
+    },
+    {
+     "name": "Medical Record Retrieval",
+     "description": "Nationwide chart retrieval from provider offices via EHR connectivity, remote access and field staff.",
+     "capabilities": [
+      "Multi-channel retrieval",
+      "Provider outreach and scheduling",
+      "Digital chart indexing",
+      "Retrieval status reporting"
+     ]
+    },
+    {
+     "name": "Risk Adjustment Coding",
+     "description": "NLP-assisted HCC coding and validation for Medicare Advantage, ACA and Medicaid.",
+     "capabilities": [
+      "NLP code suspecting",
+      "Certified coder review",
+      "Second-level QA and RADV support",
+      "Prospective and retrospective reviews"
+     ]
+    },
+    {
+     "name": "HEDIS and Quality Measurement",
+     "description": "Hybrid-measure abstraction and quality analytics with NCQA-certified measures.",
+     "capabilities": [
+      "Chart abstraction",
+      "Gap-in-care analytics",
+      "Stars measure tracking",
+      "Supplemental data submission"
+     ]
+    },
+    {
+     "name": "Member and Provider Engagement",
+     "description": "In-home and telehealth health assessments and provider education programs.",
+     "capabilities": [
+      "In-home health risk assessments",
+      "Telehealth assessments",
+      "Provider coding education",
+      "Care gap closure outreach"
+     ]
+    }
+   ],
+   "primary_category": "risk_adjustment_quality",
+   "categories": [
+    "risk_adjustment_quality"
+   ],
+   "buyers": [
+    "health_payer"
+   ],
+   "lines": [
+    "health_medical"
+   ],
+   "news": [],
+   "confidence": "low",
+   "sources": [
+    "https://www.advantmed.com (fetch blocked by session network policy)",
+    "Memory"
+   ],
+   "notes": "Founded year and headcount bin from memory and uncertain; no funding history found. No fetches succeeded in this session."
+  },
+  {
+   "cid": "c0013",
+   "name": "AgencyBloc",
+   "website": "https://www.agencybloc.com",
+   "status": "active",
+   "parent": "Resurgens Technology Partners (majority investor)",
+   "hq_city": "Cedar Falls",
+   "hq_country": "United States",
+   "founded": 2008,
+   "founders": [],
+   "employees_bin": "51-200",
+   "employees_approx": 140,
+   "stage": "Growth/PE",
+   "stage_raw": "Platform investment by Resurgens Technology Partners (Oct 2021), undisclosed amount",
+   "last_round": {
+    "type": "Growth / PE platform investment",
+    "date": "2021-10",
+    "leads": [
+     "Resurgens Technology Partners"
+    ]
+   },
+   "investors": [
+    "Resurgens Technology Partners"
+   ],
+   "kind": "non_ai",
+   "focus": "Agency management, commissions, small-group quoting/enrollment and marketing suite for health, senior and benefits insurance agencies.",
+   "problem": "Benefits and senior-market agencies juggle disconnected spreadsheets for clients, policies, carrier commission statements and group enrollment, leaking commissions and renewal revenue.",
+   "differentiators": "Purpose-built for health/Medicare/benefits agencies rather than P&C; commission reconciliation against carrier statements; FormFire group enrollment and Radius CRM folded into one suite.",
+   "unique_angle": "AMS built specifically for health, senior and benefits agencies",
+   "ai_approach": "None material; rules-based workflow automation and reporting.",
+   "delivery": "SaaS",
+   "integrations": [
+    "Carrier commission statement imports",
+    "Medicare and health quoting engines",
+    "Email marketing and e-signature tools",
+    "Zapier-style API integrations",
+    "Carrier enrollment feeds via FormFire"
+   ],
+   "customers_named": [
+    "Agent Equity"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "AMS+",
+     "description": "Core agency management system for health, senior and benefits agencies.",
+     "capabilities": [
+      "Client, policy and carrier records",
+      "Workflow automation and task management",
+      "Agent and upline hierarchy tracking",
+      "Reporting dashboards",
+      "Email marketing automation"
+     ]
+    },
+    {
+     "name": "Commissions+",
+     "description": "Commission processing and reconciliation module.",
+     "capabilities": [
+      "Carrier statement import",
+      "Expected vs received commission reconciliation",
+      "Agent payout splits and statements",
+      "Discrepancy tracking"
+     ]
+    },
+    {
+     "name": "Quote+ (formerly FormFire)",
+     "description": "Small-group health quoting and employee enrollment platform acquired in 2022.",
+     "capabilities": [
+      "Small-group medical quoting",
+      "Digital employee applications",
+      "Carrier-ready enrollment forms",
+      "Renewal comparisons"
+     ]
+    },
+    {
+     "name": "Radius CRM",
+     "description": "Benefits-broker CRM and lead management acquired in 2023, being integrated into the suite.",
+     "capabilities": [
+      "Lead and pipeline management",
+      "Marketing automation",
+      "Quoting integrations"
+     ]
+    }
+   ],
+   "primary_category": "benefits_broker_agency_tools",
+   "categories": [
+    "benefits_broker_agency_tools",
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "broker_agency",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "group_benefits",
+    "health_medical",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2023-02",
+     "text": "AgencyBloc acquires Radius (RadiusBob) CRM to expand benefits-broker capabilities.",
+     "url": "https://www.businesswire.com/news/home/20230201005324/en/AgencyBloc-Acquires-Radius-to-Provide-Enhanced-Capabilities-for-Benefits-Brokers"
+    },
+    {
+     "date": "2022-07",
+     "text": "AgencyBloc acquires FormFire, a small-group quoting and enrollment platform.",
+     "url": "https://www.businesswire.com/news/home/20220712005132/en"
+    },
+    {
+     "date": "2021-10",
+     "text": "Resurgens Technology Partners makes a platform investment in AgencyBloc.",
+     "url": "https://www.businesswire.com/news/home/20211007005156/en"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.businesswire.com/news/home/20211007005156/en",
+    "https://www.businesswire.com/news/home/20220712005132/en",
+    "https://www.businesswire.com/news/home/20230201005324/en",
+    "https://pitchbook.com/profiles/company/144538-30",
+    "https://www.cbinsights.com/company/agencybloc",
+    "https://www.builtinchicago.org/company/agencybloc"
+   ],
+   "notes": "6,500+ customers per company profiles; ~139-140 employees per PitchBook/Built In. Investment amount undisclosed, so total_raised left empty. Also has offices in Cleveland, OH and Clive, IA."
+  },
+  {
+   "cid": "c0014",
+   "name": "Agenium",
+   "website": "https://www.agenium.com",
+   "status": "active",
+   "parent": "Main Capital Partners (investor, unconfirmed)",
+   "hq_city": "Milwaukee",
+   "hq_country": "United States",
+   "founders": [],
+   "employees_bin": "unknown",
+   "stage": "Unknown",
+   "stage_raw": "Private; Main Capital Partners reported as investor in batch data but not confirmed",
+   "investors": [
+    "Main Capital Partners (unconfirmed)"
+   ],
+   "kind": "non_ai",
+   "focus": "No-code SaaS new business and underwriting platform for life, health and annuity carriers.",
+   "problem": "L&A carriers run new business and underwriting on rigid legacy systems that cannot orchestrate evidence ordering, rules and case management without heavy IT projects.",
+   "differentiators": "No-code configuration of underwriting rules and workflows, pre-built connectors to legacy PAS and evidence vendors, 30+ carrier clients, Celent Luminary 2025.",
+   "unique_angle": "No-code L&A new business and underwriting workbench",
+   "ai_approach": "Primarily configurable rules and automated underwriting decisioning; no material ML disclosed.",
+   "delivery": "SaaS",
+   "integrations": [
+    "LexisNexis Risk Solutions (alliance 2023)",
+    "MIB",
+    "Prescription and clinical data vendors",
+    "Legacy life policy administration systems",
+    "E-app and agent portals"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "Agenium New Business & Underwriting Platform",
+     "description": "Configurable platform covering case management, requirements ordering and automated underwriting for life, health and annuity products.",
+     "capabilities": [
+      "No-code underwriting rules and workflow",
+      "Third-party evidence ordering and ingestion",
+      "Case management and requirements tracking",
+      "Automated and accelerated underwriting decisions",
+      "Agent and underwriter portals",
+      "Legacy PAS connectivity"
+     ]
+    }
+   ],
+   "primary_category": "life_underwriting_evidence_automation",
+   "categories": [
+    "life_underwriting_evidence_automation",
+    "life_new_business_distribution"
+   ],
+   "buyers": [
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "life",
+    "annuities_retirement",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2025-04",
+     "text": "Celent names Agenium a Luminary in its North America life new business and underwriting systems report; platform serves 30+ clients.",
+     "url": "https://finanzen.net/nachricht/aktien/celent-names-agenium-as-luminary-for-new-business-and-underwriting-systems-in-north-america-14385258"
+    },
+    {
+     "date": "2023-11",
+     "text": "LexisNexis Risk Solutions announces alliance with Agenium to deliver data into its new business platform.",
+     "url": "https://risk.lexisnexis.com/about-us/press-room/press-release/20231116-agenium-alliance"
+    }
+   ],
+   "confidence": "low",
+   "sources": [
+    "https://www.cbinsights.com/investor/agenium",
+    "https://risk.lexisnexis.com/about-us/press-room/press-release/20231116-agenium-alliance",
+    "https://www.prnewswire.com/news/agenium"
+   ],
+   "notes": "Founded year, founders, headcount and funding not found; Main Capital Partners link could not be confirmed in search. HQ Milwaukee, WI per CB Insights."
+  },
+  {
+   "cid": "c0015",
+   "name": "AgentSync",
+   "website": "https://agentsync.io",
+   "status": "active",
+   "hq_city": "Denver",
+   "hq_country": "United States",
+   "founded": 2018,
+   "founders": [
+    "Niji Sabharwal",
+    "Jenn Knight"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series B",
+   "stage_raw": "Series B (Oct 2021, $75M) plus $50M Series B extension (Oct 2024)",
+   "total_raised_usd_m": 161,
+   "total_raised_text": "~$161M",
+   "last_round": {
+    "type": "Series B extension",
+    "amount_usd_m": 50,
+    "date": "2024-10",
+    "leads": [
+     "Craft Ventures",
+     "Valor Equity Partners"
+    ]
+   },
+   "valuation_usd_m": 1200,
+   "investors": [
+    "Craft Ventures",
+    "Valor Equity Partners",
+    "Tiger Global",
+    "Elad Gil",
+    "Caffeinated Capital",
+    "Operator Collective",
+    "Marc Benioff",
+    "Anthemis"
+   ],
+   "kind": "non_ai",
+   "focus": "Producer licensing, appointment, onboarding and distribution-compliance SaaS for carriers, MGAs and agencies.",
+   "problem": "Carriers and agencies manually track thousands of producer licenses and appointments across 50 state regulators, risking fines and slow producer onboarding.",
+   "differentiators": "Real-time NIPR data sync, Salesforce-native architecture, automated appointment and termination transactions, modern UX versus legacy Sircon/Vertafore tooling.",
+   "unique_angle": "Modern NIPR-synced compliance infrastructure for insurance distribution",
+   "ai_approach": "Rules and workflow automation on regulatory data; limited AI features.",
+   "delivery": "SaaS (built on Salesforce platform) with APIs",
+   "integrations": [
+    "NIPR",
+    "Salesforce",
+    "Guidewire Marketplace (PolicyCenter)",
+    "Workday and HRIS",
+    "Commission and AMS systems via API"
+   ],
+   "customers_named": [
+    "Lemonade",
+    "Ethos",
+    "Hippo"
+   ],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "AgentSync Manage",
+     "description": "Core producer license, appointment and hierarchy management system synced to NIPR.",
+     "capabilities": [
+      "Real-time license and appointment data",
+      "Hierarchy and contract management",
+      "Compliance alerts and renewals",
+      "Reporting and audit trails"
+     ]
+    },
+    {
+     "name": "AgentSync Autopilot",
+     "description": "Automated just-in-time appointments and terminations with state regulators.",
+     "capabilities": [
+      "Automated NIPR appointment transactions",
+      "Termination processing",
+      "Cost optimisation of appointments",
+      "Status tracking"
+     ]
+    },
+    {
+     "name": "AgentSync Onboard",
+     "description": "Producer onboarding workflow and digital contracting.",
+     "capabilities": [
+      "Self-service producer intake",
+      "Background and license verification",
+      "E-signature contracting",
+      "Onboarding status portal"
+     ]
+    },
+    {
+     "name": "AgentSync Compliance / Adjuster Sync",
+     "description": "Ongoing license compliance monitoring including adjuster licensing.",
+     "capabilities": [
+      "Continuous compliance checks",
+      "CE tracking",
+      "Adjuster license management",
+      "Regulatory change updates"
+     ]
+    }
+   ],
+   "primary_category": "producer_licensing_compensation",
+   "categories": [
+    "producer_licensing_compensation"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "broker_agency"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "life"
+   ],
+   "news": [
+    {
+     "date": "2024-10",
+     "text": "AgentSync raises $50M Series B extension led by Craft Ventures and Valor Equity Partners at a $1.2B valuation."
+    },
+    {
+     "date": "2021-10",
+     "text": "AgentSync raises $75M Series B led by Valor Equity Partners and Tiger Global, becoming a unicorn at $1.2B."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://agentsync.io (fetch blocked by session network policy)",
+    "Memory of AgentSync funding announcements (2020-2024)"
+   ],
+   "notes": "Funding totals and 2024 extension from memory; verify. Customer names from memory of public case studies. Batch angles 'payments_billing' and 'guidewire_ecosystem' reflect a Guidewire Marketplace listing rather than a billing product; no commissions product confirmed."
+  },
+  {
+   "cid": "c0016",
+   "name": "Agero",
+   "website": "https://www.agero.com",
+   "status": "active",
+   "parent": "The Cross Country Group",
+   "hq_city": "Medford",
+   "hq_country": "United States",
+   "founded": 1972,
+   "founders": [
+    "Sidney Wolk"
+   ],
+   "employees_bin": "1001-5000",
+   "stage": "Subsidiary/Acquired",
+   "stage_raw": "Privately held subsidiary of The Cross Country Group",
+   "investors": [],
+   "kind": "non_ai",
+   "focus": "White-label roadside assistance, accident management, crash detection and Swoop digital dispatch for auto insurers and OEMs.",
+   "problem": "Insurers and OEMs need to deliver roadside and accident-scene help at scale, steer tows to preferred shops and capture FNOL at the roadside without building their own networks.",
+   "differentiators": "Largest US roadside network (12M+ events/yr), proprietary Swoop dispatch software, embedded in 12 of the top 15 US auto insurers and most major OEM programs.",
+   "unique_angle": "Roadside and accident-scene network that doubles as a claims front door",
+   "ai_approach": "Predictive ETA and dispatch optimisation, smartphone sensor-based crash detection; mostly operations software and rules.",
+   "delivery": "Managed service (white-label programs) plus Swoop SaaS dispatch platform and APIs",
+   "integrations": [
+    "Insurer claims systems (FNOL hand-off)",
+    "OEM connected-car platforms",
+    "Tow provider and repair shop networks",
+    "CCC and estimating workflows",
+    "Telematics apps"
+   ],
+   "customers_named": [
+    "Toyota",
+    "Ford",
+    "Honda",
+    "Hyundai",
+    "Nissan",
+    "Subaru",
+    "Mercedes-Benz USA"
+   ],
+   "geographies": [
+    "United States",
+    "Canada"
+   ],
+   "products": [
+    {
+     "name": "Roadside Assistance Programs",
+     "description": "White-label roadside assistance for insurers and automakers.",
+     "capabilities": [
+      "24/7 dispatch via app, web and phone",
+      "Nationwide service provider network",
+      "Real-time tracking and ETA",
+      "Program analytics and SLA reporting"
+     ]
+    },
+    {
+     "name": "Swoop Dispatch Management",
+     "description": "Digital dispatch and provider-management software acquired in 2018.",
+     "capabilities": [
+      "Automated job assignment",
+      "Provider mobile app",
+      "Customer tracking links",
+      "Performance analytics"
+     ]
+    },
+    {
+     "name": "Accident Management",
+     "description": "Accident-scene services that tow to preferred repair facilities and start the claim.",
+     "capabilities": [
+      "Roadside FNOL capture",
+      "Steering to insurer repair networks",
+      "Vehicle release and transport",
+      "Reduced cycle time and storage fees"
+     ]
+    },
+    {
+     "name": "Crash Response / Crash Detection",
+     "description": "Smartphone and connected-car crash detection with automatic outreach.",
+     "capabilities": [
+      "Sensor-based crash detection",
+      "Automatic emergency outreach",
+      "Claims notification triggers",
+      "Integration with insurer telematics apps"
+     ]
+    },
+    {
+     "name": "Vehicle Transport and Dealer Services",
+     "description": "Scheduled transport, dealer pickup and delivery logistics.",
+     "capabilities": [
+      "Scheduled tow and transport",
+      "Dealer service logistics",
+      "Fleet and EV support"
+     ]
+    }
+   ],
+   "primary_category": "auto_claims_supply_chain",
+   "categories": [
+    "auto_claims_supply_chain",
+    "telematics_connected_mobility",
+    "claims_systems_fnol_intake"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "embedded_partner"
+   ],
+   "lines": [
+    "personal_auto",
+    "commercial_pc"
+   ],
+   "news": [
+    {
+     "date": "2018-02",
+     "text": "Agero acquires Swoop, a digital dispatch software startup, to modernise its roadside platform."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.agero.com (fetch blocked by session network policy)",
+    "Memory"
+   ],
+   "notes": "Batch aliases 'Otonomo' and 'Urgently' are not Agero: Urgently is a competing roadside platform and Otonomo a connected-car data company (both merged in 2023 as Urgently). Insurer customers are rarely named publicly; OEM list from memory. Headcount is an estimate."
+  },
+  {
+   "cid": "c0017",
+   "name": "Akur8",
+   "website": "https://www.akur8.com",
+   "status": "active",
+   "hq_city": "Paris",
+   "hq_country": "France",
+   "founded": 2018,
+   "founders": [
+    "Samuel Falmagne",
+    "Guillaume Beraud-Sudreau",
+    "Brune de Linares"
+   ],
+   "employees_bin": "201-500",
+   "stage": "Series C",
+   "stage_raw": "Series C (Sep 2024, $120M)",
+   "total_raised_usd_m": 180,
+   "total_raised_text": "~$180M",
+   "last_round": {
+    "type": "Series C",
+    "amount_usd_m": 120,
+    "date": "2024-09",
+    "leads": [
+     "One Peak"
+    ]
+   },
+   "investors": [
+    "One Peak",
+    "Partners Group",
+    "Guidewire",
+    "BlackFin Capital Partners",
+    "MTech Capital",
+    "Kepler Cheuvreux"
+   ],
+   "kind": "ai_native",
+   "focus": "Transparent machine-learning pricing, rate modelling, demand/optimisation and reserving platform for P&C and health actuaries.",
+   "problem": "Actuaries spend months hand-building GLM tariffs and reserving triangles; black-box ML is unexplainable to regulators and slow to deploy into rating engines.",
+   "differentiators": "Proprietary transparent ML (penalised GLM/GAM) that outputs explainable, filing-ready models fast; 250+ insurers; Arius reserving acquired from Milliman; Guidewire partnership and investment.",
+   "unique_angle": "Transparent AutoML tuned for regulated actuarial pricing",
+   "ai_approach": "Proprietary transparent machine learning (regularised GLM/GAM with automated variable selection), demand modelling and price optimisation; ML-assisted reserving.",
+   "delivery": "SaaS with APIs and model export to rating engines",
+   "integrations": [
+    "Guidewire PolicyCenter / Rating (Marketplace)",
+    "Duck Creek",
+    "Earnix-style rating engines via export",
+    "Snowflake and cloud data warehouses",
+    "Python and Excel model export"
+   ],
+   "customers_named": [
+    "AXA",
+    "Generali",
+    "Munich Re",
+    "Tokio Marine",
+    "MAPFRE",
+    "Zurich"
+   ],
+   "geographies": [
+    "Europe",
+    "North America",
+    "Asia-Pacific",
+    "Latin America"
+   ],
+   "products": [
+    {
+     "name": "Akur8 Risk",
+     "description": "Transparent ML risk modelling that automates GLM/GAM building for pure premium and frequency/severity.",
+     "capabilities": [
+      "Automated variable selection and binning",
+      "Explainable coefficient outputs",
+      "Model comparison and validation",
+      "Audit-ready documentation"
+     ]
+    },
+    {
+     "name": "Akur8 Rate",
+     "description": "Tariff and commercial rate construction on top of risk models.",
+     "capabilities": [
+      "Rate table building",
+      "Impact and dislocation analysis",
+      "Scenario comparison",
+      "Regulatory filing outputs"
+     ]
+    },
+    {
+     "name": "Akur8 Demand",
+     "description": "Conversion and retention (elasticity) modelling.",
+     "capabilities": [
+      "Price elasticity curves",
+      "Conversion and lapse models",
+      "Competitive position insights"
+     ]
+    },
+    {
+     "name": "Akur8 Optim",
+     "description": "Price optimisation engine combining risk and demand models.",
+     "capabilities": [
+      "Constraint-based optimisation",
+      "Portfolio KPI simulation",
+      "Fairness and regulatory guardrails"
+     ]
+    },
+    {
+     "name": "Akur8 Deploy",
+     "description": "Model deployment and governance to production rating.",
+     "capabilities": [
+      "Rating engine export",
+      "API scoring",
+      "Model versioning and monitoring"
+     ]
+    },
+    {
+     "name": "Akur8 Reserving (Arius)",
+     "description": "P&C loss reserving software acquired from Milliman in 2024.",
+     "capabilities": [
+      "Deterministic and stochastic reserving",
+      "Triangle management",
+      "Reserve range and diagnostics",
+      "Audit trail and reporting"
+     ]
+    },
+    {
+     "name": "Akur8 Health",
+     "description": "Pricing modules adapted to health insurers' medical and protection products.",
+     "capabilities": [
+      "Health risk modelling",
+      "Benefit and tariff construction"
+     ]
+    }
+   ],
+   "primary_category": "pricing_profitability_analytics",
+   "categories": [
+    "pricing_profitability_analytics",
+    "reserving_capital_modelling"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "reinsurer",
+    "health_payer"
+   ],
+   "lines": [
+    "personal_auto",
+    "homeowners_property",
+    "commercial_pc",
+    "health_medical"
+   ],
+   "news": [
+    {
+     "date": "2024-09",
+     "text": "Akur8 raises $120M Series C led by One Peak with Partners Group and Guidewire, and acquires Milliman's Arius reserving software."
+    },
+    {
+     "date": "2021-09",
+     "text": "Akur8 raises $30M Series B led by BlackFin and MTech Capital to expand in North America."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.akur8.com (fetch blocked by session network policy)",
+    "Memory of Akur8 funding press releases 2019-2024"
+   ],
+   "notes": "Total raised approximate (seed ~$9M, Series A $12M, Series B $30M, Series C $120M). Customer names from memory of public references; verify. Alias 'Arius (Milliman Arius)' is the acquired reserving product, now Akur8 Reserving."
+  },
+  {
+   "cid": "c0018",
+   "name": "Alacrity Solutions",
+   "website": "https://www.alacritysolutions.com",
+   "status": "active",
+   "parent": "BlackRock Long Term Private Capital (majority); Kohlberg & Company (minority)",
+   "hq_city": "Fishers",
+   "hq_country": "United States",
+   "founded": 1976,
+   "founders": [],
+   "employees_bin": "1001-5000",
+   "stage": "Growth/PE",
+   "stage_raw": "PE-backed: Kohlberg majority 2019; BlackRock LTPC majority Feb 2023",
+   "last_round": {
+    "type": "PE majority recapitalisation",
+    "date": "2023-02",
+    "leads": [
+     "BlackRock Long Term Private Capital"
+    ]
+   },
+   "investors": [
+    "BlackRock Long Term Private Capital",
+    "Kohlberg & Company"
+   ],
+   "kind": "it_services",
+   "focus": "Independent adjusting, catastrophe response, TPA/claims administration, inspections and (until 2026) managed repair services for P&C carriers and MGAs.",
+   "problem": "Carriers cannot staff and manage surge claims volume, field inspections and repair outcomes across the US, especially after catastrophes.",
+   "differentiators": "One of North America's largest claims-management providers, built from Worley Claims and 16 acquisitions since 2015, combining daily and CAT adjusting with TPA programs and technology-enabled field capture.",
+   "unique_angle": "Roll-up scale across adjusting, TPA and field services",
+   "ai_approach": "None material; workflow technology and field capture apps supporting human adjusters.",
+   "delivery": "Managed services (adjusting, TPA, inspections) with client portals",
+   "integrations": [
+    "Xactimate / Verisk estimating",
+    "Carrier claims systems (Guidewire, Duck Creek)",
+    "Symbility / CoreLogic estimating",
+    "Contractor networks"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "Daily Claims and Independent Adjusting",
+     "description": "Field and desk adjusting for property, auto and liability claims.",
+     "capabilities": [
+      "Nationwide field adjuster network",
+      "Desk adjusting and virtual inspections",
+      "Large-loss and commercial adjusting",
+      "Liability and casualty handling"
+     ]
+    },
+    {
+     "name": "Catastrophe Response",
+     "description": "Surge adjuster deployment and CAT claims management.",
+     "capabilities": [
+      "Rapid deployment of licensed adjusters",
+      "CAT desk operations",
+      "Flood (NFIP) adjusting",
+      "Volume forecasting and staffing"
+     ]
+    },
+    {
+     "name": "Third-Party Administration",
+     "description": "Outsourced end-to-end claims administration for carriers, MGAs and programs.",
+     "capabilities": [
+      "Program and delegated claims handling",
+      "Claims reporting and compliance",
+      "Litigation and subrogation coordination"
+     ]
+    },
+    {
+     "name": "Inspection Services",
+     "description": "Property inspections, ladder assist and underwriting surveys.",
+     "capabilities": [
+      "Roof and exterior inspections",
+      "Ladder assist for adjusters",
+      "Underwriting inspections",
+      "Photo and measurement capture"
+     ]
+    },
+    {
+     "name": "Alacrity Network Solutions (Managed Repair)",
+     "description": "Managed repair contractor network connecting carriers, contractors and policyholders; sold to BV Investment Partners in January 2026.",
+     "capabilities": [
+      "Vetted contractor network",
+      "Repair estimate review",
+      "Project tracking and warranty",
+      "Policyholder communication"
+     ]
+    }
+   ],
+   "primary_category": "claims_tpa_adjusting_services",
+   "categories": [
+    "claims_tpa_adjusting_services",
+    "property_claims_estimating",
+    "inspection_loss_control"
+   ],
+   "buyers": [
+    "carrier_pc",
+    "mga_mgu",
+    "tpa_adjuster"
+   ],
+   "lines": [
+    "homeowners_property",
+    "commercial_pc",
+    "personal_auto"
+   ],
+   "news": [
+    {
+     "date": "2026-01",
+     "text": "Alacrity Solutions sells its managed repair division, Alacrity Network Solutions, to BV Investment Partners.",
+     "url": "https://amp.claimsjournal.com/news/national/2026/01/22/335173.htm"
+    },
+    {
+     "date": "2025-03",
+     "text": "Alacrity announces its 16th acquisition since 2015.",
+     "url": "https://www.businesswire.com/news/home/20250303047508/en"
+    },
+    {
+     "date": "2023-02",
+     "text": "BlackRock Long Term Private Capital acquires majority interest; Kohlberg and management retain minority stakes.",
+     "url": "https://www.businesswire.com/news/home/20230202005085/en"
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.businesswire.com/news/home/20230202005085/en",
+    "https://ropesgray.com/en/newsroom/news/2023/02/ropes-gray-advises-kohlberg-company-and-alacrity-solutions-group-in-strategic-investment",
+    "https://amp.claimsjournal.com/news/national/2026/01/22/335173.htm",
+    "https://www.kohlberg.com/alacrity-solutions-acquires-fourseventy-claim-management/",
+    "https://www.cbinsights.com/company/worley-catastrophe-response"
+   ],
+   "notes": "Batch listed parent as Kohlberg; BlackRock LTPC has held majority since Feb 2023. HQ is Fishers, IN (Indianapolis suburb). Founded 1976 as Worley Claims Services per CB Insights. The managed-repair segment that defined the batch one-liner was divested in Jan 2026; kind set to it_services per ontology rule for people-based TPAs (batch had non_ai). Headcount is an estimate."
+  },
+  {
+   "cid": "c0019",
+   "name": "Alegeus",
+   "website": "https://www.alegeus.com",
+   "status": "active",
+   "parent": "Vista Equity Partners",
+   "hq_city": "Waltham",
+   "hq_country": "United States",
+   "founded": 2012,
+   "founders": [],
+   "employees_bin": "501-1000",
+   "stage": "Growth/PE",
+   "stage_raw": "Acquired by Vista Equity Partners (2018) from Lightyear Capital",
+   "last_round": {
+    "type": "PE buyout",
+    "date": "2018-07",
+    "leads": [
+     "Vista Equity Partners"
+    ]
+   },
+   "investors": [
+    "Vista Equity Partners",
+    "Lightyear Capital (former)"
+   ],
+   "kind": "non_ai",
+   "focus": "White-label consumer-directed healthcare account platform (HSA/FSA/HRA/COBRA/LSA) and payment cards for TPAs, health plans and financial institutions.",
+   "problem": "Benefit administrators and health plans need to run tax-advantaged accounts, cards and claims substantiation at scale without building their own banking and compliance stack.",
+   "differentiators": "Market-leading CDH platform (300+ clients, tens of millions of accounts), end-to-end stack from card issuing to HSA custody, deep TPA channel.",
+   "unique_angle": "White-label CDH infrastructure spanning accounts, cards and HSA custody",
+   "ai_approach": "Limited: rules-based auto-substantiation of card transactions; some ML-driven engagement features marketed, not core.",
+   "delivery": "White-label SaaS platform with card issuing and payment processing",
+   "integrations": [
+    "Payroll and HRIS",
+    "Benefits administration platforms",
+    "Health plan claims feeds for auto-substantiation",
+    "Mastercard/Visa card networks",
+    "HSA custodian banks and investment platforms"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States"
+   ],
+   "products": [
+    {
+     "name": "WealthCare Platform",
+     "description": "Core account administration platform for HSA, FSA, HRA, commuter and lifestyle accounts.",
+     "capabilities": [
+      "Multi-account administration",
+      "Claims and card substantiation",
+      "Employer and participant billing",
+      "Compliance and reporting"
+     ]
+    },
+    {
+     "name": "WealthCare Portal and Mobile",
+     "description": "White-label participant web and mobile experience.",
+     "capabilities": [
+      "Balances and claims submission",
+      "Receipt capture",
+      "Decision support for contributions",
+      "Investment access"
+     ]
+    },
+    {
+     "name": "WealthCare Admin",
+     "description": "Administrator console for TPAs and health plans.",
+     "capabilities": [
+      "Plan configuration",
+      "Employer onboarding",
+      "Workflow and case management",
+      "Analytics"
+     ]
+    },
+    {
+     "name": "Alegeus Card and Payments",
+     "description": "Prepaid benefit debit cards with real-time adjudication.",
+     "capabilities": [
+      "IIAS-compliant card processing",
+      "Real-time auto-substantiation",
+      "Multi-purse cards",
+      "Fraud controls"
+     ]
+    },
+    {
+     "name": "WealthCare Saver (HSA custody)",
+     "description": "HSA custodial and investment services.",
+     "capabilities": [
+      "Custodial accounts",
+      "Investment options",
+      "Interest and fee management"
+     ]
+    },
+    {
+     "name": "COBRA and Direct Bill Administration",
+     "description": "COBRA, retiree and direct billing administration module.",
+     "capabilities": [
+      "Notices and elections",
+      "Premium billing and remittance",
+      "Compliance tracking"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "health_payer",
+    "embedded_partner"
+   ],
+   "lines": [
+    "health_medical",
+    "group_benefits"
+   ],
+   "news": [
+    {
+     "date": "2018-07",
+     "text": "Vista Equity Partners acquires Alegeus from Lightyear Capital (approximate date, from memory)."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.alegeus.com (fetch blocked by session network policy)",
+    "Memory"
+   ],
+   "notes": "Founded 2012 when Lightyear Capital carved the business out of FIS (ex-Metavante/MBI); roots go back further. Headcount bin estimated. Recent product news (Smart Account, lifestyle spending accounts) not verifiable here."
+  },
+  {
+   "cid": "c0020",
+   "name": "Alight Solutions",
+   "website": "https://www.alight.com",
+   "status": "active",
+   "hq_city": "Lincolnshire",
+   "hq_country": "United States",
+   "founded": 2017,
+   "founders": [],
+   "employees_bin": "5001-10000",
+   "stage": "Public",
+   "stage_raw": "Public (NYSE: ALIT) via Foley Trasimene SPAC merger, July 2021",
+   "investors": [
+    "Blackstone",
+    "Cannae Holdings",
+    "Foley Trasimene (SPAC sponsors)"
+   ],
+   "kind": "it_services",
+   "focus": "Outsourced benefits administration on the Alight Worklife platform, with health navigation, leave management, retirement administration and a carrier partner network for large employers.",
+   "problem": "Large employers struggle to administer complex health, retirement and leave programs, connect many carriers and help employees choose, at scale and in compliance.",
+   "differentiators": "Serves ~35M people and most of the Fortune 100 on one Worklife platform; combines enrollment system of record with BPO scale, AI (Alight LumenAI) and ReedGroup leave expertise.",
+   "unique_angle": "Largest independent US benefits administration outsourcer with own platform",
+   "ai_approach": "GenAI assistant and personalisation (Alight LumenAI), predictive health navigation and decision support layered on an administration platform.",
+   "delivery": "Platform-based outsourcing (BPaaS) and SaaS with service centres",
+   "integrations": [
+    "Workday, SAP SuccessFactors, Oracle HCM",
+    "Insurance carrier EDI/API feeds",
+    "Payroll providers",
+    "HSA/FSA custodians",
+    "Retirement recordkeeping systems"
+   ],
+   "customers_named": [],
+   "geographies": [
+    "United States",
+    "Global (for multinational employers)"
+   ],
+   "products": [
+    {
+     "name": "Alight Worklife",
+     "description": "Integrated employee benefits and wellbeing platform that is the core system of record for enrollment and administration.",
+     "capabilities": [
+      "Benefits enrollment and eligibility",
+      "Personalised employee experience and AI guidance",
+      "Carrier data exchange",
+      "Analytics and reporting"
+     ]
+    },
+    {
+     "name": "Health Benefits Administration",
+     "description": "Outsourced administration of medical, dental, vision and voluntary benefits.",
+     "capabilities": [
+      "Annual and life-event enrollment",
+      "Dependent verification",
+      "Carrier billing reconciliation",
+      "Service centre support"
+     ]
+    },
+    {
+     "name": "Alight Healthcare Navigation",
+     "description": "Clinical and benefits navigation (ex-Compass) that guides employees to care and savings.",
+     "capabilities": [
+      "Provider and cost guidance",
+      "Claims advocacy",
+      "Expert medical opinion",
+      "Care coordination"
+     ]
+    },
+    {
+     "name": "Alight Leave Solutions (ReedGroup)",
+     "description": "Absence, FMLA and disability leave administration acquired from Guardian in 2022.",
+     "capabilities": [
+      "Leave case management",
+      "FMLA and state leave compliance",
+      "ADA accommodations",
+      "Integrated STD/LTD coordination with carriers"
+     ]
+    },
+    {
+     "name": "Retirement and Wealth Administration",
+     "description": "Defined contribution and defined benefit plan administration and recordkeeping.",
+     "capabilities": [
+      "DC recordkeeping",
+      "DB pension administration",
+      "Financial wellbeing tools",
+      "Participant service"
+     ]
+    },
+    {
+     "name": "Alight Smart-Choice Accounts",
+     "description": "HSA, FSA, HRA and commuter account administration.",
+     "capabilities": [
+      "Account administration",
+      "Debit cards",
+      "Claims substantiation"
+     ]
+    },
+    {
+     "name": "Alight Marketplace and Carrier Partner Network",
+     "description": "Voluntary and supplemental benefits marketplace connecting employers to partner carriers.",
+     "capabilities": [
+      "Curated voluntary benefits",
+      "Carrier connectivity",
+      "Decision support at enrollment"
+     ]
+    },
+    {
+     "name": "Alight Retiree Health Solutions",
+     "description": "Individual Medicare marketplace and advocacy for retirees.",
+     "capabilities": [
+      "Medicare plan comparison",
+      "Licensed advisor support",
+      "HRA funding administration"
+     ]
+    },
+    {
+     "name": "Alight LumenAI",
+     "description": "Generative AI layer across Worklife for employees and administrators.",
+     "capabilities": [
+      "Conversational benefits assistant",
+      "Personalised nudges",
+      "Administrator insights"
+     ]
+    }
+   ],
+   "primary_category": "benefits_admin_enrollment",
+   "categories": [
+    "benefits_admin_enrollment",
+    "absence_disability_leave",
+    "bpo_outsourcing",
+    "pensions_retirement_admin"
+   ],
+   "buyers": [
+    "benefits_admin",
+    "carrier_life_annuity"
+   ],
+   "lines": [
+    "group_benefits",
+    "health_medical",
+    "annuities_retirement"
+   ],
+   "news": [
+    {
+     "date": "2024-07",
+     "text": "Alight completes sale of its Payroll and Professional Services business to an affiliate of H.I.G. Capital for up to $1.2B, refocusing on benefits administration."
+    },
+    {
+     "date": "2024-08",
+     "text": "Dave Guilmette becomes CEO, succeeding Stephan Scholl."
+    },
+    {
+     "date": "2022-11",
+     "text": "Alight completes acquisition of ReedGroup (leave management) from Guardian."
+    }
+   ],
+   "confidence": "medium",
+   "sources": [
+    "https://www.alight.com (fetch blocked by session network policy)",
+    "Memory of Alight SEC filings and press releases 2021-2024"
+   ],
+   "notes": "Founded 2017 as Blackstone carve-out of Aon Hewitt's benefits outsourcing business (lineage to Hewitt Associates, 1940). Alias Hodges-Mace is a 2019 acquisition (voluntary benefits enrollment). Headcount after the 2024 payroll divestiture estimated at ~10,000; valuation left empty as market cap fluctuates. Dates of 2024 news items approximate."
+  }
+ ]
+}
