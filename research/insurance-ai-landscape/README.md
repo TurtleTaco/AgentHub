@@ -37,3 +37,9 @@ Field study, not a fact sheet: about half the profiles are low confidence, fundi
 ```bash
 python3 scripts/build.py
 ```
+
+## Strategy: "Harvey for insurance"
+
+- Deck: https://claude.ai/artifact/B6vatzWhFzz3KSmv7av69h (private to the owner until shared)
+- `strategy/harvey_for_insurance_workflow.json`: research (Harvey, competitors, economics), three strategist proposals, judge synthesis and fact-check corrections
+- `strategy/atlas_evidence_pack.json`: atlas numbers fed to the strategists
