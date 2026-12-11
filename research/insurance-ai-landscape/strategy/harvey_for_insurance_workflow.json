@@ -1,0 +1,2343 @@
+{
+ "harvey": {
+  "wedge": "Harvey started with elite BigLaw. Its first public customer was Allen & Overy (now A&O Shearman), announced in Feb 2023 after a pilot from about Nov 2022: about 3,500 lawyers in 43 offices and about 40,000 queries. PwC Legal followed in Mar 2023 with about 4,000 professionals, as the only Big Four firm with access. The users were associates and knowledge lawyers doing text-heavy, low-risk tasks that a lawyer would check anyway: research Q&A, first drafts of memos and emails, summaries, contract and due-diligence review, and translation. It was sold as a general GPT-4 'copilot for lawyers'. Founders: Winston Weinberg, an ex-O'Melveny litigation associate, and Gabe Pereyra, an ex-DeepMind/Google Brain/Meta researcher (2022). OpenAI's Startup Fund led a seed of about $5M (Nov 2022) and gave early GPT-4 access, which was the credibility hook.",
+  "product_sequence": [
+   "2023: Assistant, a chat tool for drafting, research Q&A and summaries inside a secure enterprise tenant.",
+   "Late 2023 to 2024: Vault, which takes bulk document uploads (thousands of files) and does tabular review, extracting the same fields across a whole data room. This is the due-diligence workhorse.",
+   "2024: Knowledge sources and a custom case-law model built with OpenAI (announced about Apr 2024). It released BigLaw Bench, its own benchmark.",
+   "2024 to 2025: Workflows (prebuilt multi-step tasks for each practice area), then Workflow Builder so firms can encode their own processes. Some were co-built with firms, e.g. a Latham & Watkins fund-formation tool.",
+   "2024 to 2025: In-house legal (corporate legal departments) became a second buyer. By about Sep 2026 that included 5 of the Fortune 10, e.g. GE Aerospace and TC Energy in 2026.",
+   "Jun 2025: strategic alliance with LexisNexis, bringing primary law and Shepard's citations into Harvey. This fixed the 'no proprietary legal data' gap. It is reportedly sold as a premium tier.",
+   "2025: Word and Outlook add-ins, plus document-management integrations (iManage, NetDocuments). Microsoft and Azure partnership, expanded about Jul 2026.",
+   "2025 to 2026: multi-model (OpenAI plus Anthropic and Google models), moving away from a single-model or custom-model story.",
+   "2025 to 2026: Shared Spaces, where law firms and their clients collaborate in Harvey. This is an attempt at network effects.",
+   "2026: Harvey Agents that 'execute legal work end-to-end', plus workflow-embedded integrations: Intapp ethical walls (Feb 2026), Datasite and SS&C Intralinks deal rooms (Jun 2026), Legalscape in Japan (Oct 2026).",
+   "2026: four acquisitions, including Guardrails AI (Sep 2026), an agent safety and testing platform. New offices in Tokyo and Boston (Oct 2026)."
+  ],
+  "gtm": [
+   "Top-down, logo-first. It landed one elite brand (A&O) and one distribution partner (PwC), then used fear of missing out across the AmLaw 100. By about Sep 2026, 80% of the AmLaw 100 used it.",
+   "Early scarcity: a waitlist, selective access and long paid pilots made it a status signal for innovative firms.",
+   "Design partners: firms co-build workflows and practice-specific tools, e.g. Latham. Harvey hires many ex-lawyers as legal engineers and customer success staff who sit with users.",
+   "Firm-wide enterprise contracts, mostly annual and per seat. Rollouts usually grow from a pilot group to the whole firm, e.g. Honigman went from about 10% to about 35% of attorneys.",
+   "Pricing is not published. Reports vary widely: list prices around $1,000 or more per seat per month with about 20-seat minimums, and roughly $100-200 per seat per month on large firm-wide deals. The Lexis-bundled tier costs more. Firms have pushed back on 'all-or-nothing' firm-wide pricing.",
+   "Expansion path: BigLaw, then mid-size and international firms (UK, EU, Asia, Japan), then corporate in-house teams, then the professional-services channel (PwC) and platform partners (Microsoft, LexisNexis).",
+   "Heavy brand marketing and PR around funding rounds, e.g. a Toronto Maple Leafs sponsorship in 2026. It also publishes security and compliance credentials to get through law-firm IT review."
+  ],
+  "milestones": [
+   "2022: founded. About Nov 2022: seed of about $5M led by the OpenAI Startup Fund.",
+   "Apr 2023: Series A of about $21M led by Sequoia, at a valuation of about $150M.",
+   "Dec 2023: Series B of about $80M led by Elad Gil and Kleiner Perkins, at about $715M.",
+   "Jul 2024: Series C of about $100M led by GV, at about $1.5B.",
+   "Feb 2025: Series D of $300M led by Sequoia, at $3B. ARR above about $50M in early 2025.",
+   "Jun 2025: Series E of $300M led by Kleiner Perkins and Coatue, at $5B. ARR reportedly about $100M by about Aug 2025 (about 50x ARR).",
+   "Dec 2025: about $160M led by a16z, at $8B (confirmed Dec 4, 2025). ARR about $195M at end of 2025 (Sacra estimate).",
+   "Mar 2026: about $200M growth round co-led by GIC and Sequoia, at $11B. ARR about $300M by May 2026 (Sacra estimate).",
+   "Sep 9, 2026: $550M co-led by Diffusion and Lightspeed, at $15.5B (some reports say $15.6B). Same day it announced the Guardrails AI acquisition. ARR reportedly about $400M (about 39x). Total raised: more than about $1.5B.",
+   "Company-reported figures: 98% of recurring revenue from existing customers in one quarter, and 77% seat utilization (CEO). Most ARR numbers are third-party estimates. harvey.ai pages could not be fetched from this session, so the figures come from search results: Bloomberg Law, ABA Journal, Artificial Lawyer, TechCrunch, Sacra."
+  ],
+  "moat": [
+   "What the moat is: brand and distribution with elite firms (80% of the AmLaw 100, 5 of the Fortune 10 in-house). In a herd-following, risk-averse profession, peer logos sell.",
+   "What the moat is: workflow embedding and switching costs. It plugs into Word and Outlook, document management (iManage, NetDocuments), ethical walls (Intapp), deal rooms (Datasite, Intralinks) and firm-built custom workflows.",
+   "What the moat is: licensed content. The LexisNexis alliance provides authoritative primary law and citations that a raw model lacks.",
+   "What the moat is: trust and security credentials, and a lawyer-heavy team that speaks the buyer's language.",
+   "What the moat is: an emerging network effect. Shared Spaces links firms and clients, and multi-party matters could tie both sides to Harvey.",
+   "What the moat is: capital (more than $1.5B raised) used for M&A (4 deals in 2026), international expansion and sales coverage that smaller rivals cannot match.",
+   "What the moat is not: the model. Harvey went multi-model, and frontier models beat proprietary legal models on benchmarks. A Claude legal plug-in announcement hit legal-software stocks.",
+   "What the moat is not: proprietary data. Firm documents belong to the firms, and case law is licensed from Lexis, which also sells its own AI (Protégé).",
+   "What the moat is not: lock-in. Many firms sign one-year deals and pilot rivals (Legora, CoCounsel) side by side."
+  ],
+  "criticisms": [
+   "'Thin wrapper' charge: mostly legal packaging and UX on top of foundation models, so its defensibility depends on distribution rather than technology.",
+   "Valuation runs ahead of revenue: about 50x ARR in Aug 2025 and about 39x in Sep 2026. Analysts call parts of the step-ups hype-driven.",
+   "Unclear ROI: surveys show AI tools are not yet reducing headcount or cutting time much. The billable hour weakens law firms' incentive to save time.",
+   "Price and packaging: high, opaque per-seat pricing and pressure for firm-wide 'all-or-nothing' deals. Legora reportedly undercuts at about $250 per seat per month with a 10-seat minimum.",
+   "Adoption depth varies: 77% seat utilization, and some firms start with only about 10-35% of lawyers using it. Shelfware is a risk.",
+   "Accuracy and hallucination risk in a field where courts sanction fake citations. The early benchmark (BigLaw Bench) was self-designed.",
+   "Competition is converging: Legora (about $100M ARR in Apr 2026 by estimate, and about $8.8B valuation reported in Oct 2026), Thomson Reuters CoCounsel (Casetext bought for about $650M in 2023), Lexis Protégé, and frontier labs selling to firms directly."
+  ],
+  "transfers_to_insurance": [
+   "Insurance has 'lawyer-like' professionals who read and write long documents and apply judgment: commercial and specialty underwriters, complex-claims adjusters and examiners, broker account executives and placement teams, coverage counsel, and reinsurance treaty underwriters.",
+   "Equivalent elite-logo wedge: Lloyd's and London-market syndicates, global brokers (Marsh, Aon, WTW, Gallagher), top reinsurers (Swiss Re, Munich Re) and large commercial carriers (Chubb, AIG, Travelers). The London market is tight-knit and copies its peers.",
+   "Document-heavy tasks that map to Assistant plus Vault: submission intake (broker emails, ACORD forms, schedules of values, loss runs), comparing policy wordings and endorsements, coverage analysis, summarizing claim files, reviewing reinsurance treaties, drafting quotes and endorsements.",
+   "Same product ladder: an assistant, then bulk document review and extraction, then workflows and agents for each line of business, then a second buyer. Law firm to in-house maps to carrier to broker, MGA or corporate risk manager.",
+   "Design partners plus forward-deployed domain experts (ex-underwriters and ex-adjusters co-building workflows) works the same way.",
+   "Data and content partnerships, like LexisNexis: Verisk/ISO standard forms and data, catastrophe models (Moody's RMS, Verisk), property and risk data (CoreLogic, LexisNexis Risk Solutions).",
+   "Shared Spaces translates to multi-party placement: broker, carrier and reinsurer working on the same submission and wording is a natural network-effect surface.",
+   "Security and compliance credentials as table stakes, and a cautious, regulated buyer that rewards a trusted brand. Both carry over."
+  ],
+  "does_not_transfer": [
+   "Economics: law firms bill about $1,000 or more per hour and buy prestige tools. Insurers manage expense ratios (about 25-30% in P&C) and buy on measurable ROI, so $1,000 per seat per month for a chat tool is a hard sell.",
+   "Where the value sits: insurance profit is driven mainly by loss ratio (risk selection, pricing, claims leakage and fraud), not time saved. Insurance AI must show underwriting or claims outcomes, not just productivity.",
+   "No billable-hour conflict. Insurers keep efficiency gains directly. This helps the ROI case but removes the 'more capacity at the same fees' story.",
+   "Regulated decisions: underwriting and claim decisions affect consumers and are regulated. Examples: the NAIC AI Model Bulletin (2023), adopted by about half the states; Colorado SB21-169 testing for unfair discrimination; unfair claims settlement laws; the EU AI Act's high-risk status for life and health pricing and risk assessment; lawsuits over algorithmic claim denials (UnitedHealth nH Predict, Cigna PXDX). A lawyer-reviewed draft is far less exposed.",
+   "Data: law runs on a public, licensable corpus (cases, statutes via Lexis or Westlaw). Insurance's key asset, claims and loss history, is proprietary to each carrier and will not be pooled with competitors. No equivalent 'universal knowledge layer' exists.",
+   "Core systems: legal work lives in Word, Outlook and document management, which are easy to sit on top of. Insurance work lives in systems of record (Guidewire, Duck Creek, Sapiens, Majesco for carriers; Applied Epic and Vertafore for brokers), often legacy. AI must write back into them, which lengthens sales cycles and integration work.",
+   "Fragmentation: P&C (personal, commercial, specialty/E&S), life and annuity, health, and reinsurance each have different workflows, documents and regulators. 'Lawyer' tasks (draft, research, review) are more uniform across practice areas.",
+   "No single prestige profession or 'AmLaw 100' league table creating industry-wide fear of missing out. Status signals are weaker outside London and the top brokers.",
+   "Output type: a lawyer's product is text, so a generalist chat tool is valuable from day one. An underwriter's product is a decision and a price, and an adjuster's is a payment decision, so structured extraction, risk data and decision support matter more than drafting.",
+   "The field is already crowded with point solutions and incumbents adding AI. Underwriting: Sixfold, Federato, Kalepa, Cytora, hyperexponential. Claims and fraud: Shift Technology, Tractable, CLARA Analytics, Five Sigma. Plus Guidewire, Duck Creek and the large brokers' in-house AI. A 'Harvey for insurance' is not an open field."
+  ]
+ },
+ "proposals": [
+  {
+   "lens": "MIRROR HARVEY. In insurance, the equivalent of Harvey's elite-law-firm associate is the specialty underwriter in the London/Lloyd's and E&S (excess & surplus) market. These are expensive experts who read long broker submissions and policy wordings, use judgement, and write quote and referral notes. The policy wording, meaning the contract text of the cover, plays the role that the contract or memo plays for a lawyer. So the wedge is a wording-centred workspace for specialty underwriters, not another tool for reading submissions in bulk. The first buyer equivalent to A&O is one prestige Lloyd's managing agent or specialty carrier. The equivalent of PwC, Harvey's distribution partner, is a specialty broker or a Big Four firm.",
+   "tldr": [
+    "An insurance policy is a contract. Specialty underwriters (people who decide whether to insure ships, energy plants, cyber or D&O risks, and on what terms) and brokers spend their days reading and redrafting those contracts. They are insurance's closest equivalent to Harvey's law-firm associates.",
+    "Do not start with automated reading of broker submissions. It is the crowded middle of the market: 15 of the 17 main vendors in submission intake are AI-native, Applied Systems has already bought Cytora, and AIG builds its own with Anthropic and Palantir.",
+    "Start with a 'Wording Desk': an AI workspace where a London-market or specialty underwriter drops in the broker's submission plus the policy or treaty wording. It returns a summary, a clause-by-clause comparison against last year's wording and the market-standard clauses, and a first draft of the quote note or referral memo. The human still decides.",
+    "Why it is open: the atlas has no category for wording or contract review. Tools for it are still at the 'pilot/emerging' stage and come from generic legal-AI vendors (Nomad Data, Sirion, Luminance, Microsoft Copilot). Neighbouring categories have almost no AI-native rivals: 0 in reinsurance administration, 0 in marine/aviation/surety platforms, 4 in reinsurance placement.",
+    "Where to head: the wording is the one document that broker, underwriter, reinsurer and claims handler all touch. So expand first to brokers, reinsurers and claims coverage teams in shared workspaces (stage 2). Then become the agentic workspace for commercial insurance that writes back into core systems such as Guidewire and Duck Creek (stage 3).",
+    "Competition grows at each stage. Stage 1: underwriting copilots (Sixfold, Artificial Labs, FurtherAI, Kalepa, Federato), legal AI (Harvey itself, Luminance, LEGALFLY) and Microsoft Copilot. Stage 2: the big brokers' in-house AI (Aon, Marsh, Gallagher) and broker copilots (Anzen, 1Fort, Bind AI). Stage 3: core-system and data incumbents (Guidewire, Duck Creek, Applied, Verisk, Moody's), Palantir and the frontier AI labs."
+   ],
+   "entry_point": {
+    "name": "Wording Desk: an AI workspace for specialty and London-market underwriters",
+    "one_liner": "A secure AI workspace where a specialty underwriter drops in a broker submission and the policy or treaty wording. It returns a plain summary, a clause-by-clause comparison against the expiring wording and market-standard clauses, flags for gaps and changes, and a first draft of the quote note, endorsement or referral memo for the underwriter to check.",
+    "user": "Lead underwriters and underwriting assistants at Lloyd's syndicates, London-market and E&S specialty carriers (marine, energy, cyber, D&O, property catastrophe). Treaty underwriters at reinsurers are the next users, since they work in the same market, often the same buildings.",
+    "line_of_business": "Specialty, E&S and London market commercial insurance first, then reinsurance (treaty and facultative)",
+    "job_to_be_done": "Help me read a long submission and wording fast, show me exactly what changed or is missing compared with last year and the market standard, and draft my quote, endorsement or referral note. I still make the decision and set the price.",
+    "why_this_first": [
+     "It is the closest match to Harvey's associate. The workflows research says judgement-heavy mid-market, E&S and London/Lloyd's specialty accounts are still handled by human underwriters. Specialty pricing still lives in Excel, and underwriters spend about 40% of their time on admin (Accenture figure cited in workflows.json).",
+     "The product is a draft a professional checks, not an automated decision about a consumer. That keeps it out of the most regulated zone (NAIC AI bulletin rules on pricing and eligibility), and E&S and London business have freedom of rate and form.",
+     "There is real whitespace. The atlas has no wording-review category. LLM contract review and clause comparison is 'pilot/emerging' and served by generic tools (Nomad Data, Sirion, Luminance, Microsoft 365 Copilot). Marine/aviation/surety platforms and reinsurance administration have 0 AI-native vendors.",
+     "It avoids the crowded fight. Submission intake is 88% AI-native and underwriting workbenches 76%. Applied Systems has bought Cytora, and AIG builds its own intake tools. A wording-first product sits next to these tools instead of competing head-on.",
+     "The pain is documented across the whole chain. 'Wording ambiguities only surface after a big loss' and 'clauses drift year to year' (reinsurance). 'Comparing competing quotes and wordings is manual work for brokers' (placement). 'Policy forms and endorsements assembled from hundreds of templates; wording errors' (bind). 'Commercial policies are long, manuscript and hard to interpret; coverage mistakes create bad-faith exposure' (claims).",
+     "Harvey-style top-down selling works here. The London market is small, tight-knit and copies its peers, much like the AmLaw 100, so one prestige syndicate logo can create fear of missing out. Lloyd's Blueprint Two digitisation is already pushing the market off paper.",
+     "There is a live tailwind: insurers are rewriting cyber, professional-liability and management-liability wordings for AI risks right now (web check), so wording work is spiking.",
+     "The wording is the shared object between broker, underwriter, reinsurer and claims handler. That gives a natural path to Harvey's 'Shared Spaces' network effect."
+    ]
+   },
+   "candidates_scored": [
+    {
+     "wedge": "Specialty wording and contract workspace (London/E&S underwriters): compare wordings, draft endorsements, quote and referral notes",
+     "category_ids": [
+      "underwriting_workbench_decisioning",
+      "marine_aviation_surety_specialty"
+     ],
+     "vendors": 42,
+     "ai_native": 13,
+     "crowding": "contested",
+     "value": "high",
+     "harvey_fit": "high",
+     "note": "Sum of underwriting_workbench_decisioning (35 players, 13 AI-native primary) and marine_aviation_surety_specialty (7 players, 0 AI-native). The 13 AI-native workbench rivals (Artificial Labs, Sixfold, Pibit.AI) focus on triage, risk assessment and pricing, not wording. The atlas has no wording-review category, and LLM wording review is 'pilot/emerging'. This is the purest mirror of Harvey's associate tasks. CHOSEN ENTRY."
+    },
+    {
+     "wedge": "Reinsurance treaty workspace: treaty wording drift, renewal submission digest, bordereaux check against treaty terms",
+     "category_ids": [
+      "reinsurance_placement_risk_exchanges",
+      "reinsurance_administration"
+     ],
+     "vendors": 35,
+     "ai_native": 4,
+     "crowding": "open",
+     "value": "medium",
+     "harvey_fit": "high",
+     "note": "15 placement players (4 AI-native: Supercede, Tailshift, BluePond.AI, Capitola) plus 20 admin players (0 AI-native). The buyers are elite (Swiss Re, Munich Re, Guy Carpenter, Aon), but there are few of them and renewals cluster on 1/1, 4/1, 6/1 and 7/1. Better as the stage-1 adjacency than as the sole wedge."
+    },
+    {
+     "wedge": "Commercial/specialty submission digest and triage for underwriters",
+     "category_ids": [
+      "submission_intake_ai",
+      "underwriting_workbench_decisioning"
+     ],
+     "vendors": 36,
+     "ai_native": 15,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "medium",
+     "note": "submission_intake_ai: 36 players, 15 AI-native primary, AI-native share 0.88. Applied Systems acquired Cytora. AIG/Lexington built its own on Claude and Palantir. The value is proven (Lexington bound about 2% of about 300k submissions, and AIG reports about 55% faster quoting), but this is the most fought-over underwriting job. Include it as a feature, not the wedge."
+    },
+    {
+     "wedge": "Broker account-executive copilot: policy checking, proposals, renewals, market submissions",
+     "category_ids": [
+      "broker_agent_ai_sales_automation",
+      "agency_broker_management"
+     ],
+     "vendors": 43,
+     "ai_native": 28,
+     "crowding": "crowded",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "broker_agent_ai_sales_automation: 43 players, 28 AI-native primary, AI-native share 1.0 (Anzen, 1Fort, Bind AI, Ancep, General Magic). The top brokers build in-house tools (Aon Broker Copilot, Marsh LenAI). Brokers make a strong stage-2 buyer once the wording network exists."
+    },
+    {
+     "wedge": "Complex-claims examiner copilot: claim-file summary, coverage Q&A, reserve and settlement support",
+     "category_ids": [
+      "claims_decision_document_ai"
+     ],
+     "vendors": 50,
+     "ai_native": 27,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "medium",
+     "note": "50 players, 27 AI-native primary (share 0.96), with $199M disclosed raised (CLARA Analytics, Strala, omni:us). Claims is the biggest cost line, but payment decisions are regulated and claims-denial lawsuits exist. Enter later by answering coverage questions against the bound wording."
+    },
+    {
+     "wedge": "Coverage counsel and claims-litigation workspace",
+     "category_ids": [
+      "subrogation_litigation_legal_spend"
+     ],
+     "vendors": 48,
+     "ai_native": 10,
+     "crowding": "contested",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "48 players, 10 AI-native primary. Incumbents include Wolters Kluwer (Brightflag), Mitratech and Bottomline. The users are lawyers, so Harvey, Thomson Reuters CoCounsel and Lexis already serve them (Harvey counts insurer Talanx's legal team as a customer). Too close to Harvey's home turf."
+    },
+    {
+     "wedge": "Delegated-authority / MGA bordereaux reconciliation and oversight",
+     "category_ids": [
+      "mga_delegated_authority_admin"
+     ],
+     "vendors": 47,
+     "ai_native": 5,
+     "crowding": "open",
+     "value": "medium",
+     "harvey_fit": "low",
+     "note": "47 players, 5 AI-native primary (Brisc AI, Quantemplate, Vellum). The pain is real: bordereaux arrive late and in inconsistent formats. But this is data reconciliation, not judgement-heavy drafting, so it is a stage-3 workflow, not a Harvey-style wedge."
+    },
+    {
+     "wedge": "Medical-record summarization for life underwriting and injury/disability claims",
+     "category_ids": [
+      "life_underwriting_evidence_automation",
+      "injury_medical_management"
+     ],
+     "vendors": 115,
+     "ai_native": 16,
+     "crowding": "contested",
+     "value": "high",
+     "harvey_fit": "low",
+     "note": "30 players (4 AI-native) plus 85 players (12 AI-native). The workflows file calls it 'early adoption, going mainstream' with Munich Re/Clareto, LexisNexis, DigitalOwl (now Datavant) and EvolutionIQ (CCC). It involves health data and regulated life and health decisions, and the users are nurses rather than an elite drafting profession."
+    },
+    {
+     "wedge": "Regulatory change, rate/form filing and compliance drafting",
+     "category_ids": [
+      "regulatory_change_grc",
+      "filings_premium_tax_compliance"
+     ],
+     "vendors": 42,
+     "ai_native": 8,
+     "crowding": "contested",
+     "value": "low",
+     "harvey_fit": "medium",
+     "note": "26 players (7 AI-native) plus 16 players (1 AI-native). It is document-heavy, but it is a cost-centre back-office job with a low ceiling. Generic GRC vendors (CUBE, Archer) already consolidate it."
+    }
+   ],
+   "roadmap": [
+    {
+     "stage": "1. Start: Wording Desk",
+     "horizon": "Year 0 to 1.5",
+     "product": "Assistant plus Vault for specialty underwriting. Chat over a secure tenant. Bulk upload of submissions, slips and wordings. Clause-by-clause comparison against the expiring wording and the LMA/IUA market-standard clauses. Gap and change flags. First drafts of quote notes, endorsements and referral memos. Word and Outlook add-ins. Treaty-wording comparison for reinsurance underwriters added late in the stage. Co-build with 2 to 3 design partners using ex-underwriters as forward-deployed 'insurance engineers'.",
+     "buyer": "Chief underwriting officer or active underwriter at one prestige Lloyd's managing agent or specialty/E&S carrier (the A&O-style logo), plus one distribution partner (a specialty broker or Big Four insurance practice, the PwC-style partner). Priced per underwriting team, with ROI measured in faster quotes and fewer wording errors.",
+     "competitors": [
+      "Sixfold",
+      "Artificial Labs",
+      "FurtherAI",
+      "Kalepa",
+      "Federato",
+      "Cytora (Applied Systems)",
+      "Nomad Data",
+      "Luminance",
+      "Sirion",
+      "LEGALFLY",
+      "Harvey (already used by insurer legal teams, e.g. Talanx)",
+      "Microsoft 365 Copilot",
+      "In-house builds: AIG (Anthropic Claude + Palantir), Hiscox (Google Gemini)"
+     ],
+     "moat_built": "A structured clause library and a public 'Specialty Wording Bench' benchmark (like BigLaw Bench). London-market reference logos in a herd-following market. A domain-expert team that speaks underwriter. Security credentials to pass carrier IT review."
+    },
+    {
+     "stage": "2. Expand: one wording, every party",
+     "horizon": "Year 1.5 to 3",
+     "product": "Bring every party that touches the wording into the same workspace. Broker placement teams get market submissions, quote and wording comparison, and policy checking. Reinsurance brokers and reinsurers get treaty renewal packs for the 1/1 crunch. Claims coverage examiners get coverage Q&A against the bound wording. Shared Spaces let broker, lead underwriter, followers and reinsurer negotiate on one slip and wording. Prebuilt workflows per line (marine, cyber, D&O, property cat). Integrations with Whitespace/PPL placing platforms and broker systems (Novidea, Acturis, Applied Epic).",
+     "buyer": "Global and specialty brokers (second buyer, as in-house legal was for Harvey), reinsurers and reinsurance brokers, and carrier heads of claims for complex commercial claims. Moves from team pilots to firm-wide contracts.",
+     "competitors": [
+      "Aon (Broker Copilot)",
+      "Marsh (LenAI)",
+      "Gallagher",
+      "Anzen",
+      "1Fort",
+      "Bind AI",
+      "Outmarket",
+      "Coverforce",
+      "Supercede",
+      "Tailshift",
+      "BluePond.AI",
+      "Capitola",
+      "Placing Platform Limited (PPL)",
+      "Bifröst",
+      "Whitespace",
+      "Novidea",
+      "Acturis",
+      "Applied Systems (Cytora, Indio)",
+      "CLARA Analytics",
+      "Five Sigma",
+      "Sprout.ai",
+      "Thomson Reuters CoCounsel / LexisNexis (coverage counsel)"
+     ],
+     "moat_built": "A multi-party network effect: when broker, underwriter and reinsurer share one workspace, leaving costs every party. Embedding in placing platforms and broker systems. Cross-party data on how wordings get negotiated."
+    },
+    {
+     "stage": "3. Destination: agentic workspace for commercial insurance",
+     "horizon": "Year 3 to 6",
+     "product": "Workflow Builder and agents that run multi-step work with human sign-off. Examples: submission-to-quote for specialty and mid-market, bordereaux checking for delegated-authority (MGA/coverholder) portfolios, coverage-position letters for claims, and wording-to-outcome analytics showing which clauses lead to disputes or losses, fed back into underwriting and pricing. Write-back into systems of record (Guidewire, Duck Creek, Sapiens). Content partnerships for standard forms and risk data, playing the role LexisNexis plays for Harvey (Verisk ISO forms, LMA/IUA clauses, Moody's RMS cat data).",
+     "buyer": "Enterprise-wide CUO/COO contracts at commercial and specialty carriers, MGAs and the large brokers, moving from mid-market commercial carriers into regional ones.",
+     "competitors": [
+      "Guidewire",
+      "Duck Creek (owns Send)",
+      "Sapiens",
+      "Applied Systems (Cytora, Planck)",
+      "Verisk",
+      "Moody's (RMS, CAPE Analytics)",
+      "Palantir",
+      "Pace",
+      "Bevaya (formerly Roots Automation)",
+      "Microsoft",
+      "Frontier labs selling direct (Anthropic, OpenAI, Google)",
+      "Accenture and other systems integrators",
+      "Harvey"
+     ],
+     "moat_built": "Proprietary clause-to-outcome data that no single carrier or legal-AI vendor has. Deep workflow lock-in through agents wired into core systems. Licensed content bundles. Capital for roll-ups: the atlas shows Verisk, Enlyte, Moody's and Applied each buying 5 to 6 point solutions."
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "The atlas maps 2,364 vendors selling to insurers (as of 2026-12-10).",
+     "source_field": "market.json n_companies, as_of"
+    },
+    {
+     "claim": "Submission intake AI: 36 vendors, 15 AI-native primary, AI-native share 0.88. Top AI-natives are Archipelago ($55M), Convr ($18M), and Cytora (acquired by Applied Systems).",
+     "source_field": "market.json categories[id=submission_intake_ai].players / ai_native_primary / ai_native_share / top_ai_native"
+    },
+    {
+     "claim": "Underwriting workbench and decisioning: 35 vendors, 13 AI-native primary, share 0.76, $136M disclosed AI-native raised. Leaders are Artificial Labs ($72.5M) and Sixfold ($54.5M).",
+     "source_field": "market.json categories[id=underwriting_workbench_decisioning]"
+    },
+    {
+     "claim": "Marine, aviation, surety and specialty platforms: 7 vendors, 0 AI-native. Reinsurance administration: 20 vendors, 0 AI-native. Reinsurance placement: 15 vendors, 4 AI-native (Supercede, Tailshift, BluePond.AI, Capitola).",
+     "source_field": "market.json categories[id=marine_aviation_surety_specialty / reinsurance_administration / reinsurance_placement_risk_exchanges]"
+    },
+    {
+     "claim": "Broker and agent AI copilots: 43 vendors, 28 AI-native primary, share 1.0. Claims document AI: 50 vendors, 27 AI-native primary, share 0.96, $199M raised.",
+     "source_field": "market.json categories[id=broker_agent_ai_sales_automation / claims_decision_document_ai]"
+    },
+    {
+     "claim": "88% of vendors in claims document AI and in broker and agent copilots are AI-native, making these the two most AI-saturated jobs.",
+     "source_field": "market.json takeaways[3].evidence"
+    },
+    {
+     "claim": "Only 6% of the 196 core and billing vendors are AI-native. Core systems are still incumbent territory.",
+     "source_field": "market.json takeaways[2].evidence"
+    },
+    {
+     "claim": "Consolidators are rolling up point solutions: Verisk and Enlyte each own 6 companies in the map, Moody's and Applied Systems 5 each. Applied bought Cytora and Planck.",
+     "source_field": "market.json takeaways[6].evidence; acquirers[name=Applied Systems]"
+    },
+    {
+     "claim": "Subrogation, litigation and legal spend: 48 vendors, 10 AI-native primary. Delegated authority and bordereaux: 47 vendors, 5 AI-native primary.",
+     "source_field": "market.json categories[id=subrogation_litigation_legal_spend / mga_delegated_authority_admin]"
+    },
+    {
+     "claim": "AIG's Lexington unit received about 300,000 new-business submissions in 2024 and bound only about 2%. AIG reports about 55% faster quoting with its LLM underwriting assistant. Commercial and E&S intake is still at 'early adoption'.",
+     "source_field": "workflows.json where_ai_lands_first[7]; industry_domains[underwriting_pc].steps[Triage & appetite matching].pain_points"
+    },
+    {
+     "claim": "Underwriters spend about 40% of their time on admin rather than assessing risk (Accenture). Specialty pricing still lives in Excel models that are hard to govern.",
+     "source_field": "workflows.json industry_domains[underwriting_pc].steps[Risk assessment & data enrichment / Pricing, rating & terms].pain_points"
+    },
+    {
+     "claim": "'Wording ambiguities only surface after a big loss' and 'clauses drift year to year without anyone noticing'. LLM contract review and clause comparison is 'pilot/emerging', with vendors Nomad Data, Sirion, Luminance and Microsoft 365 Copilot.",
+     "source_field": "workflows.json industry_domains[reinsurance_capital].steps[Binding, contract wording and booking]"
+    },
+    {
+     "claim": "'Comparing competing quotes and wordings is manual work for brokers'. Broker-side quote comparison is 'pilot/emerging' (FurtherAI, Coverforce).",
+     "source_field": "workflows.json industry_domains[underwriting_pc].steps[Quote release, negotiation & placement]"
+    },
+    {
+     "claim": "'Policy forms and endorsements assembled from hundreds of templates; wording errors'. GenAI policy checking is 'pilot/emerging' (FurtherAI, Exdion, Expert.ai).",
+     "source_field": "workflows.json industry_domains[underwriting_pc].steps[Bind & policy issuance]"
+    },
+    {
+     "claim": "'Commercial policies are long, manuscript (custom-written) and hard to interpret; coverage mistakes create bad-faith lawsuit exposure'. GenAI coverage Q&A for adjusters is 'pilot/emerging'.",
+     "source_field": "workflows.json industry_domains[claims_pc].steps[Coverage verification and initial reserve]"
+    },
+    {
+     "claim": "In the London/Lloyd's subscription market, a lead underwriter sets terms on the slip and others follow. Typical core vendors are hyperexponential, Whitespace, Novidea, Sapiens and Velonetic.",
+     "source_field": "workflows.json lines_of_business[Specialty, E&S & London market]"
+    },
+    {
+     "claim": "Bain found 78% of P&C insurers use GenAI in claims but only 4% at scale. End-to-end agentic claims is pilot/emerging.",
+     "source_field": "workflows.json where_ai_lands_first[9]"
+    },
+    {
+     "claim": "The NAIC Model Bulletin on AI (adopted by 20+ states) and Colorado SB21-169 require insurers to document and test models used in pricing and eligibility. A drafting tool reviewed by an underwriter sits outside that core.",
+     "source_field": "workflows.json industry_domains[underwriting_pc].steps[Pricing, rating & terms].pain_points"
+    },
+    {
+     "claim": "49% of commercial agencies still rely on email for submissions. Only 8% of agencies have AI embedded in daily workflows.",
+     "source_field": "workflows.json industry_domains[distribution].steps[Quoting / Channel performance management].pain_points"
+    },
+    {
+     "claim": "Harvey already appears in insurance workflows, as a vendor for GenAI review of cat-bond offering circulars.",
+     "source_field": "workflows.json industry_domains[reinsurance_capital].steps[Alternative capital and ILS execution].ai_tools"
+    },
+    {
+     "claim": "Medical record summarization: 30 life-evidence vendors (4 AI-native) and 85 injury/medical-management vendors (12 AI-native).",
+     "source_field": "market.json categories[id=life_underwriting_evidence_automation / injury_medical_management]"
+    },
+    {
+     "claim": "Agentic digital workforce: 23 vendors, 8 AI-native, $161M raised. Leaders are Pace ($56M), Poetic ($50M) and Bevaya ($43.9M). Palantir is the top incumbent.",
+     "source_field": "market.json categories[id=agentic_ai_digital_workforce]"
+    }
+   ],
+   "risks": [
+    "The money problem: insurers manage expense ratios and buy on measurable ROI, not prestige, so Harvey-style pricing of $1,000 or more per seat per month will not hold. Wording-error avoidance is hard to measure, so tie value to quote turnaround, underwriter capacity and documented dispute or leakage avoided.",
+    "The market is small. The London and specialty underwriting population is far smaller than the AmLaw 100 lawyer base. A fast stage-2 expansion to brokers, reinsurers and claims teams is needed to reach venture scale.",
+    "Harvey itself, or legal-AI rivals (Luminance, LEGALFLY, CoCounsel), could move in from insurer legal teams. Harvey already counts insurer Talanx as a customer and appears in cat-bond document review. Frontier labs and Microsoft Copilot can also do generic wording comparison.",
+    "Adjacent AI-native underwriting copilots (Sixfold, which raised a $30M Series B in 2026 and says it has processed over 1M submissions; Artificial Labs; FurtherAI, which already does policy checking) could add wording features faster than a newcomer can add underwriting depth.",
+    "Big carriers and brokers build in-house (AIG with Anthropic and Palantir, Hiscox with Gemini, Aon Broker Copilot, Marsh LenAI). The best logos may prefer to build rather than buy.",
+    "Consolidators (Applied Systems, Verisk, Moody's, Duck Creek) roll up point solutions and bundle AI into systems of record. Without core-system write-back by stage 3, the product risks becoming a feature.",
+    "Data and accuracy: wordings and submissions are confidential to each carrier and will not be pooled, so the clause-to-outcome data moat needs explicit data-sharing terms. A missed exclusion or bad comparison that leads to a claim dispute would badly damage trust in a herd-following market.",
+    "Counts are directional. About half the atlas profiles are low confidence, funding is disclosed equity only, and 'no wording-review category' may partly reflect how the atlas was built rather than proof that nobody is doing it."
+   ]
+  },
+  {
+   "lens": "White space first: pick the highest-value job where the atlas shows the fewest AI-native competitors, while staying realistic about budget and data access. Crowding numbers decide.",
+   "tldr": [
+    "Insurance has no single 'lawyer'. Its judgment-heavy, document-heavy professionals are spread across underwriting (deciding which risks to accept and at what price), claims, brokers and reinsurance. The obvious Harvey-style copilots for underwriters, claims handlers and brokers are already crowded: 27 to 28 AI-native rivals in each.",
+    "The real white space is reinsurance, which is insurance bought by insurance companies. Reinsurance placement has 4 AI-native vendors and reinsurance administration has 0. Reinsurance contracts are high-value, text-heavy, and negotiated between a small set of elite firms. That is the closest match in insurance to Harvey's BigLaw starting point.",
+    "Entry point: 'Treaty Desk', an AI workspace for reinsurance underwriters and reinsurance brokers. It reads renewal submissions, compares contract wordings year on year, drafts renewal memos, and checks bordereaux (the periodic spreadsheets of policies and claims) against the contract. It sells into the four fixed renewal dates (1/1, 4/1, 6/1, 7/1). The first logos would be in London, Zurich, Munich and Bermuda.",
+    "Where to head: first into the insurers buying reinsurance and their reinsurance accounting teams, and into London specialty business written by MGAs (agencies that underwrite on an insurer's behalf), which is still mostly incumbent software. Then move down into commercial and specialty underwriting. There we would arrive with a cross-company network rather than as one more single-task tool.",
+    "Main risks: reinsurance has few seats, so the start is narrow on revenue. The end market is crowded: Sixfold, Federato, Cytora (owned by Applied Systems), Guidewire, Moody's, Verisk, the big brokers' in-house AI, and insurers building on frontier models (AIG with Claude and Palantir)."
+   ],
+   "entry_point": {
+    "name": "Treaty Desk: an AI workspace for reinsurance underwriters and brokers",
+    "one_liner": "Harvey's Assistant plus Vault, rebuilt for reinsurance contracts. It ingests a renewal submission, compares this year's contract wording with last year's, drafts the underwriting memo, and checks bordereaux and technical accounts against the agreed terms.",
+    "user": "Reinsurance underwriters at reinsurers, plus analysts at reinsurance brokers (Aon, Guy Carpenter, Gallagher Re, Howden Re). The buyer at the ceding insurer (head of outwards reinsurance) is a close second user.",
+    "line_of_business": "Reinsurance. Treaty reinsurance covers a whole book of policies; facultative reinsurance covers one large risk. Both are mainly property catastrophe and casualty, written in the London, European and Bermuda markets.",
+    "job_to_be_done": "During the renewal crunch, when thousands of deals land in a few weeks, turn submissions that arrive as messy PDFs and spreadsheets into a decision-ready file. Catch clauses that have quietly changed from last year (the hours clause, reinstatements, cyber and communicable-disease exclusions) before signing, because these ambiguities only surface as disputes after a big loss.",
+    "why_this_first": [
+     "Most open spot in the atlas. Reinsurance placement has 15 vendors but only 4 AI-native, and AI-native firms in it have $0 of disclosed funding. Reinsurance administration has 20 vendors and 0 AI-native. Compare the crowded alternatives: claims document AI (27 AI-native), broker copilots (28) and underwriting intake plus workbench (15 + 13).",
+     "Closest to Harvey's original job. Like a lawyer, the user reads and writes long contracts and applies judgment, and the output is reviewed by a human before anyone commits. The first product does not make regulated consumer decisions, so it avoids the NAIC bulletin, Colorado and unfair-claims exposure.",
+     "An elite-logo league table exists. A handful of global reinsurers and four big reinsurance brokers set market practice, and London copies its peers. This is the nearest thing insurance has to the AmLaw 100 fear-of-missing-out dynamic.",
+     "Data access is realistic. The inputs are the deal documents the user already holds (submissions, slips, wordings, bordereaux). No pooled claims history is needed, so the product works on day one.",
+     "Money is concentrated. Reinsurance capital is about $650-785bn, renewals cluster on fixed dates, and the workflows file lists the pain points: renewal crunch, inconsistent submission formats, wording drift, manual re-keying from slip to system, and bordereaux in dozens of formats.",
+     "Reinsurance sits in the middle of the network. One reinsurance deal links a ceding insurer, a broker and several reinsurers, which is a natural surface for Harvey-style Shared Spaces later."
+    ]
+   },
+   "candidates_scored": [
+    {
+     "wedge": "Reinsurance treaty and facultative workspace (submission triage, wording comparison, renewal memos, checking bordereaux against the contract)",
+     "category_ids": [
+      "reinsurance_placement_risk_exchanges",
+      "reinsurance_administration"
+     ],
+     "vendors": 35,
+     "ai_native": 4,
+     "crowding": "open",
+     "value": "high",
+     "harvey_fit": "high",
+     "note": "Placement: 15 vendors, 4 AI-native (Supercede, Tailshift, BluePond.AI, Capitola), $0 disclosed AI-native funding. Administration: 20 vendors, 0 AI-native. Incumbents are TAI (owned by RGA), Comtec, INTX, PPL, eReinsure and Bifrost. Web check: Supercede's last round is a Series A from 2024, and BluePond launched a 'Reinsurance CoPilot' in 2025. Both are small. CHOSEN."
+    },
+    {
+     "wedge": "London specialty and delegated-authority copilot (checking bordereaux and coverholder business against binding authorities)",
+     "category_ids": [
+      "mga_delegated_authority_admin",
+      "marine_aviation_surety_specialty"
+     ],
+     "vendors": 54,
+     "ai_native": 5,
+     "crowding": "open",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "Delegated authority: 47 vendors, 5 AI-native (Brisc AI, mea Platform, Noldor, Quantemplate, Vellum), $0 disclosed. Marine, aviation and surety: 7 vendors, 0 AI-native (Tinubu, Insurwave). The work is more data reconciliation than judgment. Best as stage 2, next to reinsurance."
+    },
+    {
+     "wedge": "Commercial and E&S underwriter copilot (submission intake plus workbench)",
+     "category_ids": [
+      "submission_intake_ai",
+      "underwriting_workbench_decisioning",
+      "commercial_risk_data_enrichment"
+     ],
+     "vendors": 91,
+     "ai_native": 37,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "high",
+     "note": "Intake: 15 AI-native out of 17 primary vendors (88%, $74M). Workbench: 13 out of 17 (76%, $136M). Data enrichment: 9 out of 11. Rivals include Sixfold, Cytora (Applied Systems), Convr, Artificial Labs, Kalepa and Federato, plus AIG building in-house on Claude and Palantir. Too crowded to enter as an unknown, but this is the destination."
+    },
+    {
+     "wedge": "Complex claims examiner copilot (reading claim files, outcome analytics)",
+     "category_ids": [
+      "claims_decision_document_ai"
+     ],
+     "vendors": 50,
+     "ai_native": 27,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "medium",
+     "note": "96% AI-native share and $199M disclosed. Rivals include CLARA Analytics, omni:us, Strala, Adaptional and Avallon. Payment decisions are regulated (unfair claims settlement laws and lawsuits over algorithmic denials)."
+    },
+    {
+     "wedge": "Broker and agent AI copilot (applications, policy checking, proposals, placement)",
+     "category_ids": [
+      "broker_agent_ai_sales_automation"
+     ],
+     "vendors": 43,
+     "ai_native": 28,
+     "crowding": "crowded",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "100% AI-native share. Rivals include Anzen, 1Fort, Bind AI, Ancep and Panora, and the agency-system vendors Applied and Vertafore are adding AI. Agency margins are thin."
+    },
+    {
+     "wedge": "Litigation, coverage counsel and subrogation workspace",
+     "category_ids": [
+      "subrogation_litigation_legal_spend"
+     ],
+     "vendors": 48,
+     "ai_native": 10,
+     "crowding": "contested",
+     "value": "medium",
+     "harvey_fit": "high",
+     "note": "10 AI-native out of 37 primary (27%). Incumbents include Brightflag (Wolters Kluwer) and Mitratech. Harvey and Legora can move in here directly, because this is legal work."
+    },
+    {
+     "wedge": "Life underwriting medical-evidence summarizer (reading attending-physician statements)",
+     "category_ids": [
+      "life_underwriting_evidence_automation"
+     ],
+     "vendors": 30,
+     "ai_native": 4,
+     "crowding": "contested",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "Only 4 AI-native out of 16 primary, but DigitalOwl (now owned by Datavant) has $52M of the disclosed funding. Incumbents RGA, Swiss Re (Magnum) and MIB own the rulebooks. Health data and EU AI Act high-risk status add friction."
+    },
+    {
+     "wedge": "Group benefits quoting, RFP and renewal underwriting",
+     "category_ids": [
+      "group_quoting_underwriting_renewal"
+     ],
+     "vendors": 14,
+     "ai_native": 0,
+     "crowding": "open",
+     "value": "low",
+     "harvey_fit": "low",
+     "note": "Wide open (0 AI-native), but the work is mostly census spreadsheets and rate tables rather than judgment on long text. ThreeFlow ($83M) is the incumbent. Low prestige, weak network effect."
+    },
+    {
+     "wedge": "Regulatory filings and compliance assistant (rate and form filings, regulatory change)",
+     "category_ids": [
+      "filings_premium_tax_compliance",
+      "regulatory_change_grc"
+     ],
+     "vendors": 42,
+     "ai_native": 8,
+     "crowding": "contested",
+     "value": "low",
+     "harvey_fit": "medium",
+     "note": "Filings: 1 AI-native out of 12 primary. GRC: 7 out of 18. Text-heavy, but a cost-centre buyer with small budgets. Better as a later module than as the wedge."
+    }
+   ],
+   "roadmap": [
+    {
+     "stage": "1. Start: Treaty Desk",
+     "horizon": "0-18 months (aim to be live before a 1/1 renewal season)",
+     "product": "Secure assistant plus bulk document review for reinsurance. Ingest and triage submissions. Compare clauses and catch year-on-year wording drift. Draft renewal and referral memos. Extract fields in a table across every treaty in a portfolio (the Vault equivalent). Check bordereaux and technical accounts against treaty terms. Delivered with ex-reinsurance underwriters working on site as design partners at 2-3 elite logos.",
+     "buyer": "Chief underwriting officers at global reinsurers and Lloyd's or Bermuda reinsurers, and the analytics heads at the four big reinsurance brokers.",
+     "competitors": [
+      "Supercede (AI-native, placement and data)",
+      "BluePond.AI (AI-native, reinsurance document AI)",
+      "Tailshift (AI-native, casualty analytics)",
+      "Capitola (AI-native, placement)",
+      "PPL, eReinsure, Bifrost, ChainThat/Xceedance (placement incumbents)",
+      "Nomad Data, Luminance, Sirion (Eigen), V7 Go (general contract and document AI already used in reinsurance)",
+      "Microsoft 365 Copilot, ChatGPT Enterprise, Claude (general assistants already in renewal workflows)",
+      "Harvey (already used to review cat bond deal documents)"
+     ],
+     "moat_built": "Elite reference logos in a market that copies its peers. A clause and wording library linked across years and deals. Habit built during renewal season. Ex-underwriter domain team and credibility on security."
+    },
+    {
+     "stage": "2. Expand: both sides of the treaty, plus London specialty",
+     "horizon": "18-36 months",
+     "product": "(a) A seat for the ceding insurer's outwards reinsurance team, so cedent, broker and reinsurer share one deal room (Shared Spaces). (b) Reinsurance technical accounting and recovery agents: assign claims to treaties, find missed recoveries, reconcile broken accounts, and write results back to the admin system. (c) A delegated-authority and London specialty module that validates bordereaux and checks coverholder business against binding authorities for marine, aviation, energy and cyber.",
+     "buyer": "Heads of outwards reinsurance and reinsurance finance at large insurers; Lloyd's managing agents and syndicates; MGA and delegated-authority oversight teams.",
+     "competitors": [
+      "TAI (RGA), Comtec Global, INTX, Policy Administration Solutions (reinsurance admin incumbents, 0 AI-native in the category)",
+      "SAP FS-RI, Sapiens ReinsurancePro, WTW Igloo (core reinsurance systems)",
+      "Brisc AI, mea Platform, Noldor, Quantemplate, Vellum (AI-native bordereaux tools)",
+      "CT InsureTech (Vencora/Constellation), Pro Global, Advent (delegated-authority incumbents)",
+      "Whitespace, Velonetic, Novidea, PPL (London market placing and policy systems)",
+      "Tinubu, Insurwave (marine and surety platforms)",
+      "AI Insurance, Nomad Data (recovery matching)"
+     ],
+     "moat_built": "A multi-party network effect: each deal brings in the counterparties. Write-back integrations into reinsurance admin and London market systems create switching costs. Portfolio-level structured data on terms and wordings that no single participant has."
+    },
+    {
+     "stage": "3. Destination: the default AI workspace for commercial and specialty underwriting",
+     "horizon": "3-5+ years",
+     "product": "Underwriter workspace across broker, carrier and reinsurer. Intake, triage and referral packs for commercial, E&S and specialty underwriters. Line-specific workflows and agents, plus a workflow builder so carriers can encode their own guidelines. Licensed data partnerships (cat models, property and business data), playing the role LexisNexis plays for Harvey. AI governance and audit trail to meet the NAIC bulletin and the EU AI Act.",
+     "buyer": "Chief underwriting officers and chief operating officers at large commercial and specialty carriers and E&S writers; global brokers' placement teams; MGAs.",
+     "competitors": [
+      "Sixfold, Federato, Kalepa, Convr, Artificial Labs, Novee AI, Pibit.AI (AI-native underwriting)",
+      "Cytora and Planck (now Applied Systems), hyperexponential, Akur8, Earnix",
+      "Guidewire, Duck Creek (owns Send), Sapiens, Insurity (core systems adding AI)",
+      "Moody's (RMS, CAPE Analytics, Intelligent Risk Platform), Verisk (ISO, Touchstone): consolidators and data owners who could partner or compete",
+      "Aon, Marsh, WTW, Gallagher (in-house broker AI)",
+      "Carrier in-house builds: AIG/Lexington on Anthropic Claude + Palantir Foundry, Hiscox on Google Gemini, others on Azure OpenAI or AWS Bedrock",
+      "Microsoft Copilot; Harvey and Legora if they move into coverage work"
+     ],
+     "moat_built": "Distribution across the whole chain (broker, carrier and reinsurer on one platform). Licensed content partnerships. Customer-built workflows that are costly to rebuild. Proof that the product improves loss ratio (risk selection, catching wording errors), not just time saved."
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "Reinsurance placement: 15 vendors, 9 primary, 4 AI-native, 44% AI-native share, $0 disclosed AI-native funding",
+     "source_field": "market.json categories[id=reinsurance_placement_risk_exchanges].players / primary_players / ai_native_primary / ai_native_share / disclosed_raised_ai_native_usd_m"
+    },
+    {
+     "claim": "Reinsurance administration: 20 vendors, 14 primary, 0 AI-native; top incumbents TAI (RGA), Comtec Global, INTX, Policy Administration Solutions",
+     "source_field": "market.json categories[id=reinsurance_administration].players / primary_players / ai_native_primary / top_incumbents"
+    },
+    {
+     "claim": "Named AI-native reinsurance placement players: Supercede, Tailshift, BluePond.AI, Capitola; incumbents Bifrost ($1.1M raised), PPL, ChainThat (Xceedance), eReinsure",
+     "source_field": "market.json categories[id=reinsurance_placement_risk_exchanges].top_ai_native / top_incumbents"
+    },
+    {
+     "claim": "Claims document AI: 50 vendors, 27 AI-native out of 28 primary (96%), $199M disclosed",
+     "source_field": "market.json categories[id=claims_decision_document_ai].players / ai_native_primary / ai_native_share / disclosed_raised_ai_native_usd_m"
+    },
+    {
+     "claim": "Broker and agent AI copilots: 43 vendors, 28 AI-native (100% share), $88M disclosed",
+     "source_field": "market.json categories[id=broker_agent_ai_sales_automation].players / ai_native_primary / ai_native_share / disclosed_raised_ai_native_usd_m"
+    },
+    {
+     "claim": "Submission intake AI: 36 vendors, 15 AI-native out of 17 primary (88%), $74M; underwriting workbench: 35 vendors, 13 AI-native out of 17 (76%), $136M",
+     "source_field": "market.json categories[id=submission_intake_ai | underwriting_workbench_decisioning].players / ai_native_primary / ai_native_share / disclosed_raised_ai_native_usd_m"
+    },
+    {
+     "claim": "P&C underwriting is the most AI-native domain (51%); 88% of vendors in claims document AI and broker copilots are AI-native",
+     "source_field": "market.json takeaways[1].evidence and takeaways[3].evidence"
+    },
+    {
+     "claim": "The pricing, actuarial, reinsurance and capital domain has 104 primary vendors, of which 15 are AI-native (about 14%)",
+     "source_field": "market.json domains[name=Pricing, actuarial, reinsurance & capital].primary plus sum of categories[].ai_native_primary in that domain"
+    },
+    {
+     "claim": "Delegated authority and bordereaux: 47 vendors, 5 AI-native (16%); AI-native firms Brisc AI, mea Platform, Noldor, Quantemplate, Vellum; incumbents CT InsureTech (Vencora), Pro Global, Advent",
+     "source_field": "market.json categories[id=mga_delegated_authority_admin].players / ai_native_primary / ai_native_share / top_ai_native / top_incumbents"
+    },
+    {
+     "claim": "Marine, aviation and surety platforms: 7 vendors, 0 AI-native; Tinubu ($61M raised), Insurwave",
+     "source_field": "market.json categories[id=marine_aviation_surety_specialty].players / ai_native_primary / top_incumbents"
+    },
+    {
+     "claim": "Subrogation and litigation: 48 vendors, 10 AI-native (27%); Brightflag (Wolters Kluwer, $38M) is an incumbent",
+     "source_field": "market.json categories[id=subrogation_litigation_legal_spend].players / ai_native_primary / ai_native_share / top_incumbents"
+    },
+    {
+     "claim": "Life underwriting evidence: 30 vendors, 4 AI-native, $52M disclosed; incumbents MIB, RGA, Swiss Re",
+     "source_field": "market.json categories[id=life_underwriting_evidence_automation].players / ai_native_primary / disclosed_raised_ai_native_usd_m / top_incumbents"
+    },
+    {
+     "claim": "Group quoting and underwriting: 14 vendors, 0 AI-native; ThreeFlow ($83M raised) is an incumbent",
+     "source_field": "market.json categories[id=group_quoting_underwriting_renewal].players / ai_native_primary / top_incumbents"
+    },
+    {
+     "claim": "Consolidators: Verisk and Enlyte each own 6 companies in the map; Moody's and Applied Systems own 5 each (Applied owns Cytora and Planck)",
+     "source_field": "market.json takeaways[6].evidence and acquirers[]"
+    },
+    {
+     "claim": "Global reinsurance capital is about $650-785bn at end-2025; roughly a sixth to a fifth is alternative capital",
+     "source_field": "workflows.json industry_domains[id=reinsurance_capital].summary"
+    },
+    {
+     "claim": "Treaties renew on fixed dates (1/1, 4/1, 6/1, 7/1); renewal crunch means thousands of deals in a few weeks; submissions arrive as inconsistent PDFs and email",
+     "source_field": "workflows.json industry_domains[id=reinsurance_capital].steps[name=Marketing and placement].what_happens / pain_points"
+    },
+    {
+     "claim": "Wording ambiguities surface only after big losses; clauses drift year to year; manual re-keying from slip to admin system. LLM contract review tools are at the pilot or emerging stage",
+     "source_field": "workflows.json industry_domains[id=reinsurance_capital].steps[name=Binding, contract wording and booking].pain_points / ai_tools.maturity"
+    },
+    {
+     "claim": "Bordereaux arrive in dozens of formats, and accounts fail to reconcile between cedent, broker and reinsurer",
+     "source_field": "workflows.json industry_domains[id=reinsurance_capital].steps[name=Reinsurance administration and accounting].pain_points"
+    },
+    {
+     "claim": "Reinsurance roles include reinsurance broker (Aon, Guy Carpenter, Gallagher Re, Howden Re), reinsurance underwriter, head of outwards reinsurance, technical accountant and recoveries specialist",
+     "source_field": "workflows.json industry_domains[id=reinsurance_capital].roles"
+    },
+    {
+     "claim": "AIG's Lexington bound about 2% of about 300,000 E&S submissions in 2024; AIG built in-house intake on Anthropic Claude plus Palantir Foundry",
+     "source_field": "workflows.json where_ai_lands_first[7] and industry_domains[id=underwriting_pc].steps[name=Submission intake & document ingestion].ai_tools"
+    },
+    {
+     "claim": "Harvey is already listed as a tool for GenAI review of cat bond (ILS) deal documents",
+     "source_field": "workflows.json industry_domains[id=reinsurance_capital].steps[name=Alternative capital and ILS execution].ai_tools.vendors"
+    },
+    {
+     "claim": "Core systems for reinsurance include Moody's RMS, Verisk (Touchstone, Analyze Re), SAP FS-RI, Sapiens ReinsurancePro and WTW Igloo; London market systems include Whitespace, Velonetic and Novidea",
+     "source_field": "workflows.json lines_of_business[name=Reinsurance | Specialty, E&S & London market].typical_core_vendors"
+    }
+   ],
+   "risks": [
+    "Small seat base. Reinsurance has few employees compared with claims or distribution, so stage 1 may produce a strong brand but modest revenue. Expansion to ceding insurers and London specialty has to happen fast. Price on value per treaty or portfolio, not only per seat.",
+    "'Open' may partly mean 'hard to sell'. 0 AI-native vendors in reinsurance administration may reflect long sales cycles, legacy systems and conservative buyers, not just neglect. Atlas counts are directional: about half the profiles are low confidence and funding is missing for many.",
+    "Incumbents and data owners could fold this in. Moody's (RMS, Intelligent Risk Platform), Verisk, and the brokers' own platforms (Aon, Guy Carpenter) already sit in the workflow and could bundle a copilot. A web check found Supercede and BluePond.AI both active and pushing AI in reinsurance.",
+    "General assistants are the cheap substitute. Microsoft 365 Copilot, ChatGPT Enterprise and Claude are already used for renewal memos, and Harvey itself already reviews cat bond documents. Insurance-specific workflows, wording libraries and write-back integrations must be clearly better than a generic chat tool.",
+    "The destination is the most crowded part of the map: 28 AI-native vendors across underwriting intake and workbench, plus Applied Systems/Cytora, Guidewire, Duck Creek, and carriers building in-house (AIG with Claude and Palantir). Arriving there needs a real network and data advantage, not just a better UI.",
+    "Regulation grows at each stage. Stage 1 supports human judgment between businesses, which is low risk. Stage 3 touches pricing and eligibility decisions under the NAIC AI bulletin, Colorado SB21-169 and the EU AI Act, so it needs governance, testing and an audit trail.",
+    "No universal knowledge layer. Unlike Harvey with LexisNexis, insurance lacks a licensable corpus of case law. Moats must come from cross-party deal data and licensed cat or property data partnerships, which the data owners may refuse or price high."
+   ]
+  },
+  {
+   "lens": "Budget and ROI first: start where insurers already spend the most money and can measure savings fastest (claim payouts, claim-handling cost, cycle time), and where every file processed builds a data moat. Accept more competition if the wedge is sharper.",
+   "tldr": [
+    "Insurance has no single 'lawyer' profession, but it does have lawyer-like readers of long documents. The ones who control the most money are complex claims examiners: the people who decide what to pay on injury, liability and lawsuit claims.",
+    "Start with a 'Casualty Claims Copilot'. It turns a claim file of hundreds of pages (medical records, a lawyer's demand letter, the policy) into a coverage position, a reserve, a settlement range and a draft reply. Claims are the biggest cost line, and the workflow file's author estimates claims eat about 70-80 cents of every premium dollar.",
+    "The market is crowded, but the casualty slice is less crowded. The general claims-document AI category is 96% AI-native (27 AI-native vendors), while injury/medical management (12 AI-native of 67 focused vendors, 18%) and litigation/recovery (10 of 37, 27%, $0 disclosed AI-native funding) are much less saturated.",
+    "Why not underwriting first? It is just as crowded (submission intake 88% AI-native, workbenches 76%), incumbents are buying it up (Applied Systems bought Cytora and Planck; Duck Creek bought Send), and its payoff shows up in the loss ratio only years later. Claims savings show up on every file.",
+    "Where to head: start with the casualty claim file, then cover the whole claims department (litigation, recovery, fraud case prep, all lines, with write-back into Guidewire and Duck Creek), and finally become the AI workspace for insurance professionals that joins claims to underwriting and links broker, insurer and reinsurer in shared workspaces, the way Harvey moved from Assistant to Vault to Workflows to Shared Spaces.",
+    "Competition along the way: CLARA Analytics, CCC (which bought EvolutionIQ), Five Sigma and Sprout.ai at the start. Shift Technology, Wolters Kluwer, Thomson Reuters CoCounsel and Harvey itself in the middle. Guidewire, Duck Creek, Verisk, Applied Systems, Sixfold, Federato, Palantir and Microsoft at the destination."
+   ],
+   "entry_point": {
+    "name": "Casualty Claims Copilot: an AI workspace for complex injury and liability claims examiners",
+    "one_liner": "Harvey's Assistant plus Vault, applied to the claim file. It reads medical records, attorney demand letters, policies and adjuster notes, then drafts the coverage position, the reserve, the settlement range and the reply letter, with each point cited back to its page.",
+    "user": "Complex claims examiners, bodily-injury adjusters and litigation claims specialists at large commercial and casualty insurers and at third-party claims administrators (TPAs) such as Sedgwick, Crawford/Broadspire and Gallagher Bassett. Their managers (the VP Claims and the head of casualty) are the buyer.",
+    "line_of_business": "Casualty: commercial general liability and commercial auto, workers' compensation, and bodily-injury claims in personal auto. These are the claims where injuries, lawyers and lawsuits drive cost.",
+    "job_to_be_done": "When a claim with an injury or a lawyer lands on my desk, help me understand the whole file in minutes, not days: what the policy covers, what the injuries and treatment really are, what the claim is likely worth, and how to answer the attorney's demand. Then help me act on it (reserve, letter, settle-or-litigate) in a way my manager and a regulator could audit.",
+    "why_this_first": [
+     "Biggest budget: the workflow file's author estimates that claims payouts plus handling cost eat about 70-80 cents of every premium dollar. Even small reductions in overpayment ('leakage'), legal spend and cycle time are worth more than any productivity tool.",
+     "Fastest measurable ROI: savings show up per file, as fewer days to settle, lower handling cost, fewer cases that go to lawsuit, and settlements closer to fair value. These are KPIs the claims department already tracks.",
+     "Most lawyer-like job in insurance: the examiner reads hundreds of pages of medical records and legal demands and writes letters, which is a close match to what Harvey's users do. This is where an LLM workspace is strongest.",
+     "Urgent 'arms race' story: plaintiff firms now use AI demand-letter tools (e.g., EvenUp) to send more, better-documented demands faster. Insurers need a defence-side counterweight.",
+     "The market is ready to adopt but not yet saturated: Bain found 78% of P&C insurers use GenAI in claims but only 4% at scale. Medical-record summarization is 'early adoption, going mainstream'.",
+     "The sharper slice is less crowded: injury/medical management is 18% AI-native and litigation/recovery is 27% AI-native with $0 disclosed AI-native funding, versus 88% and 76% in the underwriting AI categories.",
+     "Data gravity: every file processed adds outcomes (settlement amounts, attorneys, venues, treating providers) to the customer's own outcome library. TPAs run claims for many clients, so they can become the 'PwC-style' distribution partner and a benchmark layer.",
+     "Natural bridge to Harvey-style expansion: litigation management, coverage counsel and defence law firms sit right next to this user, which opens the multi-party 'Shared Spaces' network effect."
+    ]
+   },
+   "candidates_scored": [
+    {
+     "wedge": "Casualty Claims Copilot: complex injury, liability and litigated claims (medical records, demand letters, coverage, reserves, settlement)",
+     "category_ids": [
+      "claims_decision_document_ai",
+      "injury_medical_management",
+      "subrogation_litigation_legal_spend"
+     ],
+     "vendors": 183,
+     "ai_native": 49,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "high",
+     "note": "CHOSEN. Vendors are the sum of the three categories (50+85+48; may double-count). The generic claims-document AI layer is crowded (27 AI-native, 96% share, $199M disclosed), but the injury slice (12 AI-native, 18%) and the litigation slice (10 AI-native, 27%, $0 disclosed) are much less saturated. Claims is the biggest cost line, ROI is measurable per file, and the work is the most lawyer-like in insurance. Named rivals: CLARA Analytics ($60.5M), Strala, Tavrn, Stream Claims, CCC/EvolutionIQ, Wisedocs, Five Sigma, Sprout.ai."
+    },
+    {
+     "wedge": "Commercial and E&S submission intake plus underwriting triage and workbench copilot",
+     "category_ids": [
+      "submission_intake_ai",
+      "underwriting_workbench_decisioning"
+     ],
+     "vendors": 71,
+     "ai_native": 28,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "high",
+     "note": "Strong fit with Harvey's Vault, since broker submissions are a data-room-style document pile. AIG's Lexington bound only about 2% of about 300k submissions, and AIG reports about 55% faster quoting with an LLM assistant. But 88% and 76% of focused vendors are AI-native, with $74M and $136M disclosed (Artificial Labs $72.5M, Sixfold $54.5M, Archipelago $55M), and incumbents are buying in (Applied bought Cytora, Duck Creek bought Send). Value lands in expense ratio and growth now and in the loss ratio only years later. Best used as the destination, not the entry point."
+    },
+    {
+     "wedge": "Broker and agent AI copilot (policy checking, proposals, renewals, service emails)",
+     "category_ids": [
+      "broker_agent_ai_sales_automation"
+     ],
+     "vendors": 43,
+     "ai_native": 28,
+     "crowding": "crowded",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "100% AI-native (28 of 28 focused vendors), $88M disclosed (Anzen $26M, 1Fort, Bind AI). Agencies run on thin margins and are already locked into Applied Epic and Vertafore, which launched their own tools in 2025. The global brokers (Marsh, Aon, WTW, Gallagher) build AI in-house. The buyer's budget is small relative to insurers' loss costs."
+    },
+    {
+     "wedge": "Claims fraud scoring and SIU investigation workspace",
+     "category_ids": [
+      "claims_fraud_analytics",
+      "siu_investigation_tools"
+     ],
+     "vendors": 60,
+     "ai_native": 20,
+     "crowding": "crowded",
+     "value": "high",
+     "harvey_fit": "low",
+     "note": "Every dollar of fraud stopped is profit, and fraud scoring is already 'widely adopted'. But well-funded leaders hold it: Shift Technology ($320M), Quantexa ($540M), Owl.co ($40M), plus SAS, FRISS and Verisk. The work is mostly models and network analytics, not a text workspace. Better as an add-on in stage 2 (SIU case-file prep)."
+    },
+    {
+     "wedge": "Subrogation, litigation management and legal-spend control as a standalone product",
+     "category_ids": [
+      "subrogation_litigation_legal_spend"
+     ],
+     "vendors": 48,
+     "ai_native": 10,
+     "crowding": "contested",
+     "value": "high",
+     "harvey_fit": "high",
+     "note": "The most Harvey-like slice (lawsuits, panel counsel, legal invoices) and the least funded (10 AI-native, $0 disclosed). Social inflation and 'nuclear verdicts' make it costly. On its own it is a narrower buyer (litigation managers), and Wolters Kluwer (Brightflag), Mitratech, LexisNexis CounselLink and Thomson Reuters CoCounsel already sell legal-spend tools. Folded into stage 2 rather than used as the wedge."
+    },
+    {
+     "wedge": "MGA and delegated-authority bordereaux and portfolio monitoring",
+     "category_ids": [
+      "mga_delegated_authority_admin"
+     ],
+     "vendors": 47,
+     "ai_native": 5,
+     "crowding": "open",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "Open (5 AI-native, 16%, $0 disclosed). The pain is real: late, inconsistent bordereaux spreadsheets from partners, and AIG Syndicate 2479 built this in-house on Palantir. It is a data-reconciliation job rather than professional judgment, and Vencora/Constellation (CT InsureTech) and Pro Global are incumbents. A good later module for the London market."
+    },
+    {
+     "wedge": "Reinsurance treaty review and placement copilot (London-market and reinsurer elite logos)",
+     "category_ids": [
+      "reinsurance_placement_risk_exchanges",
+      "reinsurance_administration"
+     ],
+     "vendors": 35,
+     "ai_native": 4,
+     "crowding": "open",
+     "value": "medium",
+     "harvey_fit": "high",
+     "note": "The closest analogue to Harvey's BigLaw wedge: elite, tight-knit, document-heavy (treaty wordings), with Swiss Re, Munich Re and Lloyd's as status logos. Open (4 AI-native combined, reinsurance admin has 0). But there are only a handful of buyers, and the savings are not on the loss-cost line. Better as a prestige expansion than a revenue-first entry."
+    },
+    {
+     "wedge": "Life and disability medical-evidence summarization for underwriters and claims",
+     "category_ids": [
+      "life_underwriting_evidence_automation"
+     ],
+     "vendors": 30,
+     "ai_native": 4,
+     "crowding": "contested",
+     "value": "medium",
+     "harvey_fit": "medium",
+     "note": "The same core skill as the chosen wedge (reading medical records). The leader DigitalOwl ($38.5M) was acquired by Datavant, and reinsurers (Swiss Re Magnum, RGA, Munich Re) and MIB own the rules and data. Smaller loss-cost leverage than P&C casualty. Reusable as an adjacent line once the medical-records engine exists."
+    },
+    {
+     "wedge": "Horizontal agentic back-office / document AI for insurers",
+     "category_ids": [
+      "agentic_ai_digital_workforce",
+      "document_ai_idp_horizontal"
+     ],
+     "vendors": 59,
+     "ai_native": 21,
+     "crowding": "crowded",
+     "value": "medium",
+     "harvey_fit": "low",
+     "note": "There is no profession to own and no domain-specific moat. It competes with Palantir, Pace ($56M), Poetic ($50M), Bevaya/Roots ($43.9M), Instabase, Hyperscience, ABBYY and in-house Microsoft builds. Harvey's lesson is to win one profession deeply, so this is a capability to use, not a wedge."
+    }
+   ],
+   "roadmap": [
+    {
+     "stage": "1. Start: own the complex casualty claim file",
+     "horizon": "Years 0-1.5",
+     "product": "Casualty Claims Copilot. (a) Claim-file 'Vault': bulk upload of medical records, bills, police reports, demand letters and the policy, with field extraction across the whole file, a medical chronology and gap and inconsistency flags. (b) Assistant: coverage Q&A against the actual policy wording, a reserve recommendation, a settlement-range rationale and drafts of demand responses, reservation-of-rights letters and file notes, every claim cited to its page. (c) Human sign-off and an audit trail by design, to meet the NAIC AI bulletin and unfair-claims-practice rules. Sold first to 2-3 design partners: one large commercial or casualty carrier and one major TPA, with forward-deployed ex-adjusters co-building the workflows.",
+     "buyer": "VP Claims / head of casualty and workers' comp claims at large commercial insurers (Travelers, Chubb, AIG, Liberty Mutual, Zurich class), plus the big TPAs (Sedgwick, Crawford/Broadspire, Gallagher Bassett), who act as a multi-client channel like PwC did for Harvey.",
+     "competitors": [
+      "CLARA Analytics (AI-native, $60.5M disclosed; claims DocIntel, settlement and litigation scoring)",
+      "CCC Intelligent Solutions / EvolutionIQ (MedHub for casualty; CCC completed the acquisition in Jan 2025, per web check)",
+      "Five Sigma (Clive AI adjuster; Starr won as a customer in Jan 2026, per web check)",
+      "Sprout.ai",
+      "Wisedocs",
+      "Gradient AI",
+      "Charlee.ai",
+      "Strala ($55.1M)",
+      "Tavrn ($21.6M)",
+      "Stream Claims",
+      "ExamWorks and Enlyte (medical/medico-legal services incumbents)",
+      "Microsoft Copilot / Azure OpenAI in-house builds"
+     ],
+     "moat_built": "Per-customer claim-outcome library (injury type, treatment, attorney, venue, settlement) that sharpens reserve and settlement suggestions with every file. A defence-side library of plaintiff demand patterns. Read access to the claims system. Trust and security credentials with claims and compliance teams, and named logos in a risk-averse industry."
+    },
+    {
+     "stage": "2. Expand: the whole claims department, then the legal edge of claims",
+     "horizon": "Years 1.5-3",
+     "product": "Prebuilt workflows by line (property, auto, commercial, workers' comp, specialty) and a Workflow Builder for carriers' own claims playbooks. Litigation management (panel-counsel selection, budgets, AI invoice review, settle-vs-try memos), subrogation and recovery spotting from adjuster notes, and SIU case-file preparation. Write-back into the claims systems of record (Guidewire ClaimCenter, Duck Creek Claims, Origami, Snapsheet). A 'Shared Spaces' version where the insurer, defence counsel and coverage counsel work the same file.",
+     "buyer": "Chief Claims Officer (department-wide contract). Second buyers: claims litigation and legal departments, self-insured corporate risk managers, and TPAs rolling it out across their client books.",
+     "competitors": [
+      "Shift Technology (AI-native fraud and claims automation, $320M)",
+      "Reserv (AI-native TPA, $166M)",
+      "Wolters Kluwer (Brightflag, LegalVIEW BillAnalyzer)",
+      "Mitratech",
+      "LexisNexis CounselLink+ / LexisNexis Risk Solutions",
+      "Thomson Reuters CoCounsel",
+      "Harvey (could follow insurers' legal teams into claims litigation)",
+      "Guidewire (ClaimCenter plus its own GenAI)",
+      "Duck Creek (Agentic FNOL; owns Send)",
+      "Verisk (ClaimSearch, Xactimate)",
+      "Enlyte (Mitchell, Genex; 6 acquisitions)"
+     ],
+     "moat_built": "Workflow embedding and switching costs: carrier-specific playbooks encoded in the product, write-back integrations into the claims system, and multi-party files with outside counsel (an early network effect). Department-wide outcome data spanning payment, litigation and recovery, which becomes the benchmark for 'what this claim should cost'."
+    },
+    {
+     "stage": "3. Destination: the default AI workspace for insurance professionals",
+     "horizon": "Years 3-6",
+     "product": "Close the loop from claims to underwriting: what the company learns from paying claims flows into renewal reviews and appetite. Add underwriting modules (submission intake, triage, referral packs, policy wording and endorsement comparison) and broker/carrier/reinsurer shared placement spaces. Licensed-content partnerships, the 'LexisNexis move': Verisk ISO standard forms, catastrophe and property data (Moody's RMS, Verisk), business data. Agents that run end-to-end tasks under human authority limits. Expand to the London market (Lloyd's syndicates, reinsurers) for prestige logos.",
+     "buyer": "Enterprise-wide: COO, Chief Claims Officer and Chief Underwriting Officer at carriers, plus global brokers and reinsurers as the cross-firm network.",
+     "competitors": [
+      "Sixfold ($54.5M)",
+      "Federato",
+      "Cytora and Planck (owned by Applied Systems)",
+      "Artificial Labs ($72.5M)",
+      "Kalepa",
+      "hyperexponential",
+      "Archipelago ($55M)",
+      "Guidewire",
+      "Duck Creek",
+      "Verisk",
+      "Applied Systems and Vertafore",
+      "Moody's",
+      "Palantir (Foundry + agents, e.g. AIG Syndicate 2479)",
+      "Pace and other agentic back-office platforms",
+      "Microsoft",
+      "Frontier AI labs selling directly to insurers",
+      "Large brokers' in-house AI (Marsh, Aon, WTW, Gallagher)"
+     ],
+     "moat_built": "Brand as the industry's default (an 'AmLaw 100'-style adoption signal among the top carriers and TPAs), licensed insurance content, a cross-firm network where brokers, insurers, reinsurers and counsel share workspaces, and the largest base of claim-outcome and underwriting-decision data feeding each customer's own models. The moat is distribution plus workflow plus data, not the model."
+    }
+   ],
+   "evidence": [
+    {
+     "claim": "The atlas maps 2,364 vendors selling to insurers (1,283 profiled).",
+     "source_field": "market.json: n_companies, n_profiled"
+    },
+    {
+     "claim": "Claims and distribution are the most crowded domains: 328 vendors focus mainly on P&C claims and 299 on distribution.",
+     "source_field": "market.json: takeaways[0].evidence; domains[].primary"
+    },
+    {
+     "claim": "Claims payments plus handling cost (LAE) typically eat roughly 70-80 cents of every premium dollar (labelled the author's estimate).",
+     "source_field": "workflows.json: industry_domains[id=claims_pc].summary"
+    },
+    {
+     "claim": "Claims document AI: 50 vendors, 27 AI-native focused vendors, 96% AI-native share, $199M disclosed AI-native funding. CLARA Analytics $60.5M, Strala $55.1M.",
+     "source_field": "market.json: categories[id=claims_decision_document_ai].players / ai_native_primary / ai_native_share / disclosed_raised_ai_native_usd_m / top_ai_native"
+    },
+    {
+     "claim": "Injury, medical and settlement management: 85 vendors, 67 focused, 12 AI-native (18%), $27M disclosed. Tavrn $21.6M. Incumbents ExamWorks, Dane Street, Paradigm.",
+     "source_field": "market.json: categories[id=injury_medical_management]"
+    },
+    {
+     "claim": "Subrogation, litigation and legal spend: 48 vendors, 37 focused, 10 AI-native (27%), $0 disclosed AI-native funding. Incumbents include Brightflag (Wolters Kluwer) and Mitratech.",
+     "source_field": "market.json: categories[id=subrogation_litigation_legal_spend]"
+    },
+    {
+     "claim": "Submission intake AI: 36 vendors, 15 AI-native (88%), $74M disclosed. Underwriting workbench: 35 vendors, 13 AI-native (76%), $136M disclosed. Artificial Labs $72.5M, Sixfold $54.5M, Archipelago $55M.",
+     "source_field": "market.json: categories[id=submission_intake_ai], categories[id=underwriting_workbench_decisioning]"
+    },
+    {
+     "claim": "Broker and agent AI copilots: 43 vendors, 28 AI-native, 100% share, $88M disclosed. Anzen $26M.",
+     "source_field": "market.json: categories[id=broker_agent_ai_sales_automation]"
+    },
+    {
+     "claim": "Claims fraud analytics: 28 vendors, 13 AI-native, $360M disclosed, led by Shift Technology ($320M). SIU tools: Quantexa $540M.",
+     "source_field": "market.json: categories[id=claims_fraud_analytics].top_ai_native; categories[id=siu_investigation_tools].top_ai_native"
+    },
+    {
+     "claim": "MGA / delegated authority admin: 47 vendors, 5 AI-native. Reinsurance placement: 15 vendors, 4 AI-native. Reinsurance administration: 20 vendors, 0 AI-native.",
+     "source_field": "market.json: categories[id=mga_delegated_authority_admin], [id=reinsurance_placement_risk_exchanges], [id=reinsurance_administration]"
+    },
+    {
+     "claim": "Bain found 78% of P&C insurers use GenAI in claims but only 4% at scale; end-to-end agentic claims is 'pilot/emerging'.",
+     "source_field": "workflows.json: where_ai_lands_first[9]"
+    },
+    {
+     "claim": "Medical record summarization (life APS, disability, workers' comp) is 'early adoption, going mainstream'.",
+     "source_field": "workflows.json: where_ai_lands_first[6]"
+    },
+    {
+     "claim": "AIG's Lexington bound about 2% of about 300k submissions in 2024, and AIG reports about 55% faster quoting with its LLM underwriting assistant.",
+     "source_field": "workflows.json: where_ai_lands_first[7]"
+    },
+    {
+     "claim": "Plaintiff firms use AI demand-letter tools (e.g., EvenUp) to send more, better-documented demands faster.",
+     "source_field": "workflows.json: industry_domains[id=claims_pc].steps[Negotiation, settlement and payment].pain_points"
+    },
+    {
+     "claim": "Claims KPIs already tracked include cycle time, LAE ratio, claims leakage, litigation rate, subrogation recovery rate and reserve adequacy.",
+     "source_field": "workflows.json: industry_domains[id=claims_pc].kpis"
+    },
+    {
+     "claim": "Underwriters spend about 40% of their time on admin rather than assessing risk (Accenture).",
+     "source_field": "workflows.json: industry_domains[id=underwriting_pc].steps[Risk assessment & data enrichment].pain_points"
+    },
+    {
+     "claim": "Consolidators are rolling up point solutions: Verisk and Enlyte own 6 companies each in the map, Moody's and Applied Systems 5 each. Applied acquired Cytora and Planck; Duck Creek acquired Send.",
+     "source_field": "market.json: takeaways[6]; acquirers"
+    },
+    {
+     "claim": "Only 6% of the 196 core and billing vendors are AI-native, so systems of record remain incumbent territory (Guidewire, Duck Creek).",
+     "source_field": "market.json: takeaways[2]"
+    },
+    {
+     "claim": "Reserv, an AI-native TPA, has $166M disclosed funding.",
+     "source_field": "market.json: categories[id=claims_tpa_adjusting_services].top_ai_native"
+    },
+    {
+     "claim": "Only 18% of companies are tagged in more than one domain; suites spanning the value chain are rare (room for a cross-function workspace at the destination).",
+     "source_field": "market.json: takeaways[7]"
+    }
+   ],
+   "risks": [
+    "Incumbent bundling: CCC (now owning EvolutionIQ, launching MedHub for casualty), Guidewire, Duck Creek and Enlyte/Mitchell can bundle 'good enough' claims AI into systems insurers already pay for. Our answer has to be depth on the hardest files plus neutrality across claims systems and TPAs.",
+    "Slow outcome proof: casualty claims can take years to close, so loss-cost savings are slow to prove. Lead with cycle-time and handling-cost metrics that show up in weeks, and track settlement outcomes as a lagging proof.",
+    "Regulated decisions: claim payments and denials fall under unfair-claims-settlement laws, the NAIC AI Model Bulletin and state rules, and lawsuits over algorithmic claim denials exist (UnitedHealth nH Predict, Cigna PXDX). The product must recommend, cite and log, never auto-deny.",
+    "No pooled data: each carrier's claim history is proprietary and will not be shared with competitors, so the data moat is per customer unless TPAs or explicit consortia allow benchmarking.",
+    "Integration drag: value needs read and write access to legacy claims systems, which lengthens sales cycles compared with Harvey's Word/Outlook overlay.",
+    "Crowding: the generic claims-document AI layer is 96% AI-native. Without a sharp casualty and litigation focus the product looks like one of 27 look-alikes. Harvey itself, Thomson Reuters CoCounsel or frontier labs could also enter claims litigation from the legal side.",
+    "Pricing: insurers buy on measured ROI under expense-ratio pressure. Harvey-style $1,000+ per seat per month is unlikely, so per-file or outcome-linked pricing may be needed.",
+    "Data caveats: vendor counts and funding are directional. About half of the profiles are low confidence, funding is disclosed equity only, and multi-category vendor sums may double-count. Web checks (Dec 2026) found no new CLARA Analytics round since 2024 and no new Five Sigma round."
+   ]
+  }
+ ],
+ "judged": {
+  "scores": [
+   {
+    "lens": "MIRROR HARVEY: Wording Desk for London/Lloyd's/E&S specialty underwriters",
+    "total": 35,
+    "notes": "Evidence fit 7: the category counts match market.json (submission intake 15 of 17 AI-native at 0.88, workbench 13 of 17 at 0.76, marine 0, reinsurance admin 0, placement 4). But the 'no wording category, so whitespace' argument ignores workflows.json. It already lists 'GenAI policy-language search, drafting & comparison' (Verisk Mozart, Copilot, Harvey, CoCounsel), and its 'GenAI quote assembly and broker-response drafting' entry names Hiscox's in-house Gemini model, AIG Underwriting Assist, FurtherAI and Federato. Wedge sharpness 7: the diff against the expiring wording plus the contract-certainty check is sharp. Bundling quote and referral notes blurs it into the space Sixfold, FurtherAI and AIG already cover. First 10 customers 7. Investor view: a small herd-following market (around 50 managing agents) means one prestige logo travels far. Ex-CUO view: in London the broker usually drafts the MRC and wording, and the underwriter mostly reviews. So the daily users are underwriting assistants, carrier wording and contract-certainty teams, and broker technical teams more than lead underwriters. The proposal should target them explicitly. Path to platform 8: the wording is the one object that broker, underwriter, reinsurer and claims all touch. That is the best network logic of the three proposals. Defensibility 6: comparing two wordings is the most commoditisable task for Copilot and the frontier models. Without a clause library linked to outcomes and multi-party workspaces, it becomes a feature of Verisk or Sixfold."
+   },
+   {
+    "lens": "WHITE SPACE FIRST: Treaty Desk for reinsurance underwriters and brokers",
+    "total": 30,
+    "notes": "Evidence fit 6: most counts are right (placement 15 vendors, 9 primary, 4 AI-native, 0.44; admin 0 of 14 primary; delegated authority 5, 16%). But it reads '$0 disclosed funding' as 'no money' when it means 'not disclosed'. It also misattributes $52M to DigitalOwl, and it plays down BluePond.AI, whose atlas focus line matches Treaty Desk almost exactly. Wedge sharpness 7: catching treaty wording drift at the 1/1 renewal is concrete and urgent. First 10 customers 5. Ex-CUO view: there are only about 20 relevant reinsurers and 4 big reinsurance brokers. Swiss Re, Munich Re, Aon and Guy Carpenter all run large in-house data and AI teams, and buying decisions cluster around one renewal date a year, so the sales cycle can be 12 months or more. Investor view: low annual contract value and seat count make this a brand play, not a revenue engine. Path to platform 6: the jump from reinsurance to primary commercial underwriting is long, and the middle stage (bordereaux reconciliation) is data plumbing, not judgement. Defensibility 6: elite logos and cross-party treaty data help, but BluePond, Supercede, Moody's and the broker platforms already sit in the workflow. Capital of $650-785bn is not a software budget."
+   },
+   {
+    "lens": "BUDGET AND ROI FIRST: Casualty Claims Copilot for complex injury and liability examiners",
+    "total": 30,
+    "notes": "Evidence fit 5: the arithmetic is right (183 vendors, 49 AI-native; injury 12 of 67; litigation 10 of 37). But the 'less crowded slice' argument is cherry-picked. Most of the 85 injury vendors are IME, record-retrieval and bill-review services (ExamWorks, Dane Street, Ontellus, Paradigm). The product actually competes in claims_decision_document_ai (27 of 28 AI-native, $199M disclosed) and against GenAI adjuster copilots (Five Sigma, Sprout.ai) and medical summarisation (CLARA, Wisedocs, EvolutionIQ/CCC), all at early adoption. The proposal's own table marks the wedge 'crowded', and P&C claims is the atlas's most crowded domain (328 primary vendors). Wedge sharpness 6: coverage, reserve, settlement and letters together is four products. The medical chronology is commoditising. First 10 customers 6. Investor view: the ROI is the most measurable of the three (cycle time, LAE, litigation rate). Ex-CUO view: claims IT security and write-back into ClaimCenter, the regulated payment decision, and incumbent bundling (CCC, Guidewire, Enlyte) all slow pilots. Big TPAs like Sedgwick build their own tools, so they are not a neutral 'PwC' channel. Path to platform 6: claims-to-underwriting is a weak bridge historically, and the destination lands in the 0.88/0.76 AI-native underwriting space. Defensibility 7: a per-customer claim-outcome library (injury, venue, attorney, settlement) is the most real data moat among the three."
+   }
+  ],
+  "winner": "MIRROR HARVEY (Wording Desk). It is the only proposal with a credible platform story, because the wording is shared across broker, carrier, reinsurer and claims. It fits the Harvey analogy without inventing whitespace in the crowded intake and claims-document layers, and the London market's herd behaviour makes the first logos travel. It wins only if stage 1 is narrowed and the outcome-data moat from the claims proposal is grafted on. Otherwise wording comparison alone becomes a feature of Verisk, Sixfold, FurtherAI or Copilot.",
+  "recommended_entry_point": "A 'Wording Desk' focused narrowly on renewal wording diff and contract certainty for specialty business. Users: London/Lloyd's and E&S underwriting assistants, carrier wording and contract-certainty teams, and broker technical/wording teams. It does clause-by-clause comparison of the renewal against the expiring wording and against LMA/IUA standard clauses, flags exclusions and changes, and drafts endorsements. Every output is cited and signed off by a human. Treaty wording for the 1/1 reinsurance renewal is the first adjacency within stage 1. Do not lead with quote-note or referral drafting (Hiscox and AIG in-house, FurtherAI and Federato already do it) or with submission triage (0.88 AI-native, Cytora owned by Applied). Stage 2 adds claims coverage Q&A against the bound wording, which starts the clause-to-loss data loop.",
+  "graft": [
+   "From Treaty Desk: use the fixed renewal dates (1/1 especially) as the launch and land moment. Add treaty-wording drift detection as the first adjacency inside stage 1 rather than stage 2. Price per treaty, programme or portfolio instead of per seat, given the small seat base. Name BluePond.AI and Supercede as the head-to-head rivals to beat.",
+   "From Treaty Desk: the 'works on day one with documents the user already holds, no pooled data needed' argument. It is the right answer to carriers who refuse data sharing.",
+   "From the Casualty Claims Copilot: per-file ROI metrics the buyer already tracks, such as turnaround time, wording errors caught before binding, and coverage disputes or leakage avoided. These replace Harvey-style prestige pricing.",
+   "From the Casualty Claims Copilot: make the moat explicit. Stage 2 coverage Q&A for claims, run against the bound wording, builds a clause-to-outcome library per customer (which clauses produce disputes and losses). That moves the defence beyond 'we diff text better than Copilot'.",
+   "From the Casualty Claims Copilot: 'recommend, cite to the page, log, never auto-decide' as a product principle. It keeps the product out of NAIC-bulletin and unfair-claims territory as it moves toward claims.",
+   "Ex-CUO correction to the winner: sell to the lead underwriter for the logo, but design the daily workflow for underwriting assistants, wording and contract-certainty teams, and broker technical teams, who actually produce and check wordings in London.",
+   "Add Verisk (Mozart Form Composer, ISO forms) to the stage-1 competitor list as the incumbent most likely to bundle wording comparison. Treat LMA/IUA clause libraries and Verisk ISO forms as must-win content partnerships."
+  ],
+  "errors_found": [
+   "Treaty Desk proposal, candidate notes: 'DigitalOwl (now owned by Datavant) has $52M of the disclosed funding' is wrong. market.json gives DigitalOwl $38.5M. The $52M is the category total, which also includes Binah.ai at $13.5M.",
+   "Treaty Desk and Casualty Claims proposals: '$0 disclosed AI-native funding' is used as evidence that placement and litigation are open or that rivals are small. market.json's note says funding is 'disclosed equity only, missing for most'. Supercede's stage is 'Unknown' in the atlas, and the Treaty Desk proposal's own web check says Supercede raised a Series A in 2024. $0 means missing data, not absent capital.",
+   "Wording Desk (and Treaty Desk by implication): 'the atlas has no wording-review category, so it is whitespace' is overstated. workflows.json already lists 'GenAI policy-language search, drafting & comparison' with Verisk Mozart, Microsoft Copilot, Harvey and CoCounsel, and 'GenAI form comparison' with Verisk Mozart Form Composer. market.json also has a ccm_documents_esign category covering policy-document composition. Verisk Mozart is missing from the Wording Desk competitor lists.",
+   "Wording Desk: drafting quote notes and referral memos is presented as part of the open wedge. workflows.json lists 'GenAI quote assembly and broker-response drafting' with Hiscox's in-house Gemini lead-underwriting model, AIG Underwriting Assist (Claude), FurtherAI and Federato.",
+   "Wording Desk calls Nomad Data a 'generic legal-AI vendor'. In workflows.json, Nomad Data (Doc Chat) is an insurance-focused document AI tool used for reinsurer submission triage and ILS deal documents, so it is a direct insurance competitor.",
+   "Treaty Desk: it calls BluePond.AI small, but the atlas focus line for BluePond.AI is 'AI document intelligence for reinsurance contracts, submissions and bordereaux for brokers and (re)insurers'. That is nearly identical to Treaty Desk, so 'most open spot' overstates the gap.",
+   "Treaty Desk: reinsurance capital of about $650-785bn is used as 'money is concentrated'. That is balance-sheet capital, not software or operating spend, and says nothing about budget for the tool.",
+   "Casualty Claims: 'claims eat 70-80 cents of every premium dollar' is labelled in workflows.json as the author's estimate, and it is mostly indemnity paid to claimants. The software-addressable spend is LAE plus leakage, so 'biggest budget' overstates it.",
+   "Casualty Claims: the claim that the casualty slice is 'much less saturated' is misleading. The 85 injury_medical_management vendors are mostly IME, record-retrieval and bill-review services (top incumbents ExamWorks, Dane Street, Ontellus, Paradigm). The real competitive set is claims_decision_document_ai (27 of 28 AI-native, 0.96, $199M), and the proposal's own candidate row rates the wedge 'crowded' with 49 AI-native vendors.",
+   "Casualty Claims: positioning TPAs (Sedgwick, Crawford/Broadspire, Gallagher Bassett) as a neutral 'PwC-style' channel ignores channel conflict. Large TPAs build their own AI, and the atlas lists Reserv as an AI-native TPA with $166M disclosed.",
+   "Wording Desk and Treaty Desk: '88% of vendors in claims document AI and broker copilots are AI-native' (from takeaways[3]) sits next to category shares of 0.96 and 1.0 without saying the denominators differ: the takeaway is based on all tagged players, the category shares on primary players. The numbers look contradictory as presented.",
+   "Wording Desk: 'Harvey counts insurer Talanx's legal team as a customer' and 'Sixfold raised a $30M Series B in 2026 and has processed over 1M submissions' do not appear in market.json, workflows.json or evidence.json. Treat them as unverified external claims. The atlas shows Sixfold at $54.5M total disclosed.",
+   "Wording Desk: counting marine_aviation_surety_specialty (7 vendors, mostly surety and marine admin platforms such as Tinubu and Insurwave) toward the wording wedge's crowding is weak evidence. 0 AI-native in a 7-vendor admin-platform category says little about demand for wording review.",
+   "Wording Desk: 'E&S and London business have freedom of rate and form' is true of US surplus lines. London business is still under Lloyd's, PRA and FCA oversight, including contract-certainty requirements. Contract certainty is in fact a selling point the proposal misses."
+  ]
+ },
+ "final": {
+  "tldr": [
+   "Insurance's Harvey should start where insurance work looks most like law: specialty policy wordings that London and E&S underwriting teams read and redraft.",
+   "Avoid the crowd. Submission intake is 88% AI-native and claims-document AI 96%. Specialty and reinsurance platforms have almost no AI-native vendors.",
+   "Path: Wording Desk, then one shared wording for broker, reinsurer and claims, then an agentic commercial-insurance workspace. Rivals get bigger at each stage."
+  ],
+  "entry_point": {
+   "name": "Wording Desk: renewal wording comparison and contract certainty for specialty insurance",
+   "one_liner": "A secure AI workspace for specialty insurance teams. You drop in a renewal wording (the contract text of the policy) and it compares it clause by clause with last year's wording and with standard LMA/IUA market clauses. It flags changed or missing exclusions and drafts the endorsements (amendments) needed. Every output cites its source clause, and a human signs off. Treaty reinsurance wordings for the 1/1 renewal are the first add-on.",
+   "user": "The people who produce and check wordings every day: underwriting assistants, wording and contract-certainty teams at Lloyd's managing agents, London-market and US E&S specialty carriers, and broker technical/wording teams. The lead underwriter or chief underwriting officer signs the contract and is the logo, but the daily workflow is built for the teams that do the checking (this is the judge's ex-CUO correction).",
+   "line_of_business": "Specialty, E&S (excess and surplus: risks that standard insurers decline) and London-market commercial insurance: marine, energy, cyber, D&O, property catastrophe. The first adjacency is treaty reinsurance (one contract covering a whole book of an insurer's policies), timed to the 1/1 renewal date.",
+   "job_to_be_done": "Before this renews, tell me exactly what changed from last year and from market-standard wording, which exclusions were added, dropped or reworded, and what endorsement I need. Show me the clause it comes from. I make the decision and set the price.",
+   "why_first": [
+    "It is the closest match to Harvey's associate. Experts read long contracts, use judgement and produce drafts that a professional checks. The policy wording is insurance's equivalent of the legal contract.",
+    "The pain is documented across the chain (workflows.json): 'clauses drift year to year without anyone noticing', 'wording ambiguities only surface after a big loss', 'comparing competing quotes and wordings is manual work for brokers', and 'policy forms and endorsements assembled from hundreds of templates; wording errors'.",
+    "It sidesteps the crowded fights. Submission intake is 88% AI-native among focused vendors, with Cytora already owned by Applied Systems, and claims-document AI is 96%. Wording tools do exist (Verisk Mozart, FurtherAI policy checking, Nomad Data, Luminance, Microsoft Copilot), but the workflows file rates them 'pilot/emerging' and no AI-native leader owns the job.",
+    "It carries little regulatory risk. The product drafts for professionals and makes no automated pricing, eligibility or claim decision about a consumer, so it stays outside the core of the NAIC AI bulletin and unfair-claims rules. In London, contract-certainty expectations make it a selling point.",
+    "Top-down selling works here. The Lloyd's/London market is small, tight-knit and copies its peers, much like the AmLaw 100, so one prestige logo travels far. The fixed renewal dates (1/1 especially) give a natural launch moment.",
+    "It works on day one with documents the customer already holds (expiring and renewal wordings, slips). No pooled industry data is needed, which answers carriers who refuse to share data.",
+    "It has the best platform logic. The wording is the one object that broker, underwriter, reinsurer and claims handler all touch, so it opens a path to Harvey-style Shared Spaces."
+   ],
+   "numbers": [
+    {
+     "figure": "Submission intake AI: 36 vendors, 15 of 17 focused vendors AI-native (share 0.88). This is the crowd to avoid.",
+     "source_field": "market.json categories[id=submission_intake_ai].players / primary_players / ai_native_primary / ai_native_share"
+    },
+    {
+     "figure": "Underwriting workbench and decisioning: 35 vendors, 13 of 17 focused vendors AI-native (0.76), $136M disclosed AI-native funding (Artificial Labs $72.5M, Sixfold $54.5M).",
+     "source_field": "market.json categories[id=underwriting_workbench_decisioning]"
+    },
+    {
+     "figure": "Marine, aviation, surety and specialty platforms: 7 vendors, 0 AI-native. The atlas lists specialty commercial lines as white space.",
+     "source_field": "market.json categories[id=marine_aviation_surety_specialty].players / ai_native_primary; takeaways[8]"
+    },
+    {
+     "figure": "Reinsurance administration: 20 vendors, 0 AI-native. Reinsurance placement: 15 vendors, 4 AI-native (Supercede, Tailshift, BluePond.AI, Capitola).",
+     "source_field": "market.json categories[id=reinsurance_administration | reinsurance_placement_risk_exchanges].players / ai_native_primary / top_ai_native"
+    },
+    {
+     "figure": "Only 6% of the 196 core and billing vendors are AI-native, so systems of record are still incumbent territory. That is the stage-3 battleground, not the entry.",
+     "source_field": "market.json takeaways[2].evidence"
+    }
+   ]
+  },
+  "crowding_map": [
+   {
+    "job": "Reading claim files and recommending claim decisions",
+    "category_ids": [
+     "claims_decision_document_ai"
+    ],
+    "vendors": 50,
+    "ai_native": 27,
+    "verdict": "crowded",
+    "value": "high",
+    "example_rivals": [
+     "CLARA Analytics",
+     "Strala",
+     "omni:us",
+     "Five Sigma",
+     "Sprout.ai"
+    ]
+   },
+   {
+    "job": "AI copilots for brokers and agents (applications, quotes, policy checks)",
+    "category_ids": [
+     "broker_agent_ai_sales_automation"
+    ],
+    "vendors": 43,
+    "ai_native": 28,
+    "verdict": "crowded",
+    "value": "medium",
+    "example_rivals": [
+     "Anzen",
+     "1Fort",
+     "Bind AI",
+     "Aon Broker Copilot (in-house)",
+     "Marsh LenAI (in-house)"
+    ]
+   },
+   {
+    "job": "Reading broker submissions (the application package for a risk)",
+    "category_ids": [
+     "submission_intake_ai"
+    ],
+    "vendors": 36,
+    "ai_native": 15,
+    "verdict": "crowded",
+    "value": "high",
+    "example_rivals": [
+     "Archipelago",
+     "Convr",
+     "Cytora (Applied Systems)",
+     "AIG in-house (Claude + Palantir)"
+    ]
+   },
+   {
+    "job": "Underwriter workbench: triage, risk scoring, pricing support",
+    "category_ids": [
+     "underwriting_workbench_decisioning"
+    ],
+    "vendors": 35,
+    "ai_native": 13,
+    "verdict": "crowded",
+    "value": "high",
+    "example_rivals": [
+     "Artificial Labs",
+     "Sixfold",
+     "Pibit.AI",
+     "Federato"
+    ]
+   },
+   {
+    "job": "Spotting fraudulent claims",
+    "category_ids": [
+     "claims_fraud_analytics"
+    ],
+    "vendors": 28,
+    "ai_native": 13,
+    "verdict": "crowded",
+    "value": "high",
+    "example_rivals": [
+     "Shift Technology",
+     "Owl.co",
+     "Daisy Intelligence"
+    ]
+   },
+   {
+    "job": "Injury claims: medical records, chronologies, settlements (mostly services firms)",
+    "category_ids": [
+     "injury_medical_management"
+    ],
+    "vendors": 85,
+    "ai_native": 12,
+    "verdict": "contested",
+    "value": "high",
+    "example_rivals": [
+     "Tavrn",
+     "Stream Claims",
+     "ExamWorks",
+     "CCC / EvolutionIQ"
+    ]
+   },
+   {
+    "job": "Claims lawsuits, recoveries from at-fault parties, legal spend",
+    "category_ids": [
+     "subrogation_litigation_legal_spend"
+    ],
+    "vendors": 48,
+    "ai_native": 10,
+    "verdict": "contested",
+    "value": "medium",
+    "example_rivals": [
+     "Brightflag (Wolters Kluwer)",
+     "Mitratech",
+     "Thomson Reuters CoCounsel",
+     "Harvey"
+    ]
+   },
+   {
+    "job": "Checking MGA reports (bordereaux: periodic spreadsheets of policies and claims)",
+    "category_ids": [
+     "mga_delegated_authority_admin"
+    ],
+    "vendors": 47,
+    "ai_native": 5,
+    "verdict": "open",
+    "value": "medium",
+    "example_rivals": [
+     "Brisc AI",
+     "Quantemplate",
+     "Vellum",
+     "Vencora (CT InsureTech)"
+    ]
+   },
+   {
+    "job": "Placing reinsurance deals (treaty submissions, wordings)",
+    "category_ids": [
+     "reinsurance_placement_risk_exchanges"
+    ],
+    "vendors": 15,
+    "ai_native": 4,
+    "verdict": "open",
+    "value": "medium",
+    "example_rivals": [
+     "BluePond.AI",
+     "Supercede",
+     "Tailshift",
+     "Capitola",
+     "PPL"
+    ]
+   },
+   {
+    "job": "Running reinsurance contracts and accounts",
+    "category_ids": [
+     "reinsurance_administration"
+    ],
+    "vendors": 20,
+    "ai_native": 0,
+    "verdict": "open",
+    "value": "medium",
+    "example_rivals": [
+     "TAI (RGA)",
+     "Comtec Global",
+     "INTX"
+    ]
+   },
+   {
+    "job": "Specialty and London-market platforms (marine, aviation, surety): where Wording Desk starts",
+    "category_ids": [
+     "marine_aviation_surety_specialty"
+    ],
+    "vendors": 7,
+    "ai_native": 0,
+    "verdict": "open",
+    "value": "high",
+    "example_rivals": [
+     "Tinubu",
+     "Insurwave",
+     "Verisk Mozart (wording tool, not in this category)",
+     "FurtherAI (policy checking)"
+    ]
+   },
+   {
+    "job": "Core policy, billing and claims systems (incumbent territory)",
+    "category_ids": [
+     "pc_core_suites",
+     "regional_midmarket_core"
+    ],
+    "vendors": 85,
+    "ai_native": 4,
+    "verdict": "contested",
+    "value": "high",
+    "example_rivals": [
+     "Guidewire",
+     "Duck Creek",
+     "Majesco",
+     "Sapiens"
+    ]
+   }
+  ],
+  "roadmap": [
+   {
+    "stage": "1. Start: Wording Desk",
+    "horizon": "Year 0 to 1.5, aiming to be live before a 1/1 renewal season",
+    "product": "A secure assistant plus bulk review (Harvey's Assistant plus Vault) for specialty wordings. It compares the renewal wording clause by clause with the expiring wording and with LMA/IUA standard clauses, flags exclusions and changes, and drafts endorsements. Every output is cited to a clause and signed off by a human. Word and Outlook add-ins. Treaty-wording drift detection for the 1/1 reinsurance renewal is added inside this stage. It is built with 2 to 3 design partners, with ex-underwriters and wording specialists working on site. It does not lead with submission triage or quote-note drafting, because those are already crowded.",
+    "buyer": "The chief underwriting officer or active underwriter at one prestige Lloyd's managing agent or specialty/E&S carrier (the A&O-style logo), plus one specialty broker or Big Four insurance practice as the distribution partner (the PwC-style partner). Priced per programme, treaty or portfolio, not per seat. ROI is measured in turnaround time, wording errors caught before binding, and disputes avoided.",
+    "competitors": [
+     "Verisk (Mozart Form Composer, ISO forms)",
+     "FurtherAI",
+     "Nomad Data",
+     "Luminance",
+     "Sirion (Eigen)",
+     "BluePond.AI",
+     "Supercede",
+     "Artificial Labs (Contract Builder)",
+     "Sixfold",
+     "Microsoft 365 Copilot",
+     "Harvey",
+     "In-house: Hiscox (Gemini), AIG (Claude + Palantir)"
+    ],
+    "moat_built": "A structured clause library linked across years and deals, and a public specialty-wording benchmark (like Harvey's BigLaw Bench). Reference logos in a market that copies its peers, a team that speaks underwriter, and security credentials that pass carrier IT review. LMA/IUA clauses and Verisk ISO forms are must-win content partnerships."
+   },
+   {
+    "stage": "2. Expand: one wording, every party",
+    "horizon": "Year 1.5 to 3",
+    "product": "Bring every party that touches the wording into one shared workspace. Brokers get quote and wording comparison and policy checking. Reinsurers and reinsurance brokers get treaty renewal packs. Claims coverage examiners get coverage Q&A against the bound wording, which starts the clause-to-loss data loop. Shared Spaces let broker, lead underwriter, following underwriters and reinsurer negotiate one slip and wording. Prebuilt workflows per line (marine, cyber, D&O, property cat). Integrations with placing platforms (Whitespace, PPL) and broker systems (Novidea, Acturis, Applied Epic).",
+    "buyer": "Global and specialty brokers (the second buyer, like in-house legal was for Harvey), reinsurers and reinsurance brokers, and carrier heads of claims for complex commercial claims. Moves from team pilots to firm-wide contracts.",
+    "competitors": [
+     "Aon (Broker Copilot)",
+     "Marsh (LenAI)",
+     "Gallagher",
+     "Anzen",
+     "1Fort",
+     "Bind AI",
+     "Whitespace",
+     "PPL",
+     "Novidea",
+     "Applied Systems (Cytora, Indio)",
+     "CLARA Analytics",
+     "Five Sigma",
+     "Sprout.ai",
+     "Thomson Reuters CoCounsel / LexisNexis"
+    ],
+    "moat_built": "A multi-party network effect: when broker, underwriter and reinsurer share one workspace, leaving costs every party. A per-customer clause-to-outcome library built from claims coverage questions, recording which clauses lead to disputes and losses. Embedding in placing platforms and broker systems."
+   },
+   {
+    "stage": "3. Destination: agentic workspace for commercial insurance",
+    "horizon": "Year 3 to 6",
+    "product": "A workflow builder and agents that run multi-step work under human authority limits. Examples: submission-to-quote for specialty and mid-market, bordereaux checking for MGA portfolios, coverage-position letters for claims, and wording-to-outcome analytics fed back into underwriting and pricing. Write-back into systems of record (Guidewire, Duck Creek, Sapiens). Licensed content and data, playing the role LexisNexis plays for Harvey: Verisk ISO forms, LMA/IUA clauses, catastrophe and property data. A governance and audit trail for the NAIC bulletin and the EU AI Act.",
+    "buyer": "Enterprise-wide contracts with the COO, CUO and chief claims officer at commercial and specialty carriers, MGAs and the large brokers.",
+    "competitors": [
+     "Guidewire",
+     "Duck Creek (owns Send)",
+     "Sapiens",
+     "Applied Systems (Cytora, Planck)",
+     "Verisk",
+     "Moody's (RMS, CAPE Analytics)",
+     "Palantir",
+     "Pace",
+     "Bevaya (formerly Roots Automation)",
+     "Microsoft",
+     "Frontier labs selling direct (Anthropic, OpenAI, Google)",
+     "Harvey"
+    ],
+    "moat_built": "Cross-party clause-to-outcome data that no single carrier or legal-AI vendor has. Workflow lock-in through agents wired into core systems. Licensed content bundles. Capital for roll-ups, as consolidators already do: Verisk and Enlyte each own 6 companies in the map, Moody's and Applied 5 each."
+   }
+  ],
+  "competition": [
+   {
+    "group": "AI-native specialists",
+    "names": [
+     "Sixfold",
+     "FurtherAI",
+     "Artificial Labs",
+     "BluePond.AI",
+     "Supercede",
+     "Nomad Data"
+    ],
+    "how_to_beat": "Out-specialise them on wording. They lead with triage, pricing or data ingestion, so own the clause library, the contract-certainty workflow and the multi-party workspace before they bolt on a wording feature."
+   },
+   {
+    "group": "Incumbent platforms and data giants",
+    "names": [
+     "Verisk (Mozart, ISO forms)",
+     "Applied Systems (Cytora)",
+     "Guidewire",
+     "Duck Creek",
+     "Moody's",
+     "Big brokers' in-house AI (Aon, Marsh)"
+    ],
+    "how_to_beat": "Stay neutral across core systems and brokers, and move faster than a bundle. Partner for their content (ISO forms, cat data) instead of fighting it, and earn write-back integrations before stage 3."
+   },
+   {
+    "group": "Horizontal AI (foundation models, copilots, legal AI)",
+    "names": [
+     "Microsoft 365 Copilot",
+     "Harvey",
+     "Luminance",
+     "Anthropic / OpenAI / Google direct",
+     "Palantir (e.g. AIG builds)"
+    ],
+    "how_to_beat": "Generic models can diff two documents but cannot do insurance work. Win on insurance-specific clause libraries, market-standard benchmarks, ex-underwriter delivery teams, audit trails and shared broker-carrier-reinsurer workflows, while staying multi-model as Harvey did."
+   }
+  ],
+  "risks": [
+   "It becomes a feature: Copilot, Verisk Mozart, Sixfold or FurtherAI add 'good enough' wording comparison before the clause library and shared workspace exist.",
+   "The market is small. London and specialty underwriting teams are far fewer than AmLaw lawyers, so expansion to brokers, reinsurers and claims must come fast to reach venture scale.",
+   "The best logos build instead of buy: AIG (Claude + Palantir), Hiscox (Gemini), Aon Broker Copilot and Marsh LenAI.",
+   "One missed exclusion that leads to a claim dispute could sink trust in a market that copies its peers. The product must recommend, cite, log and never decide.",
+   "The evidence is directional. About half the atlas profiles are low confidence, '$0 funding' means undisclosed rather than unfunded, and wording tools exist even without an atlas category."
+  ],
+  "must_be_true": [
+   "Wording teams and underwriting assistants use it at every renewal and can show measurable gains: faster turnaround and wording errors caught before binding.",
+   "One prestige Lloyd's managing agent or specialty carrier signs as a public reference, plus one broker or Big Four distribution partner.",
+   "Insurers pay per programme, treaty or portfolio based on ROI, since Harvey-style $1,000+ per seat per month will not hold under expense-ratio pressure.",
+   "Brokers and reinsurers agree to work in a shared wording workspace in stage 2. That creates the network effect.",
+   "Customers allow clause-to-outcome learning from claims coverage questions, so the moat goes beyond 'we diff text better than Copilot'.",
+   "Content partners (LMA/IUA clause libraries, Verisk ISO forms) license to us, or at least do not block us, and core-system write-back is in place by stage 3."
+  ],
+  "slides": [
+   {
+    "id": "s1_cover",
+    "title": "Insurance's Harvey should start with the policy wording, not the claim or the form",
+    "takeaway": "Start with AI for specialty policy wordings, the insurance document most like a legal contract, because that is where AI startups have not yet crowded in.",
+    "on_slide": [
+     "Insurance policy = a contract; the wording is its text.",
+     "Start: Wording Desk for specialty insurers' renewal wordings.",
+     "Why: AI startups crowd forms and claims, not wordings.",
+     "Next: one shared wording for broker, insurer, reinsurer, claims.",
+     "End: AI workspace for all commercial insurance work."
+    ],
+    "visual": "Title slide with a three-step arrow (Start, Expand, Destination) under the headline. Draw a small icon of a contract page with a highlighted clause on the left.",
+    "data": {
+     "stages": [
+      "Wording Desk",
+      "One wording, every party",
+      "Agentic commercial-insurance workspace"
+     ]
+    },
+    "speaker_note": "The question was: what is the Harvey for insurance, and where should it start? Short answer: an insurance policy is a contract, and the text of that contract is called the wording. Specialty insurance teams spend their days reading and redrafting wordings, much like Harvey's lawyers. AI startups have piled into reading application forms and claim files. They have mostly left wordings alone. So start there, bring every party who touches the wording into one workspace, and grow into the AI workspace for commercial insurance. The rest of the deck explains insurance from zero, then backs this up."
+   },
+   {
+    "id": "s2_money_flow",
+    "title": "Insurance is a money relay: premiums flow in, claims flow out",
+    "takeaway": "Customers pay premiums through sellers to insurance companies, which pay claims and pass their biggest risks to reinsurers. Claims are by far the biggest cost.",
+    "on_slide": [
+     "Customer pays a premium (the price of cover).",
+     "Broker or agent (seller, paid commission) places the cover.",
+     "Carrier (the insurance company) takes the risk, pays claims.",
+     "MGA: firm that writes policies on a carrier's behalf.",
+     "Reinsurer: insures the insurance company against huge losses.",
+     "Claims plus handling eat roughly 70-80 cents per premium dollar."
+    ],
+    "visual": "Left-to-right flow diagram: Customer -> Broker/Agent -> (MGA, optional) -> Carrier -> Reinsurer. Green arrows show premium flowing right and red arrows show claim payments flowing back left. Under the carrier, a stacked bar of one premium dollar: claims and claim-handling cost about 70-80 cents, operating costs (expense ratio) about 25-30 cents. Label this as an estimate.",
+    "data": {
+     "premium_dollar": {
+      "claims_and_handling_cents": "70-80 (author's estimate, workflows.json industry_domains[claims_pc].summary)",
+      "non_claim_costs_pct": "25-30% of premium in P&C (workflows.json expense ratio note)"
+     },
+     "players": [
+      "Customer / policyholder",
+      "Broker or agent",
+      "MGA (delegated authority)",
+      "Carrier",
+      "Reinsurer",
+      "TPA (outside claims handler)"
+     ]
+    },
+    "speaker_note": "Insurance is simple at its core. A customer pays a premium, the price of cover. They usually buy through a broker or agent, who is paid commission. The policy is issued by a carrier, the insurance company that holds the risk and pays claims. Sometimes an MGA does the underwriting on the carrier's behalf. Carriers then buy their own insurance from reinsurers, so one hurricane cannot wipe them out. Claims are the biggest cost: by the workflows author's estimate, paying and handling claims takes about 70-80 cents of every premium dollar. Running costs take another 25-30 percent. That is why insurers buy software on measurable savings, not prestige."
+   },
+   {
+    "id": "s3_divisions",
+    "title": "Insurance is not one industry: each division has its own documents and rules",
+    "takeaway": "Insurance splits into lines of business (divisions by what is insured). Specialty and reinsurance are the most contract-heavy, which makes them the closest match to legal work.",
+    "on_slide": [
+     "Personal lines: cars and homes; mass-market, highly automated.",
+     "Commercial lines: business property, liability, vehicles, worker injuries.",
+     "Specialty/E&S/London: ships, energy, cyber, D&O; hard-to-place risks.",
+     "E&S: US market for risks standard insurers decline.",
+     "Life, health, group benefits: people's lives, health and savings.",
+     "Reinsurance: insurance for insurers; treaty covers a whole book."
+    ],
+    "visual": "A 10-row table of lines of business with columns: what it covers (plain words), how work is done, and 'long-contract judgement' rated low, medium or high. Highlight Specialty/E&S/London and Reinsurance as high. Group rows under P&C (property and casualty: things and liability) versus Life & Health.",
+    "data": {
+     "lines_of_business": [
+      {
+       "name": "Personal auto",
+       "judgement_on_long_text": "low"
+      },
+      {
+       "name": "Homeowners",
+       "judgement_on_long_text": "low"
+      },
+      {
+       "name": "Commercial: small business",
+       "judgement_on_long_text": "low"
+      },
+      {
+       "name": "Commercial: mid-market & large",
+       "judgement_on_long_text": "medium"
+      },
+      {
+       "name": "Specialty, E&S & London market",
+       "judgement_on_long_text": "high"
+      },
+      {
+       "name": "Workers' compensation",
+       "judgement_on_long_text": "medium"
+      },
+      {
+       "name": "Life & annuity",
+       "judgement_on_long_text": "medium"
+      },
+      {
+       "name": "Group benefits",
+       "judgement_on_long_text": "low"
+      },
+      {
+       "name": "Health insurance",
+       "judgement_on_long_text": "low"
+      },
+      {
+       "name": "Reinsurance",
+       "judgement_on_long_text": "high"
+      }
+     ],
+     "source": "workflows.json lines_of_business"
+    },
+    "speaker_note": "When people say 'insurance' they mean about ten different businesses. Personal lines, meaning car and home, are mass-market and already automated. Commercial lines insure businesses. Specialty covers unusual, big risks such as ships, oil rigs, cyber attacks and directors' liability (D&O). These are written by E&S carriers in the US and by Lloyd's of London, a marketplace where syndicates share big risks. Life and health are almost separate industries with their own regulators. Reinsurance is insurance for insurers; a treaty is one contract covering a whole book of policies. The legal-style work of reading long, custom contracts is concentrated in specialty and reinsurance. Each division also has different documents and rules, so you cannot sell one generic tool to all of them."
+   },
+   {
+    "id": "s4_value_chain",
+    "title": "Inside an insurer, the work runs in nine steps; four involve lawyer-like reading",
+    "takeaway": "Most of the judgement on long documents happens in underwriting, policy wording, claims coverage and reinsurance, not in sales or billing.",
+    "on_slide": [
+     "Design and price products (actuaries: statisticians predicting future claims).",
+     "Sell via brokers, agents, MGAs; underwrite: choose risks, terms, price.",
+     "Issue the policy; endorsements (mid-term changes) and renewals follow.",
+     "Claims: check coverage, investigate, value, pay, recover, fight fraud.",
+     "Reinsurance and capital; finance and compliance; IT underneath.",
+     "Long-document judgement peaks in underwriting, wording, claims, reinsurance."
+    ],
+    "visual": "A horizontal chevron with 9 steps. Under each step, name the main role: actuary, broker/agent, underwriter, underwriting assistant, billing clerk, claims adjuster/examiner, reinsurance underwriter/broker, reserving actuary/CFO, IT. Shade steps 3, 4, 6 and 7 as 'lawyer-like work'.",
+    "data": {
+     "steps": [
+      "1 Product design & pricing",
+      "2 Distribution & sales",
+      "3 Underwriting & risk selection",
+      "4 Policy issuance & servicing",
+      "5 Billing, payments & commissions",
+      "6 Claims & benefits",
+      "7 Reinsurance & capital",
+      "8 Finance, reserving & compliance",
+      "9 Data, IT & operations"
+     ],
+     "highlight": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "source": "workflows.json value_chain"
+    },
+    "speaker_note": "This is the assembly line inside an insurer. Actuaries design and price products. Brokers and agents sell them. Underwriters decide which risks to accept, on what terms and at what price; in our world that is the key buyer decision. The policy is then issued, and changed mid-term through endorsements. When something goes wrong, claims adjusters and examiners check whether the policy covers it, investigate, decide what to pay and chase others who caused the loss. Reinsurance protects the balance sheet. The steps that look like legal work, reading long documents and writing judgement, are underwriting, the policy wording, claims coverage and reinsurance. Underwriters spend about 40% of their time on admin rather than assessing risk (an Accenture figure cited in the workflows file)."
+   },
+   {
+    "id": "s5_harvey",
+    "title": "Harvey won by owning one elite profession's daily text work, then expanding",
+    "takeaway": "Harvey's moat is distribution, workflow embedding and licensed content, not the AI model. The insurance version must find its own 'associate' and core document.",
+    "on_slide": [
+     "2022: started with junior BigLaw lawyers at Allen & Overy.",
+     "Ladder: chat Assistant, bulk Vault, Workflows, Shared Spaces, Agents.",
+     "Sold top-down: elite logos first; now 80% of AmLaw 100.",
+     "Sep 2026: about $400M ARR (annual revenue), $15.5B valuation.",
+     "Moat: distribution, workflow, licensed content; not the model.",
+     "Lesson: find insurance's 'associate' and their core document."
+    ],
+    "visual": "A timeline from Nov 2022 to Sep 2026 with funding valuations ($150M, $715M, $1.5B, $3B, $5B, $8B, $11B, $15.5B), overlaid with the product ladder steps. A side box: 'What transfers / what does not' with 3 bullets each.",
+    "data": {
+     "valuations_usd": {
+      "Apr 2023": "150M",
+      "Dec 2023": "715M",
+      "Jul 2024": "1.5B",
+      "Feb 2025": "3B",
+      "Jun 2025": "5B",
+      "Dec 2025": "8B",
+      "Mar 2026": "11B",
+      "Sep 2026": "15.5B"
+     },
+     "transfers": [
+      "Lawyer-like experts exist (specialty underwriters, wording teams)",
+      "Elite peer-copying market (Lloyd's/London)",
+      "Assistant then Vault then Workflows then Shared Spaces ladder"
+     ],
+     "does_not_transfer": [
+      "Insurers buy on ROI, not prestige; per-seat $1,000+ unlikely",
+      "Key data (claims history) is private to each carrier",
+      "Work lives in core systems, not just Word and Outlook"
+     ],
+     "source": "Harvey playbook provided to this task"
+    },
+    "speaker_note": "Harvey started in late 2022 with one elite law firm, Allen & Overy, giving junior lawyers a GPT-4 assistant for research, drafting and document review. It then added Vault for reviewing thousands of documents at once, then prebuilt workflows, then shared spaces where firms and clients work together, and now agents. It sold top-down: land famous logos and let fear of missing out do the rest. By September 2026 it was reportedly at about $400M in annual recurring revenue and a $15.5B valuation. Its defensibility comes from distribution, embedding in daily tools and licensed content from LexisNexis, not from a proprietary model. The lessons for insurance: find the profession that reads and writes long contracts, own their core document, and expand along it. What does not transfer: insurers buy on measured ROI, their key data is private, and their work lives in core systems."
+   },
+   {
+    "id": "s6_crowding",
+    "title": "AI startups already crowd claims, broker and intake work; specialty and reinsurance are thin",
+    "takeaway": "Of 2,364 vendors mapped, AI-native startups pile into claims documents, broker copilots and submission intake. Reinsurance and specialty platforms have almost none.",
+    "on_slide": [
+     "Bars: vendors per job; dark segment = AI-native startups.",
+     "Crowded: claims documents 27, broker copilots 28 AI-natives.",
+     "Crowded: submission intake, 15 of 17 focused vendors AI-native.",
+     "Submission: the broker's application package for a risk.",
+     "Thin: reinsurance admin 0, specialty 0, reinsurance placement 4.",
+     "2,364 vendors mapped; counts directional, half low-confidence."
+    ],
+    "visual": "Horizontal bar chart with 12 rows (jobs). The full bar is total vendors and a dark overlay is AI-native vendors. Colour row labels by verdict: red for crowded, amber for contested, green for open. Mark the 'Specialty / London-market' row with a star: 'We start here'. A footnote states the data caveats.",
+    "data": [
+     {
+      "job": "Claim-file reading & decisions",
+      "vendors": 50,
+      "ai_native": 27,
+      "verdict": "crowded"
+     },
+     {
+      "job": "Broker & agent copilots",
+      "vendors": 43,
+      "ai_native": 28,
+      "verdict": "crowded"
+     },
+     {
+      "job": "Submission intake",
+      "vendors": 36,
+      "ai_native": 15,
+      "verdict": "crowded"
+     },
+     {
+      "job": "Underwriting workbench",
+      "vendors": 35,
+      "ai_native": 13,
+      "verdict": "crowded"
+     },
+     {
+      "job": "Claims fraud",
+      "vendors": 28,
+      "ai_native": 13,
+      "verdict": "crowded"
+     },
+     {
+      "job": "Injury claims & medical",
+      "vendors": 85,
+      "ai_native": 12,
+      "verdict": "contested"
+     },
+     {
+      "job": "Claims litigation & recovery",
+      "vendors": 48,
+      "ai_native": 10,
+      "verdict": "contested"
+     },
+     {
+      "job": "MGA bordereaux checks",
+      "vendors": 47,
+      "ai_native": 5,
+      "verdict": "open"
+     },
+     {
+      "job": "Reinsurance placement",
+      "vendors": 15,
+      "ai_native": 4,
+      "verdict": "open"
+     },
+     {
+      "job": "Reinsurance administration",
+      "vendors": 20,
+      "ai_native": 0,
+      "verdict": "open"
+     },
+     {
+      "job": "Specialty / London-market platforms (start)",
+      "vendors": 7,
+      "ai_native": 0,
+      "verdict": "open"
+     },
+     {
+      "job": "Core policy & claims systems",
+      "vendors": 85,
+      "ai_native": 4,
+      "verdict": "contested"
+     }
+    ],
+    "speaker_note": "This chart comes from an atlas of 2,364 vendors selling to insurers. Each bar is a job, the full bar is everyone selling into it, and the dark part is AI-native startups. Claims document reading and broker copilots each have 27 to 28 AI-native rivals. Submission intake, meaning reading the package a broker sends to request a quote, has 15 of 17 focused vendors AI-native, and Applied Systems already bought the leader Cytora. In contrast, reinsurance administration and specialty platforms have zero AI-native vendors, and reinsurance placement has four. Caveats: about half the profiles are low confidence, funding is often undisclosed, and some wording tools exist outside these categories (Verisk Mozart, FurtherAI). So treat this as direction, not precision."
+   },
+   {
+    "id": "s7_entry",
+    "title": "Start with a Wording Desk: AI that compares renewal wordings for specialty insurance teams",
+    "takeaway": "The first product compares this year's policy wording against last year's and against market-standard clauses, flags what changed and drafts the fix. A human signs off.",
+    "on_slide": [
+     "Users: underwriting assistants, wording teams, broker technical teams.",
+     "Line: specialty, E&S and Lloyd's/London-market business.",
+     "Lloyd's: London marketplace where syndicates share big risks.",
+     "Job: compare renewal wording to last year and standard clauses.",
+     "Flags changed exclusions (what's not covered); drafts endorsements.",
+     "First add-on: treaty wordings for the 1/1 reinsurance renewal."
+    ],
+    "visual": "A before/after product mock-up. Left: two long wordings (expiring vs renewal). Middle: the Wording Desk panel listing clause-by-clause changes coloured added/removed/reworded, with a 'differs from LMA standard clause' flag and a citation link. Right: a drafted endorsement waiting for the underwriter's sign-off button. A small calendar badge reads '1/1: most reinsurance treaties renew on January 1'.",
+    "data": {
+     "inputs": [
+      "Expiring wording",
+      "Renewal wording",
+      "Broker slip (summary contract)",
+      "LMA/IUA standard clauses"
+     ],
+     "outputs": [
+      "Clause-by-clause change list",
+      "Exclusion and gap flags with citations",
+      "Draft endorsement",
+      "Sign-off and audit log"
+     ]
+    },
+    "speaker_note": "Here is the product. A specialty team renewing, say, a marine or cyber policy drops in last year's wording and this year's draft. Wording Desk compares them clause by clause and against the standard clauses the London market uses, published by bodies such as the LMA and IUA. It flags any exclusion that was added, dropped or reworded, cites the exact clause, and drafts the endorsement, the amendment needed. A person always signs off. Note who uses it: in London the broker often drafts the wording and the insurer's assistants and wording teams check it, so we design for them and sell to the head of underwriting. The first add-on is reinsurance treaties, because most renew on January 1, which gives a natural launch deadline. We deliberately do not lead with quote drafting or submission triage, which are already crowded."
+   },
+   {
+    "id": "s8_why_first",
+    "title": "Why here first: lawyer-like work, little AI-native competition, a market that copies its peers",
+    "takeaway": "Wording work matches Harvey's original job, has documented pain, few AI-native rivals and low regulatory exposure, and sits in a small market where one logo travels.",
+    "on_slide": [
+     "Closest to Harvey: experts reading long contracts; drafts get checked.",
+     "Logged pain: clauses drift yearly; ambiguities surface after big losses.",
+     "Thin field: specialty platforms 0, reinsurance admin 0 AI-natives.",
+     "Low regulatory risk: drafts for professionals, not consumer decisions.",
+     "London is small and copies peers, like the AmLaw 100.",
+     "Works day one on documents customers already hold."
+    ],
+    "visual": "Four evidence tiles in a 2x2 grid. Tile 1: 'Fit' with a Harvey associate icon mapped to a wording specialist icon. Tile 2: 'Pain' with three short quotes from the workflow research. Tile 3: 'Space' with a mini bar chart contrasting 88% (intake) and 96% (claims docs) AI-native share against 0 AI-native vendors in specialty and reinsurance admin. Tile 4: 'Buyer' with a London network diagram where one logo links to many syndicates.",
+    "data": {
+     "ai_native_share": {
+      "submission_intake_ai": 0.88,
+      "underwriting_workbench_decisioning": 0.76,
+      "claims_decision_document_ai": 0.96,
+      "marine_aviation_surety_specialty": 0,
+      "reinsurance_administration": 0
+     },
+     "pain_quotes": [
+      "Clauses drift year to year without anyone noticing",
+      "Wording ambiguities only surface after a big loss",
+      "Policy forms and endorsements assembled from hundreds of templates; wording errors"
+     ],
+     "source": "market.json categories; workflows.json reinsurance_capital and underwriting_pc steps"
+    },
+    "speaker_note": "Four reasons. First, fit: like Harvey's associates, these are experts reading long contracts, and their output is a draft someone checks. Second, the pain is written down in our workflow research: clauses drift every year unnoticed, and ambiguities only show up as disputes after a big loss. Third, space: AI startups make up 88 to 96 percent of focused vendors in intake and claims documents, but there are zero AI-native vendors in specialty platforms and reinsurance administration. Fourth, buyer psychology: the London market is small and copies its peers, so one prestige logo can create the same pull Harvey got from the AmLaw 100. It also carries low regulatory risk, because we draft for professionals and make no automated decisions about consumers. And it needs no shared industry data on day one."
+   },
+   {
+    "id": "s9_roadmap",
+    "title": "Start with one document, bring every party to it, then run the whole workflow",
+    "takeaway": "Grow from a wording tool to a shared broker-insurer-reinsurer workspace, then to agents running commercial insurance work. Each stage adds a stronger moat.",
+    "on_slide": [
+     "Stage 1 (yr 0-1.5): Wording Desk, specialty and treaty wordings.",
+     "Stage 2 (yr 1.5-3): brokers, reinsurers, claims share one wording.",
+     "Stage 3 (yr 3-6): agents run commercial insurance work end-to-end.",
+     "Moats: clause library, then network, then clause-to-loss data.",
+     "Price per programme or treaty; prove ROI per file."
+    ],
+    "visual": "A three-step staircase rising left to right. Each step is a card with four rows: Product, Buyer, Main rivals, Moat added. Draw an arrow labelled 'the wording' running through all three steps to show it is the shared object.",
+    "data": {
+     "stages": [
+      {
+       "stage": "Start",
+       "years": "0-1.5",
+       "product": "Wording Desk + treaty wordings",
+       "buyer": "Lloyd's managing agent / specialty carrier + broker channel",
+       "moat": "Clause library, logos, benchmark"
+      },
+      {
+       "stage": "Expand",
+       "years": "1.5-3",
+       "product": "Shared Spaces for broker, insurer, reinsurer; claims coverage Q&A",
+       "buyer": "Brokers, reinsurers, heads of claims",
+       "moat": "Network effect, clause-to-outcome data"
+      },
+      {
+       "stage": "Destination",
+       "years": "3-6",
+       "product": "Agents + workflow builder, core-system write-back",
+       "buyer": "Enterprise CUO/COO at carriers, MGAs, brokers",
+       "moat": "Cross-party data, lock-in, licensed content"
+      }
+     ]
+    },
+    "speaker_note": "Harvey went from a chat assistant to bulk review to workflows to shared spaces to agents. We follow the same ladder, organised around the wording. Stage one wins specialty and treaty wording work with a couple of elite design partners. Stage two brings in everyone else who touches the wording: brokers, reinsurers and claims teams who need to know what the bound policy actually covers. That gives a network effect and, crucially, data on which clauses lead to disputes and losses. Stage three adds agents that run multi-step work with human sign-off and write back into the core systems insurers run on. Pricing is per programme or treaty with ROI shown per file, because insurers will not pay law-firm prices per seat."
+   },
+   {
+    "id": "s10_competition",
+    "title": "Rivals get bigger at every stage: startups first, then platforms and AI giants",
+    "takeaway": "Early on we compete with AI-native specialists and generic copilots. Later we meet core-system incumbents, data giants, the big brokers' in-house teams and the frontier AI labs.",
+    "on_slide": [
+     "AI-native specialists: Sixfold, FurtherAI, Artificial Labs, BluePond.AI, Supercede.",
+     "Incumbents and data: Verisk, Applied/Cytora, Guidewire, Duck Creek, Moody's.",
+     "Horizontal AI: Microsoft Copilot, Harvey, Luminance, frontier labs, Palantir.",
+     "In-house builds: AIG (Claude + Palantir), Hiscox (Gemini), Aon, Marsh.",
+     "Beat them with depth, neutrality and shared multi-party workflow."
+    ],
+    "visual": "A 3x3 grid. Columns are Stage 1, 2 and 3. Rows are AI-native specialists, incumbent platforms and data giants, and horizontal AI. Place logos or names in cells, with bubble size growing toward stage 3. A right-hand column gives 'how to beat' in one line per row.",
+    "data": {
+     "stage1": [
+      "Verisk Mozart",
+      "FurtherAI",
+      "Nomad Data",
+      "Luminance",
+      "BluePond.AI",
+      "Supercede",
+      "Sixfold",
+      "Microsoft 365 Copilot",
+      "Harvey"
+     ],
+     "stage2": [
+      "Aon Broker Copilot",
+      "Marsh LenAI",
+      "Anzen",
+      "1Fort",
+      "Whitespace",
+      "PPL",
+      "Novidea",
+      "CLARA Analytics",
+      "Five Sigma",
+      "CoCounsel"
+     ],
+     "stage3": [
+      "Guidewire",
+      "Duck Creek",
+      "Sapiens",
+      "Applied Systems",
+      "Verisk",
+      "Moody's",
+      "Palantir",
+      "Pace",
+      "Frontier labs",
+      "Harvey"
+     ],
+     "how_to_beat": {
+      "ai_native": "Out-specialise on wording, clause library and multi-party workspace",
+      "incumbents": "Stay neutral across systems; partner for content; earn write-back early",
+      "horizontal_ai": "Insurance-specific benchmarks, delivery teams, audit trails; stay multi-model"
+     }
+    },
+    "speaker_note": "Competition changes as we climb. At the start, the threat is small AI startups that might add a wording feature, such as Sixfold, FurtherAI and BluePond in reinsurance, plus Verisk's Mozart form tool and generic assistants like Microsoft Copilot or even Harvey itself. In stage two we meet the big brokers' own AI tools and broker copilots. In stage three we meet the giants: core-system vendors like Guidewire and Duck Creek, data owners like Verisk and Moody's, Palantir, and the frontier labs selling directly. Big insurers also build their own, for example AIG with Claude and Palantir, and Hiscox with Gemini. The way to win is to be deeper on insurance than generic AI, neutral across systems where incumbents are not, and the place where multiple companies work together, which no single company's in-house tool can be."
+   },
+   {
+    "id": "s11_risks",
+    "title": "It works only if wording comparison becomes a shared workflow, not a feature",
+    "takeaway": "The main risks are being bundled away, a small seat base and in-house builds. It succeeds if a prestige logo signs, other parties join the shared workspace and outcome data accumulates.",
+    "on_slide": [
+     "Risk: Copilot or Verisk makes wording comparison a free feature.",
+     "Risk: small seat base; London specialty is no AmLaw 100.",
+     "Risk: top carriers and brokers build in-house.",
+     "Must be true: a prestige London logo signs in stage 1.",
+     "Must be true: brokers and reinsurers join the shared wording.",
+     "Must be true: customers allow clause-to-outcome data use."
+    ],
+    "visual": "A two-column slide. Left column 'Risks' with 5 red markers, each with a one-line mitigation. Right column 'Must be true' with green checkboxes. A footer strip gives the data caveat: counts directional, half of profiles low confidence, '$0 funding' means undisclosed.",
+    "data": {
+     "risks": [
+      "Feature risk (Copilot, Verisk Mozart, Sixfold, FurtherAI)",
+      "Small market, so expand fast",
+      "In-house builds (AIG, Hiscox, Aon, Marsh)",
+      "Trust: one missed exclusion; recommend, cite, log, never decide",
+      "Directional evidence"
+     ],
+     "must_be_true": [
+      "Measurable ROI per file",
+      "Prestige logo plus distribution partner",
+      "ROI-based pricing per programme/treaty",
+      "Multi-party adoption in stage 2",
+      "Clause-to-outcome data rights",
+      "Content partnerships and core-system write-back"
+     ]
+    },
+    "speaker_note": "Be honest about what could go wrong. Comparing two documents is something generic AI can already do, so if we stay a diff tool, Microsoft, Verisk or an underwriting startup will make it a free feature. The specialty market is much smaller than big law, so we must expand quickly to brokers, reinsurers and claims teams. The biggest insurers and brokers may build their own. And one missed exclusion that ends in a claim dispute would hurt us badly, so the product recommends and cites, but never decides. For this to work, three things must be true: a famous London name signs early, the other parties join the shared wording workspace, and customers let us learn which clauses lead to disputes and losses. That learning is what turns a feature into a moat. Finally, the market counts come from an atlas where about half the profiles are low confidence, so treat them as direction, not precision."
+   }
+  ]
+ },
+ "facts": {
+  "issues": [
+   {
+    "where": "crowding_map (all rows) and slide s6 bar chart data, plus s6 on_slide and speaker note",
+    "problem": "The chart mixes two bases. 'vendors' is all players (primary plus secondary), but 'ai_native' is ai_native_primary, which only counts focused vendors. So the dark overlay is not a share of the full bar. Claims doc AI shows 27 of 50 (54% dark) when the file says 27 of 28 focused vendors (0.96). Submission intake shows 15 of 36 (42%) against 15 of 17 (0.88). Broker copilots show 28 of 43 (65%) against 28 of 28 (1.00). The most crowded jobs look half-empty. The atlas's own takeaways[3] puts claims docs and broker copilots at 88% of ALL vendors, so the true dark share on the all-vendor basis is even higher than shown.",
+    "fix": "Use the primary basis everywhere. Bar = primary_players, overlay = ai_native_primary, label = ai_native_share. Recomputed from market.json, as primary / AI-native / share: claims doc AI 28/27/96%; broker copilots 28/28/100%; submission intake 17/15/88%; UW workbench 17/13/76%; claims fraud 17/13/76%; injury 67/12/18%; subrogation/litigation 37/10/27%; MGA/bordereaux 32/5/16%; reinsurance placement 9/4/44%; reinsurance admin 14/0/0%; marine/aviation/surety 4/0/0%; core (pc_core_suites + regional_midmarket_core) 69/4/6%. Put total players in a small grey column if needed. Add a footnote: 'AI-native share = AI-native companies among vendors whose main focus is this job'."
+   },
+   {
+    "where": "tldr[1], s6 takeaway ('Reinsurance and specialty platforms have almost none'), numbers[3]",
+    "problem": "Overstated. Reinsurance placement has 4 AI-native vendors among 9 focused ones, an ai_native_share of 0.44. That is above injury claims (0.18) and subrogation (0.27), which the deck calls 'contested'. One of the 4, BluePond.AI, is described in the file as 'AI document intelligence for reinsurance contracts, submissions and bordereaux'. It competes head-on with the planned treaty-wording add-on.",
+    "fix": "Reword tldr[1] to: 'Submission intake (88% of focused vendors) and claims-document AI (96%) are AI-saturated. Specialty line platforms (0 of 4) and reinsurance administration (0 of 14) have no AI-native vendors. Reinsurance placement is about half AI-native (4 of 9, incl. BluePond.AI on treaty documents).' In numbers[3], write '4 of 9 focused vendors AI-native (44%)'. In s6, change 'almost none' to 'none in specialty platforms and reinsurance admin; reinsurance placement is already ~44% AI-native'."
+   },
+   {
+    "where": "tldr[1], why_first[2], numbers[2]/[3], crowding_map row 'Specialty and London-market platforms ... where Wording Desk starts', s6 star, s8 'Thin field' bullet and Space tile",
+    "problem": "The categories don't match the product. marine_aviation_surety_specialty is defined as 'line-specific platforms' (Tinubu for surety, Insurwave for exposure data). reinsurance_administration is 'recording treaties and calculating cessions, recoveries and technical accounts', which is accounting. Neither measures policy-wording AI, so '0 AI-native' there does not show that wordings are open. The specialty zero is also n=4 focused vendors. Meanwhile, AI-natives that target specialty and London underwriters sit in underwriting_workbench_decisioning: Artificial Labs (London, 'Contract Builder digital contract/placement tool', $72.5M), Novee AI ('commercial and specialty underwriters') and Aurora ('complex specialty and commercial lines'). Send (Duck Creek) and Quotech (Lloyd's syndicates) are the incumbents there. Workflows also lists AI tools at 'early adoption' for reinsurance accounting: Nomad Data, AI Insurance, V7 Go, Quantemplate.",
+    "fix": "Stop placing the Wording Desk star on the 7-vendor specialty row. Add a separate row: 'Policy wording comparison and checking: no atlas category, not counted'. List the tools workflows.json names: Verisk Mozart, FurtherAI, Exdion, Expert.ai, Nomad Data, Sirion (Eigen), Luminance, Applied (Indio AI), Vertafore Policy Check Agent, Zywave, Patra, Microsoft Copilot. Change the claim to: 'No atlas category exists for wording AI, and line-specific specialty platforms (4 focused vendors) have no AI-natives. But AI-natives such as Artificial Labs, Novee AI and Aurora already serve specialty underwriters.' In s8, replace 'reinsurance admin 0' with something that actually measures wording work, or drop it."
+   },
+   {
+    "where": "why_first[2] ('workflows file rates them pilot/emerging'), roadmap stage 1 and 2 competitors, competition groups, risks[0]",
+    "problem": "Partly wrong. In workflows.json, 'pilot/emerging' covers Mozart (product_pricing step 4, policy_admin step 0), treaty clause comparison (reinsurance_capital step 6) and GenAI policy checking (underwriting_pc step 7: FurtherAI, Exdion, Expert.ai). Broker-side 'Policy checking, comparison and coverage-gap analysis' is rated 'early adoption' with Applied (Indio AI), Zywave, Exdion and Patra (distribution step 5). Insurer-side 'AI policy checking' is also 'early adoption', with Vertafore Policy Check Agent, Exdion and Patra (policy_admin step 1). The broker_agent_ai_sales_automation category def explicitly includes 'policy checking', and that category is 28 of 28 AI-native. So stage 2's 'Brokers get quote and wording comparison and policy checking' walks into the most AI-saturated category in the atlas. None of Vertafore, Zywave, Exdion, Patra, Expert.ai or Kalepa appears in any competitor list.",
+    "fix": "Rewrite to: 'Specialty wording and treaty clause comparison is rated pilot/emerging. Basic policy checking (policy against quote/binder) is already at early adoption with Applied Indio AI, Vertafore Policy Check Agent, Zywave, Exdion and Patra.' Add those names to the stage 1/2 competitor lists and the s10 grid. In stage 2, mark broker policy checking as a crowded adjacent job (broker copilots 28/28 AI-native) that you enter only through the shared wording, not as a standalone feature."
+   },
+   {
+    "where": "competition 'AI-native specialists', roadmap stage 1 competitors, s10, risks[0]",
+    "problem": "FurtherAI is underweighted. It is framed as a stage-1 'policy checking' feature threat, but it raised a $25M Series A led by Andreessen Horowitz in Oct 2025 ($30M total, per GlobeNewswire/PYMNTS). It markets itself as an 'AI workspace purpose-built for insurance' across carriers, MGAs and brokers, which is the same 'Harvey for insurance' pitch as the stage-3 destination. The atlas has it in agentic_ai_digital_workforce with undisclosed funding. That category, which is the stage-3 battleground (23 vendors, 8 of 14 focused AI-native = 57%, $161M disclosed: Pace $56M, Poetic $50M, Bevaya/Roots $43.9M), is missing from the crowding map.",
+    "fix": "Name FurtherAI as the closest direct rival at every stage ('a16z-backed AI workspace for insurance, $30M raised'). Add a crowding_map/s6 row: 'Agentic AI workforce for insurance ops (stage-3 destination): 23 vendors, 8 of 14 focused AI-native (57%), $161M disclosed (Pace, Poetic, Bevaya)', verdict contested. Add Poetic to the stage-3 competitor list. Note that atlas funding for FurtherAI is undisclosed but public sources show $30M. Sources: https://globenewswire.com/news-release/2025/10/07/3162540/0/en/furtherai-announces-25m-series-a.html , https://www.pymnts.com/artificial-intelligence-2/2025/furtherai-raises-25-million-for-ai-workspace-purpose-built-for-insurance-industry/"
+   },
+   {
+    "where": "competition[0].how_to_beat ('They lead with triage, pricing or data ingestion')",
+    "problem": "Overstated for Artificial Labs. market.json describes it as an 'Algorithmic underwriting platform and Contract Builder digital contract/placement tool', a London-market contract-building product with the largest disclosed AI-native raise in its category ($72.5M). BluePond.AI also leads with reinsurance contract documents, not triage.",
+    "fix": "Change to: 'Most lead with triage, pricing or data ingestion. The exceptions are Artificial Labs (Contract Builder, London digital contracts) and BluePond.AI (reinsurance contract documents), which are the nearest wording rivals.' Differentiate against them on clause-level comparison with LMA/IUA standards, endorsement drafting, and the multi-party workspace."
+   },
+   {
+    "where": "why_first[1], s8 'Logged pain' bullet, Pain tile and data.source",
+    "problem": "Two of the headline pain quotes ('Clauses drift year to year without anyone noticing', 'Wording ambiguities only surface after a big loss, which leads to disputes') come from workflows.json reinsurance_capital step 6 ('Binding, contract wording and booking'). They describe reinsurance treaties, not the specialty/E&S direct wordings that are the stated entry point. The direct-insurance quotes are from underwriting_pc step 6 (brokers comparing quotes and wordings) and step 7 (forms and endorsements from hundreds of templates), plus product_pricing step 4 ('Ambiguous wording shows up years later as coverage litigation'). The slide implies they all describe the entry product.",
+    "fix": "Attribute each quote: '(reinsurance treaties)' for the drift and post-loss ambiguity quotes, '(specialty/commercial underwriting)' for the template and broker-comparison quotes. Add product_pricing step 4's 'Ambiguous wording shows up years later as coverage litigation' as the direct-insurance version. Alternatively, acknowledge that the logged pain is strongest for treaties, which supports moving treaty wordings earlier in stage 1. Optional supporting evidence: the IUA expects 'policy wordings ... and AI' to become key differentiators as the London market softens into 2027 (https://www.insurancebusinessmag.com/uk/news/breaking-news/iua-expects-wordings-and-ai-clauses-to-take-centre-stage-as-london-market-softens-in-2027-599409.aspx)."
+   },
+   {
+    "where": "s5 on_slide ('now 80% of AmLaw 100'), s5 speaker note, s5 data.source",
+    "problem": "Not supported and inconsistently reported. Sacra puts Harvey at 50% of the Am Law 100. Crypto Briefing says '80% of top US law firms', a different population. Neither is a Harvey disclosure. ARR '>$400M' also comes from press reports (Crypto Briefing), while Sacra estimated $300M in May 2026. The $15.5B valuation is confirmed by Harvey's own blog ($550M round co-led by Diffusion and Lightspeed). Some outlets say $15.6B, and DefiLlama dates the round to Aug 2026, not Sep. The source is cited as 'Harvey playbook provided to this task', which is not one of the data files.",
+    "fix": "Change the bullet to: 'Sold top-down: elite logos first; reportedly half or more of the AmLaw 100.' Change the ARR to 'reportedly >$400M ARR (press reports; Sacra est. ~$300M in May 2026)'. Keep '$15.5B (Aug/Sep 2026, $550M round)'. Cite https://www.harvey.ai/blog/harvey-raises-dollar550m-at-a-dollar155b-valuation-to-help-legal-teams-own-their-intelligence , https://sacra.com/c/harvey/ , https://cryptobriefing.com/harvey-legal-ai-16b-valuation-funding/"
+   },
+   {
+    "where": "crowding_map verdict field, s6 row-label colours",
+    "problem": "The verdicts don't follow a consistent rule. Reinsurance placement (44% AI-native) and MGA/bordereaux (16%) are 'open'. Injury (18%), subrogation (27%) and core (6%) are 'contested'. Reinsurance placement is more AI-penetrated than every row called 'contested'.",
+    "fix": "State a rule and apply it. One option: crowded = share at least 70% or at least 13 AI-natives; contested = share 25-69% or incumbent-dominated core; open = share under 25% and fewer than 6 AI-natives. Under that rule, reinsurance placement becomes 'contested', MGA stays 'open', injury becomes 'open (services-led)' or stays 'contested' with the incumbent note, and core is 'incumbent'. Print the rule in the s6 footnote."
+   },
+   {
+    "where": "crowding_map row 'Core policy, billing and claims systems', s6 last row",
+    "problem": "The label is wider than the data. The category_ids are only pc_core_suites (6) and regional_midmarket_core (79), both policy-administration cores. Billing (billing_payments_disbursements: 57 vendors, 0 AI-native), claims systems (claims_systems_fnol_intake: 56, 5 AI-native) and composable cores (29, 1) are left out. Also, 2 of the 4 counted AI-natives are acquired: Artivatic.ai by RenewBuy, Mavera by Verisk.",
+    "fix": "Either rename to 'Core policy administration systems (85 vendors, 4 of 69 focused AI-native, 6%)', or add the three categories. The combined figures are 227 vendors, 10 of 162 focused AI-native (6%), which matches takeaways[2]'s 6% of 196 core and billing vendors."
+   },
+   {
+    "where": "crowding_map example_rivals (claims doc AI, claims litigation), roadmap stage 2 competitors",
+    "problem": "Wrong placements and wrong status. (a) omni:us has status 'acquired', parent adesso SE, but appears as a standalone rival. (b) Five Sigma is in claims_systems_fnol_intake, not claims_decision_document_ai. (c) Sprout.ai is in no atlas category list; it appears only in workflows (claims triage). (d) Harvey is not listed for claims litigation anywhere. Workflows claims_pc step 7 lists CLARA Analytics, Gradient AI, Charlee.ai, Wolters Kluwer LegalVIEW BillAnalyzer, LexisNexis CounselLink+ and Thomson Reuters CoCounsel. (e) Gallagher appears in the files only as a parent company, with no AI product cited. (f) Capitola's atlas focus is commercial broker placement and Tailshift's is casualty portfolio analytics, so neither fits the row label's 'wordings'.",
+    "fix": "Write 'omni:us (adesso)', or swap in Adaptional or Avallon from top_ai_native. Replace Five Sigma and Sprout.ai with Strala or Adaptional, or label them 'claims systems/triage (workflows.json)'. In the litigation row, replace Harvey with 'Gradient AI' or 'LexisNexis CounselLink+'. Drop Gallagher, or mark it 'in-house, unverified'. Relabel the reinsurance placement job as 'Placing reinsurance deals (submissions, pricing, binding)' and note BluePond.AI as the one contract-document player."
+   },
+   {
+    "where": "s7 visual badge ('1/1: most reinsurance treaties renew on January 1'), entry_point.one_liner, s7 speaker note ('most renew on January 1')",
+    "problem": "Overstated. workflows.json lines_of_business[Reinsurance] says 'Renewals bunch at set dates (1/1, 4/1, 6/1, 7/1)'. 1/1 is the biggest date (Europe, much of the US and London), but Japan renews at 4/1, Florida at 6/1 and Australia/NZ and parts of the US at 7/1.",
+    "fix": "Change to '1/1 is the largest reinsurance renewal date (others: 4/1 Japan, 6/1 Florida, 7/1)'. In the note, change to 'the biggest wave of treaties renews on January 1'."
+   },
+   {
+    "where": "s2 visual (stacked bar of one premium dollar) and data.premium_dollar",
+    "problem": "The arithmetic doesn't fit one dollar. Claims plus handling at 70-80 cents (an author estimate, workflows claims_pc summary) plus expense ratio at 25-30% (workflows data_it summary) adds up to 95-110 cents. A stacked bar 'of one premium dollar' with those segments overflows or misleads.",
+    "fix": "Show the combined ratio: 'Claims + handling ~70-80c, operating and acquisition costs ~25-30c, total ~95-110c. Underwriting profit is thin or negative, so insurers also rely on investment income.' Label both figures as estimates from workflows.json and draw the bar against a 100c line."
+   },
+   {
+    "where": "s3 data.lines_of_business 'judgement_on_long_text' ratings with source 'workflows.json lines_of_business'",
+    "problem": "The low/medium/high 'long-contract judgement' ratings do not appear in workflows.json. Only the 10 line names, what each covers and how workflows differ are sourced. Citing the file as the source of the ratings is unsupported.",
+    "fix": "Change the source line to 'Lines: workflows.json lines_of_business; judgement ratings: author's assessment'. Optionally add one evidence phrase per 'high' row from how_workflows_differ, e.g. Specialty: 'a lead underwriter sets terms and others take shares ... MRC slips via Whitespace or PPL'."
+   },
+   {
+    "where": "why_first[3], s8 'Low regulatory risk' bullet, s8 speaker note",
+    "problem": "Overstated. The NAIC Model AI Bulletin covers insurers' AI systems used to make or support decisions across 'regulated insurance practices', which include product and form development and underwriting, not only consumer-facing decisions. Carriers still have to put a wording tool through their AI governance programme and vendor and model-risk review (PRA/Lloyd's outsourcing and model-risk expectations; DORA for EU carriers). 'Low regulatory risk' reads as 'unregulated'.",
+    "fix": "Reword to: 'Lower regulatory exposure than pricing or claims AI. It drafts for professionals and makes no automated consumer decisions, so it avoids the high-risk tiers (EU AI Act life/health pricing, unfair-claims rules). It still has to pass carriers' AI-governance (NAIC bulletin programmes) and third-party/model-risk reviews.'"
+   },
+   {
+    "where": "risks[4], s6 footnote, s11 footer ('half of profiles low confidence')",
+    "problem": "The caveat is incomplete. market.json's note says 1,081 of the 2,364 companies (46%) are 'listed-only with inferred category', meaning never profiled. About half of the 1,283 profiles are low confidence on top of that. So '0 AI-native' in small categories (specialty n=4 focused) may be a coverage gap rather than white space. Separately, takeaways[3] states 88% for claims docs and broker copilots on an all-vendor basis, which conflicts with the deck's 96%/100% (focused basis). A reader who cross-checks will see 88% attached to a different job.",
+    "fix": "Footer: '2,364 vendors mapped; 1,081 (46%) listed-only with inferred category; about half of 1,283 profiles low confidence; $0 = undisclosed. Shares are among focused vendors.' Add one line on s6: 'Small categories (e.g. specialty, 4 focused vendors) may be under-covered.'"
+   },
+   {
+    "where": "roadmap stage 1 moat_built / stage 2 product (integrations), competition lists",
+    "problem": "Missing London-market infrastructure that the workflows file itself names. lines_of_business[Specialty, E&S & London market].typical_core_vendors lists hyperexponential, Whitespace, Novidea, Sapiens and Velonetic. Velonetic runs the Lloyd's/IUA processing and Blueprint Two digital contract data (the Core Data Record), which any contract-certainty product must integrate with. It appears nowhere. hyperexponential (specialty pricing) is also absent from the competitor/partner lists.",
+    "fix": "Add Velonetic (Blueprint Two / Core Data Record) as a must-have stage-1/2 integration next to Whitespace and PPL. Add hyperexponential to the stage-3 competitor/partner list for wording-to-pricing analytics. Cite workflows.json lines_of_business[4].typical_core_vendors."
+   }
+  ]
+ },
+ "reader": {
+  "issues": [
+   {
+    "where": "Whole deck: the word 'agent'",
+    "problem": "'Agent' means three different things. On s2 it is a person who sells insurance. On s9 'Lloyd's managing agent' is a firm that runs syndicates. On s1, s5 and s9 'agents/agentic' means AI software. A novice will read s9 'agents run commercial insurance work' as human salespeople taking over.",
+    "fix": "Keep 'agent' for human sellers only. Always write 'AI agents (software that does multi-step tasks)'. Replace 'Agentic' on s1 with 'AI that does the work'. Rename 'Lloyd's managing agent' to 'Lloyd's syndicate manager'."
+   },
+   {
+    "where": "Whole deck: carrier / insurer / insurance company",
+    "problem": "The deck uses three names for the same thing and switches between them from slide to slide. The reader will wonder if a carrier and an insurer are different players.",
+    "fix": "Use 'insurer' everywhere. On s2, write once: 'Insurer (also called carrier)'."
+   },
+   {
+    "where": "Whole deck: the word 'claim'",
+    "problem": "'Claim' is never defined, but s1, s2, s4, s6 and s9 all depend on it.",
+    "fix": "Add to s2: 'Claim: customer's request for payment after a loss.'"
+   },
+   {
+    "where": "Whole deck: numbers on s6 and s8 disagree",
+    "problem": "The s6 chart shows submission intake as 15 AI-native out of 36 vendors (42%), but the bullet says '15 of 17', and the s8 tile says 88%. Claims documents are 27 of 50 (54%) on the s6 chart but 96% on s8. A careful reader will think the numbers are wrong.",
+    "fix": "Use one base everywhere. Either show counts only (intake 15 AI-native vs specialty 0), or label the percentages 'share of vendors focused only on this job' and show that same base on the s6 chart."
+   },
+   {
+    "where": "Whole deck: undefined acronyms",
+    "problem": "MGA, E&S, D&O, P&C, TPA, LMA, IUA, ARR, ROI, CUO/COO and AmLaw appear with no expansion, or only in speaker notes.",
+    "fix": "Expand each one on the slide where it first appears, and add a small glossary strip at the foot of slides 2-4."
+   },
+   {
+    "where": "s1_cover / title",
+    "problem": "'Policy wording', 'the claim' and 'the form' are all unknown terms. The reader cannot tell that the claim and the form are the alternatives being rejected.",
+    "fix": "Retitle: 'Insurance's Harvey should start with the policy's contract text, where AI startups have not crowded in'."
+   },
+   {
+    "where": "s1_cover / Harvey",
+    "problem": "Harvey is never explained on the cover. It is only explained on s5, four slides later.",
+    "fix": "Add a subtitle: 'Harvey: AI assistant used by top law firms.'"
+   },
+   {
+    "where": "s1_cover / takeaway and bullet 2",
+    "problem": "'Specialty' and 'renewal wordings' are used before s3 explains them. 'Wording Desk' is a product name with no meaning attached.",
+    "fix": "Bullet 2: 'Start: an AI tool that checks what changed in a policy's text when it renews each year, for insurers of big, unusual risks (ships, cyber).'"
+   },
+   {
+    "where": "s1_cover / bullet 3",
+    "problem": "'Forms' is unclear. Which forms?",
+    "fix": "'Why: AI startups already crowd application forms and claims, not contract text.'"
+   },
+   {
+    "where": "s1_cover / bullets 4-5",
+    "problem": "Broker, insurer, reinsurer, claims and commercial insurance are four or five unknown terms on the first slide. The reader stalls before the insurance explainer has started.",
+    "fix": "Bullet 4: 'Next: one shared contract text for every company involved (explained next).' Bullet 5: 'End: AI workspace for all business insurance.'"
+   },
+   {
+    "where": "s2_money_flow / bullet 2",
+    "problem": "'Places the cover' is jargon. 'Cover' is British usage, and the difference between a broker and an agent is not given.",
+    "fix": "'Broker (works for the buyer) or agent (sells for an insurer) arranges the policy and is paid commission. Cover = insurance protection.'"
+   },
+   {
+    "where": "s2_money_flow / bullet 3",
+    "problem": "'Takes the risk' is vague.",
+    "fix": "'Insurer: promises to pay if the loss happens.'"
+   },
+   {
+    "where": "s2_money_flow / bullet 4",
+    "problem": "MGA is not expanded, and 'writes policies' is jargon.",
+    "fix": "'MGA (managing general agent): firm allowed to price and sell policies for an insurer.'"
+   },
+   {
+    "where": "s2_money_flow / bullet 6 and visual",
+    "problem": "Claims cost 70-80 cents and running costs 25-30 cents, which adds up to 95-110 cents per dollar. The reader will ask how insurers make money. A stacked bar of one dollar also cannot hold more than 100 cents.",
+    "fix": "Add: 'Together about 100 cents, so profit is thin; insurers also earn by investing premiums.' Draw the bar to about 100 with a thin profit sliver. Drop the term 'expense ratio' or define it as 'running costs as a share of premium'."
+   },
+   {
+    "where": "s2_money_flow / speaker note, last line",
+    "problem": "Jump from 'claims are the biggest cost' to 'insurers buy on measurable savings'. The link (thin margins) is left out.",
+    "fix": "'With only a few cents left over, insurers buy software that saves measurable money.'"
+   },
+   {
+    "where": "s2_money_flow / data players",
+    "problem": "If TPA and 'delegated authority' appear on the slide, they are unexplained.",
+    "fix": "'TPA: outside firm hired to handle claims.' Remove 'delegated authority' or say 'acts for the insurer'."
+   },
+   {
+    "where": "s3_divisions / bullets",
+    "problem": "The takeaway defines 'line of business', but the slide itself never does, so 'Personal lines' and 'Commercial lines' are opaque.",
+    "fix": "Add a first bullet: 'Line of business = a division by what is insured.'"
+   },
+   {
+    "where": "s3_divisions / bullet 2",
+    "problem": "'Liability' is unknown.",
+    "fix": "'Liability: paying when you are blamed for harming others.'"
+   },
+   {
+    "where": "s3_divisions / bullets 3-4",
+    "problem": "'Specialty/E&S/London' packs three unknowns into one label. E&S is not expanded, D&O is undefined, 'hard-to-place' is jargon, and 'London' is not explained until s7.",
+    "fix": "Bullet 3: 'Specialty: big, unusual risks (ships, energy, cyber) that most insurers won't take.' Bullet 4: 'E&S (excess & surplus): US market for risks standard insurers decline.' Add: 'D&O: covers company directors when sued.' Move the Lloyd's definition here from s7: 'Lloyd's of London: marketplace where investor groups share big risks.'"
+   },
+   {
+    "where": "s3_divisions / bullet 5",
+    "problem": "'Group benefits' and 'annuity' (in the visual table) are unknown.",
+    "fix": "'Group benefits: life and health cover employers buy for staff. Annuity: pays you an income for life.'"
+   },
+   {
+    "where": "s3_divisions / bullet 6",
+    "problem": "'Treaty covers a whole book': 'book' is jargon.",
+    "fix": "'Treaty: one contract covering all of an insurer's policies of one type.'"
+   },
+   {
+    "where": "s3_divisions / visual",
+    "problem": "The 'long-contract judgement' column has no stated purpose, so the reader doesn't see why the rating matters. The slide also lists 6 bullets while the table has 10 rows, which makes the two hard to match.",
+    "fix": "Rename the column 'How much of the job is reading long custom contracts (Harvey's kind of work)'. Add a bullet: 'Most contract-heavy: specialty and reinsurance.' Make the bullet labels match the table groups."
+   },
+   {
+    "where": "s3_divisions / visual P&C label",
+    "problem": "'Casualty' is an odd word for a novice.",
+    "fix": "'P&C (property & casualty): insuring things and legal blame.'"
+   },
+   {
+    "where": "s3_divisions / speaker note",
+    "problem": "'Syndicates' is undefined.",
+    "fix": "'Syndicate: group of investors backing policies together.'"
+   },
+   {
+    "where": "s4_value_chain / bullets vs title",
+    "problem": "The title promises nine steps, but the bullets merge them into five or six (step 2 and step 3 share a bullet, as do steps 7-9). The reader cannot count to nine.",
+    "fix": "Number the bullets 1-9 to match the chevron, or say 'see the nine steps below' and keep the bullets for the highlights only."
+   },
+   {
+    "where": "s4_value_chain / bullet 2",
+    "problem": "'Choose risks' uses 'risk' as a countable noun, which is insurance jargon.",
+    "fix": "'Risk: here, the person or business being insured.'"
+   },
+   {
+    "where": "s4_value_chain / bullet 4",
+    "problem": "'Value' and 'recover' are jargon in this context.",
+    "fix": "'Claims: check the policy covers it, investigate, decide the payout, pay, get money back from whoever caused the loss, catch fraud.'"
+   },
+   {
+    "where": "s4_value_chain / bullet 5",
+    "problem": "'Capital' and 'compliance' are vague.",
+    "fix": "'Capital: money held back to pay big losses.'"
+   },
+   {
+    "where": "s4_value_chain / step 4 label and highlight",
+    "problem": "Step 4 is called 'Policy issuance & servicing', which does not sound lawyer-like, yet it is shaded as lawyer-like and bullet 6 calls it 'wording'. The reader cannot connect them.",
+    "fix": "Rename step 4 to 'Policy wording, issuance & changes'."
+   },
+   {
+    "where": "s4_value_chain / visual roles",
+    "problem": "'Adjuster/examiner' and 'reserving actuary' are unknown.",
+    "fix": "'Adjuster: assesses a claim and its payout. Reserves: money set aside for unpaid claims.'"
+   },
+   {
+    "where": "s4_value_chain / speaker note",
+    "problem": "'In our world that is the key buyer decision' is ambiguous. Are underwriters the buyers, or is this the customer's decision?",
+    "fix": "'Underwriters' decisions drive the insurer's profit; they are our main users.' Put the 40%-admin figure on the slide as a bullet."
+   },
+   {
+    "where": "s5_harvey / bullet 1",
+    "problem": "The slide never says what Harvey is. 'BigLaw' and 'Allen & Overy' mean nothing to a novice.",
+    "fix": "'Harvey: AI assistant for lawyers. Started 2022 with junior lawyers at Allen & Overy, a top London law firm.'"
+   },
+   {
+    "where": "s5_harvey / bullet 2",
+    "problem": "Five product names (Assistant, Vault, Workflows, Shared Spaces, Agents) with no meaning. It takes more than 10 seconds to decode.",
+    "fix": "'Ladder: chat helper -> bulk document review -> ready-made task flows -> shared rooms with clients -> AI doing tasks itself.'"
+   },
+   {
+    "where": "s5_harvey / bullet 3",
+    "problem": "'Top-down', 'elite logos' and 'AmLaw 100' are jargon.",
+    "fix": "'Sold to famous firms' leaders first; now used by 80% of the 100 largest US law firms (AmLaw 100).'"
+   },
+   {
+    "where": "s5_harvey / bullet 4",
+    "problem": "ARR is glossed only as 'annual revenue', and 'valuation' with no context.",
+    "fix": "'ARR: yearly subscription revenue.'"
+   },
+   {
+    "where": "s5_harvey / bullet 5",
+    "problem": "'Moat', 'workflow' and 'licensed content' are business jargon, and 'not the model' is unclear.",
+    "fix": "'What stops rivals: it is built into lawyers' daily tools and has paid access to legal databases, not its own AI engine.' 'Moat: what stops rivals copying you.'"
+   },
+   {
+    "where": "s5_harvey / bullet 6",
+    "problem": "'Associate' has not been defined. Bullet 1 says 'junior lawyers'.",
+    "fix": "'Lesson: find insurance's junior lawyer (the expert who reads and drafts) and the document they live in.'"
+   },
+   {
+    "where": "s5_harvey / side box",
+    "problem": "'Per-seat $1,000+' has no unit, and 'core systems' is undefined.",
+    "fix": "'$1,000+ per user per month is unlikely.' 'Core systems: insurer's main policy and claims software.'"
+   },
+   {
+    "where": "s6_crowding / title",
+    "problem": "'Intake' and 'thin' are unclear.",
+    "fix": "'AI startups already crowd claims, broker help and quote-request reading; specialty and reinsurance have almost none.'"
+   },
+   {
+    "where": "s6_crowding / bullet 1",
+    "problem": "'AI-native' is undefined.",
+    "fix": "'AI-native: company built around AI from day one.'"
+   },
+   {
+    "where": "s6_crowding / bullet 2",
+    "problem": "'Copilots' is jargon.",
+    "fix": "'Copilot: AI assistant working alongside a person.'"
+   },
+   {
+    "where": "s6_crowding / bullets 3-4",
+    "problem": "'Submission' is defined in bullet 4 but used in bullet 3. 'Focused vendors' is undefined, and the '17' does not appear anywhere on the chart.",
+    "fix": "Swap bullets 3 and 4. Use the chart's own numbers, or define 'focused: sells only this'."
+   },
+   {
+    "where": "s6_crowding / bullet 5",
+    "problem": "'Reinsurance admin' and 'placement' are jargon.",
+    "fix": "'Placement: finding reinsurers to take the risk. Admin: tracking treaty payments and paperwork.'"
+   },
+   {
+    "where": "s6_crowding / bullet 6",
+    "problem": "'Directional' and 'low-confidence' are jargon.",
+    "fix": "'Counts are rough: about half the company profiles are uncertain.'"
+   },
+   {
+    "where": "s6_crowding / chart rows",
+    "problem": "'MGA bordereaux checks' (a French word nobody knows), 'Underwriting workbench' and 'Core policy & claims systems' are opaque labels.",
+    "fix": "Rename them to 'Checking MGAs' monthly policy reports', 'Underwriter's all-in-one screen' and 'Insurers' main software'."
+   },
+   {
+    "where": "s6_crowding / verdict colours",
+    "problem": "The verdict rule is unclear. MGA reports (47 vendors, 5 AI-native) are 'open' but core systems (85 vendors, 4 AI-native) are 'contested', and the difference between crowded and contested is never stated.",
+    "fix": "Add a legend with the rule (for example 'crowded: 13+ AI-natives; contested: many established vendors; open: few of either'). Sort rows by verdict, since core systems currently sits last, out of order."
+   },
+   {
+    "where": "s6_crowding / 'We start here' star",
+    "problem": "The star sits on 'specialty platforms', but the product is a wording tool. No 'wording' row exists, and the speaker note admits that wording tools (Verisk Mozart, FurtherAI) exist elsewhere. A reader may feel misled.",
+    "fix": "Add a footnote on the slide: 'No wording-tool category in the data; a few exist (Verisk Mozart, FurtherAI).'"
+   },
+   {
+    "where": "s6_crowding / speaker note",
+    "problem": "Applied Systems and Cytora are unexplained names.",
+    "fix": "'Applied Systems, a big broker-software firm, bought Cytora, the leader.'"
+   },
+   {
+    "where": "s7_entry / bullet 1",
+    "problem": "'Wording teams' and 'broker technical teams' are unknown roles. The buyer (head of underwriting) appears only in the speaker note.",
+    "fix": "'Users: people who draft and check policy text at insurers and brokers. Buyer: head of underwriting.'"
+   },
+   {
+    "where": "s7_entry / bullets 2-3",
+    "problem": "'Line:' as a label is easy to forget, and 'syndicates' is undefined. The Lloyd's definition also comes too late (London was first used on s3).",
+    "fix": "Change 'Line:' to 'Insurance type:'. Move the Lloyd's definition to s3."
+   },
+   {
+    "where": "s7_entry / bullet 4",
+    "problem": "'Standard clauses': whose standard?",
+    "fix": "'...and to market-standard clauses (shared templates from London trade bodies).'"
+   },
+   {
+    "where": "s7_entry / bullet 5",
+    "problem": "'Endorsement' was defined on s4 as a mid-term change, but here it means the fix to a renewal text, so the meaning shifts.",
+    "fix": "'Drafts the amendment text (endorsement) for a human to approve.'"
+   },
+   {
+    "where": "s7_entry / bullet 6",
+    "problem": "'1/1' is cryptic. Only the visual badge explains it.",
+    "fix": "'First add-on: reinsurance contracts (treaties), most of which renew on 1 January.'"
+   },
+   {
+    "where": "s7_entry / visual",
+    "problem": "'LMA', 'IUA' and 'audit log' are unexplained.",
+    "fix": "'LMA/IUA: London insurer trade bodies that publish standard clauses. Audit log: record of who approved what.'"
+   },
+   {
+    "where": "s7_entry / missing step",
+    "problem": "There is no picture of how the work is done today, so the reader cannot judge the value.",
+    "fix": "Add one 'Today:' line taken from the workflow research (for example, a manual line-by-line comparison)."
+   },
+   {
+    "where": "s8_why_first / bullet 2",
+    "problem": "'Logged pain', 'clauses drift' and 'ambiguities surface after big losses' are jargon-heavy and take a while to parse.",
+    "fix": "'Known problem: small wording changes slip in yearly unnoticed; unclear text causes fights after a big claim.'"
+   },
+   {
+    "where": "s8_why_first / tile 3",
+    "problem": "It compares percentages (88%, 96%) against a count (0 vendors), which mixes units. It also conflicts with the s6 chart.",
+    "fix": "Use counts on both sides: 'Intake 15 AI-natives, claims docs 27, specialty 0, reinsurance admin 0.'"
+   },
+   {
+    "where": "s8_why_first / bullet 4",
+    "problem": "It doesn't say why consumer decisions mean regulatory risk.",
+    "fix": "'Regulators police AI that decides for consumers; we only draft for experts.'"
+   },
+   {
+    "where": "s8_why_first / bullet 5",
+    "problem": "'Copies peers' is vague. This bullet also contradicts s11 ('London specialty is no AmLaw 100').",
+    "fix": "'London firms follow each other's tool choices, like top US law firms.' Reconcile the wording with s11."
+   },
+   {
+    "where": "s8_why_first / layout",
+    "problem": "The title names three reasons, the visual has four tiles, and the slide has six bullets. They don't match.",
+    "fix": "Fold the regulation and 'day one' bullets into one 'Easy to start' line. Make the title say 'four reasons'."
+   },
+   {
+    "where": "s8_why_first / bullet 6",
+    "problem": "'Works day one on documents customers already hold': the point (no outside data needed) is implied, not stated.",
+    "fix": "'No outside data needed: uses customers' own documents.'"
+   },
+   {
+    "where": "s9_roadmap / bullet 2",
+    "problem": "'Claims share one wording' is odd (claims is a team, not a party), and 'share' is vague.",
+    "fix": "'Brokers, insurers, reinsurers and claims teams work on the same contract text online.'"
+   },
+   {
+    "where": "s9_roadmap / bullet 3",
+    "problem": "'Agents' clashes with the human insurance agents of s2. The jump from specialty to all commercial insurance is unexplained.",
+    "fix": "'AI agents run multi-step work across all business insurance (far bigger than specialty).'"
+   },
+   {
+    "where": "s9_roadmap / bullet 4",
+    "problem": "'Clause library', 'network' and 'clause-to-loss data' are jargon.",
+    "fix": "'What stops rivals: our clause collection, then more companies on the platform, then data on which clauses led to claims.'"
+   },
+   {
+    "where": "s9_roadmap / bullet 5",
+    "problem": "'Programme', 'ROI' and 'file' are jargon.",
+    "fix": "'Charge per contract, not per user; show money saved on each one.'"
+   },
+   {
+    "where": "s9_roadmap / visual",
+    "problem": "The cards include a 'Main rivals' row, but there is no data for it. The data also uses 'core-system write-back' and 'CUO/COO'.",
+    "fix": "Fill rivals from s10, or drop the row. 'Write-back: AI updates insurer's main software directly.' 'CUO: chief underwriting officer.'"
+   },
+   {
+    "where": "s10_competition / bullets",
+    "problem": "The title says rivals change by stage, but the bullets group them by type, so the reader can't see the progression. More than 20 unexplained company names take far longer than 10 seconds.",
+    "fix": "Rewrite by stage: 'Stage 1: small AI startups + Microsoft Copilot. Stage 2: big brokers' own AI. Stage 3: insurers' main software vendors, data giants, AI labs.' Keep two names per stage, each with a two-word description."
+   },
+   {
+    "where": "s10_competition / jargon",
+    "problem": "'Incumbents', 'horizontal AI' and 'frontier labs' are undefined.",
+    "fix": "'Incumbents: software insurers already use. Horizontal AI: general AI, not insurance-specific. Frontier labs: OpenAI, Anthropic, Google.'"
+   },
+   {
+    "where": "s10_competition / bullet 4",
+    "problem": "AIG, Hiscox, Aon and Marsh are unknown names.",
+    "fix": "'AIG, Hiscox: large insurers; Aon, Marsh: largest brokers.'"
+   },
+   {
+    "where": "s10_competition / Harvey listed",
+    "problem": "Harvey suddenly appears as a rival with no reason given.",
+    "fix": "Add: 'Harvey could stretch from legal into insurance contracts.'"
+   },
+   {
+    "where": "s10_competition / bullet 5",
+    "problem": "'Neutrality': neutral to what?",
+    "fix": "'Neutral: works with every insurer's systems, owned by none.'"
+   },
+   {
+    "where": "s10_competition / visual",
+    "problem": "The grid has 3 rows, but the slide lists 4 rival types (in-house builds are missing from the grid).",
+    "fix": "Add a fourth row: 'In-house builds'."
+   },
+   {
+    "where": "s11_risks / title",
+    "problem": "'Shared workflow, not a feature' is product jargon.",
+    "fix": "'It works only if many companies use it together, not as a one-off tool.'"
+   },
+   {
+    "where": "s11_risks / bullet 2",
+    "problem": "'Seat base' is jargon, and the bullet contradicts s8's AmLaw comparison.",
+    "fix": "'Risk: few potential users; London copies peers like top law firms but is much smaller.'"
+   },
+   {
+    "where": "s11_risks / bullet 6",
+    "problem": "'Clause-to-outcome data' is undefined here.",
+    "fix": "'Customers let us learn which clauses led to claims and disputes.'"
+   },
+   {
+    "where": "s11_risks / visual",
+    "problem": "The visual has 5 risks and 6 must-be-trues, but the bullets have 3 and 3. The footer explains '$0 funding', which never appears anywhere in the deck.",
+    "fix": "Make the counts match. Drop the '$0 funding' footnote or show where it applies."
+   },
+   {
+    "where": "s11_risks / data 'Trust' risk",
+    "problem": "'One missed exclusion; recommend, cite, log, never decide' is cryptic.",
+    "fix": "'If AI misses an exclusion, a claim fight follows; so AI suggests, a human decides.'"
+   }
+  ]
+ }
+}
