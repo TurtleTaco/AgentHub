@@ -47,6 +47,8 @@ def stage_group(stage, ctype, status):
         return "Public"
     if "division" in s or "subsidiary" in s or "corporate" in s or ctype in ("big_tech_division", "subsidiary"):
         return "Corporate / division"
+    if "pre-a" in s:
+        return "Seed"
     if "pre-seed" in s or "preseed" in s or "pre seed" in s or "angel" in s or re.search(r"\bseed\b", s):
         return "Seed"
     m = re.search(r"series\s*([a-z])", s)
@@ -65,8 +67,8 @@ def stage_group(stage, ctype, status):
         return "Bootstrapped"
     if "grant" in s or "state" in s or "government" in s or "university" in s or ctype == "research_institute":
         return "Grant / state / research"
-    if "angel" in s:
-        return "Seed"
+    if s.startswith("private") or "family-owned" in s or "pe-backed" in s or "non-profit" in s:
+        return "Private (undisclosed)"
     return "Unknown"
 
 
