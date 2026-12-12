@@ -1,0 +1,3975 @@
+{
+ "facets": [
+  {
+   "id": "domain",
+   "label": "Application domain",
+   "question": "Where, and for whom, are the company's robots or autonomy put to work?",
+   "nodes": [
+    {
+     "id": "d-gen",
+     "label": "General-purpose / cross-domain",
+     "definition": "Products not tied to one sector: general robots and robot brains, multi-industry field autonomy, horizontal suppliers and services to the robot industry, research platforms and ecosystem builders.",
+     "children": [
+      {
+       "id": "d-gen-robots",
+       "label": "General-purpose robots",
+       "definition": "Humanoids and mobile manipulators sold as open-ended labor across at least three unrelated sectors, or explicitly positioned as general-purpose. Also tag each sector with a named deployment. A company with no stated use gets no domain tag, not this node.",
+       "examples": [
+        "Figure AI",
+        "AgiBot / Zhiyuan Robotics (智元机器人)",
+        "NEURA Robotics",
+        "Sanctuary AI",
+        "EngineAI (众擎机器人)"
+       ]
+      },
+      {
+       "id": "d-gen-brains",
+       "label": "Any-robot AI brains",
+       "definition": "Robot foundation models sold across bodies and sectors.",
+       "examples": [
+        "Physical Intelligence",
+        "Skild AI",
+        "Generalist AI",
+        "Google DeepMind (Gemini Robotics)",
+        "NVIDIA (Isaac GR00T / Cosmos)"
+       ]
+      },
+      {
+       "id": "d-gen-multi",
+       "label": "Multi-industry field autonomy",
+       "definition": "One field robot, drone or autonomy stack sold into three or more unrelated outdoor or industrial verticals (mining, construction, energy, defense, farms), including general survey and mapping drones.",
+       "examples": [
+        "Field AI",
+        "Applied Intuition",
+        "Avular",
+        "Emesent",
+        "Wingtra"
+       ]
+      },
+      {
+       "id": "d-gen-suppliers",
+       "label": "Parts & component suppliers",
+       "definition": "Hardware sold to other robot makers: reducers, screws, motors, joints, hands, grippers, sensors, chips and batteries.",
+       "examples": [
+        "Harmonic Drive Systems",
+        "Infineon Technologies",
+        "Hesai Group",
+        "Inspire Robots (因时机器人)",
+        "maxon"
+       ]
+      },
+      {
+       "id": "d-gen-tooling",
+       "label": "Data & software suppliers",
+       "definition": "Data, simulation, evaluation and developer software sold to robot makers and model labs for building and training robots.",
+       "examples": [
+        "Scale AI (Physical AI Data Engine)",
+        "Foxglove",
+        "Lightwheel (光轮智能)",
+        "eProsima",
+        "Coop"
+       ]
+      },
+      {
+       "id": "d-gen-native",
+       "label": "Services for robot fleets",
+       "definition": "Services bought by whoever runs robots, in any sector: field maintenance, charging, insurance, financing, fleet monitoring, remote assistance, identity and payments. Grows with the installed base.",
+       "examples": [
+        "Mantle Machines",
+        "Koop Technologies",
+        "WiBotic",
+        "InOrbit",
+        "Formant"
+       ]
+      },
+      {
+       "id": "d-gen-research",
+       "label": "Research, education & developers",
+       "definition": "Platforms and open stacks sold mainly to universities, labs, robot-learning developers and makers.",
+       "examples": [
+        "Clearpath Robotics / OTTO Motors",
+        "Hello Robot",
+        "Hugging Face (LeRobot)",
+        "PAL Robotics",
+        "Trossen Robotics"
+       ]
+      },
+      {
+       "id": "d-gen-ecosystem",
+       "label": "Ecosystem builders & investors",
+       "definition": "Government innovation centers, consortia, research institutes and strategic or financial investors that shape the industry rather than sell a product.",
+       "examples": [
+        "Beijing Humanoid Robot Innovation Center / X-Humanoid (北京人形机器人创新中心)",
+        "Noetra",
+        "SoftBank Group",
+        "SAIC Motor",
+        "RAI Institute (Robotics and AI Institute)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-mfg",
+     "label": "Manufacturing",
+     "definition": "Robots and AI inside plants that make physical goods, including food processing and packing. Children are split by the industry served.",
+     "children": [
+      {
+       "id": "d-mfg-general",
+       "label": "Cross-industry factory automation",
+       "definition": "Arms, cobots, tending and palletizing cells, and factory-floor AI sold to any manufacturer, including small and high-mix shops, rather than to one industry.",
+       "examples": [
+        "FANUC",
+        "Universal Robots",
+        "Formic",
+        "RobCo",
+        "Standard Bots"
+       ]
+      },
+      {
+       "id": "d-mfg-auto",
+       "label": "Automotive & battery plants",
+       "definition": "Car, EV and battery lines, the first large proving ground for humanoids.",
+       "examples": [
+        "BMW Group",
+        "UBTech Robotics (优必选)",
+        "Mind Robotics",
+        "CATL",
+        "Changan Automobile (Changan Tianshu Intelligent Robot)"
+       ]
+      },
+      {
+       "id": "d-mfg-electronics",
+       "label": "Electronics & AI-hardware assembly",
+       "definition": "Electronics, semiconductor, circuit-board, control-cabinet, server and data-center hardware assembly and test.",
+       "examples": [
+        "Foxconn (Hon Hai)",
+        "Bright Machines",
+        "Intrinsic (Google)",
+        "MicroFactory",
+        "Zhifeng Chuangyuan (智蜂创元)"
+       ]
+      },
+      {
+       "id": "d-mfg-metal",
+       "label": "Fabrication & machining",
+       "definition": "Making metal and composite parts: welding, CNC machining, sheet forming, grinding, sanding, painting and industrial 3D printing.",
+       "examples": [
+        "Path Robotics",
+        "Novarc Technologies",
+        "GrayMatter Robotics",
+        "Machina Labs",
+        "Caracol"
+       ]
+      },
+      {
+       "id": "d-mfg-aero",
+       "label": "Aerospace, defense & shipbuilding",
+       "definition": "Production of aircraft parts, defense hardware, wire harnesses, ships, steel and heavy structures.",
+       "examples": [
+        "Hadrian",
+        "Divergent Technologies",
+        "Nidus",
+        "Persona AI",
+        "NeoAcro Robotics"
+       ]
+      },
+      {
+       "id": "d-mfg-food",
+       "label": "Food processing & packing",
+       "definition": "Meat, poultry and fish processing, meal assembly, food and beverage packaging, and produce packhouses.",
+       "examples": [
+        "Chef Robotics",
+        "JBT Marel",
+        "BAADER",
+        "Mayekawa (MYCOM)",
+        "Lyro Robotics"
+       ]
+      },
+      {
+       "id": "d-mfg-textile",
+       "label": "Textiles, apparel & laundries",
+       "definition": "Sewing, weaving and fabric inspection, plus sorting and folding linen in industrial laundries.",
+       "examples": [
+        "SoftWear Automation",
+        "Sewbo",
+        "Unspun",
+        "Smartex",
+        "sewts"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-log",
+     "label": "Logistics & warehousing",
+     "definition": "Storing, moving, sorting and shipping goods inside warehouses, parcel hubs, factory intralogistics, yards, ports and airports. Public roads belong to Transport.",
+     "children": [
+      {
+       "id": "d-log-picking",
+       "label": "Piece picking & packing",
+       "definition": "Picking individual items from totes or shelves and packing orders.",
+       "examples": [
+        "Covariant",
+        "Berkshire Grey",
+        "Nomagic",
+        "RightHand Robotics",
+        "OSARO"
+       ]
+      },
+      {
+       "id": "d-log-storage",
+       "label": "Automated storage & micro-fulfillment",
+       "definition": "Storage grids and shuttle or climbing-robot systems inside a dedicated storage structure, and robotic dark stores.",
+       "examples": [
+        "AutoStore",
+        "Exotec",
+        "Hai Robotics",
+        "Fabric",
+        "Mytra"
+       ]
+      },
+      {
+       "id": "d-log-amr",
+       "label": "Goods-to-person & cart AMRs",
+       "definition": "Mobile robots that roam an ordinary floor moving shelves, totes and carts, or that walk pickers through orders.",
+       "examples": [
+        "Locus Robotics",
+        "Geek+ (Geekplus)",
+        "Quicktron",
+        "Syrius Robotics",
+        "ForwardX Robotics"
+       ]
+      },
+      {
+       "id": "d-log-forklift",
+       "label": "Autonomous forklifts & pallet movers",
+       "definition": "Driverless forklifts, pallet jacks and tuggers that move pallets and heavy loads.",
+       "examples": [
+        "Vecna Robotics",
+        "Seegrid",
+        "Third Wave Automation",
+        "Agilox",
+        "Gideon (Gideon Brothers)"
+       ]
+      },
+      {
+       "id": "d-log-unload",
+       "label": "Truck unloading & palletizing",
+       "definition": "Handling cases and boxes: loading and unloading trailers and containers, and building or breaking down mixed-case pallets.",
+       "examples": [
+        "Pickle Robot",
+        "Dexterity",
+        "Boston Dynamics (Stretch)",
+        "Jacobi Robotics",
+        "XYZ Robotics"
+       ]
+      },
+      {
+       "id": "d-log-sort",
+       "label": "Parcel sorting & induction",
+       "definition": "Singulating, inducting and sorting parcels in hubs.",
+       "examples": [
+        "Ambi Robotics",
+        "Plus One Robotics",
+        "Dorabot",
+        "Fizyr",
+        "Unbox Robotics"
+       ]
+      },
+      {
+       "id": "d-log-inventory",
+       "label": "Inventory scanning",
+       "definition": "Drones and scanning robots that count stock and build live warehouse twins.",
+       "examples": [
+        "Corvus Robotics",
+        "Gather AI",
+        "Dexory",
+        "Verity",
+        "Vimaan"
+       ]
+      },
+      {
+       "id": "d-log-yards",
+       "label": "Yards, ports & airports",
+       "definition": "Terminal tractors, yard trucks, container movers and airport baggage handling on private sites.",
+       "examples": [
+        "Outrider",
+        "Westwell (西井科技)",
+        "Fernride",
+        "TractEasy",
+        "Azalea Robotics"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-trn",
+     "label": "Transport & mobility",
+     "definition": "Moving people and goods on public roads and rail, by air and by sea, plus servicing those vehicles.",
+     "children": [
+      {
+       "id": "d-trn-robotaxi",
+       "label": "Robotaxis & shuttles",
+       "definition": "Driverless ride-hailing, shuttles, buses, pod transit, and the platforms and operators that run them.",
+       "examples": [
+        "Baidu Apollo Go (Luobo Kuaipao)",
+        "Pony.ai",
+        "WeRide",
+        "Zoox (Amazon)",
+        "May Mobility"
+       ]
+      },
+      {
+       "id": "d-trn-cars",
+       "label": "Privately owned cars",
+       "definition": "Driver assistance up to self-driving (ADAS to L4) in cars people own.",
+       "examples": [
+        "Momenta",
+        "Mobileye",
+        "Horizon Robotics",
+        "Yinwang Intelligent Technology (Huawei Qiankun ADS)",
+        "Tensor (formerly AutoX)"
+       ]
+      },
+      {
+       "id": "d-trn-freight",
+       "label": "Freight trucking & rail",
+       "definition": "Long-haul, hub-to-hub, middle-mile and rail freight.",
+       "examples": [
+        "Aurora Innovation",
+        "Kodiak AI (formerly Kodiak Robotics)",
+        "Gatik",
+        "Inceptio Technology",
+        "Parallel Systems"
+       ]
+      },
+      {
+       "id": "d-trn-lastmile",
+       "label": "Last-mile ground delivery",
+       "definition": "Sidewalk robots and small driverless road vans that deliver to homes and stores.",
+       "examples": [
+        "Starship Technologies",
+        "Coco Robotics",
+        "Neolix (新石器)",
+        "Zelos (九识智能)",
+        "Nuro"
+       ]
+      },
+      {
+       "id": "d-trn-drone",
+       "label": "Small-parcel drone delivery",
+       "definition": "Drones carrying parcels, food and medical samples, roughly under 25 kg payload. Heavier cargo goes to the next node.",
+       "examples": [
+        "Zipline",
+        "Wing (Alphabet)",
+        "Matternet",
+        "Manna",
+        "Flytrex"
+       ]
+      },
+      {
+       "id": "d-trn-aviation",
+       "label": "Air cargo & self-flying aircraft",
+       "definition": "Heavy cargo UAVs and VTOLs, autopilots for existing aircraft and helicopters, and self-flying air taxis.",
+       "examples": [
+        "Wisk Aero",
+        "Merlin Labs",
+        "Reliable Robotics",
+        "Dronamics",
+        "Elroy Air"
+       ]
+      },
+      {
+       "id": "d-trn-shipping",
+       "label": "Commercial shipping & boats",
+       "definition": "Navigation autonomy for merchant, work and leisure vessels.",
+       "examples": [
+        "Orca AI",
+        "Avikus (HD Hyundai)",
+        "Sea Machines Robotics",
+        "Robosys Automation",
+        "Marine AI"
+       ]
+      },
+      {
+       "id": "d-trn-vehicle-svc",
+       "label": "Vehicle & aircraft servicing",
+       "definition": "Robots that charge, inspect or service cars, trucks and aircraft, including engine and airframe maintenance (MRO). Becomes a robot-native service once fleets are driverless.",
+       "examples": [
+        "Rocsys",
+        "EVAR (Samsung C-Lab spin-off)",
+        "UVeye",
+        "RoboTire",
+        "Rodeo Robotics"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-ag",
+     "label": "Agriculture & forestry",
+     "definition": "Farms, farmed animals and forests, split by growing environment. Field crops, the largest group, are split by task.",
+     "children": [
+      {
+       "id": "d-ag-field",
+       "label": "Field-crop machinery",
+       "definition": "Open-field arable and vegetable farming: autonomous tractors and tool carriers, seeding, tillage, harvest autonomy, spray drones, scouting and rock picking.",
+       "examples": [
+        "John Deere (incl. Blue River Technology)",
+        "AgXeed",
+        "Agrointelli",
+        "DJI Agriculture",
+        "SwarmFarm Robotics"
+       ]
+      },
+      {
+       "id": "d-ag-weeding",
+       "label": "Field-crop weeding & spraying",
+       "definition": "Robots and smart implements that weed or treat individual plants in open fields by laser, mechanical tools or spot-spraying.",
+       "examples": [
+        "Carbon Robotics",
+        "Ecorobotix",
+        "Naïo Technologies",
+        "FarmWise",
+        "Verdant Robotics"
+       ]
+      },
+      {
+       "id": "d-ag-specialty",
+       "label": "Orchards, vineyards & open-field berries",
+       "definition": "Tree, vine and open-field soft-fruit crops: orchard autonomy, fruit picking and canopy care.",
+       "examples": [
+        "Bonsai Robotics",
+        "GUSS Automation (John Deere)",
+        "Tevel Aerobotics Technologies",
+        "Advanced Farm",
+        "Saga Robotics"
+       ]
+      },
+      {
+       "id": "d-ag-indoor",
+       "label": "Greenhouses & vertical farms",
+       "definition": "Protected cropping (greenhouses, polytunnels, vertical farms) and mushroom farms. The growing environment decides, not the crop, so tabletop strawberries go here.",
+       "examples": [
+        "AGRIST",
+        "Four Growers",
+        "Plenty",
+        "4AG Robotics (formerly TechBrew)",
+        "Dogtooth Technologies"
+       ]
+      },
+      {
+       "id": "d-ag-livestock",
+       "label": "Livestock, dairy, poultry & insects",
+       "definition": "Milking, feeding, herding, barn and poultry-house robots, and automated insect farms.",
+       "examples": [
+        "Lely",
+        "DeLaval",
+        "Halter",
+        "Faromatics",
+        "Entocycle"
+       ]
+      },
+      {
+       "id": "d-ag-aqua",
+       "label": "Aquaculture & fisheries",
+       "definition": "Fish-farm and on-vessel fish-handling robots. Sparse.",
+       "examples": [
+        "Remora Robotics",
+        "Shinkei Systems"
+       ]
+      },
+      {
+       "id": "d-ag-pollination",
+       "label": "Bees & pollination",
+       "definition": "Robotic pollination and robotic beehives. Emerging.",
+       "examples": [
+        "Beewise",
+        "Arugga AI Farming",
+        "BloomX",
+        "Polybee"
+       ]
+      },
+      {
+       "id": "d-ag-forestry",
+       "label": "Forestry & reforestation",
+       "definition": "Tree planting and ecosystem restoration by drone, plus logging-machine automation.",
+       "examples": [
+        "Mast Reforestation (formerly DroneSeed)",
+        "Flash Forest",
+        "AirSeed Technologies",
+        "Dendra Systems",
+        "Kodama"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-bld",
+     "label": "Construction & mining",
+     "definition": "Building new structures and energy sites, and moving or extracting earth and rock.",
+     "children": [
+      {
+       "id": "d-bld-earthmoving",
+       "label": "Earthmoving & heavy equipment",
+       "definition": "Autonomy and remote operation for excavators, dozers, rollers and pile drivers.",
+       "examples": [
+        "Built Robotics",
+        "Bedrock Robotics",
+        "Gravis Robotics",
+        "Teleo",
+        "AIM Intelligent Machines"
+       ]
+      },
+      {
+       "id": "d-bld-layout",
+       "label": "Layout, survey & site capture",
+       "definition": "Printing layouts on floors, staking, and drone or robot scans of jobsite progress. General mapping drones sold across sectors go to d-gen-multi.",
+       "examples": [
+        "Dusty Robotics",
+        "HP SitePrint (HP Inc.)",
+        "Civ Robotics",
+        "DroneDeploy",
+        "SkyMul"
+       ]
+      },
+      {
+       "id": "d-bld-trades",
+       "label": "On-site trades & finishing",
+       "definition": "Drilling, drywall, painting, rebar, bricklaying and lifting on live jobsites.",
+       "examples": [
+        "Hilti (Jaibot)",
+        "Canvas",
+        "Okibo",
+        "Monumental",
+        "Toggle"
+       ]
+      },
+      {
+       "id": "d-bld-printing",
+       "label": "3D printing & offsite prefab",
+       "definition": "Printed structures, and robotic microfactories that prefabricate building components.",
+       "examples": [
+        "ICON",
+        "COBOD",
+        "Apis Cor",
+        "Promise Robotics",
+        "AUAR (Automated Architecture)"
+       ]
+      },
+      {
+       "id": "d-bld-energy",
+       "label": "Solar, grid & data-center build-out",
+       "definition": "Robots that install utility-scale solar, string transmission lines and build data centers. Fast-growing niche.",
+       "examples": [
+        "AES Corporation (Maximo)",
+        "Charge Robotics",
+        "Terabase Energy",
+        "Infravision",
+        "Cosmic Robotics"
+       ]
+      },
+      {
+       "id": "d-bld-surface",
+       "label": "Surface mines & quarries",
+       "definition": "Autonomous haul trucks and fleets in open pits and quarries.",
+       "examples": [
+        "Caterpillar (MineStar Command / autonomy)",
+        "Komatsu (FrontRunner AHS)",
+        "EACON Mining Technology",
+        "Pronto",
+        "Steer"
+       ]
+      },
+      {
+       "id": "d-bld-underground",
+       "label": "Underground mining & tunneling",
+       "definition": "Underground loaders, trucks, rock breaking and tunnel boring.",
+       "examples": [
+        "Sandvik (AutoMine)",
+        "Normet",
+        "ARLYX Technologies",
+        "EarthGrid",
+        "Exyn Technologies"
+       ]
+      },
+      {
+       "id": "d-bld-exploration",
+       "label": "Drilling & blasting",
+       "definition": "Exploration and production drill automation, and blasthole measuring and charging. Sparse.",
+       "examples": [
+        "Durin",
+        "Orica",
+        "Hexagon (Mining division)",
+        "Epiroc",
+        "CiDi"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-en",
+     "label": "Energy, utilities & infrastructure",
+     "definition": "Inspecting, operating and maintaining physical assets that already exist. A company that both builds and maintains assets also gets the matching Construction tag.",
+     "children": [
+      {
+       "id": "d-en-plants",
+       "label": "Oil, gas & process plants",
+       "definition": "Refineries and chemical, power and process plants, including their tanks, boilers, vessels and pipelines.",
+       "examples": [
+        "ANYbotics",
+        "Taurob",
+        "Square Robot",
+        "Gecko Robotics",
+        "Invert Robotics"
+       ]
+      },
+      {
+       "id": "d-en-grid",
+       "label": "Power grid & utilities",
+       "definition": "Transmission and distribution lines, substations and gas mains.",
+       "examples": [
+        "Sharper Shape",
+        "Arkion (formerly Skyqraft)",
+        "FulcrumAir",
+        "ULC Technologies (ULC Robotics)",
+        "Voltair"
+       ]
+      },
+      {
+       "id": "d-en-wind",
+       "label": "Wind turbines",
+       "definition": "Blade inspection, repair and maintenance.",
+       "examples": [
+        "Aerones",
+        "BladeBUG",
+        "Clobotics",
+        "SkySpecs",
+        "Perceptual Robotics"
+       ]
+      },
+      {
+       "id": "d-en-solar",
+       "label": "Solar farm upkeep",
+       "definition": "Panel cleaning, vegetation control and inspection at operating solar farms.",
+       "examples": [
+        "Ecoppia",
+        "Renu Robotics",
+        "Raptor Maps",
+        "Swap Robotics",
+        "Vitirover"
+       ]
+      },
+      {
+       "id": "d-en-water",
+       "label": "Water, sewers & dams",
+       "definition": "Municipal water and wastewater: potable tanks, water mains, sewers, manholes and dams. Industrial tanks belong to plants.",
+       "examples": [
+        "Deep Trekker",
+        "Genrobotics",
+        "Planys Technologies"
+       ]
+      },
+      {
+       "id": "d-en-civil",
+       "label": "Rail, bridges & public infrastructure",
+       "definition": "Railways, bridges, roads, sidewalks and ports. Sparse.",
+       "examples": [
+        "Next Generation Robotics",
+        "Daxbot",
+        "HiBot"
+       ]
+      },
+      {
+       "id": "d-en-nuclear",
+       "label": "Nuclear & hazardous sites",
+       "definition": "Sites with radiation, explosive or toxic conditions.",
+       "examples": [
+        "Salem Robotics",
+        "Diakont",
+        "Brokk",
+        "Flyability"
+       ]
+      },
+      {
+       "id": "d-en-datacenter",
+       "label": "Data centers",
+       "definition": "Robots that patch fiber, swap drives and maintain hardware in AI data centers. New and filling quickly.",
+       "examples": [
+        "Nines",
+        "Watney",
+        "Proprio Robotics",
+        "Boost Robotics",
+        "Darwin Robotics"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-hl",
+     "label": "Healthcare",
+     "definition": "Clinical procedures, rehabilitation, hospital operations and care.",
+     "children": [
+      {
+       "id": "d-hl-surgery",
+       "label": "General & orthopedic surgery",
+       "definition": "Soft-tissue surgical robots (laparoscopic, multi-port, single-port) and joint or spine robots.",
+       "examples": [
+        "Intuitive Surgical",
+        "CMR Surgical",
+        "Medtronic (Hugo RAS / Stealth AXiS / Mazor)",
+        "Stryker (Mako)",
+        "Moon Surgical"
+       ]
+      },
+      {
+       "id": "d-hl-micro",
+       "label": "Micro, eye & neurosurgery",
+       "definition": "Microsurgery, eye surgery and brain procedures, including BCI implantation robots and brain microrobots.",
+       "examples": [
+        "Medical Microinstruments (MMI)",
+        "ForSight Robotics",
+        "Horizon Surgical Systems",
+        "Neuralink",
+        "Robeauté"
+       ]
+      },
+      {
+       "id": "d-hl-interventional",
+       "label": "Catheter & endoluminal procedures",
+       "definition": "Flexible robots that travel through vessels or natural openings: catheters, guidewires, bronchoscopes and endoluminal surgery.",
+       "examples": [
+        "Noah Medical",
+        "Robocath",
+        "Remedy Robotics",
+        "EndoQuest Robotics",
+        "Nanoflex Robotics"
+       ]
+      },
+      {
+       "id": "d-hl-dental",
+       "label": "Dental & specialty procedures",
+       "definition": "Dental implants and root canals, plus hair-transplant, ENT, cochlear, prostate and needle-insertion robots.",
+       "examples": [
+        "Neocis",
+        "Perceptive",
+        "Yakebot",
+        "PROCEPT BioRobotics",
+        "XACT Robotics"
+       ]
+      },
+      {
+       "id": "d-hl-diagnostics",
+       "label": "Diagnostics & incision-free therapy",
+       "definition": "Robotic ultrasound, blood draw, capsule endoscopy and skin exams, plus radiosurgery, histotripsy and focused-ultrasound therapy on any organ.",
+       "examples": [
+        "Vitestro",
+        "Dopl Technologies",
+        "HistoSonics",
+        "AnX Robotica",
+        "Accuray (CyberKnife)"
+       ]
+      },
+      {
+       "id": "d-hl-rehab",
+       "label": "Rehab, prosthetics & mobility aids",
+       "definition": "Medical exoskeletons, gait and hand rehab robots, bionic limbs, BCI-driven rehab and smart wheelchairs.",
+       "examples": [
+        "Ekso Bionics",
+        "Cyberdyne",
+        "Lifeward (formerly ReWalk Robotics)",
+        "Open Bionics",
+        "Hoobox Robotics"
+       ]
+      },
+      {
+       "id": "d-hl-hospital",
+       "label": "Hospital operations & pharmacy",
+       "definition": "Delivery inside hospitals, patient transfer and nursing assistance, disinfection, sterile processing and pharmacy automation.",
+       "examples": [
+        "Diligent Robotics",
+        "Aethon (ST Engineering Aethon)",
+        "BD (Becton, Dickinson) - pharmacy automation",
+        "Xenex Disinfection Services",
+        "Able Innovations"
+       ]
+      },
+      {
+       "id": "d-hl-eldercare",
+       "label": "Eldercare & assisted living",
+       "definition": "Companion, monitoring and assistive robots designed around older adults' needs, at home or in care facilities. General family companions go to d-hm-companion.",
+       "examples": [
+        "Intuition Robotics",
+        "Hyodol",
+        "Andromeda Robotics",
+        "Intelligent System Co. (PARO)",
+        "Tombot"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-sci",
+     "label": "Science & lab automation",
+     "definition": "Robotic and self-driving labs that run experiments or make biologic products.",
+     "children": [
+      {
+       "id": "d-sci-bio",
+       "label": "Biology & drug discovery",
+       "definition": "Automated wet labs that test cells, tissues and proteins to generate biology data for drug R&D.",
+       "examples": [
+        "Recursion Pharmaceuticals",
+        "Vivodyne",
+        "Medra",
+        "Arctoris",
+        "Adaptyv Bio"
+       ]
+      },
+      {
+       "id": "d-sci-chem",
+       "label": "Chemistry & materials discovery",
+       "definition": "Self-driving labs that make and test molecules, including drug candidates, and materials.",
+       "examples": [
+        "Periodic Labs",
+        "Lila Sciences",
+        "Radical AI",
+        "Chemify",
+        "XtalPi (晶泰科技)"
+       ]
+      },
+      {
+       "id": "d-sci-biomfg",
+       "label": "Cell therapy & biomanufacturing",
+       "definition": "Automated GMP production of cell therapies and drugs.",
+       "examples": [
+        "Cellares",
+        "Cellular Origins",
+        "Ori Biotech",
+        "Multiply Labs",
+        "Mytos"
+       ]
+      },
+      {
+       "id": "d-sci-general",
+       "label": "General & cloud labs",
+       "definition": "General lab automation hardware and remotely operated cloud labs serving many sciences.",
+       "examples": [
+        "Opentrons",
+        "Tecan",
+        "Emerald Cloud Lab",
+        "Automata",
+        "Ginkgo Bioworks (Ginkgo Automation)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-hm",
+     "label": "Home & consumer",
+     "definition": "Robots that households and individuals buy.",
+     "children": [
+      {
+       "id": "d-hm-floor",
+       "label": "Floor & window cleaning",
+       "definition": "Robot vacuums, mops and window cleaners.",
+       "examples": [
+        "iRobot",
+        "Roborock",
+        "Ecovacs Robotics",
+        "Narwal",
+        "Matic Robots"
+       ]
+      },
+      {
+       "id": "d-hm-yard",
+       "label": "Lawn, yard & pool",
+       "definition": "Robotic mowers, multi-tool yard robots and pool cleaners.",
+       "examples": [
+        "Husqvarna",
+        "Mammotion",
+        "Segway-Ninebot (Navimow)",
+        "Beatbot",
+        "Yarbo"
+       ]
+      },
+      {
+       "id": "d-hm-chores",
+       "label": "Household chores & home humanoids",
+       "definition": "General home helpers for laundry, tidying, storage and open-ended chores, including motorized storage furniture.",
+       "examples": [
+        "1X Technologies",
+        "Sunday Robotics",
+        "Weave Robotics",
+        "The Bot Company",
+        "Bumblebee Spaces"
+       ]
+      },
+      {
+       "id": "d-hm-companion",
+       "label": "Companions & robot pets",
+       "definition": "Social and emotional robots for families.",
+       "examples": [
+        "Groove X",
+        "Sony (aibo)",
+        "Familiar Machines & Magic",
+        "KEYi Tech (Loona)",
+        "Casio (Moflin)"
+       ]
+      },
+      {
+       "id": "d-hm-edu",
+       "label": "Education, toys & hobby",
+       "definition": "STEM kits, coding robots, toys and desktop arms for schools and consumers. University and lab buyers go to d-gen-research.",
+       "examples": [
+        "Makeblock",
+        "Sphero",
+        "Miko",
+        "Robosen Robotics",
+        "Elephant Robotics"
+       ]
+      },
+      {
+       "id": "d-hm-kitchen",
+       "label": "Home cooking",
+       "definition": "Countertop and built-in cooking robots. Sparse.",
+       "examples": [
+        "Moley Robotics",
+        "Posha"
+       ]
+      },
+      {
+       "id": "d-hm-wearable",
+       "label": "Consumer exoskeletons",
+       "definition": "Lightweight powered wearables for everyday walking and hiking. Emerging.",
+       "examples": [
+        "Hypershell",
+        "Skip (Alphabet X spin-out)",
+        "Reudyn",
+        "Dephy",
+        "Roam Robotics"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-svc",
+     "label": "Commercial services & retail",
+     "definition": "Customer-facing businesses and commercial premises: restaurants, hotels, stores, offices, grounds and personal services.",
+     "children": [
+      {
+       "id": "d-svc-kitchen",
+       "label": "Restaurant kitchens",
+       "definition": "Frying, grilling, bowl assembly and dishwashing in commercial kitchens.",
+       "examples": [
+        "Miso Robotics",
+        "Hyphen",
+        "Nala Robotics",
+        "Aniai",
+        "Armstrong Robotics"
+       ]
+      },
+      {
+       "id": "d-svc-kiosk",
+       "label": "Food & drink kiosks",
+       "definition": "Self-contained robotic coffee, smoothie, pizza and meal kiosks.",
+       "examples": [
+        "Blendid",
+        "Artly Coffee",
+        "Botrista",
+        "Yo-Kai Express",
+        "PizzaForno"
+       ]
+      },
+      {
+       "id": "d-svc-hospitality",
+       "label": "Hotels & indoor delivery",
+       "definition": "Table service, room service, delivery inside commercial buildings and housekeeping.",
+       "examples": [
+        "Bear Robotics",
+        "PUDU Robotics (普渡机器人)",
+        "KEENON Robotics",
+        "Relay Robotics (formerly Savioke)",
+        "Vibe Robotics"
+       ]
+      },
+      {
+       "id": "d-svc-retail",
+       "label": "Retail stores",
+       "definition": "Shelf scanning, restocking and in-store picking.",
+       "examples": [
+        "Simbe Robotics",
+        "Badger Technologies",
+        "Zippedi",
+        "Telexistence",
+        "Theseus Robotics"
+       ]
+      },
+      {
+       "id": "d-svc-cleaning",
+       "label": "Commercial cleaning & facades",
+       "definition": "Floor scrubbers, restroom robots and window or facade robots.",
+       "examples": [
+        "Avidbots",
+        "Brain Corp",
+        "Gausium",
+        "Somatic",
+        "Skyline Robotics"
+       ]
+      },
+      {
+       "id": "d-svc-security",
+       "label": "Private security & patrol",
+       "definition": "Ground and aerial robots that patrol and monitor private property and campuses. Police and other public buyers go to d-def-response.",
+       "examples": [
+        "Knightscope",
+        "Cobalt AI (formerly Cobalt Robotics)",
+        "Ascento",
+        "Asylon Robotics",
+        "Sunflower Labs"
+       ]
+      },
+      {
+       "id": "d-svc-grounds",
+       "label": "Grounds & property upkeep",
+       "definition": "Commercial mowing, lot sweeping and pavement marking.",
+       "examples": [
+        "Scythe Robotics",
+        "Electric Sheep Robotics",
+        "FireFly Automatix",
+        "Viabot",
+        "10Lines"
+       ]
+      },
+      {
+       "id": "d-svc-experience",
+       "label": "Wellness, entertainment & telepresence",
+       "definition": "Massage robots, entertainment characters and avatar or telepresence robots.",
+       "examples": [
+        "Aescape",
+        "Self.io",
+        "Engineered Arts",
+        "Disney Research",
+        "avatarin"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-def",
+     "label": "Defense & public safety",
+     "definition": "Militaries, security forces and emergency responders. Only uncrewed or autonomous product lines count. Counter-drone systems are in scope whatever their mechanism; conventional missiles, rocket motors and general air-defense weapons are not.",
+     "children": [
+      {
+       "id": "d-def-strike",
+       "label": "Strike drones & loitering munitions",
+       "definition": "One-way attack, FPV and loitering munitions, and reusable bomber and recon-strike drones.",
+       "examples": [
+        "AeroVironment",
+        "STM",
+        "WB Group",
+        "Fire Point",
+        "Aerorozvidka"
+       ]
+      },
+      {
+       "id": "d-def-cca",
+       "label": "Combat & large military drones",
+       "definition": "Collaborative combat aircraft (loyal wingmen), stealth UCAVs and medium-altitude long-endurance (MALE) armed or surveillance drones.",
+       "examples": [
+        "Kratos Defense & Security Solutions",
+        "General Atomics Aeronautical Systems (GA-ASI)",
+        "Boeing (MQ-28 Ghost Bat program)",
+        "Baykar",
+        "Turkish Aerospace (TAI)"
+       ]
+      },
+      {
+       "id": "d-def-isr",
+       "label": "Small reconnaissance drones",
+       "definition": "Small tactical drones for intelligence, surveillance and reconnaissance.",
+       "examples": [
+        "Skydio",
+        "Tekever",
+        "Ukrspecsystems",
+        "Teledyne FLIR",
+        "Skyeton"
+       ]
+      },
+      {
+       "id": "d-def-cuas",
+       "label": "Counter-drone & electronic warfare",
+       "definition": "Detecting, jamming, locating and intercepting hostile drones, swarms and radio emitters.",
+       "examples": [
+        "Epirus",
+        "DroneShield",
+        "Alpine Eagle",
+        "Wild Hornets",
+        "Greypoint Industries"
+       ]
+      },
+      {
+       "id": "d-def-ground",
+       "label": "Ground robots & soldier systems",
+       "definition": "Uncrewed ground vehicles, autonomy kits for military vehicles, and soldier-worn systems such as exoskeletons.",
+       "examples": [
+        "Milrem Robotics",
+        "Overland AI",
+        "DevDroid",
+        "ARX Robotics",
+        "Edgerun"
+       ]
+      },
+      {
+       "id": "d-def-naval",
+       "label": "Naval surface & undersea drones",
+       "definition": "Armed and patrol surface vessels, underwater vehicles and mine countermeasures. Dual-use makers also get the matching ocean tag.",
+       "examples": [
+        "Saronic Technologies",
+        "HavocAI (Havoc)",
+        "Vatn Systems",
+        "Blue Water Autonomy",
+        "Exail Technologies"
+       ]
+      },
+      {
+       "id": "d-def-demining",
+       "label": "Demining & explosive clearance",
+       "definition": "Finding and clearing landmines. Sparse, high impact.",
+       "examples": [
+        "Dropla",
+        "Terra Industries"
+       ]
+      },
+      {
+       "id": "d-def-response",
+       "label": "Police, fire & emergency response",
+       "definition": "Public responders: drone-as-first-responder, police robots, firefighting and emergency drones.",
+       "examples": [
+        "BRINC",
+        "Flock Safety",
+        "Everdrone",
+        "FireDrone",
+        "Avy"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-fr",
+     "label": "Ocean & space",
+     "definition": "Frontier environments underwater and beyond Earth. Naval variants are also tagged under Defense.",
+     "children": [
+      {
+       "id": "d-fr-subsea",
+       "label": "Subsea inspection & repair",
+       "definition": "Resident AUVs and ROVs for offshore pipelines, cables and energy assets.",
+       "examples": [
+        "Eelume",
+        "Nauticus Robotics",
+        "Kongsberg Ferrotech",
+        "Hydromea",
+        "Saab (underwater & maritime autonomy)"
+       ]
+      },
+      {
+       "id": "d-fr-survey",
+       "label": "Ocean survey & data",
+       "definition": "Uncrewed vessels and AUVs that map the seabed and collect ocean data.",
+       "examples": [
+        "Saildrone",
+        "XOCEAN",
+        "Ocean Infinity",
+        "Terradepth",
+        "Apeiron Labs"
+       ]
+      },
+      {
+       "id": "d-fr-hull",
+       "label": "Hull cleaning & vessel upkeep",
+       "definition": "In-water hull cleaning and inspection of ships.",
+       "examples": [
+        "Hullbot",
+        "HullWiper",
+        "Shipshave",
+        "CRABI Robotics",
+        "Greensea IQ (incl. Armach Robotics / EverClean)"
+       ]
+      },
+      {
+       "id": "d-fr-orbit",
+       "label": "On-orbit servicing, transport & security",
+       "definition": "Docking, life extension, refueling, debris removal, orbital transfer and tugs, and inspection or interception in orbit.",
+       "examples": [
+        "Astroscale",
+        "Starfish Space",
+        "ClearSpace",
+        "D-Orbit",
+        "True Anomaly"
+       ]
+      },
+      {
+       "id": "d-fr-planetary",
+       "label": "Lunar & planetary surface",
+       "definition": "Landers, rovers and surface robots for the Moon and Mars.",
+       "examples": [
+        "Astrobotic Technology",
+        "Intuitive Machines",
+        "ispace",
+        "Lunar Outpost",
+        "Astrolab (Venturi Astrolab)"
+       ]
+      },
+      {
+       "id": "d-fr-inspace",
+       "label": "In-space manufacturing & assembly",
+       "definition": "Making products in microgravity and assembling structures in orbit.",
+       "examples": [
+        "Varda Space Industries",
+        "Space Forge",
+        "Rendezvous Robotics",
+        "ThinkOrbital",
+        "Outpost Technologies"
+       ]
+      },
+      {
+       "id": "d-fr-labor",
+       "label": "Orbital robotic labor",
+       "definition": "Robot arms and logistics robots doing work on and around space stations.",
+       "examples": [
+        "GITAI",
+        "MDA Space",
+        "Icarus Robotics",
+        "Arkisys"
+       ]
+      },
+      {
+       "id": "d-fr-resources",
+       "label": "Space resources & mining",
+       "definition": "Robotic harvesting of lunar and asteroid resources. Sparse.",
+       "examples": [
+        "Interlune",
+        "AstroForge",
+        "OffWorld",
+        "Turion Space"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "d-env",
+     "label": "Recycling & environment",
+     "definition": "Recovering materials from waste and protecting or restoring the natural environment.",
+     "children": [
+      {
+       "id": "d-env-sorting",
+       "label": "Recycling & waste sorting",
+       "definition": "AI vision and robots that sort waste and scrap, in plants or where it is thrown away (smart bins, reverse vending).",
+       "examples": [
+        "AMP (formerly AMP Robotics)",
+        "Greyparrot",
+        "Recycleye",
+        "Sortera Technologies",
+        "Bin-e"
+       ]
+      },
+      {
+       "id": "d-env-disassembly",
+       "label": "Disassembly & material recovery",
+       "definition": "Taking apart electronics and batteries, and recovering metals for reuse.",
+       "examples": [
+        "Apple (Daisy disassembly robot)",
+        "Circu Li-ion",
+        "Molg",
+        "R3 Robotics"
+       ]
+      },
+      {
+       "id": "d-env-cleanup",
+       "label": "Litter & waterway cleanup",
+       "definition": "Collecting litter in parks and floating trash in harbors and waterways.",
+       "examples": [
+        "Clearbot",
+        "RanMarine Technology",
+        "Angsa Robotics"
+       ]
+      },
+      {
+       "id": "d-env-remediation",
+       "label": "Carbon removal & land remediation",
+       "definition": "Biochar and carbon removal, soil and subsidence remediation. Sparse.",
+       "examples": [
+        "Applied Carbon",
+        "Terranova"
+       ]
+      },
+      {
+       "id": "d-env-pests",
+       "label": "Pest & vector control",
+       "definition": "Robots that kill or repel insects and pests without blanket chemicals, from mosquito-hunting drones to crop-pest vacuums. Sparse.",
+       "examples": [
+        "Tornyol",
+        "TRIC Robotics"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "layer",
+   "label": "Stack layer",
+   "question": "What does the company build in the physical-AI stack, from silicon at the bottom to services at the top?",
+   "nodes": [
+    {
+     "id": "l-chips",
+     "label": "Chips & compute",
+     "definition": "Processors that run perception, models and control, on the robot or off it.",
+     "children": [
+      {
+       "id": "l-chip-soc",
+       "label": "Robot main processors",
+       "definition": "Central SoCs and onboard computers for humanoids, AMRs and drones, including new chips designed for embodied-AI workloads.",
+       "examples": [
+        "NVIDIA (Isaac GR00T / Cosmos)",
+        "Qualcomm (Dragonwing Robotics / Arduino)",
+        "D-Robotics (地瓜机器人)",
+        "Xixuan Chuangzhi (曦选创智)",
+        "Weifan Intelligent"
+       ]
+      },
+      {
+       "id": "l-chip-driving",
+       "label": "Driving chips & controllers",
+       "definition": "Automotive SoCs and smart-driving domain controllers.",
+       "examples": [
+        "Mobileye",
+        "Horizon Robotics",
+        "Black Sesame Technologies",
+        "Desay SV",
+        "iMotion (Zhixing Technology)"
+       ]
+      },
+      {
+       "id": "l-chip-npu",
+       "label": "Edge AI accelerators",
+       "definition": "Low-power NPUs, inference chips and licensable processor IP.",
+       "examples": [
+        "Hailo",
+        "Axelera AI",
+        "DEEPX",
+        "SiMa.ai",
+        "Quadric"
+       ]
+      },
+      {
+       "id": "l-chip-control",
+       "label": "Motor-control & safety chips",
+       "definition": "Microcontrollers, motor drivers, analog and safety-logic chips for actuators and sensors.",
+       "examples": [
+        "Infineon Technologies",
+        "Texas Instruments",
+        "NXP Semiconductors",
+        "STMicroelectronics"
+       ]
+      },
+      {
+       "id": "l-chip-offboard",
+       "label": "Off-robot inference & links",
+       "definition": "Cloud or edge-server inference for robot models, and robot-to-datacenter connectivity. Sparse.",
+       "examples": [
+        "Dreamscale Labs",
+        "Serve Robotics - Physical AI Services"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-sensors",
+     "label": "Sensors",
+     "definition": "Hardware that lets robots see, range, feel and locate themselves.",
+     "children": [
+      {
+       "id": "l-sns-lidar",
+       "label": "Lidar",
+       "definition": "Mechanical, solid-state and FMCW lidar.",
+       "examples": [
+        "Hesai Group",
+        "Ouster",
+        "RoboSense",
+        "Livox",
+        "Aeva"
+       ]
+      },
+      {
+       "id": "l-sns-camera",
+       "label": "Cameras & 3D vision",
+       "definition": "Stereo, depth, time-of-flight and structured-light cameras, and edge-AI camera modules.",
+       "examples": [
+        "Orbbec",
+        "RealSense",
+        "Stereolabs",
+        "Luxonis",
+        "Photoneo"
+       ]
+      },
+      {
+       "id": "l-sns-radar",
+       "label": "Radar & ultrasonic",
+       "definition": "Radar, ultrasonic and terahertz ranging for safety and poor visibility.",
+       "examples": [
+        "Sonair",
+        "Inxpect",
+        "Teradar",
+        "sensmore"
+       ]
+      },
+      {
+       "id": "l-sns-tactile",
+       "label": "Tactile sensors & e-skin",
+       "definition": "Fingertip, visuotactile and skin-like sensors for pressure, shear and slip.",
+       "examples": [
+        "GelSight",
+        "PaXini Tech (帕西尼感知科技)",
+        "XELA Robotics",
+        "Touchlab",
+        "Tashan Technology (他山科技)"
+       ]
+      },
+      {
+       "id": "l-sns-force",
+       "label": "Force-torque sensors",
+       "definition": "Multi-axis wrist sensors and joint torque sensors.",
+       "examples": [
+        "ATI Industrial Automation (Novanta)",
+        "Bota Systems",
+        "AIDIN Robotics",
+        "Kunwei Technology",
+        "Robotous"
+       ]
+      },
+      {
+       "id": "l-sns-nav",
+       "label": "Positioning & inertial",
+       "definition": "GNSS, IMU and GPS-independent navigation hardware.",
+       "examples": [
+        "Advanced Navigation",
+        "Carnegie Robotics",
+        "Sine.Engineering"
+       ]
+      },
+      {
+       "id": "l-sns-novel",
+       "label": "New sensing types",
+       "definition": "Event cameras, programmable beam steering and other new modalities.",
+       "examples": [
+        "Prophesee",
+        "Lumotive",
+        "Lyte",
+        "6thSense"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-actuation",
+     "label": "Actuators, hands & power",
+     "definition": "Parts that make robots move and touch the world: drivetrain, joints, hands, grippers and batteries.",
+     "children": [
+      {
+       "id": "l-act-reducers",
+       "label": "Rotary reducers & bearings",
+       "definition": "Strain-wave, cycloidal and planetary reducers and precision bearings for rotary joints.",
+       "examples": [
+        "Harmonic Drive Systems",
+        "Nabtesco",
+        "Leaderdrive (Suzhou Leaderdrive / Lvdi Harmonic)",
+        "Spinea",
+        "Laifual Drive"
+       ]
+      },
+      {
+       "id": "l-act-screws",
+       "label": "Linear actuators & roller screws",
+       "definition": "Planetary roller screws, ball screws and linear actuator assemblies, a volume bottleneck for humanoid legs and arms.",
+       "examples": [
+        "Rollvis",
+        "Ewellix (Schaeffler group)",
+        "Schaeffler",
+        "THK",
+        "Wuzhou Xinchun"
+       ]
+      },
+      {
+       "id": "l-act-motors",
+       "label": "Motors & drives",
+       "definition": "Frameless, micro and servo motors and drives.",
+       "examples": [
+        "maxon",
+        "Kollmorgen (Regal Rexnord)",
+        "FAULHABER",
+        "Moons' Electric",
+        "Inovance Technology"
+       ]
+      },
+      {
+       "id": "l-act-joints",
+       "label": "Integrated joint modules",
+       "definition": "Motor, gearbox, encoder and driver sold as one actuator building block.",
+       "examples": [
+        "CubeMars (Sanrui Intelligent / T-Motor group)",
+        "MyActuator",
+        "Zeroerr",
+        "HEBI Robotics",
+        "Silica"
+       ]
+      },
+      {
+       "id": "l-act-novel",
+       "label": "Artificial muscles & novel actuators",
+       "definition": "Fluid muscles, variable-stiffness actuators and woven robot tissue.",
+       "examples": [
+        "Clone Robotics",
+        "Allonic",
+        "qbrobotics",
+        "Festo"
+       ]
+      },
+      {
+       "id": "l-act-power",
+       "label": "Batteries & power",
+       "definition": "Battery packs, wireless charging and power distribution for robots.",
+       "examples": [
+        "Grepow",
+        "CATL",
+        "WiBotic",
+        "SPITA Labs"
+       ]
+      },
+      {
+       "id": "l-hnd-dexterous",
+       "label": "Dexterous hands",
+       "definition": "High-DoF multi-finger robot hands, including hands that double as prosthetics.",
+       "examples": [
+        "Shadow Robot Company",
+        "Inspire Robots (因时机器人)",
+        "Linkerbot (灵心巧手)",
+        "Sharpa Robotics",
+        "PSYONIC"
+       ]
+      },
+      {
+       "id": "l-hnd-grippers",
+       "label": "Grippers & end-of-arm tooling",
+       "definition": "Electric, vacuum, pneumatic and soft grippers, tool changers and other arm tooling.",
+       "examples": [
+        "SCHUNK",
+        "Robotiq",
+        "OnRobot",
+        "Schmalz",
+        "Rochu (Beijing Soft Robot Tech)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-bodies",
+     "label": "Robot bodies",
+     "definition": "Complete general-purpose robot hardware (with onboard software), grouped by form factor.",
+     "children": [
+      {
+       "id": "l-bod-humanoid",
+       "label": "Bipedal humanoids",
+       "definition": "Humanoids that walk on two legs, from full-size work robots to small education and hobby bipeds.",
+       "examples": [
+        "Figure AI",
+        "Tesla (Optimus program)",
+        "Agility Robotics",
+        "Unitree Robotics (宇树科技)",
+        "UBTech Robotics (优必选)"
+       ]
+      },
+      {
+       "id": "l-bod-mobilemanip",
+       "label": "Wheeled & upper-body humanoids",
+       "definition": "Wheeled humanoids, mobile manipulators and torso-only or dual-arm humanoids that do not walk.",
+       "examples": [
+        "Galbot (银河通用)",
+        "Astribot (星尘智能)",
+        "Galaxea AI (星海图)",
+        "Hello Robot",
+        "Boardwalk Robotics"
+       ]
+      },
+      {
+       "id": "l-bod-legged",
+       "label": "Quadrupeds & wheel-legs",
+       "definition": "Four-legged and wheel-legged robots.",
+       "examples": [
+        "ANYbotics",
+        "Ghost Robotics",
+        "DEEP Robotics",
+        "RIVR (RIVR Technologies AG)",
+        "Weilan / Nanjing Weilan Intelligent (蔚蓝智能)"
+       ]
+      },
+      {
+       "id": "l-bod-arms",
+       "label": "Industrial arms & cobots",
+       "definition": "Fixed industrial and collaborative robot arms.",
+       "examples": [
+        "FANUC",
+        "KUKA",
+        "ABB Robotics",
+        "Universal Robots",
+        "Flexiv"
+       ]
+      },
+      {
+       "id": "l-bod-amr",
+       "label": "Industrial AMRs & forklifts",
+       "definition": "Mobile robots and autonomous forklifts that move goods in warehouses and factories.",
+       "examples": [
+        "Locus Robotics",
+        "Geek+ (Geekplus)",
+        "Vecna Robotics",
+        "Seegrid",
+        "idealworks"
+       ]
+      },
+      {
+       "id": "l-bod-service",
+       "label": "Service, delivery & home robots",
+       "definition": "Wheeled robots that clean, deliver, serve or patrol in public spaces and homes, from sidewalk couriers to robot vacuums, mowers and pool cleaners.",
+       "examples": [
+        "PUDU Robotics (普渡机器人)",
+        "Avidbots",
+        "Starship Technologies",
+        "Roborock",
+        "Knightscope"
+       ]
+      },
+      {
+       "id": "l-bod-wearable",
+       "label": "Exoskeletons & wearables",
+       "definition": "Powered exoskeletons, exosuits, prosthetic limbs and other robots worn by people, or by animals.",
+       "examples": [
+        "Ekso Bionics",
+        "German Bionic",
+        "Hypershell",
+        "Open Bionics",
+        "Halter"
+       ]
+      },
+      {
+       "id": "l-bod-social",
+       "label": "Social & expressive robots",
+       "definition": "Hardware built mainly for expression and interaction: faces, pets, companions.",
+       "examples": [
+        "Engineered Arts",
+        "Groove X",
+        "Sony (aibo)",
+        "Aling Dong Robotics (阿灵动机器人)",
+        "Realbotix"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-systems",
+     "label": "Robotic machines & workcells",
+     "definition": "Stationary or towed robotic systems built for one setting: cells, stations, lines, grids and implements.",
+     "children": [
+      {
+       "id": "l-bod-fixed",
+       "label": "Industrial workcells & machines",
+       "definition": "Welding, finishing, assembly and tending cells, food-processing lines, large-format and construction 3D printers, and EV-charging arms.",
+       "examples": [
+        "Path Robotics",
+        "Bright Machines",
+        "ICON",
+        "JBT Marel",
+        "Rocsys"
+       ]
+      },
+      {
+       "id": "l-sys-handling",
+       "label": "Storage & sorting systems",
+       "definition": "Storage grids, micro-fulfillment systems, picking and induction cells, and parcel or recycling sorting systems.",
+       "examples": [
+        "AutoStore",
+        "Exotec",
+        "Berkshire Grey",
+        "AMP (formerly AMP Robotics)",
+        "Ambi Robotics"
+       ]
+      },
+      {
+       "id": "l-sys-medical",
+       "label": "Surgical & clinical systems",
+       "definition": "Surgical consoles, interventional, dental and radiosurgery robots, ultrasound and blood-draw arms, rehab stations and pharmacy robots.",
+       "examples": [
+        "Intuitive Surgical",
+        "Stryker (Mako)",
+        "Neocis",
+        "Vitestro",
+        "Queue"
+       ]
+      },
+      {
+       "id": "l-sys-food",
+       "label": "Kitchen stations & robotic restaurants",
+       "definition": "Fry, grill and bowl stations, drink and meal kiosks, and fully robotic restaurants.",
+       "examples": [
+        "Miso Robotics",
+        "Hyphen",
+        "Blendid",
+        "Hyper Robotics",
+        "Botrista"
+       ]
+      },
+      {
+       "id": "l-sys-lab",
+       "label": "Lab automation hardware",
+       "definition": "Liquid handlers, lab workcells, bioreactors, synthesis platforms and self-driving-lab instruments.",
+       "examples": [
+        "Opentrons",
+        "Tecan",
+        "Chemspeed Technologies (Bruker)",
+        "HighRes Biosolutions",
+        "Cellares"
+       ]
+      },
+      {
+       "id": "l-sys-farm",
+       "label": "Farm & barn systems",
+       "definition": "Milking robots, rail-mounted barn and greenhouse robots, and automated vertical-farm and insect-farm systems.",
+       "examples": [
+        "Lely",
+        "DeLaval",
+        "AGRIST",
+        "Intelligent Growth Solutions",
+        "Entocycle"
+       ]
+      },
+      {
+       "id": "l-sys-implements",
+       "label": "Smart implements & attachments",
+       "definition": "Vision-guided implements towed by or mounted on tractors and booms, and robotic attachments for existing machines.",
+       "examples": [
+        "Carbon Robotics",
+        "Verdant Robotics",
+        "Stout Industrial Technology",
+        "Greeneye Technology",
+        "Gritt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-vehicles",
+     "label": "Vehicles, drones & craft",
+     "definition": "Complete platforms whose value lies in moving through an environment.",
+     "children": [
+      {
+       "id": "l-veh-road",
+       "label": "Road & rail vehicles",
+       "definition": "Purpose-built robotaxis, trucks, pods, delivery vans and autonomous rail vehicles.",
+       "examples": [
+        "Zoox (Amazon)",
+        "Neolix (新石器)",
+        "Einride",
+        "Glydways",
+        "Parallel Systems"
+       ]
+      },
+      {
+       "id": "l-veh-offroad",
+       "label": "Off-road & site machines",
+       "definition": "Mining trucks, construction machines, yard and airport tractors, and military or utility UGVs built as robots.",
+       "examples": [
+        "Tonly Heavy Industries",
+        "Boonray Technology",
+        "Milrem Robotics",
+        "Outrider",
+        "Capra Robotics"
+       ]
+      },
+      {
+       "id": "l-veh-ag",
+       "label": "Farm tractors & field robots",
+       "definition": "Self-propelled autonomous tractors, tool carriers, weeding robots and harvesting platforms.",
+       "examples": [
+        "Monarch Tractor",
+        "AgXeed",
+        "Naïo Technologies",
+        "FarmDroid",
+        "Advanced Farm"
+       ]
+      },
+      {
+       "id": "l-veh-drone",
+       "label": "Reusable small drones",
+       "definition": "Multirotor, fixed-wing and VTOL small uncrewed aircraft for mapping, inspection, reconnaissance, delivery and spraying.",
+       "examples": [
+        "Skydio",
+        "DJI Agriculture",
+        "Wingcopter",
+        "ideaForge",
+        "ACSL"
+       ]
+      },
+      {
+       "id": "l-veh-munition",
+       "label": "Expendable strike drones & interceptors",
+       "definition": "One-way airframes: loitering munitions, FPV strike drones and drone interceptors.",
+       "examples": [
+        "AeroVironment",
+        "WB Group",
+        "Skydagger",
+        "Wild Hornets",
+        "Granta (Granta Autonomy)"
+       ]
+      },
+      {
+       "id": "l-veh-aircraft",
+       "label": "Large uncrewed aircraft & eVTOL",
+       "definition": "Heavy cargo aircraft, combat drones and self-flying air taxis, above roughly 25 kg payload.",
+       "examples": [
+        "Kratos Defense & Security Solutions",
+        "Wisk Aero",
+        "Elroy Air",
+        "EHang",
+        "Windracers"
+       ]
+      },
+      {
+       "id": "l-veh-marine",
+       "label": "Surface & underwater vessels",
+       "definition": "USVs, AUVs, UUVs and ROVs.",
+       "examples": [
+        "Saildrone",
+        "Saronic Technologies",
+        "HII (REMUS)",
+        "Blue Robotics",
+        "Kongsberg Maritime"
+       ]
+      },
+      {
+       "id": "l-veh-space",
+       "label": "Spacecraft, landers & rovers",
+       "definition": "Servicing spacecraft, landers and planetary rovers.",
+       "examples": [
+        "Astrobotic Technology",
+        "Starfish Space",
+        "Astrolab (Venturi Astrolab)",
+        "ispace",
+        "Venturi Space"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-software",
+     "label": "Robot software infrastructure",
+     "definition": "Operating systems, middleware, programming and deployment tools that other robot software is built on.",
+     "children": [
+      {
+       "id": "l-sw-os",
+       "label": "Robot OS & runtimes",
+       "definition": "Hardware-agnostic robot operating systems and certified runtimes.",
+       "examples": [
+        "Canonical",
+        "Apex.AI",
+        "OpenMind",
+        "LimX Dynamics (逐际动力)",
+        "Weifan Intelligent"
+       ]
+      },
+      {
+       "id": "l-sw-middleware",
+       "label": "Middleware & real-time comms",
+       "definition": "DDS and Zenoh data buses, real-time messaging and robot connectivity.",
+       "examples": [
+        "eProsima",
+        "ZettaScale Technology",
+        "RTI (Real-Time Innovations)",
+        "Kyber",
+        "Husarion"
+       ]
+      },
+      {
+       "id": "l-sw-programming",
+       "label": "Robot & machine programming",
+       "definition": "Vendor-agnostic, no-code, demonstration- and LLM-based robot programming, plus AI that writes CNC toolpaths and controllers that replace PLCs.",
+       "examples": [
+        "Intrinsic (Google)",
+        "Wandelbots",
+        "Augmentus",
+        "CloudNC",
+        "Neuron Industries"
+       ]
+      },
+      {
+       "id": "l-sw-learning",
+       "label": "Robot-learning frameworks",
+       "definition": "Open-source and cloud stacks for training and versioning robot policies.",
+       "examples": [
+        "Hugging Face (LeRobot)",
+        "Neuracore",
+        "Hebbian Robotics",
+        "The Robot Learning Company",
+        "LatentWorlds AI"
+       ]
+      },
+      {
+       "id": "l-sw-kits",
+       "label": "Dev kits & open hardware",
+       "definition": "Developer boards, composable hardware and open robot designs.",
+       "examples": [
+        "Seeed Studio",
+        "Anvil Robotics",
+        "K-Scale Labs",
+        "coprod",
+        "Philon"
+       ]
+      },
+      {
+       "id": "l-sw-deploy",
+       "label": "Deployment, CI & configuration",
+       "definition": "Embedded CI, configuration management and safe rollout of software and policies to fleets.",
+       "examples": [
+        "Viam",
+        "Miru",
+        "Agency Tool Company",
+        "General Instinct",
+        "Vound"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-autonomy",
+     "label": "Autonomy software",
+     "definition": "Engineered, often modular software that turns sensor data into motion for a task or vehicle class.",
+     "children": [
+      {
+       "id": "l-aut-driving",
+       "label": "Driverless (L4) stacks",
+       "definition": "Full self-driving software for robotaxis, trucks, shuttles and delivery vans that run with no driver.",
+       "examples": [
+        "Pony.ai",
+        "Aurora Innovation",
+        "WeRide",
+        "Motional",
+        "Kodiak AI (formerly Kodiak Robotics)"
+       ]
+      },
+      {
+       "id": "l-aut-adas",
+       "label": "Driver assistance (L2-L3)",
+       "definition": "Highway and urban assisted-driving software for cars people drive, from ADAS to conditional automation.",
+       "examples": [
+        "Mobileye",
+        "Momenta",
+        "Yinwang Intelligent Technology (Huawei Qiankun ADS)",
+        "Zhuoyu Technology (ZYT, ex-DJI Automotive)",
+        "Mercedes-Benz (Drive Pilot)"
+       ]
+      },
+      {
+       "id": "l-aut-retrofit",
+       "label": "Retrofit autonomy kits",
+       "definition": "Bolt-on sensor and software kits that make existing machines driverless.",
+       "examples": [
+        "Bedrock Robotics",
+        "Pronto",
+        "Bluewhite",
+        "Polymath Robotics",
+        "ARX Robotics"
+       ]
+      },
+      {
+       "id": "l-aut-airsea",
+       "label": "Flight & vessel autonomy",
+       "definition": "AI pilots, drone autopilots and vessel autonomy software.",
+       "examples": [
+        "Shield AI (rebranded 'Shield')",
+        "Merlin Labs",
+        "Auterion",
+        "Sea Machines Robotics",
+        "Near Earth Autonomy"
+       ]
+      },
+      {
+       "id": "l-aut-perception",
+       "label": "Perception & guidance",
+       "definition": "3D vision, detection, pose and calibration software for robot guidance, including perception mounted on infrastructure and image-guided surgical navigation.",
+       "examples": [
+        "Mech-Mind Robotics",
+        "Apera AI",
+        "Fizyr",
+        "Seoul Robotics",
+        "Activ Surgical"
+       ]
+      },
+      {
+       "id": "l-aut-nav",
+       "label": "Navigation & SLAM",
+       "definition": "Localization, mapping and navigation stacks for mobile robots.",
+       "examples": [
+        "Kudan",
+        "Slamcore",
+        "Movel AI",
+        "Brain Corp",
+        "SE3 Labs"
+       ]
+      },
+      {
+       "id": "l-aut-motion",
+       "label": "Motion planning & control",
+       "definition": "Collision-free planning, trajectory optimization and robot controllers.",
+       "examples": [
+        "Realtime Robotics",
+        "Jacobi Robotics",
+        "Mujin",
+        "AICA",
+        "SEER Robotics"
+       ]
+      },
+      {
+       "id": "l-aut-swarm",
+       "label": "Swarm & multi-agent autonomy",
+       "definition": "Software that lets one operator command many coordinated robots.",
+       "examples": [
+        "Swarmer",
+        "HavocAI (Havoc)",
+        "Lockheed Martin",
+        "Unmanned Defense Systems",
+        "Swarmbotics AI"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-models",
+     "label": "Foundation & world models",
+     "definition": "Large learned models that act as a robot's general brain: policies, VLAs, world models and reasoning layers.",
+     "children": [
+      {
+       "id": "l-mod-vla",
+       "label": "Generalist VLA models",
+       "definition": "Vision-language-action models pretrained across many tasks and robots.",
+       "examples": [
+        "Physical Intelligence",
+        "Generalist AI",
+        "Google DeepMind (Gemini Robotics)",
+        "NVIDIA (Isaac GR00T / Cosmos)",
+        "Spirit AI / Qianxun Intelligence (千寻智能)"
+       ]
+      },
+      {
+       "id": "l-mod-crossbody",
+       "label": "Cross-body & whole-body models",
+       "definition": "One model for many bodies, or for coordinated locomotion plus manipulation.",
+       "examples": [
+        "Skild AI",
+        "Flexion Robotics",
+        "Gongsheng Zhixing (共生知行)",
+        "Current Robotics (元流)",
+        "Assured Robot Intelligence (ARI)"
+       ]
+      },
+      {
+       "id": "l-mod-driving",
+       "label": "Driving & mobility models",
+       "definition": "End-to-end and VLA models for driving and mobile-robot motion.",
+       "examples": [
+        "Wayve",
+        "DeepRoute.ai",
+        "Helm.ai",
+        "Vayu Robotics",
+        "Li Auto (AD Max / VLA)"
+       ]
+      },
+      {
+       "id": "l-mod-world",
+       "label": "World & video-action models",
+       "definition": "Models that predict how the world evolves, often pretrained on human or game video, used as a robot's brain or planner.",
+       "examples": [
+        "AMI Labs (Advanced Machine Intelligence Labs)",
+        "GigaAI (极佳视界)",
+        "Embo",
+        "LiberAI",
+        "General Intuition"
+       ]
+      },
+      {
+       "id": "l-mod-reasoning",
+       "label": "Embodied reasoning, memory & agents",
+       "definition": "Reasoning, planning and memory layers that sit above motor control.",
+       "examples": [
+        "Perceptron",
+        "JD.com (JoyInside / JD Explore Academy)",
+        "Runtime",
+        "Stateful Robotics",
+        "Fuwei Intelligent (富唯智能)"
+       ]
+      },
+      {
+       "id": "l-mod-vertical",
+       "label": "Industry-specific models",
+       "definition": "Models trained for one domain or skill: picking, welding, field sites, defense, weeds.",
+       "examples": [
+        "Path Robotics",
+        "Covariant",
+        "Field AI",
+        "Scout AI",
+        "Carbon Robotics"
+       ]
+      },
+      {
+       "id": "l-mod-fewshot",
+       "label": "Learn-from-demo adapters",
+       "definition": "Layers that teach installed robots a task from one or a few demonstrations.",
+       "examples": [
+        "Reflection Robotics",
+        "Machenta",
+        "Micropsi Industries",
+        "Mbodi AI",
+        "Shiraz AI"
+       ]
+      },
+      {
+       "id": "l-mod-tactile",
+       "label": "Touch-vision models",
+       "definition": "Models that fuse touch or force with vision for handling objects. Sparse.",
+       "examples": [
+        "Lute",
+        "Eka Robotics",
+        "Tacta Systems",
+        "UniX AI (优理奇机器人)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-data",
+     "label": "Real-world data",
+     "definition": "Collecting, capturing, labeling, managing and trading the data robot models learn from.",
+     "children": [
+      {
+       "id": "l-dat-teleop",
+       "label": "Teleop demos & data factories",
+       "definition": "Robot demonstrations collected by teleoperation at scale.",
+       "examples": [
+        "Scale AI (Physical AI Data Engine)",
+        "Bodeng Intelligence (博登智能)",
+        "XDOF",
+        "Mecka AI",
+        "Maniformer (AgiBot data service)"
+       ]
+      },
+      {
+       "id": "l-dat-human",
+       "label": "Egocentric human data",
+       "definition": "First-person video and sensor data of people doing real work.",
+       "examples": [
+        "Build AI",
+        "Human Archive",
+        "Maxinsights",
+        "micro1",
+        "DeepReach Inc."
+       ]
+      },
+      {
+       "id": "l-dat-capture",
+       "label": "Capture hardware",
+       "definition": "Data gloves, motion capture, UMI-style grippers and teleop rigs.",
+       "examples": [
+        "MANUS",
+        "Xsens (Movella)",
+        "Noitom",
+        "AgileX Robotics (松灵)",
+        "Trossen Robotics"
+       ]
+      },
+      {
+       "id": "l-dat-touch",
+       "label": "Tactile, force & EMG data",
+       "definition": "Touch, force and muscle-signal datasets and capture wearables that video misses. Emerging.",
+       "examples": [
+        "Hemlock",
+        "Axonnic",
+        "Preload",
+        "Proception",
+        "Yuansheng Xianda (猿声先达)"
+       ]
+      },
+      {
+       "id": "l-dat-annotation",
+       "label": "Annotation & labeling",
+       "definition": "Labeling of lidar, video and robot trajectories, plus managed workforces.",
+       "examples": [
+        "Appen",
+        "iMerit",
+        "Kognic",
+        "Segments.ai",
+        "Labelbox (Terra)"
+       ]
+      },
+      {
+       "id": "l-dat-infra",
+       "label": "Data infrastructure & curation",
+       "definition": "Logging, search, visualization and curation of multimodal robot data.",
+       "examples": [
+        "Foxglove",
+        "Rerun",
+        "Voxel51",
+        "Encord",
+        "Macrodata Labs"
+       ]
+      },
+      {
+       "id": "l-dat-exchange",
+       "label": "Data marketplaces & networks",
+       "definition": "Marketplaces and crowdsourced or decentralized networks that pool or sell robot data.",
+       "examples": [
+        "PrismaX",
+        "FrodoBots",
+        "BitRobot Network",
+        "NATIX Network",
+        "Origin Lab"
+       ]
+      },
+      {
+       "id": "l-dat-fleet",
+       "label": "Data from deployed fleets",
+       "definition": "Data captured by robots and vehicles already at work, resold for training. Grows with deployment.",
+       "examples": [
+        "Serve Robotics - Physical AI Services",
+        "Nexar",
+        "Physical Turing",
+        "Linewise (Vision Lab)",
+        "Hub Labs"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-sim",
+     "label": "Simulation & synthetic data",
+     "definition": "Virtual worlds used to train, test and program robots.",
+     "children": [
+      {
+       "id": "l-sim-physics",
+       "label": "Physics simulators & RL environments",
+       "definition": "Robot physics engines and reinforcement-learning environments.",
+       "examples": [
+        "Hillbot",
+        "Coppelia Robotics (CoppeliaSim)",
+        "Cyberbotics (Webots)",
+        "Fern",
+        "Moonlake AI"
+       ]
+      },
+      {
+       "id": "l-sim-av",
+       "label": "Vehicle, mission & sensor simulation",
+       "definition": "Scenario, sensor and hardware-in-the-loop simulation for vehicles and drones, plus mission-level and battlefield simulation.",
+       "examples": [
+        "Applied Intuition",
+        "dSPACE",
+        "IPG Automotive",
+        "Duality AI (Duality Robotics)",
+        "Null Labs"
+       ]
+      },
+      {
+       "id": "l-sim-synthetic",
+       "label": "Synthetic data & 3D assets",
+       "definition": "Rendered training data, 3D scenes and object libraries.",
+       "examples": [
+        "Lightwheel (光轮智能)",
+        "Physicl",
+        "Rendered.ai",
+        "SKY ENGINE AI",
+        "DiffuseDrive"
+       ]
+      },
+      {
+       "id": "l-sim-twin",
+       "label": "Digital twins & offline programming",
+       "definition": "Factory and cell twins used to plan and program robots.",
+       "examples": [
+        "Dassault Systemes (DELMIA / 3DEXPERIENCE)",
+        "Visual Components",
+        "RoboDK",
+        "Unity Technologies (Unity Industry / Robotics)",
+        "Robotec.ai"
+       ]
+      },
+      {
+       "id": "l-sim-neural",
+       "label": "Generative world simulators",
+       "definition": "Learned simulators that generate realistic closed-loop worlds for training and testing.",
+       "examples": [
+        "Waabi",
+        "Waymo (Waymo World Model)",
+        "Decart",
+        "Odyssey",
+        "Runway"
+       ]
+      },
+      {
+       "id": "l-sim-real2sim",
+       "label": "Real-to-sim & spatial maps",
+       "definition": "Turning real places into simulation-ready 3D scenes or shared spatial maps.",
+       "examples": [
+        "Parallel Domain",
+        "SpAItial",
+        "World Labs",
+        "Manycore Tech (SpatialVerse)",
+        "Vangrid"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-eval",
+     "label": "Evaluation, safety & assurance",
+     "definition": "Proving robots and robot models work and are safe, before and during deployment.",
+     "children": [
+      {
+       "id": "l-evl-bench",
+       "label": "Benchmarks & model evals",
+       "definition": "Independent benchmarks, eval suites and physical test environments.",
+       "examples": [
+        "Coop",
+        "Robocurve",
+        "Enact",
+        "Bifrost AI",
+        "DeepAware AI (Robotics Center of Silicon Valley)"
+       ]
+      },
+      {
+       "id": "l-evl-redteam",
+       "label": "Red-teaming, verification & interpretability",
+       "definition": "Hunting rare, dangerous failures before release, verifying behavior, and inspecting what robot models do.",
+       "examples": [
+        "Laplace Intelligence",
+        "Foretellix",
+        "Safeworld",
+        "Asim",
+        "World Mechanics"
+       ]
+      },
+      {
+       "id": "l-evl-cert",
+       "label": "Certification & compliance",
+       "definition": "Safety certification services and certified software components.",
+       "examples": [
+        "Saphira AI",
+        "Apex.AI",
+        "eProsima"
+       ]
+      },
+      {
+       "id": "l-evl-runtime",
+       "label": "Runtime safety layers",
+       "definition": "Safety controllers, e-stops, safety radars and rules engines running during operation.",
+       "examples": [
+        "FORT Robotics",
+        "Inxpect",
+        "Sonair",
+        "Mantis Robotics"
+       ]
+      },
+      {
+       "id": "l-evl-cyber",
+       "label": "Cybersecurity & robot identity",
+       "definition": "Protecting robots from attack and giving them verifiable identities.",
+       "examples": [
+        "Alias Robotics",
+        "OpenMind",
+        "peaq"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-ops",
+     "label": "Fleet operations software",
+     "definition": "Running robots after deployment: monitoring, coordination, remote help, missions and using what robots collect.",
+     "children": [
+      {
+       "id": "l-ops-monitor",
+       "label": "Fleet monitoring & observability",
+       "definition": "RobOps dashboards, telemetry and log analytics for fleets in the field.",
+       "examples": [
+        "InOrbit",
+        "Formant",
+        "Sift",
+        "Nominal",
+        "Ember Robotics"
+       ]
+      },
+      {
+       "id": "l-ops-orchestration",
+       "label": "Multi-vendor orchestration",
+       "definition": "Assigning tasks across robots from many makers and people.",
+       "examples": [
+        "SYNAOS",
+        "Meili Robots",
+        "Olivaw",
+        "SVT Robotics",
+        "Roboteon"
+       ]
+      },
+      {
+       "id": "l-ops-process",
+       "label": "Lab & factory orchestration",
+       "definition": "Scheduling and experiment-planning software that coordinates instruments, robots and machines, including AI-scientist agents that write and run protocols on other vendors' robots.",
+       "examples": [
+        "Automata",
+        "Biosero (BICO)",
+        "Flexxbotics",
+        "Atinary Technologies",
+        "b12 Labs"
+       ]
+      },
+      {
+       "id": "l-ops-teleop",
+       "label": "Teleoperation & remote help",
+       "definition": "Software for remote driving and human intervention when robots get stuck.",
+       "examples": [
+        "Ottopia",
+        "DriveU.auto",
+        "Transitive Robotics",
+        "Aktoria Robotics",
+        "Extend Robotics"
+       ]
+      },
+      {
+       "id": "l-ops-mission",
+       "label": "Drone-in-a-box & site missions",
+       "definition": "Platforms that run docked drones and inspection robots across large sites.",
+       "examples": [
+        "FlytBase",
+        "Percepto",
+        "Korial (formerly Energy Robotics)",
+        "Nightingale Security",
+        "Sunflower Labs"
+       ]
+      },
+      {
+       "id": "l-ops-traffic",
+       "label": "Airspace & traffic management",
+       "definition": "Drone traffic management and curbside coordination of autonomous vehicles.",
+       "examples": [
+        "Unifly",
+        "DroneUp",
+        "Terra Drone",
+        "Autolane",
+        "Wing (Alphabet)"
+       ]
+      },
+      {
+       "id": "l-ops-asset",
+       "label": "Asset intelligence platforms",
+       "definition": "Turning robot-captured inspection data into asset-condition records and twins.",
+       "examples": [
+        "Gecko Robotics",
+        "SkySpecs",
+        "Raptor Maps",
+        "Zeitview (DroneBase)",
+        "Arkion (formerly Skyqraft)"
+       ]
+      },
+      {
+       "id": "l-ops-docks",
+       "label": "Docks, lockers & charging points",
+       "definition": "Stations where robots recharge, swap batteries or hand off goods.",
+       "examples": [
+        "Valqari",
+        "Arrive AI",
+        "3L Robotics",
+        "WiBotic",
+        "RoboDock"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "l-services",
+     "label": "Deployment, services & capital",
+     "definition": "Business layers that deploy, operate, maintain, build or fund robots, or sell what they produce.",
+     "children": [
+      {
+       "id": "l-svc-raas",
+       "label": "Robots-as-a-service & leasing",
+       "definition": "Robots rented by subscription, hour or task.",
+       "examples": [
+        "Formic",
+        "Qingtianzu (擎天租)",
+        "Knightscope",
+        "Contoro Robotics",
+        "Manifold"
+       ]
+      },
+      {
+       "id": "l-svc-integration",
+       "label": "Integration & deployment engineering",
+       "definition": "Turning customer requirements into working robot installations.",
+       "examples": [
+        "Synphony",
+        "Libra Robotics",
+        "Unchained Robotics",
+        "Weston Robot",
+        "Ekumen"
+       ]
+      },
+      {
+       "id": "l-svc-operator",
+       "label": "Autonomous service operators",
+       "definition": "Companies that run fleets, their own or aggregated from partners, and sell rides, deliveries, buildings or data.",
+       "examples": [
+        "Baidu Apollo Go (Luobo Kuaipao)",
+        "Zipline",
+        "Uber (AV platform / Aviari Services)",
+        "XOCEAN",
+        "Monumental"
+       ]
+      },
+      {
+       "id": "l-svc-facility",
+       "label": "Robot-run production",
+       "definition": "Selling parts, food, produce, orders or experiments made in the company's own robot-run factories, farms, kitchens, warehouses or labs.",
+       "examples": [
+        "Hadrian",
+        "Emerald Cloud Lab",
+        "Cytronic",
+        "Oishii",
+        "RoboArte"
+       ]
+      },
+      {
+       "id": "l-svc-hitl",
+       "label": "Human-in-the-loop robot labor",
+       "definition": "Robots backed by remote human operators, sold as finished labor.",
+       "examples": [
+        "Deploy Robotics",
+        "Avatar Robotics",
+        "Prosper Robotics",
+        "Plus One Robotics",
+        "Vay"
+       ]
+      },
+      {
+       "id": "l-svc-field",
+       "label": "Field service & maintenance",
+       "definition": "Installing, repairing and servicing robots for their makers. Almost empty.",
+       "examples": [
+        "Mantle Machines",
+        "RoboDock",
+        "Prox"
+       ]
+      },
+      {
+       "id": "l-svc-capital",
+       "label": "Capital, insurance & machine economy",
+       "definition": "Investment, underwriting, insurance, and marketplaces where robots take jobs and get paid, including strategic investors and holding companies. Sparse.",
+       "examples": [
+        "Koop Technologies",
+        "Cenotian",
+        "XMAQUINA",
+        "Konnex",
+        "peaq"
+       ]
+      },
+      {
+       "id": "l-svc-mfg",
+       "label": "Contract manufacturing of robots",
+       "definition": "Mass production of other companies' robots, including factories that build robots.",
+       "examples": [
+        "Jabil",
+        "Tensr",
+        "Allonic",
+        "Orbbec",
+        "Beijing Humanoid Robot Innovation Center / X-Humanoid (北京人形机器人创新中心)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "problem",
+   "label": "Core problem",
+   "question": "Which capability gap, learning bottleneck or economic problem does the company mainly attack?",
+   "nodes": [
+    {
+     "id": "p-manip",
+     "label": "Manipulation & dexterity",
+     "definition": "Getting robots to grasp, handle, assemble and use objects and tools reliably.",
+     "children": [
+      {
+       "id": "p-man-dexterity",
+       "label": "In-hand dexterity",
+       "definition": "Control and learning for finger-level reorienting and using of objects in the hand. Hand hardware goes to p-hw-hands.",
+       "examples": [
+        "Sharpa Robotics",
+        "Relari",
+        "Tacta Systems",
+        "Algomatic Dynamics",
+        "Shadow Robot Company"
+       ]
+      },
+      {
+       "id": "p-man-unseen",
+       "label": "Picking unseen & cluttered items",
+       "definition": "Grasping items never seen in training, from messy bins.",
+       "examples": [
+        "Covariant",
+        "Nomagic",
+        "Ultirobotics (Weitejia)",
+        "Nexera Robotics",
+        "Eureka Robotics"
+       ]
+      },
+      {
+       "id": "p-man-deformable",
+       "label": "Soft & deformable objects",
+       "definition": "Cloth, food, produce, cables and wire harnesses.",
+       "examples": [
+        "sewts",
+        "Weave Robotics",
+        "Dyna Robotics",
+        "FingerVision",
+        "Q5D Technologies"
+       ]
+      },
+      {
+       "id": "p-man-contact",
+       "label": "Contact-rich assembly",
+       "definition": "Insertion, mating and cable routing with tight tolerances and force control.",
+       "examples": [
+        "Flexiv",
+        "Reflection Robotics",
+        "TARS AI (Tashi Zhihang)",
+        "MicroFactory",
+        "Enact Intelligence"
+       ]
+      },
+      {
+       "id": "p-man-tools",
+       "label": "Tool use & process skills",
+       "definition": "Using tools that change material, in a cell or in the field: welding, sanding, painting, drilling, finishing, sealing and repair.",
+       "examples": [
+        "Path Robotics",
+        "GrayMatter Robotics",
+        "Okibo",
+        "Canvas",
+        "Rivelin Robotics"
+       ]
+      },
+      {
+       "id": "p-man-heavy",
+       "label": "Heavy & bulky loads",
+       "definition": "Boxes, panels, blocks and pallets that are heavy, large or mixed.",
+       "examples": [
+        "Boston Dynamics (Stretch)",
+        "Pickle Robot",
+        "AES Corporation (Maximo)",
+        "Luminous Robotics",
+        "Construction Robotics"
+       ]
+      },
+      {
+       "id": "p-man-bimanual",
+       "label": "Two-arm & mobile manipulation",
+       "definition": "Coordinating two arms, or manipulating while the base moves.",
+       "examples": [
+        "ByteDance (Seed Robotics)",
+        "Galaxea AI (星海图)",
+        "Galbot (银河通用)",
+        "Dexmate",
+        "HIRO Industries"
+       ]
+      },
+      {
+       "id": "p-man-touch",
+       "label": "Touch-informed control",
+       "definition": "Using touch and force signals inside the control loop, including the tactile hardware built for it.",
+       "examples": [
+        "Lute",
+        "Eka Robotics",
+        "Daimon Robotics",
+        "PaXini Tech (帕西尼感知科技)",
+        "Robotiq"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-loco",
+     "label": "Locomotion & body control",
+     "definition": "Getting robot bodies to walk, balance, climb and fly in contact with the world.",
+     "children": [
+      {
+       "id": "p-loc-biped",
+       "label": "Bipedal balance & walking",
+       "definition": "Stable, agile, fall-tolerant walking on two legs.",
+       "examples": [
+        "Agility Robotics",
+        "Booster Robotics (加速进化)",
+        "Unitree Robotics (宇树科技)",
+        "Noetix Robotics (松延动力)",
+        "Kawasaki Heavy Industries (Kaleido)"
+       ]
+      },
+      {
+       "id": "p-loc-terrain",
+       "label": "Rough terrain & wheel-legs",
+       "definition": "Legs and wheel-leg hybrids over stairs, curbs, rubble, slopes and industrial terrain.",
+       "examples": [
+        "ANYbotics",
+        "Ghost Robotics",
+        "DEEP Robotics",
+        "RIVR (RIVR Technologies AG)",
+        "Ascento"
+       ]
+      },
+      {
+       "id": "p-loc-wbc",
+       "label": "Whole-body agility & loco-manipulation",
+       "definition": "Coordinating legs, torso and arms so robots manipulate while moving fast.",
+       "examples": [
+        "Astribot (星尘智能)",
+        "Current Robotics (元流)",
+        "Gongsheng Zhixing (共生知行)",
+        "Noble Machines (formerly Under Control Robotics)",
+        "Black AI"
+       ]
+      },
+      {
+       "id": "p-loc-climb",
+       "label": "Climbing & crawling",
+       "definition": "Wall-climbing, rack-climbing, pipe-crawling and snake robots.",
+       "examples": [
+        "Gecko Robotics",
+        "Invert Robotics",
+        "Nuum Robotics",
+        "Eelume",
+        "BionicHIVE"
+       ]
+      },
+      {
+       "id": "p-loc-aerial",
+       "label": "Aerial contact & manipulation",
+       "definition": "Drones that touch, hold, install or pick rather than just look.",
+       "examples": [
+        "Voliro",
+        "Skygauge Robotics",
+        "Tevel Aerobotics Technologies",
+        "FulcrumAir",
+        "Lucid Bots"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-nav",
+     "label": "Navigation & driving",
+     "definition": "Knowing where you are and getting safely from A to B on roads, indoors, off-road, in the air and at sea.",
+     "children": [
+      {
+       "id": "p-nav-traffic",
+       "label": "Dense traffic & long-tail driving",
+       "definition": "Driverless operation in chaotic mixed traffic and rare road situations. Low-cost mass-market ADAS goes to p-per-lowcost.",
+       "examples": [
+        "Wayve",
+        "Pony.ai",
+        "Swaayatt Robots",
+        "Minus Zero",
+        "WeRide"
+       ]
+      },
+      {
+       "id": "p-nav-offroad",
+       "label": "Off-road & unstructured terrain",
+       "definition": "Fields, orchards, worksites, forests and battlefields without roads or lanes.",
+       "examples": [
+        "Overland AI",
+        "Potential (Potential Motors)",
+        "Field AI",
+        "Bonsai Robotics",
+        "AIM Intelligent Machines"
+       ]
+      },
+      {
+       "id": "p-nav-denied",
+       "label": "GPS- & comms-denied navigation",
+       "definition": "Navigating underground, indoors or under jamming without satellites or links.",
+       "examples": [
+        "Shield AI (rebranded 'Shield')",
+        "Exyn Technologies",
+        "Emesent",
+        "Strategy Force Solution",
+        "SE3 Labs"
+       ]
+      },
+      {
+       "id": "p-nav-mapless",
+       "label": "Map-free & vision-only navigation",
+       "definition": "Working in new places without HD maps, lidar or installed infrastructure.",
+       "examples": [
+        "Imagry",
+        "Tera AI",
+        "Vayu Robotics",
+        "Zelos (九识智能)",
+        "Rob'Occ"
+       ]
+      },
+      {
+       "id": "p-nav-people",
+       "label": "Navigating among people",
+       "definition": "Sidewalks, hospitals, elevators and other crowded shared spaces.",
+       "examples": [
+        "Starship Technologies",
+        "Ottonomy",
+        "Relay Robotics (formerly Savioke)",
+        "Aethon (ST Engineering Aethon)",
+        "Bear Robotics"
+       ]
+      },
+      {
+       "id": "p-nav-bvlos",
+       "label": "Beyond-line-of-sight drone flight",
+       "definition": "Detect-and-avoid and shared airspace for drones flying beyond a pilot's view.",
+       "examples": [
+        "Zipline",
+        "Wing (Alphabet)",
+        "Matternet",
+        "Percepto",
+        "Skyports Drone Services"
+       ]
+      },
+      {
+       "id": "p-nav-pilot",
+       "label": "Piloting aircraft & ships",
+       "definition": "Autonomy for full-size aircraft and vessels under aviation and maritime rules.",
+       "examples": [
+        "Merlin Labs",
+        "Reliable Robotics",
+        "Daedalean",
+        "Orca AI",
+        "Avikus (HD Hyundai)"
+       ]
+      },
+      {
+       "id": "p-nav-motion",
+       "label": "Motion planning & collision avoidance",
+       "definition": "Real-time collision-free paths for arms and machines.",
+       "examples": [
+        "Realtime Robotics",
+        "Jacobi Robotics",
+        "Steer",
+        "sensmore",
+        "Zivid"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-percep",
+     "label": "Perception & scene understanding",
+     "definition": "Turning raw sensor data into a reliable, affordable picture of objects, people, places and bodies.",
+     "children": [
+      {
+       "id": "p-per-3d",
+       "label": "3D perception in clutter",
+       "definition": "Accurate depth and object pose in crowded scenes.",
+       "examples": [
+        "Photoneo",
+        "Zivid",
+        "Mech-Mind Robotics",
+        "Orbbec",
+        "Apera AI"
+       ]
+      },
+      {
+       "id": "p-per-harsh",
+       "label": "Seeing in bad conditions",
+       "definition": "Through dust, darkness, weather, glare and high speed.",
+       "examples": [
+        "Prophesee",
+        "Aeva",
+        "sensmore",
+        "BuilderX Robotics",
+        "Teradar"
+       ]
+      },
+      {
+       "id": "p-per-people",
+       "label": "Detecting & predicting people",
+       "definition": "Finding people and anticipating what they will do.",
+       "examples": [
+        "Sonair",
+        "Inxpect",
+        "Bluelight Machines",
+        "42AI",
+        "Seoul Robotics"
+       ]
+      },
+      {
+       "id": "p-per-spatial",
+       "label": "Spatial & semantic understanding",
+       "definition": "Open-world scene meaning, lasting maps and spatial memory shared across robots.",
+       "examples": [
+        "Auki Labs",
+        "NAVER LABS",
+        "SpAItial",
+        "OpenVector",
+        "Perceptron"
+       ]
+      },
+      {
+       "id": "p-per-recognition",
+       "label": "Telling plants & materials apart",
+       "definition": "Fine-grained recognition: crop vs weed, ripe vs unripe, plastic vs paper.",
+       "examples": [
+        "Carbon Robotics",
+        "Greeneye Technology",
+        "Orchard Robotics (orchard.ai)",
+        "Robovision",
+        "Greyparrot"
+       ]
+      },
+      {
+       "id": "p-per-lowcost",
+       "label": "Low-cost, camera-first sensing",
+       "definition": "Replacing expensive sensors with cameras or cheap lidar plus learning, including mass-market ADAS.",
+       "examples": [
+        "Matic Robots",
+        "Cartken",
+        "StradVision",
+        "Zhuoyu Technology (ZYT, ex-DJI Automotive)",
+        "Livox"
+       ]
+      },
+      {
+       "id": "p-per-fusion",
+       "label": "Calibration & sensor fusion",
+       "definition": "Keeping many sensors calibrated and fused into one consistent view.",
+       "examples": [
+        "Tangram Vision",
+        "Deepen AI",
+        "Advanced Navigation",
+        "Luxonis"
+       ]
+      },
+      {
+       "id": "p-per-medical",
+       "label": "Seeing inside the body",
+       "definition": "Imaging, tracking and guidance that let robots act on soft, moving anatomy: surgical navigation, ultrasound and endoscopic vision.",
+       "examples": [
+        "Activ Surgical",
+        "Method AI",
+        "Noah Medical",
+        "Scopia Surgical",
+        "Brain Navi Biotechnology"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-gen",
+     "label": "Generalization & robot learning",
+     "definition": "Making one learned robot brain transfer to new tasks, places and bodies, and keep improving.",
+     "children": [
+      {
+       "id": "p-gen-openworld",
+       "label": "Open-world task generalization",
+       "definition": "Doing tasks with objects and places never seen in training.",
+       "examples": [
+        "Physical Intelligence",
+        "Skild AI",
+        "Generalist AI",
+        "Google DeepMind (Gemini Robotics)",
+        "Spirit AI / Qianxun Intelligence (千寻智能)"
+       ]
+      },
+      {
+       "id": "p-gen-xbody",
+       "label": "One brain, many bodies",
+       "definition": "Transferring a learned policy across different robot bodies.",
+       "examples": [
+        "Skild AI",
+        "AgiBot / Zhiyuan Robotics (智元机器人)",
+        "Flexion Robotics",
+        "Xiaoyubot (Xiaoyu Zhizao)",
+        "Gongsheng Zhixing (共生知行)"
+       ]
+      },
+      {
+       "id": "p-gen-fewshot",
+       "label": "Few-shot adaptation",
+       "definition": "Learning a new task from a handful of demonstrations without retraining.",
+       "examples": [
+        "Reflection Robotics",
+        "Machenta",
+        "Shiraz AI",
+        "Bleu Robotics",
+        "Micropsi Industries"
+       ]
+      },
+      {
+       "id": "p-gen-longhorizon",
+       "label": "Long tasks, planning & memory",
+       "definition": "Multi-step jobs that need planning and memory over minutes to hours.",
+       "examples": [
+        "Stateful Robotics",
+        "Yuanfang Intelligent (原方智能)",
+        "ByteDance (Seed Robotics)",
+        "Fuwei Intelligent (富唯智能)"
+       ]
+      },
+      {
+       "id": "p-gen-language",
+       "label": "Language grounding & reasoning",
+       "definition": "Turning plain-language goals and common sense into physical plans.",
+       "examples": [
+        "Google DeepMind (Gemini Robotics)",
+        "Microsoft (Microsoft Research robotics)",
+        "Yaskawa Electric",
+        "Infera",
+        "Physical Intelligence"
+       ]
+      },
+      {
+       "id": "p-gen-worldmodel",
+       "label": "Physical common sense & prediction",
+       "definition": "Predicting how objects and scenes will change, for planning and imagination.",
+       "examples": [
+        "AMI Labs (Advanced Machine Intelligence Labs)",
+        "GigaAI (极佳视界)",
+        "DeepCybo",
+        "Embo",
+        "PokeBot (破壳机器人)"
+       ]
+      },
+      {
+       "id": "p-gen-rl",
+       "label": "RL & post-training",
+       "definition": "Improving policies with reinforcement learning and post-training in sim or real.",
+       "examples": [
+        "Microsoft (Microsoft Research robotics)",
+        "AIM Intelligent Machines",
+        "Current Robotics (元流)",
+        "Flexion Robotics",
+        "Odyssey"
+       ]
+      },
+      {
+       "id": "p-gen-continual",
+       "label": "Learning on the job",
+       "definition": "Robots that keep improving from their own deployment experience. Sparse.",
+       "examples": [
+        "IntuiCell",
+        "General Robotics (formerly Scaled Foundations)",
+        "Vesoma",
+        "Runtime"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-data",
+     "label": "Data & simulation bottleneck",
+     "definition": "Robots lack internet-scale data; companies attack collection, transfer from humans and sim, labeling, curation, sharing and evaluation.",
+     "children": [
+      {
+       "id": "p-dat-demos",
+       "label": "Scaling robot demo data",
+       "definition": "Collecting far more teleoperated robot demonstrations.",
+       "examples": [
+        "Scale AI (Physical AI Data Engine)",
+        "Bodeng Intelligence (博登智能)",
+        "XDOF",
+        "Sensei",
+        "Cortex AI"
+       ]
+      },
+      {
+       "id": "p-dat-human",
+       "label": "Learning from humans",
+       "definition": "Using human video, motion and cheap wearable capture rigs despite the body gap.",
+       "examples": [
+        "Build AI",
+        "LiberAI",
+        "Config",
+        "DeepReach Inc.",
+        "Human Archive"
+       ]
+      },
+      {
+       "id": "p-dat-modalities",
+       "label": "Missing touch, force & EMG",
+       "definition": "Recording contact and muscle data that cameras cannot capture. Emerging.",
+       "examples": [
+        "Hemlock",
+        "Axonnic",
+        "Preload",
+        "Proception",
+        "Yuansheng Xianda (猿声先达)"
+       ]
+      },
+      {
+       "id": "p-dat-longtail",
+       "label": "Labeling, curation & rare cases",
+       "definition": "Labeling at scale, curating fleet data and finding long-tail failures.",
+       "examples": [
+        "Voxel51",
+        "Appen",
+        "Kognic",
+        "Heex Technologies",
+        "Roboto AI"
+       ]
+      },
+      {
+       "id": "p-dat-sharing",
+       "label": "Data sharing, rights & exchange",
+       "definition": "Open datasets, licensing and marketplaces that move robot data between firms.",
+       "examples": [
+        "PrismaX",
+        "Origin Lab",
+        "BitRobot Network",
+        "Hugging Face (LeRobot)",
+        "NATIX Network"
+       ]
+      },
+      {
+       "id": "p-dat-sim2real",
+       "label": "Sim-to-real transfer",
+       "definition": "Physics fidelity and transfer so sim-trained policies work on real hardware.",
+       "examples": [
+        "Antioch",
+        "Moonlake AI",
+        "Sunrise Robotics",
+        "DexForce Technology",
+        "Disney Research"
+       ]
+      },
+      {
+       "id": "p-dat-scenarios",
+       "label": "Generating worlds at scale",
+       "definition": "Producing enough varied scenes, objects and scenarios to train and test on.",
+       "examples": [
+        "Physicl",
+        "Lightwheel (光轮智能)",
+        "Odyssey",
+        "Decart",
+        "Parallel Domain"
+       ]
+      },
+      {
+       "id": "p-dat-eval",
+       "label": "Measuring robot competence",
+       "definition": "Repeatable benchmarks and test loops for real-world robot skill.",
+       "examples": [
+        "Coop",
+        "Robocurve",
+        "Enact",
+        "Outworld Labs",
+        "Bifrost AI"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-safe",
+     "label": "Safety, reliability & trust",
+     "definition": "Showing robots are safe, dependable, secure and approvable, and keeping them that way.",
+     "children": [
+      {
+       "id": "p-saf-people",
+       "label": "Working safely near people",
+       "definition": "Functional safety and collision prevention in shared spaces.",
+       "examples": [
+        "FORT Robotics",
+        "Inxpect",
+        "Mantis Robotics",
+        "Baubot (fischer BAUBOT)",
+        "Sonair"
+       ]
+      },
+      {
+       "id": "p-saf-validation",
+       "label": "Validation before deployment",
+       "definition": "Scenario testing, red-teaming and verification ahead of release.",
+       "examples": [
+        "Foretellix",
+        "Laplace Intelligence",
+        "Safeworld",
+        "Asim",
+        "Parallax Worlds"
+       ]
+      },
+      {
+       "id": "p-saf-cert",
+       "label": "Certification & regulatory approval",
+       "definition": "Type certificates, safety ratings and permits to operate.",
+       "examples": [
+        "Saphira AI",
+        "Oversonic Robotics",
+        "Matternet",
+        "Apex.AI",
+        "Fernride"
+       ]
+      },
+      {
+       "id": "p-saf-reliability",
+       "label": "Reliability & failure recovery",
+       "definition": "Uptime, error recovery and graceful handling of rare cases in production.",
+       "examples": [
+        "Medra",
+        "Plus One Robotics",
+        "Autumn Labs",
+        "Mantle Machines",
+        "Agency Tool Company"
+       ]
+      },
+      {
+       "id": "p-saf-interp",
+       "label": "Interpretability & accountability",
+       "definition": "Explaining and auditing why a robot's AI acted as it did. Almost empty.",
+       "examples": [
+        "World Mechanics",
+        "MOTOR Ai"
+       ]
+      },
+      {
+       "id": "p-saf-security",
+       "label": "Cybersecurity & jamming resilience",
+       "definition": "Protecting robots and links from hacking, spoofing and electronic warfare.",
+       "examples": [
+        "Alias Robotics",
+        "Ark Robotics",
+        "Sine.Engineering",
+        "Airlogix"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-hw",
+     "label": "Hardware capability & cost",
+     "definition": "Physical limits of robot bodies, and the cost of building them at volume.",
+     "children": [
+      {
+       "id": "p-hw-actuation",
+       "label": "Strong, precise actuation",
+       "definition": "Torque density, precision, backdrivability and linear force of joints.",
+       "examples": [
+        "Harmonic Drive Systems",
+        "Rollvis",
+        "MyActuator",
+        "Silica",
+        "Schaeffler"
+       ]
+      },
+      {
+       "id": "p-hw-hands",
+       "label": "Compact, durable hands",
+       "definition": "Fitting many degrees of freedom into hand-sized, durable hardware.",
+       "examples": [
+        "Inspire Robots (因时机器人)",
+        "Wuji Technology",
+        "FAULHABER",
+        "Zhaowei Machinery & Electronics",
+        "Tesollo"
+       ]
+      },
+      {
+       "id": "p-hw-energy",
+       "label": "Endurance & energy autonomy",
+       "definition": "Running for hours to months and recharging without people: battery density, solar, wind and wave power, docks.",
+       "examples": [
+        "Grepow",
+        "WiBotic",
+        "Saildrone",
+        "Ocius Technology",
+        "FarmDroid"
+       ]
+      },
+      {
+       "id": "p-hw-compute",
+       "label": "Onboard electronics & compute",
+       "definition": "Running large models and real-time control within power, latency and cost budgets, from NPUs to motor-control and safety silicon.",
+       "examples": [
+        "Hailo",
+        "SiMa.ai",
+        "Quadric",
+        "Dreamscale Labs",
+        "Infineon Technologies"
+       ]
+      },
+      {
+       "id": "p-hw-morphology",
+       "label": "New & nature-inspired bodies",
+       "definition": "Muscle-driven, snake-like, bird-like and other unconventional designs.",
+       "examples": [
+        "Clone Robotics",
+        "Ornadyne",
+        "Festo",
+        "Allonic",
+        "Flygildi"
+       ]
+      },
+      {
+       "id": "p-hw-bom",
+       "label": "Lower hardware cost",
+       "definition": "Cutting the bill of materials to consumer or sub-$10k price points.",
+       "examples": [
+        "Unitree Robotics (宇树科技)",
+        "EngineAI (众擎机器人)",
+        "Nori",
+        "OS3",
+        "Piggy Robotics"
+       ]
+      },
+      {
+       "id": "p-hw-mass",
+       "label": "Mass manufacturing",
+       "definition": "Scaling from prototypes to thousands of units at automotive-style cost and quality.",
+       "examples": [
+        "Tesla (Optimus program)",
+        "Jabil",
+        "Tensr",
+        "Kepler Robotics (开普勒)",
+        "Highlanders"
+       ]
+      },
+      {
+       "id": "p-hw-modular",
+       "label": "Modular & reconfigurable hardware",
+       "definition": "Swappable modules and composable robot building blocks.",
+       "examples": [
+        "HEBI Robotics",
+        "Anvil Robotics",
+        "coprod",
+        "Yarbo",
+        "NEXFORM"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-ext",
+     "label": "Hazardous & extreme environments",
+     "definition": "Taking people out of harm and keeping machines working where conditions are extreme, including the battlefield.",
+     "children": [
+      {
+       "id": "p-ext-hazardous",
+       "label": "Explosive, nuclear & toxic sites",
+       "definition": "Radiation, explosive atmospheres and toxic exposure.",
+       "examples": [
+        "Taurob",
+        "Salem Robotics",
+        "Diakont",
+        "ANYbotics",
+        "Brokk"
+       ]
+      },
+      {
+       "id": "p-ext-underground",
+       "label": "Underground mines & tunnels",
+       "definition": "Removing people from underground mining, tunneling and confined spaces below ground. Surface haulage goes to p-lab-operators.",
+       "examples": [
+        "Sandvik (AutoMine)",
+        "Epiroc",
+        "Exyn Technologies",
+        "ARLYX Technologies",
+        "Normet"
+       ]
+      },
+      {
+       "id": "p-ext-heights",
+       "label": "Heights & facades",
+       "definition": "Skyscraper facades, windows and other work at height.",
+       "examples": [
+        "Skyline Robotics",
+        "Kite Robotics",
+        "Verobotics",
+        "Lucid Bots"
+       ]
+      },
+      {
+       "id": "p-ext-deepsea",
+       "label": "Deep sea",
+       "definition": "Pressure, darkness and no radio underwater.",
+       "examples": [
+        "Eelume",
+        "Nauticus Robotics",
+        "Ocean Infinity",
+        "Hydromea",
+        "Cellula Robotics"
+       ]
+      },
+      {
+       "id": "p-ext-space",
+       "label": "Space & planetary conditions",
+       "definition": "Vacuum, radiation, lunar dust and communication delay.",
+       "examples": [
+        "GITAI",
+        "Astrobotic Technology",
+        "Lunar Outpost",
+        "Starfish Space",
+        "Venturi Space"
+       ]
+      },
+      {
+       "id": "p-ext-disaster",
+       "label": "Disasters, fire & demining",
+       "definition": "Emergency response, firefighting and humanitarian demining.",
+       "examples": [
+        "FireDrone",
+        "Everdrone",
+        "BRINC",
+        "Dropla",
+        "Kawasaki Heavy Industries (Kaleido)"
+       ]
+      },
+      {
+       "id": "p-ext-contested",
+       "label": "Keeping soldiers safe",
+       "definition": "Uncrewed ground, sea and reconnaissance systems that take soldiers out of exposed jobs: supply runs, casualty evacuation, patrol, breaching and stand-off surveillance.",
+       "examples": [
+        "Milrem Robotics",
+        "DevDroid",
+        "SkyLabUA",
+        "Roboneers",
+        "Overland AI"
+       ]
+      },
+      {
+       "id": "p-ext-mass",
+       "label": "Cheap mass & drone defense",
+       "definition": "The drone-war cost race: affordable, jam-resistant strike drones in large numbers, and low-cost ways to stop them (interceptors, jamming, directed energy).",
+       "examples": [
+        "NORDA Dynamics",
+        "Skydagger",
+        "Auterion",
+        "Wild Hornets",
+        "Alpine Eagle"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-econ",
+     "label": "Economics & business model",
+     "definition": "Making robots pay off versus the alternative: upfront cost, integration effort, flexibility, capacity, utilization, financing and supply-chain risk.",
+     "children": [
+      {
+       "id": "p-eco-retrofit",
+       "label": "Retrofitting existing machines",
+       "definition": "Automating equipment customers already own instead of replacing it.",
+       "examples": [
+        "Bedrock Robotics",
+        "Pronto",
+        "ABD Solutions",
+        "Sabanto",
+        "Gritt"
+       ]
+      },
+      {
+       "id": "p-eco-pricing",
+       "label": "Pricing & financing",
+       "definition": "Robots-as-a-service, pay-per-pick and outcome pricing, leasing, financing and insurance that remove the upfront cost.",
+       "examples": [
+        "Formic",
+        "Manifold",
+        "Contoro Robotics",
+        "Qingtianzu (擎天租)",
+        "Cenotian"
+       ]
+      },
+      {
+       "id": "p-eco-integration",
+       "label": "Integration & programming effort",
+       "definition": "Shrinking the months of engineering each deployment needs, including no-code, demonstration and plain-language robot programming.",
+       "examples": [
+        "Synphony",
+        "Vention",
+        "Augmentus",
+        "RoboTwin",
+        "Lightberry"
+       ]
+      },
+      {
+       "id": "p-eco-highmix",
+       "label": "High-mix flexibility",
+       "definition": "Automating low-volume, frequently changing work that fixed automation cannot pay for.",
+       "examples": [
+        "mkind",
+        "Foundry Robotics",
+        "Industrial Next",
+        "Bright Machines",
+        "RobCo"
+       ]
+      },
+      {
+       "id": "p-eco-sovereign",
+       "label": "Reshoring & supply-chain sovereignty",
+       "definition": "Making local production competitive and building trusted supply chains that do not depend on rivals.",
+       "examples": [
+        "Hadrian",
+        "Isembard",
+        "Fujitsu",
+        "O-ID",
+        "Hellbender"
+       ]
+      },
+      {
+       "id": "p-lab-throughput",
+       "label": "Throughput & 24/7 capacity",
+       "definition": "More output per square meter or hour than any staffing level allows: dense storage, high-speed sorting, round-the-clock kiosks. Use when the pitch is capacity, not headcount.",
+       "examples": [
+        "Hai Robotics",
+        "Exotec",
+        "Ambi Robotics",
+        "AutoStore",
+        "Yo-Kai Express"
+       ]
+      },
+      {
+       "id": "p-eco-utilization",
+       "label": "Fleet utilization & demand",
+       "definition": "Keeping expensive robots busy: aggregating demand, ride-hail and job marketplaces, and permits to run commercially.",
+       "examples": [
+        "Uber (AV platform / Aviari Services)",
+        "AutoGo (K2)",
+        "Verne",
+        "May Mobility",
+        "Konnex"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-labor",
+     "label": "Labor gaps",
+     "definition": "Not enough people, or not affordable ones, to do the work at the speed and safety needed.",
+     "children": [
+      {
+       "id": "p-lab-skilled",
+       "label": "Skilled-trade shortages",
+       "definition": "Too few welders, masons, finishers and machinists.",
+       "examples": [
+        "Path Robotics",
+        "Novarc Technologies",
+        "Monumental",
+        "Canvas",
+        "Dusty Robotics"
+       ]
+      },
+      {
+       "id": "p-lab-repetitive",
+       "label": "Warehouse & factory line work",
+       "definition": "Picking, packing, sorting, kitting and line jobs that are hard to staff.",
+       "examples": [
+        "Locus Robotics",
+        "Ultra (Ultra Robotics)",
+        "Chef Robotics",
+        "Plus One Robotics",
+        "Deploy Robotics"
+       ]
+      },
+      {
+       "id": "p-lab-service",
+       "label": "Service-sector staffing",
+       "definition": "Cooking, serving, housekeeping, restocking and cleaning jobs in restaurants, hotels, stores and offices.",
+       "examples": [
+        "Miso Robotics",
+        "Avidbots",
+        "Vibe Robotics",
+        "Bear Robotics",
+        "Telexistence"
+       ]
+      },
+      {
+       "id": "p-lab-seasonal",
+       "label": "Farm labor",
+       "definition": "Seasonal harvest and crop-care gaps, and year-round barn and dairy work.",
+       "examples": [
+        "Advanced Farm",
+        "Tevel Aerobotics Technologies",
+        "Dogtooth Technologies",
+        "Lely",
+        "Muddy Machines"
+       ]
+      },
+      {
+       "id": "p-lab-care",
+       "label": "Care & clinical staff shortages",
+       "definition": "Aging populations outstripping nurses, sonographers and carers.",
+       "examples": [
+        "Diligent Robotics",
+        "Healthcare Triangle",
+        "Dopl Technologies",
+        "Andromeda Robotics",
+        "Norbert Health"
+       ]
+      },
+      {
+       "id": "p-lab-operators",
+       "label": "Driver & operator shortages",
+       "definition": "Truck drivers and heavy-equipment operators, on roads and off them (mines, sites, farms).",
+       "examples": [
+        "Aurora Innovation",
+        "Gatik",
+        "Teleo",
+        "EACON Mining Technology",
+        "Bot Auto"
+       ]
+      },
+      {
+       "id": "p-lab-strain",
+       "label": "Injury-prone & straining work",
+       "definition": "Lifting, overhead and repetitive tasks that injure workers.",
+       "examples": [
+        "Construction Robotics",
+        "Somatic",
+        "Verve Motion",
+        "KEWAZO",
+        "German Bionic"
+       ]
+      },
+      {
+       "id": "p-lab-general",
+       "label": "Many jobs, one robot",
+       "definition": "General-purpose robots meant to fill many human jobs in spaces built for people, rather than automate one task.",
+       "examples": [
+        "Figure AI",
+        "Apptronik",
+        "Tesla (Optimus program)",
+        "Kepler Robotics (开普勒)",
+        "UBTech Robotics (优必选)"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-hri",
+     "label": "Human-robot interaction & daily life",
+     "definition": "Making robots pleasant to live and work with, and useful to people directly: company, play, chores, physical support and remote presence.",
+     "children": [
+      {
+       "id": "p-hri-social",
+       "label": "Companionship & emotional bonds",
+       "definition": "Robots that provide comfort, company and rapport.",
+       "examples": [
+        "Groove X",
+        "Intuition Robotics",
+        "Familiar Machines & Magic",
+        "Hyodol",
+        "Tombot"
+       ]
+      },
+      {
+       "id": "p-hri-expressive",
+       "label": "Human-like faces & expression",
+       "definition": "Faces, gestures and motion that read as natural to people.",
+       "examples": [
+        "Engineered Arts",
+        "Aling Dong Robotics (阿灵动机器人)",
+        "Leiyan Technology (类颜科技)",
+        "Realbotix",
+        "Intempus"
+       ]
+      },
+      {
+       "id": "p-hri-collab",
+       "label": "Working alongside people",
+       "definition": "Cobots, follow-me carts and shared workflows with workers.",
+       "examples": [
+        "Universal Robots",
+        "Robust.AI",
+        "Burro (Augean Robotics)",
+        "Doog",
+        "Locus Robotics"
+       ]
+      },
+      {
+       "id": "p-hri-augment",
+       "label": "Augmenting human strength & mobility",
+       "definition": "Wearables that add strength or endurance to healthy bodies.",
+       "examples": [
+        "Hypershell",
+        "Skip (Alphabet X spin-out)",
+        "Verve Motion",
+        "Hurotics",
+        "Dephy"
+       ]
+      },
+      {
+       "id": "p-hri-assist",
+       "label": "Restoring function",
+       "definition": "Assistive and rehab robots for disability and injury. Eldercare staffing goes to p-lab-care.",
+       "examples": [
+        "Lifeward (formerly ReWalk Robotics)",
+        "PSYONIC",
+        "Hoobox Robotics",
+        "Labrador Systems",
+        "Ekso Bionics"
+       ]
+      },
+      {
+       "id": "p-hri-presence",
+       "label": "Telepresence & avatars",
+       "definition": "Letting a remote person be present and work through a robot body.",
+       "examples": [
+        "avatarin",
+        "Ory Laboratory",
+        "Telexistence",
+        "Devanthro",
+        "OhmniLabs"
+       ]
+      },
+      {
+       "id": "p-hri-play",
+       "label": "Learning, play & entertainment",
+       "definition": "Robots whose value is teaching, play, sports training or entertainment.",
+       "examples": [
+        "Makeblock",
+        "Sphero",
+        "Robosen Robotics",
+        "Inhans Dynamics (英汉思动力)",
+        "Disney Research"
+       ]
+      },
+      {
+       "id": "p-hri-home",
+       "label": "Household chores & free time",
+       "definition": "Giving households back time spent cleaning, mowing, doing laundry and tidying.",
+       "examples": [
+        "iRobot",
+        "Roborock",
+        "Mammotion",
+        "Weave Robotics",
+        "1X Technologies"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-fleet",
+     "label": "Fleet scale & operations",
+     "definition": "Problems that appear once many robots are deployed: coordination, uptime, supervision, integration and learning loops.",
+     "children": [
+      {
+       "id": "p-flt-interop",
+       "label": "Mixed-vendor interoperability",
+       "definition": "Getting robots from different makers to share one site (e.g. VDA 5050).",
+       "examples": [
+        "Meili Robots",
+        "SYNAOS",
+        "Olivaw",
+        "Navitec Systems",
+        "Korben"
+       ]
+      },
+      {
+       "id": "p-flt-swarm",
+       "label": "Multi-robot & swarm coordination",
+       "definition": "Coordinating many robots on one job or mission.",
+       "examples": [
+        "Swarmer",
+        "Greenfield Robotics",
+        "OffWorld",
+        "AutoPallet Robotics",
+        "Lunar Outpost"
+       ]
+      },
+      {
+       "id": "p-flt-monitor",
+       "label": "Monitoring & incident triage",
+       "definition": "Seeing what every robot is doing and finding why it failed.",
+       "examples": [
+        "InOrbit",
+        "Formant",
+        "Sift",
+        "Ember Robotics",
+        "Roboto AI"
+       ]
+      },
+      {
+       "id": "p-flt-supervision",
+       "label": "Scaling remote supervision",
+       "definition": "Raising robots-per-human and covering edge cases with remote operators.",
+       "examples": [
+        "Teleo",
+        "Ottopia",
+        "Fernride",
+        "Cobalt AI (formerly Cobalt Robotics)",
+        "Avatar Robotics"
+       ]
+      },
+      {
+       "id": "p-flt-uptime",
+       "label": "Maintenance & uptime",
+       "definition": "Keeping fleets repaired, configured and up to date.",
+       "examples": [
+        "Mantle Machines",
+        "RoboDock",
+        "Miru",
+        "Agency Tool Company"
+       ]
+      },
+      {
+       "id": "p-flt-site",
+       "label": "Building & IT integration",
+       "definition": "Linking robots to elevators, doors, WMS/ERP, airspace and curbs.",
+       "examples": [
+        "Aethon (ST Engineering Aethon)",
+        "SVT Robotics",
+        "Roboteon",
+        "Flexxbotics",
+        "Autolane"
+       ]
+      },
+      {
+       "id": "p-flt-energy",
+       "label": "Charging & energy logistics",
+       "definition": "Charging, battery swaps and docking at fleet scale.",
+       "examples": [
+        "WiBotic",
+        "Rocsys",
+        "Westwell (西井科技)",
+        "Percepto",
+        "BRINC"
+       ]
+      },
+      {
+       "id": "p-flt-loop",
+       "label": "Fleet learning loops",
+       "definition": "Feeding data from deployed fleets back into model updates.",
+       "examples": [
+        "Momenta",
+        "LatentWorlds AI",
+        "Serve Robotics - Physical AI Services",
+        "Physical Turing",
+        "Viam"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p-out",
+     "label": "Precision, quality & sustainability",
+     "definition": "Outcomes robots deliver that human labor cannot deliver economically: precision, consistency, discovery speed, fewer inputs, wider reach.",
+     "children": [
+      {
+       "id": "p-out-clinical",
+       "label": "Precise, safer care",
+       "definition": "Smaller incisions, steadier hands and micro-scale procedures, plus fewer infections and medication errors.",
+       "examples": [
+        "Intuitive Surgical",
+        "Stryker (Mako)",
+        "HistoSonics",
+        "Medical Microinstruments (MMI)",
+        "Xenex Disinfection Services"
+       ]
+      },
+      {
+       "id": "p-out-quality",
+       "label": "Consistent, defect-free production",
+       "definition": "Consistent output and automatic defect detection, including GMP-grade consistency in cell-therapy and drug manufacturing.",
+       "examples": [
+        "Bucket Robotics",
+        "Smartex",
+        "Machina Labs",
+        "Inbolt",
+        "Cellares"
+       ]
+      },
+      {
+       "id": "p-out-inspect",
+       "label": "Inspection & in-situ repair",
+       "definition": "Finding and fixing defects on plants, turbines, tanks, grids and ships without shutdowns, scaffolds or divers.",
+       "examples": [
+        "Gecko Robotics",
+        "BladeBUG",
+        "Square Robot",
+        "Aerones",
+        "ULC Technologies (ULC Robotics)"
+       ]
+      },
+      {
+       "id": "p-out-discovery",
+       "label": "Faster experiments & discovery",
+       "definition": "Closed-loop experiments that run faster and more reproducibly than human lab work.",
+       "examples": [
+        "Lila Sciences",
+        "Periodic Labs",
+        "Medra",
+        "Emerald Cloud Lab",
+        "Chemify"
+       ]
+      },
+      {
+       "id": "p-out-inputs",
+       "label": "Cutting chemicals & inputs",
+       "definition": "Plant-by-plant treatment that cuts herbicide, fertilizer and fungicide.",
+       "examples": [
+        "Carbon Robotics",
+        "Ecorobotix",
+        "Greeneye Technology",
+        "Upside Robotics",
+        "Saga Robotics"
+       ]
+      },
+      {
+       "id": "p-out-circular",
+       "label": "Material recovery & circularity",
+       "definition": "Recovering more material from waste, e-waste and batteries.",
+       "examples": [
+        "AMP (formerly AMP Robotics)",
+        "Greyparrot",
+        "Molg",
+        "Circu Li-ion",
+        "Sortera Technologies"
+       ]
+      },
+      {
+       "id": "p-out-climate",
+       "label": "Clean-energy build-out & restoration",
+       "definition": "Building solar faster, restoring ecosystems and removing carbon.",
+       "examples": [
+        "AES Corporation (Maximo)",
+        "Terabase Energy",
+        "Charge Robotics",
+        "Dendra Systems",
+        "Applied Carbon"
+       ]
+      },
+      {
+       "id": "p-out-access",
+       "label": "Reach, access & affordability",
+       "definition": "Extending care and services to remote, underserved or price-sensitive users: tele-surgery, remote drone delivery, low-cost surgical robots, smallholder farm robots.",
+       "examples": [
+        "Zipline",
+        "Sovato",
+        "MicroPort MedBot",
+        "TartanSense",
+        "Remedy Robotics"
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "rationale": "I read all 1,867 lines of compact_focus.txt, then revised the draft against both stress-test reports.\n\nSIZE AND CHECKS\n- Level-1 nodes: 14 domain, 14 layer, 14 problem. Level-2 nodes: 103, 100 and 106.\n- Every level-1 node has 2-8 children; every level-2 node has 2-5 examples.\n- A script (revised.py) checked that ids are unique and carry the right d-/l-/p- prefix.\n- It checked that every label is at most 4 words, not counting & or /. This also fixes the draft's 5-word l-bod-mobilemanip label.\n- It checked that all 964 distinct examples match exact names in the file.\n- Validated JSON: /tmp/claude-0/s/722572563866/scratchpad/revised.json. The script that builds and checks it, revised.py, is in the same folder.\n- Load estimate after the splits: largest level-2 nodes are d-gen-suppliers (about 7%), l-bod-humanoid and d-gen-tooling (5-6%), then l-bod-service, l-bod-fixed and l-sys-medical (about 4% each). These are rough estimates, not tag counts; none is estimated near the 12% cap.\n\nMAIN CHANGES: DOMAIN\n1. Overload fixes in d-gen:\n   - d-gen-suppliers (about 15% of companies) split into \"Parts & component suppliers\" and new d-gen-tooling \"Data & software suppliers\".\n   - d-gen-native widened to every service bought by fleet operators (monitoring, remote help, maintenance, charging, insurance). It no longer just duplicates layer nodes.\n2. Defaults tightened:\n   - d-gen-robots needs 3 or more unrelated sectors, or an explicit general-purpose position. Companies with no stated use are left untagged.\n   - d-gen-multi uses the same 3-vertical test. It now holds cross-sector mapping drones (Wingtra, Terra Drone, ACSL).\n3. Manufacturing is now split by one rule: the industry served.\n   - New d-mfg-general \"Cross-industry factory automation\" holds arm and cobot makers and factory AI. It absorbs d-mfg-sme, which was a customer-size node.\n   - d-mfg-native is retired: it was a business model. Robot-run factories are now tagged by sector plus l-svc-facility.\n   - Metal now includes forming and additive (Caracol). Textiles adds industrial laundries; food adds produce packhouses.\n4. Logistics:\n   - d-log-amr split into goods-to-person AMRs and new d-log-forklift.\n   - d-log-pallet merged into d-log-unload (\"Truck unloading & palletizing\").\n   - Storage is limited to dedicated storage structures, which ends the overlap with goods-to-person AMRs.\n   - Factory intralogistics now sits in Logistics explicitly.\n5. Transport:\n   - Drone vs aircraft is split at about 25 kg payload, so heavy cargo UAVs move to aviation.\n   - Vehicle servicing adds aircraft maintenance (MRO).\n   - The robotaxi node includes AV aggregators.\n6. Agriculture:\n   - Field crops split into machinery and new d-ag-weeding (about 27 weeders and spot-sprayers).\n   - d-ag-smallholder merged away: it was a buyer segment and broke MECE. Affordability survives in p-out-access.\n   - Livestock adds insects. New rule: the growing environment decides, not the crop.\n7. Construction and energy:\n   - d-bld-exploration is relabeled \"Drilling & blasting\" (id kept).\n   - d-en-water is now municipal water, sewers and dams; industrial tanks go to d-en-plants.\n8. Healthcare:\n   - The hospital node adds patient transfer, nursing assistance and sterile processing.\n   - Rehab adds prosthetics, BCI rehab and smart wheelchairs.\n   - New boundary rules: endoluminal procedures go to interventional; radiosurgery to diagnostics and incision-free therapy; ENT and prostate to specialty.\n9. Defense:\n   - New scope rule: only uncrewed or autonomous product lines count. Counter-drone systems are in; missiles, rocket motors and general air-defense weapons are out.\n   - Strike adds reusable bombers.\n   - d-def-cca becomes \"Combat & large military drones\", including MALE drones (Baykar, GA-ASI).\n   - Counter-drone adds electronic warfare (Greypoint).\n   - Ground adds soldier systems (Edgerun).\n10. Space: d-fr-orbit adds orbital transport (D-Orbit, Portal, Quantum Space).\n11. Environment and home:\n   - Smart bins and reverse vending, plus Sortera, move into sorting.\n   - Remediation is narrowed to carbon and land.\n   - New sparse d-env-pests (Tornyol, TRIC).\n   - d-hm-furniture merged into d-hm-chores.\n\nMAIN CHANGES: LAYER\n1. New level-1 node \"Robotic machines & workcells\" (l-systems) breaks up l-bod-fixed (about 11%). Its children:\n   - industrial workcells (keeps the l-bod-fixed id)\n   - storage & sorting systems\n   - surgical & clinical systems\n   - kitchen stations & robotic restaurants\n   - lab automation hardware\n   - farm & barn systems\n   - new smart implements (tractor-pulled weeders, Gritt)\n2. To stay at 14 level-1 nodes, Hands merged into l-actuation (\"Actuators, hands & power\").\n   - Soft grippers fold into grippers.\n   - Crossover prosthetic hands go to dexterous hands; prosthetic-only devices go to l-bod-wearable.\n   - Reducers split into rotary reducers and new l-act-screws (roller screws, a humanoid bottleneck).\n3. Bodies:\n   - l-bod-amr split into industrial AMRs vs new l-bod-service (cleaning, delivery, patrol, home robots).\n   - Mobile manipulators now include upper-body and dual-arm humanoids.\n   - Wearables now include prosthetics and animal wearables (Halter).\n4. Vehicles:\n   - New l-veh-ag (farm tractors and field robots) and l-veh-munition (expendable strike drones and interceptors) relieve the off-road and drone nodes.\n   - Road adds rail. Off-road becomes site machines, including yard tractors and UGVs.\n5. Autonomy:\n   - Driving split into L4 stacks and new l-aut-adas.\n   - Perception adds calibration, infrastructure-mounted perception (Seoul Robotics) and surgical navigation.\n6. Smaller fixes:\n   - l-chip-native merged into l-chip-soc.\n   - l-evl-interp merged into l-evl-redteam; the interpretability white-space node stays on the problem facet.\n   - l-sim-av adds mission simulation (Agon, Null Labs).\n   - l-sw-programming adds CAM software and PLC-replacement controllers.\n   - l-ops-process adds AI-scientist agents (Atinary, b12).\n   - l-svc-facility becomes \"Robot-run production\", covering farms, kitchens and fulfillment (Oishii, RoboArte, Cytronic).\n   - l-svc-operator adds AV aggregators (Uber).\n   - l-svc-capital adds strategic investors.\n\nMAIN CHANGES: PROBLEM\n1. Defense:\n   - p-ext-contested held about 100 defense firms, and its definition did not fit munition makers. It splits into \"Keeping soldiers safe\" and new p-ext-mass \"Cheap mass & drone defense\".\n   - p-ext-endurance folds into p-hw-energy (\"Endurance & energy autonomy\").\n   - p-ext-underground now excludes surface haulage.\n2. Labor:\n   - p-lab-repetitive splits into warehouse/factory line work and new p-lab-service.\n   - p-lab-seasonal becomes \"Farm labor\", covering year-round dairy too.\n   - New p-lab-general \"Many jobs, one robot\" gives the roughly 100 general-purpose humanoid makers a home.\n   - p-lab-throughput moves to p-econ (id kept) and is limited to pitches about capacity rather than headcount.\n3. Economics:\n   - p-eco-financing merged into pricing.\n   - p-hri-teach merged into p-eco-integration (\"Integration & programming effort\").\n   - New p-eco-utilization covers AV aggregators and robot job marketplaces.\n4. Consumer: new p-hri-play (education, toys, sports training) and p-hri-home (chores) give about 50 consumer firms a node.\n5. Smaller fixes:\n   - New p-per-medical \"Seeing inside the body\".\n   - p-loc-hybrid merged into p-loc-terrain.\n   - p-hw-compute now covers motor-control and safety chips.\n   - p-dat-longtail adds labeling.\n   - p-out-clinical adds infection control and medication safety.\n   - p-out-quality adds GMP consistency.\n   - p-out-inspect adds in-situ repair.\n   - p-out-access adds affordability: cheaper surgical robots and smallholder farms.\n\nRETIRED IDS\n- Merged elsewhere: d-mfg-sme, d-log-pallet, d-ag-smallholder, d-hm-furniture, l-hnd-soft, l-hnd-prosthetic, l-chip-native, l-evl-interp, p-loc-hybrid, p-ext-endurance, p-eco-financing, p-hri-teach.\n- Dropped as a level-1 node: l-hands (its children now sit under l-actuation).\n- Dropped: d-mfg-native.\n\nSPARSE NODES KEPT AS WHITE SPACE\n- Domain: d-ag-aqua, d-ag-pollination, d-bld-exploration, d-en-civil, d-hm-kitchen, d-def-demining, d-fr-labor, d-fr-resources, d-env-remediation, d-env-pests.\n- Layer: l-chip-offboard, l-mod-tactile, l-dat-touch, l-dat-fleet, l-evl-cert, l-svc-field, l-svc-capital.\n- Problem: p-gen-continual, p-saf-interp, p-dat-modalities.\n\nTAGGING RULES\n- Too little information: leave that facet empty. Never default a company into d-gen-robots or l-bod-humanoid.\n- Pure adopters (BMW, KION) and pure investors (SAIC, Magna, Xiaomi) may have empty layer and problem tags. Investors get d-gen-ecosystem and l-svc-capital.\n- Non-embodied \"physical AI\" is flagged as adjacent rather than forced into a robot node. Examples: Prometheus, Chronospace, OpenVector, AIRS Medical, drive-through scanners.\n- Tag sectors from named deployments.\n- Construction builds new; Energy maintains existing; use both if a company does both.\n- Public buyers go to d-def-response, private buyers to d-svc-security.\n- Building type decides hospital vs hotel delivery.\n- Dual-use ocean makers get both tags only when both missions are named.\n- World models: a model used as the brain goes to l-mod-world, one used to generate training worlds goes to l-sim-neural; use both if sold for both.\n- End-to-end driving shipped as a product gets l-mod-driving plus the matching l-aut node.\n- Hand hardware goes to p-hw-hands; dexterity control goes to p-man-dexterity.\n- Tactile sensors go to l-sns-tactile and p-man-touch; tactile datasets go to l-dat-touch and p-dat-modalities.\n- Weeders: laser and chemical spot-spraying go to p-out-inputs; mechanical weeding goes to p-lab-seasonal.\n- Teleop software goes to l-ops-teleop; finished teleop-backed labor goes to l-svc-hitl.\n- For infrastructure vendors, the problem tag is the problem their customers face, so layer and problem tags may mirror each other.\n- De-duplicate before counting: AIM Intelligent Machines (lines 389/832), ASI (393/893), Energy Robotics/Korial (849/1215), Universal Robots/Teradyne (785/176), MMI (927/1016)."
+}
