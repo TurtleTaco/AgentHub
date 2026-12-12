@@ -190,6 +190,21 @@ def main():
                 excluded.append({k: p.get(k) for k in ("name", "input_name", "status", "status_note", "batch", "verification")})
                 continue
             out.append(p)
+    # batches that never got a profile (e.g. stopped by safeguards): keep discovery-level records
+    for f in sorted(glob.glob(os.path.join(ROOT, "work", "batches", "[bg][0-9]*.json"))):
+        bid = os.path.basename(f)[:-5]
+        if bid in prof:
+            continue
+        for r in json.load(open(f)):
+            out.append({"input_name": r["name"], "name": r["name"], "status": "not_profiled",
+                        "status_note": "profile agent for this batch was stopped by an automated safety filter; discovery-level data only",
+                        "website": r.get("website", ""), "hq_city": r.get("hq_city", ""), "hq_country": r.get("hq_country", ""),
+                        "founded": int(r["founded"]) if str(r.get("founded", "")).isdigit() else None,
+                        "one_liner": (r.get("focus") or [""])[0], "focus_areas": [], "target_problems": [], "products": [],
+                        "funding_stage": "Unknown", "last_round": "; ".join(r.get("funding_hints") or [])[:300],
+                        "employees": "; ".join(r.get("employees_hints") or []) or "Unknown", "confidence": "low",
+                        "sources": r.get("sources") or [], "batch": bid, "discovery_segments": r.get("segments", []),
+                        "aliases": r.get("aliases", []), "verification": {"verdict": "not_checked", "note": "", "corrections": []}})
     # cross-batch dedup
     merged, keyix, domix = [], {}, {}
     def score(r):
