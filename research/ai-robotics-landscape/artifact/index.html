@@ -40,7 +40,8 @@ section{display:none;padding:28px 0 56px}section.on{display:block}
 .panel h3{margin-bottom:12px}
 .bars{display:grid;gap:4px}
 .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:end;font-size:14px;line-height:1.3;cursor:pointer;border-radius:6px;padding:4px 6px;margin:0 -6px}
-.bar:hover{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.bar[role]:hover,.bar[role]:focus-visible{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.bar:not([role]){cursor:default}
 .bar .t{grid-area:1/1;overflow-wrap:anywhere}
 .bar .v{grid-area:1/2}
 .bar .track{grid-area:2/1/3/3}
@@ -57,35 +58,43 @@ section{display:none;padding:28px 0 56px}section.on{display:block}
 .seg button[aria-pressed=true]{background:var(--acc);color:var(--onacc);font-weight:600}
 input[type=search],select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:10px 12px;min-height:44px;font-size:16px}
 .mapbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:16px}
-@media(max-width:900px){.mapbox{grid-template-columns:minmax(0,1fr)}}
-#mapwrap{border:1px solid var(--line);border-radius:8px;overflow:auto;max-height:78vh;min-height:420px;background-color:var(--card);background-image:radial-gradient(color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px);background-size:20px 20px}
+@media(max-width:1180px){.mapbox{grid-template-columns:minmax(0,1fr)}}
+#mapwrap{border:1px solid var(--line);border-radius:8px;overflow:auto;height:min(78vh,760px);min-height:420px;background-color:var(--card);background-image:radial-gradient(color-mix(in srgb,var(--line) 80%,transparent) 1px,transparent 1.2px);background-size:20px 20px}
 #mapsvg{display:block}
 #mapsvg text{font:13px Inter,sans-serif;fill:var(--ink)}
-#mapsvg .lk{fill:none;stroke:var(--fc);stroke-opacity:.4;stroke-width:1.5}
+#mapsvg .lk{fill:none;stroke:color-mix(in srgb,var(--fc) 70%,var(--mut));stroke-opacity:.6;stroke-width:1.5}
 #mapsvg .nd{cursor:pointer;outline:none}
 #mapsvg .l0{cursor:default}
 #mapsvg .pill{fill:var(--card);stroke:var(--fc);stroke-width:1.25}
 #mapsvg .l0 .pill{fill:var(--ink);stroke:var(--ink)}
 #mapsvg .l0 text{fill:var(--bg);font-weight:600;font-size:14px}
-#mapsvg .l0 text.ct{fill:var(--bg);opacity:.75}
-#mapsvg .l1 .pill{fill:color-mix(in srgb,var(--fc) 6%,var(--card))}
+#mapsvg .l0 .ct{fill:var(--bg);opacity:.75}
+#mapsvg .l1 .pill{fill:color-mix(in srgb,var(--fc) 8%,var(--card))}
 #mapsvg .l1 .lb{font-weight:600}
 #mapsvg .l2 .lb{font-weight:500}
 #mapsvg .ct{fill:var(--mut)}
-#mapsvg .sz{fill:var(--fc);opacity:.2;pointer-events:none}
-#mapsvg .l2 .sz{opacity:.14}
+#mapsvg .szt{fill:color-mix(in srgb,var(--line) 85%,transparent)}
+#mapsvg .szf{fill:var(--fc)}
+#mapsvg .halo{fill:none;stroke:var(--fc);stroke-width:3;stroke-opacity:0}
+#mapsvg .sel .halo{stroke-opacity:.35}
+#mapsvg .nd:focus-visible .halo{stroke-opacity:.7;stroke:var(--ink)}
+#mapsvg .sel .pill{fill:color-mix(in srgb,var(--fc) 22%,var(--card));stroke-width:2}
+@media(hover:hover){#mapsvg .nd:hover .pill{stroke-width:2}}
 #mapsvg .tg circle{fill:var(--card);stroke:var(--fc);stroke-width:1.25}
 #mapsvg .tg path{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round}
 #mapsvg .open .tg circle{fill:var(--fc)}
 #mapsvg .open .tg path{stroke:var(--card)}
-#mapsvg .sel .pill{stroke-width:2.75}
-#mapsvg .sel .lb{font-weight:700}
-#mapsvg .nd:hover .pill,#mapsvg .nd:focus-visible .pill{stroke-width:2.5}
-#mapsvg .nd:focus-visible .lb{text-decoration:underline}
 #mapsvg .dot{fill:var(--fc)}
-#mapsvg .l3:hover .lb,#mapsvg .l3:focus-visible .lb{text-decoration:underline}
+#mapsvg .hl{fill:color-mix(in srgb,var(--fc) 20%,transparent);opacity:0}
+#mapsvg .l3.sel .hl{opacity:1}
+#mapsvg .l3.sel .lb{font-weight:600}
+@media(hover:hover){#mapsvg .l3:hover .lb{text-decoration:underline}}
+#mapsvg .l3:focus-visible .lb{text-decoration:underline}
 #mapsvg .more .lb{fill:var(--mut);font-style:italic}
-.side{background:var(--zone);border:1px solid var(--line);border-radius:8px;padding:16px;max-height:78vh;overflow:auto}
+.side{background:var(--zone);border:1px solid var(--line);border-radius:8px;padding:16px;height:min(78vh,760px);min-height:420px;overflow:auto}
+.side .tag{padding:0;background:none;color:var(--mut)}
+.side .chip{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:1180px){.side{height:auto;max-height:70vh;min-height:0}}
 .side h3{margin:4px 0 8px}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer;min-height:32px}
@@ -161,7 +170,7 @@ summary{cursor:pointer;font-weight:600}
   </div>
   <div class="grid2" style="margin-top:20px">
    <div class="panel"><h3>Private capital by domain (known rounds, $B)</h3><div class="bars" id="ov-fund"></div><p class="sm muted">Excludes public companies and corporate divisions. Many rounds are undisclosed.</p></div>
-   <div class="panel"><h3>Where they are based</h3><div class="bars" id="ov-ctry"></div></div>
+   <div class="panel"><h3>Where they are based</h3><div class="bars" id="ov-ctry"></div><p class="sm muted" id="ov-ctry-n"></p></div>
   </div>
   <div class="panel" style="margin-top:20px"><h3>What this means</h3><ul class="finding" id="ov-find"></ul></div>
   <div class="panel" id="ov-ws" style="margin-top:20px" hidden></div>
@@ -178,10 +187,10 @@ summary{cursor:pointer;font-weight:600}
    <button class="btn" id="mapall">Open all branches</button><button class="btn" id="mapnone">Collapse all</button>
   </div>
   <div class="mapbox">
-   <div id="mapwrap"><svg id="mapsvg" role="img" aria-label="Collapsible mind map of AI and robotics companies"></svg></div>
+   <div id="mapwrap"><svg id="mapsvg" role="group" aria-label="Collapsible mind map of AI and robotics companies"></svg></div>
    <aside class="side" id="side"><p class="muted">Select a branch to see its definition, size, funding, top companies and how it overlaps with the other lenses.</p></aside>
   </div>
-  <div class="legend"><span style="--c:var(--dom)">Domain lens</span><span style="--c:var(--lay)">Stack-layer lens</span><span style="--c:var(--pro)">Problem lens</span><span class="muted">Number = companies · shaded part of a label = its size next to its siblings · + opens a branch</span></div>
+  <div class="legend"><span style="--c:var(--dom)">Domain lens</span><span style="--c:var(--lay)">Stack-layer lens</span><span style="--c:var(--pro)">Problem lens</span><span class="muted">Number = companies · mini bar = size next to its siblings · + opens a branch</span></div>
  </section>
 
  <section id="overlap">
@@ -267,8 +276,8 @@ function members(id){const f=NODE[id].facet;return C.filter(c=>(tagsOf(c,f)||[])
 const funding=cs=>cs.reduce((a,c)=>a+((c.s==='Public'||c.s==='Corporate / division')?0:(c.t||0)),0);
 
 function bars(el,rows,cls,fmt){const mx=Math.max(...rows.map(r=>r.v),1);
-  el.innerHTML=rows.map(r=>`<div class="bar" data-id="${esc(r.id||'')}" title="${esc(r.label)}: ${esc(fmt?fmt(r.v):r.v)}"><span class="t">${esc(r.label)}</span><span class="track"><span class="fill ${cls||''}" style="width:${(100*r.v/mx).toFixed(1)}%;display:block"></span></span><span class="v">${esc(fmt?fmt(r.v):r.v)}</span></div>`).join('');
-  el.querySelectorAll('.bar[data-id]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.id&&NODE[b.dataset.id])openInMap(b.dataset.id)}));
+  el.innerHTML=rows.map(r=>`<div class="bar" data-id="${esc(r.id||'')}"${r.id&&NODE[r.id]?' role="button" tabindex="0"':''} title="${esc(r.label)}: ${esc(fmt?fmt(r.v):r.v)}"><span class="t">${esc(r.label)}</span><span class="track"><span class="fill ${cls||''}" style="width:${(100*r.v/mx).toFixed(1)}%;display:block"></span></span><span class="v">${esc(fmt?fmt(r.v):r.v)}</span></div>`).join('');
+  el.querySelectorAll('.bar[role]').forEach(b=>{const go=()=>openInMap(b.dataset.id); b.addEventListener('click',go); b.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
 }
 
 function overview(){
@@ -278,7 +287,8 @@ function overview(){
   bars($('#ov-dom'),l1s('domain').sort((a,b)=>b.v-a.v));
   bars($('#ov-lay'),l1s('layer'),'lay');
   bars($('#ov-fund'),FACET.domain.nodes.map(n=>({id:n.id,label:n.label,v:S.nodes[n.id].funding_usd_m/1000})).sort((a,b)=>b.v-a.v),'acc',v=>'$'+v.toFixed(1)+'B');
-  bars($('#ov-ctry'),h.by_country.filter(x=>x[0]&&x[0]!=='Unknown').slice(0,12).map(x=>({label:x[0],v:x[1]})),'acc');
+  bars($('#ov-ctry'),h.by_country.filter(x=>x[0]&&x[0]!=='Unknown').slice(0,14).map(x=>({label:x[0],v:x[1]})),'acc');
+  $('#ov-ctry-n').textContent=`Top 14 of ${h.countries} countries.`;
   if(I&&I.overview){ if(I.overview.title)$('#ov-title').textContent=I.overview.title; $('#ov-lead').textContent=I.overview.lead||'';
     $('#ov-find').innerHTML=(I.overview.findings||[]).map(x=>`<li>${esc(x)}</li>`).join('');}
   if(I&&I.whitespace&&I.whitespace.ranked.length){const W=I.whitespace,el=$('#ov-ws');el.hidden=false;
@@ -286,13 +296,17 @@ function overview(){
 }
 
 /* ---------- mind map ---------- */
-let mapFacet='domain', open=new Set(), mapSel=null, prevPos=new Map(), prevY0=0;
+// Layout: the root is a header, branches run down the left, sub-branches sit in a second column (the first one on its
+// branch's row) and companies are listed under their sub-branch. Opening or closing only moves what is below the click.
+// Narrow boxes (<560px) use an indented list, one node per row.
+let mapFacet='domain', open=new Set(), mapSel=null, mapCo=null, prevPos=new Map(), mapSize=[0,0], mapTok=0;
 const RM=matchMedia('(prefers-reduced-motion: reduce)');
 const MCTX=document.createElement('canvas').getContext('2d');
 const MFONT=['600 14px Inter, sans-serif','600 13px Inter, sans-serif','500 13px Inter, sans-serif','400 13px Inter, sans-serif'];
 const tw=(s,l)=>{MCTX.font=MFONT[l];return MCTX.measureText(s).width};
 const shortName=s=>{s=s.split(' (')[0];return s.length>30?s.slice(0,29).trimEnd()+'…':s};
-const PILL_H=[34,30,26,22], ROW=[0,40,32,24], COL_GAP=48;
+const PILL_H=[34,30,26,22], COL_GAP=48, SZW=28, M=16, IND=24;
+const mapIsCompact=()=>{const w=$('#mapwrap').clientWidth;return w?w<560:innerWidth<620};
 function buildTree(){
   const f=FACET[mapFacet];
   const kids=f.nodes.map(n=>{
@@ -300,92 +314,120 @@ function buildTree(){
     if(open.has(n.id)) node.children=n.children.map(c=>{
       const cn={id:c.id,name:c.label,count:S.nodes[c.id].count,lvl:2,nk:S.nodes[c.id].count};
       if(open.has(c.id)){const ms=members(c.id).sort((a,b)=>(b.t||0)-(a.t||0));
-        cn.children=ms.slice(0,12).map(m=>({id:'co:'+m.id,name:m.n,lvl:3,count:1,nk:0}));
-        if(ms.length>12) cn.children.push({id:'more:'+c.id,name:'+'+(ms.length-12)+' more in the side panel',lvl:3,count:1,nk:0,more:true});}
+        const shown=ms.slice(0,12);
+        if(mapCo&&!shown.some(m=>m.id===mapCo)){const m=ms.find(m=>m.id===mapCo); if(m) shown[11]=m;}
+        cn.children=shown.map(m=>({id:c.id+'>co:'+m.id,co:m.id,name:m.n,lvl:3,count:1,nk:0}));
+        if(ms.length>shown.length) cn.children.push({id:'more:'+c.id,name:'+'+(ms.length-shown.length)+' more in the side panel',lvl:3,count:1,nk:0,more:true});}
       return cn});
     return node});
   return {id:'root',name:'AI + Robotics',count:C.length,lvl:0,nk:0,children:kids};
 }
 const canOpen=d=>(d.data.lvl===1||d.data.lvl===2)&&d.data.nk>0;
 function drawMap(keep){
-  const svg=d3.select('#mapsvg'), wrap=$('#mapwrap');
-  if(svg.attr('data-f')!==mapFacet){svg.selectAll('*').remove();prevPos=new Map();svg.attr('data-f',mapFacet).style('--fc',FC[mapFacet]);
-    svg.append('g').attr('class','links');svg.append('g').attr('class','nodes');}
+  const svg=d3.select('#mapsvg'), wrap=$('#mapwrap'), compact=mapIsCompact(), key=mapFacet+(compact?':c':':w');
+  if(svg.attr('data-k')!==key){svg.selectAll('*').remove();prevPos=new Map();mapSize=[0,0];
+    svg.attr('data-k',key).attr('data-f',mapFacet).style('--fc',FC[mapFacet]);
+    svg.append('g').attr('class','links');svg.append('g').attr('class','nodes');wrap.scrollTo(0,0);}
   const root=d3.hierarchy(buildTree());
-  root.each(d=>{const D=d.data,l=D.lvl;
+  const avail=compact?wrap.clientWidth-M-10:Infinity;   // narrow screens: shorten labels so nothing needs sideways scrolling
+  root.each(d=>{const D=d.data,l=D.lvl,f=l===3?3:l;
     D.label=l===3&&!D.more?shortName(D.name):D.name;
-    D.ct=l<3?D.count.toLocaleString():'';
-    D.pad=l===3?0:14; D.h=PILL_H[l];
-    D.lw=tw(D.label,l===3?3:l);
-    D.w=l===3?14+D.lw:D.pad*2+D.lw+(D.ct?8+tw(D.ct,3):0)+((l===1||l===2)&&D.nk>0?8:0);});
+    D.ct=l<3?D.count.toLocaleString():''; D.ctw=D.ct?tw(D.ct,3):0;
+    D.pad=l===3?0:(compact?11:14); D.h=PILL_H[l]; D.bar=!compact&&l>0;
+    const size=()=>{D.lw=tw(D.label,f); D.bx=D.pad+D.lw+8+D.ctw+8;
+      D.w=l===3?14+D.lw:D.pad*2+D.lw+8+D.ctw+(D.bar?8+SZW:0)+(canOpen(d)?8:0);};
+    size();
+    const max=avail-d.depth*IND-(canOpen(d)?10:0); let base=D.label;
+    while(D.w>max&&base.length>6){base=base.slice(0,-1);D.label=base.trimEnd()+'…';size();}});
   root.each(d=>{if(d.children){const mx=Math.max(...d.children.map(c=>c.data.count),1);d.children.forEach(c=>c.data.r=c.data.count/mx)}});
-  d3.tree().nodeSize([1,1]).separation((a,b)=>{const base=ROW[a.data.lvl]||24;return a.parent===b.parent?base:base+16})(root);
-  const maxW=[];root.each(d=>{maxW[d.depth]=Math.max(maxW[d.depth]||0,d.data.w+(canOpen(d)?10:0))});
-  const colX=[0];for(let i=1;i<maxW.length;i++)colX[i]=colX[i-1]+maxW[i-1]+COL_GAP;
-  root.each(d=>{d.px=colX[d.depth];d.py=d.x});
-  let y0=Infinity,y1=-Infinity,x1=0;root.each(d=>{y0=Math.min(y0,d.py-d.data.h/2);y1=Math.max(y1,d.py+d.data.h/2);x1=Math.max(x1,d.px+d.data.w+12)});
-  const M=20, W=x1+M*2, H=y1-y0+M*2;
-  const nodes=root.descendants(), byId=new Map(nodes.map(d=>[d.data.id,d]));
-  const anchor=(keep&&byId.get(keep))||root, ap=prevPos.get(anchor.data.id);
-  const sx=ap?anchor.px-ap.x:0, sy=ap?anchor.py-ap.y:0;
-  const oldTop=wrap.scrollTop, oldLeft=wrap.scrollLeft, hadPrev=prevPos.size>0;
-  svg.attr('width',W).attr('height',H).attr('viewBox',[-M,y0-M,W,H]);
-  if(hadPrev&&ap){wrap.scrollTop=oldTop+(anchor.py-y0)-(ap.y-prevY0);wrap.scrollLeft=oldLeft+sx;}
+  // ---- layout
+  const nodes=[]; root.eachBefore(d=>nodes.push(d));   // pre-order = visual and Tab order
+  const colW=d=>d.data.w+(canOpen(d)?10:0);
+  const colL2=IND+Math.max(...nodes.filter(d=>d.depth===1).map(colW))+COL_GAP;
+  const X=d=>compact?d.depth*IND:[0,IND,colL2,colL2+IND][d.depth];
+  const elbowTo=d=>!compact&&d.depth===2;              // links into the sub-branch column bend; all others drop down
+  let y=0,rowH=0,prev=null;
+  for(const d of nodes){d.px=X(d);
+    if(!prev){d.py=0;rowH=d.data.h;prev=d;continue}
+    if(elbowTo(d)&&d.parent.children[0]===d){d.py=y;rowH=Math.max(rowH,d.data.h);prev=d;continue}
+    const gap=d.depth===3?(prev.depth===3?3:6):d.depth===2?(prev.depth===3?12:8):(prev.depth===1?10:prev.depth===0?12:18);
+    y+=rowH/2+gap+d.data.h/2; d.py=y; rowH=d.data.h; prev=d;}
+  const top=root.py-root.data.h/2;
+  let x1=0,y1=0;for(const d of nodes){x1=Math.max(x1,d.px+d.data.w+(canOpen(d)?10:0));y1=Math.max(y1,d.py+d.data.h/2)}
+  const W=Math.ceil(x1+M+8), H=Math.ceil(y1-top+M*2), byId=new Map(nodes.map(d=>[d.data.id,d]));
+  const hadPrev=prevPos.size>0, dur=RM.matches||!hadPrev?0:300, tok=++mapTok;
+  // keep the canvas at least as big as before until the transition ends, so the browser never clamps the scroll mid-animation
+  const setSize=(w,h)=>{svg.attr('width',w).attr('height',h).attr('viewBox',[-M,top-M,w,h]);mapSize=[w,h]};
+  setSize(Math.max(W,dur?mapSize[0]:0),Math.max(H,dur?mapSize[1]:0));
+  if(dur) setTimeout(()=>{if(tok===mapTok)setSize(W,H)},dur+40);
+  // ---- links
   const outX=d=>d.px+d.data.w+(canOpen(d)?9:0);
-  const near=(d,map)=>{let p=d.parent;while(p&&!map.has(p.data.id))p=p.parent;return p?map.get(p.data.id):null};
-  const startOf=d=>{const p=near(d,prevPos);if(!p)return{x:d.px,y:d.py};const pd=byId.get(d.parent.data.id);return{x:p.x+sx+(pd?pd.data.w:0),y:p.y+sy}};
-  const t=svg.transition().duration(RM.matches||!hadPrev?0:300).ease(d3.easeCubicOut);
-  const lk=d3.linkHorizontal().x(p=>p[0]).y(p=>p[1]);
-  // links
+  const elbow=(x0,y0,xs,x2,y2)=>{const r=Math.min(8,Math.abs(y2-y0)/2);return`M${x0},${y0}H${xs-r}Q${xs},${y0} ${xs},${y0+r}V${y2-r}Q${xs},${y2} ${xs+r},${y2}H${x2}`};
+  const drop=(x0,y0,y2,x2)=>{const r=Math.min(6,Math.max(0,y2-y0)/2);return`M${x0},${y0}V${y2-r}Q${x0},${y2} ${x0+r},${y2}H${x2}`};
+  const linkD=(s,t)=>elbowTo(t)?elbow(outX(s),s.py,colL2-COL_GAP/2,t.px,t.py):drop(s.px+12,s.py+s.data.h/2,t.py,t.px);
+  const stub=(p,t)=>elbowTo(t)?elbow(outX(p),p.py,outX(p),outX(p),p.py):drop(p.px+12,p.py+p.data.h/2,p.py+p.data.h/2,p.px+12);
+  const anc=(d,map)=>{let p=d.parent;while(p&&!map.has(p.data.id))p=p.parent;return p&&(byId.get(p.data.id)||p)};
+  const startOf=d=>{const p=anc(d,prevPos);if(!p)return{x:d.px,y:d.py};const q=prevPos.get(p.data.id);return elbowTo(d)?{x:q.x+p.data.w,y:q.y}:{x:q.x+12,y:q.y}};
+  const t=svg.transition().duration(dur).ease(d3.easeCubicOut);
   const link=svg.select('g.links').selectAll('path').data(root.links(),d=>d.target.data.id);
-  link.enter().append('path').attr('class','lk').attr('d',d=>{const s=startOf(d.target);return lk({source:[s.x,s.y],target:[s.x,s.y]})})
-    .merge(link).transition(t).attr('d',d=>lk({source:[outX(d.source),d.source.py],target:[d.target.px,d.target.py]}));
-  link.exit().transition(t).attr('d',d=>{const p=near(d.target,byId)||root;const x=outX(p);return lk({source:[x,p.py],target:[x,p.py]})}).remove();
-  // nodes
+  link.enter().append('path').attr('class','lk').attr('d',d=>{const p=anc(d.target,prevPos);return stub(p||d.source,d.target)})
+    .merge(link).transition(t).attr('d',d=>linkD(d.source,d.target));
+  link.exit().transition(t).attr('d',d=>stub(anc(d.target,byId)||root,d.target)).remove();
+  // ---- nodes
   const node=svg.select('g.nodes').selectAll('g.nd').data(nodes,d=>d.data.id);
   const ne=node.enter().append('g').attr('class',d=>'nd l'+d.data.lvl+(d.data.more?' more':''))
     .attr('transform',d=>{const s=startOf(d);return`translate(${s.x},${s.y})`}).attr('opacity',0);
   ne.each(function(d){const g=d3.select(this),D=d.data;
     g.append('title').text(D.lvl===3?D.name:`${D.name}: ${D.count.toLocaleString()} companies`);
     if(D.lvl<3){
-      g.append('rect').attr('class','pill').attr('x',0).attr('y',-D.h/2).attr('width',D.w).attr('height',D.h).attr('rx',D.h/2);
-      if(D.lvl>0) g.append('rect').attr('class','sz').attr('x',0).attr('y',-D.h/2).attr('height',D.h).attr('rx',D.h/2).attr('width',Math.max(D.h,D.w*D.r));
+      g.append('rect').attr('class','halo').attr('x',-3).attr('y',-D.h/2-3).attr('width',D.w+6).attr('height',D.h+6).attr('rx',D.h/2+3);
+      g.append('rect').attr('class','pill').attr('y',-D.h/2).attr('width',D.w).attr('height',D.h).attr('rx',D.h/2);
       g.append('text').attr('class','lb').attr('x',D.pad).attr('dy','0.35em').text(D.label);
       g.append('text').attr('class','ct').attr('x',D.pad+D.lw+8).attr('dy','0.35em').text(D.ct);
+      if(D.bar){g.append('rect').attr('class','szt').attr('x',D.bx).attr('y',-2).attr('width',SZW).attr('height',4).attr('rx',2);
+        g.append('rect').attr('class','szf').attr('x',D.bx).attr('y',-2).attr('width',Math.max(2,SZW*D.r)).attr('height',4).attr('rx',2);}
       if(canOpen(d)){const tg=g.append('g').attr('class','tg').attr('transform',`translate(${D.w},0)`);tg.append('circle').attr('r',9);tg.append('path');}
-    } else if(D.more){g.append('text').attr('class','lb').attr('x',0).attr('dy','0.35em').text(D.label)}
-    else {g.append('circle').attr('class','dot').attr('cx',4).attr('r',3.5);g.append('text').attr('class','lb').attr('x',14).attr('dy','0.35em').text(D.label)}
+    } else if(D.more){g.append('text').attr('class','lb').attr('dy','0.35em').text(D.label)}
+    else {g.append('rect').attr('class','hl').attr('x',7).attr('y',-11).attr('width',D.lw*1.06+14).attr('height',22).attr('rx',11);
+      g.append('circle').attr('class','dot').attr('cx',4).attr('r',3.5);g.append('text').attr('class','lb').attr('x',14).attr('dy','0.35em').text(D.label)}
   });
-  const nu=ne.merge(node);
-  nu.classed('sel',d=>d.data.id===mapSel).classed('open',d=>open.has(d.data.id))
+  const nu=ne.merge(node).order().attr('pointer-events',null);
+  nu.classed('sel',d=>d.data.id===mapSel||(d.data.co&&d.data.co===mapCo)).classed('open',d=>open.has(d.data.id))
     .attr('tabindex',d=>d.data.lvl===0?null:0).attr('role',d=>d.data.lvl===0?null:'button')
     .attr('aria-expanded',d=>canOpen(d)?String(open.has(d.data.id)):null)
     .attr('aria-label',d=>d.data.lvl===3?(d.data.more?d.data.name:'Open profile: '+d.data.name):`${d.data.name}, ${d.data.count} companies`);
   nu.select('.tg path').attr('d',d=>open.has(d.data.id)?'M-4,0H4':'M-4,0H4M0,-4V4');
   nu.transition(t).attr('transform',d=>`translate(${d.px},${d.py})`).attr('opacity',1);
-  node.exit().transition(t).attr('transform',d=>{const p=near(d,byId)||root;return`translate(${p.px+p.data.w},${p.py})`}).attr('opacity',0).remove();
+  node.exit().attr('pointer-events','none').attr('tabindex',null).transition(t)
+    .attr('transform',d=>{const p=anc(d,byId)||root;return elbowTo(d)?`translate(${p.px+p.data.w},${p.py})`:`translate(${p.px+12},${p.py})`}).attr('opacity',0).remove();
   const act=(ev,d)=>{const id=d.data.id;
-    if(id.startsWith('co:')) return showCo(id.slice(3));
+    if(d.data.co){mapCo=d.data.co;svg.selectAll('g.nd').classed('sel',x=>x.data.id===mapSel||(x.data.co&&x.data.co===mapCo));return showCo(d.data.co)}
     if(id.startsWith('more:')) return side(id.slice(5));
     if(id==='root') return;
     if(open.has(id)) open.delete(id); else open.add(id);
-    mapSel=id; side(id); drawMap(id);};
-  nu.on('click',act).on('keydown',(ev,d)=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();act(ev,d)}});
-  prevPos=new Map(nodes.map(d=>[d.data.id,{x:d.px,y:d.py}])); prevY0=y0;
-  // bring a newly opened branch into view without losing the clicked node
-  if(keep&&anchor.children&&anchor!==root){const kids=anchor.children, right=colX[anchor.depth+1]+maxW[anchor.depth+1]+M,
-      top=kids[0].py-y0, bot=kids[kids.length-1].py-y0+M*2, vw=wrap.clientWidth, vh=wrap.clientHeight;
-    const target=right-vw, pref=colX[Math.max(0,anchor.depth-1)]-12, left=Math.max(0,target<=pref?target:Math.min(target,anchor.px-12));
-    let tp=wrap.scrollTop; if(bot-top<vh){if(top<tp)tp=top;else if(bot>tp+vh)tp=bot-vh;}
-    wrap.scrollTo({left:right>wrap.scrollLeft+vw?left:wrap.scrollLeft,top:tp,behavior:RM.matches?'auto':'smooth'});}
+    mapSel=id; mapCo=null; side(id); drawMap(id);};
+  nu.on('click',(ev,d)=>{if(ev.detail>1)return;act(ev,d)}).on('keydown',(ev,d)=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();act(ev,d)}});
+  prevPos=new Map(nodes.map(d=>[d.data.id,{x:d.px,y:d.py}]));
+  // ---- bring the clicked node, and the branch it opened, into view
+  const a=keep&&byId.get(keep);
+  if(a&&a!==root){
+    const vw=wrap.clientWidth, vh=wrap.clientHeight, cy=y=>y-(top-M), cx=x=>x+M;
+    const last=a.children?a.children[a.children.length-1]:a;
+    const aTop=cy(a.py-a.data.h/2)-10, bot=cy(last.py+last.data.h/2)+10;
+    let st=wrap.scrollTop; if(bot>st+vh)st=Math.min(aTop,bot-vh); if(aTop<st)st=aTop;
+    let sl=wrap.scrollLeft;
+    const aL=cx(a.px)-8, right=cx(Math.max(outX(a),...(a.children||[]).map(c=>c.px+colW(c))))+8;
+    if(right>sl+vw)sl=Math.min(right-vw,aL); if(aL<sl)sl=aL;
+    wrap.scrollTo({left:sl,top:st,behavior:RM.matches||Math.abs(st-wrap.scrollTop)>vh*1.5?'auto':'smooth'});
+  }
 }
 function coTags(cs,f){const m={};for(const c of cs)for(const t of new Set((tagsOf(c,f)||[]).map(l1)))m[t]=(m[t]||0)+1;
   return Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,6)}
 function side(id){
   const n=NODE[id], st=S.nodes[id], ms=members(id).sort((a,b)=>(b.t||0)-(a.t||0));
   const other=['domain','layer','problem'].filter(f=>f!==n.facet);
-  const ov=other.map(f=>`<p class="sm muted" style="margin:10px 0 4px">Overlaps on the ${f==='domain'?'domain':f==='layer'?'stack-layer':'problem'} lens</p><div class="chips">${coTags(ms,f).map(([t,k])=>`<button class="chip ${f[0]}" data-node="${esc(t)}">${esc(NODE[t]?.label||t)} · ${k}</button>`).join('')}</div>`).join('');
-  const kids=n.level===1?`<p class="sm muted" style="margin:10px 0 4px">Branches</p><div class="chips">${n.children.map(c=>`<button class="chip" data-node="${esc(c.id)}">${esc(c.label)} · ${S.nodes[c.id].count}</button>`).join('')}</div>`:'';
+  const ov=other.map(f=>`<p class="sm muted" style="margin:10px 0 4px">Overlaps on the ${f==='domain'?'domain':f==='layer'?'stack-layer':'problem'} lens</p><div class="chips">${coTags(ms,f).map(([t,k])=>`<button class="chip ${f[0]}" data-node="${esc(t)}" title="${esc(NODE[t]?.label||t)}: ${k}">${esc(NODE[t]?.label||t)} · ${k}</button>`).join('')}</div>`).join('');
+  const kids=n.level===1?`<p class="sm muted" style="margin:10px 0 4px">Branches</p><div class="chips">${n.children.map(c=>`<button class="chip" data-node="${esc(c.id)}" title="${esc(c.label)}: ${S.nodes[c.id].count}">${esc(c.label)} · ${S.nodes[c.id].count}</button>`).join('')}</div>`:'';
   $('#side').innerHTML=`<span class="tag">${esc(n.facet)} · level ${n.level}</span><h3>${esc(n.label)}</h3><p class="sm">${esc(n.definition||'')}</p>
    <dl class="kv"><dt>Companies</dt><dd>${st.count}</dd><dt>Private capital</dt><dd>${fmtM(st.funding_usd_m)}</dd><dt>Founded 2022+</dt><dd>${st.founded_2022_plus} (${st.count?Math.round(100*st.founded_2022_plus/st.count):0}%)</dd></dl>
    ${kids}${ov}<p class="sm muted" style="margin:12px 0 0">Companies, most funded first</p>
@@ -395,9 +437,12 @@ function side(id){
   $('#side').scrollTop=0;
 }
 function openInMap(id){
-  const n=NODE[id]; if(!n) return; mapFacet=n.facet;
+  const n=NODE[id]; if(!n) return; const k=n.level===2?n.parent:id;
+  if(n.facet!==mapFacet){open=new Set();} mapFacet=n.facet; mapCo=null;
   $$('.seg [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===mapFacet));
-  open.add(n.level===2?n.parent:id); mapSel=id; location.hash='map'; drawMap(n.level===2?n.parent:id); side(id);
+  open.add(k); mapSel=id;
+  if(location.hash!=='#map'){location.hash='map'; route(); window.scrollTo(0,0);}
+  drawMap(k); side(id);
 }
 
 /* ---------- overlaps ---------- */
@@ -539,15 +584,19 @@ async function init(){
   C.forEach(c=>byId[c.id]=c); nodeIndex();
   $('#loading').remove();
   overview(); overlapLists(); heat(); dirSetup(); domains(); whitespace(); method();
-  $$('.seg [data-f]').forEach(b=>b.onclick=()=>{mapFacet=b.dataset.f; open=new Set(); mapSel=null;
+  $$('.seg [data-f]').forEach(b=>b.onclick=()=>{mapFacet=b.dataset.f; open=new Set(); mapSel=null; mapCo=null;
     $$('.seg [data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b)); drawMap();
     $('#side').innerHTML='<p class="muted">Select a branch.</p>'});
   $$('#mxseg [data-m]').forEach(b=>b.onclick=()=>{mx=b.dataset.m; $$('#mxseg [data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b)); heat()});
-  $('#mapall').onclick=()=>{FACET[mapFacet].nodes.forEach(n=>open.add(n.id)); drawMap()};
-  $('#mapnone').onclick=()=>{open=new Set(); mapSel=null; drawMap(); $('#mapwrap').scrollTo(0,0)};
-  Promise.all(MFONT.map(f=>document.fonts.load(f))).then(()=>{if(d3.select('#mapsvg').attr('data-f')){d3.select('#mapsvg').attr('data-f',null);drawMap()}}).catch(()=>{});
+  $('#mapall').onclick=()=>{FACET[mapFacet].nodes.forEach(n=>open.add(n.id)); drawMap(); $('#mapwrap').scrollTo(0,0)};
+  $('#mapnone').onclick=()=>{open=new Set(); mapSel=null; mapCo=null; drawMap(); $('#mapwrap').scrollTo(0,0)};
+  const mapRO=new ResizeObserver(()=>{const k=d3.select('#mapsvg').attr('data-k'); if(k&&$('#mapwrap').clientWidth&&k.endsWith(':c')!==mapIsCompact()) drawMap()}); mapRO.observe($('#mapwrap'));
+  Promise.all(MFONT.map(f=>document.fonts.load(f))).then(()=>{if(d3.select('#mapsvg').attr('data-k')){d3.select('#mapsvg').attr('data-k',null);drawMap()}}).catch(()=>{});
   $('#mapq').addEventListener('change',()=>{const c=C.find(c=>c.n.toLowerCase()===$('#mapq').value.trim().toLowerCase()); if(!c)return;
-    const t=(tagsOf(c,mapFacet)||[])[0]; if(t){open.add(l1(t));open.add(t);mapSel=t;drawMap(t);side(t)} showCo(c.id)});
+    const t=(tagsOf(c,mapFacet)||[])[0]; mapCo=c.id;
+    if(t){open.add(l1(t));open.add(t);mapSel=t;drawMap(NODE[t]&&NODE[t].level===2?t+'>co:'+c.id:t);side(t)}
+    else{mapSel=null;drawMap();$('#side').innerHTML=`<p class="muted">${esc(c.n)} has no tag on this lens. Try another lens.</p>`}
+    showCo(c.id)});
   window.addEventListener('hashchange',route); route();
 }
 init();
