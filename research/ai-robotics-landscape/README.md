@@ -48,6 +48,6 @@ python3 work/export_artifact.py                                  # -> artifact/d
 ## Caveats
 
 - Funding amounts are known for about a third of companies; headcounts for under half.
-- Only about a third of records were independently fact-checked.
+- Only 45% of records went through the fact-check pass (first 101 batches); the rest are single-pass web profiles.
 - The long tail is not exhausted: the last gap round still found 418 new names.
 - Snapshot as of 2026-12-12.

@@ -1,8 +1,8 @@
-# AI robotics: money and newcomers move up to models
+# Physical AI: 2,641 companies, money flowing to robot brains
 
 _Snapshot: December 2026 · 2,641 companies · 61 countries_
 
-> Across 2,629 companies in 61 countries with $145.7B in known private funding, capital and newcomers cluster in general-purpose robot brains and data, while safety and vertical niches stay thin.
+> AI robotics is young and US-China heavy, with money chasing robot brains and data while suppliers crowd in and safety stays thin.
 
 ## Key numbers
 
@@ -15,15 +15,15 @@ _Snapshot: December 2026 · 2,641 companies · 61 countries_
 
 ## What stands out
 
-- The US (930) and China (511) hold 55% of 2,629 companies. Japan is next, at 122.
-- The field is young. 539 companies were founded in 2022 or later. Transport is the exception: only 16 of 278.
-- Money follows models. Foundation and world models raised $56.0B across 273 companies. That is the most of any stack layer.
-- Newcomers are moving up the stack. About 45% of model and data companies date from 2022+, versus 11% in autonomy software.
-- Humanoids are crowded. There are 146 wheeled and 124 bipedal makers. Each group raised over $10B.
-- Perception software is crowded but thinly funded. 182 companies share $2.7B, about $15M each.
-- Defense is a top cluster: 256 companies, $20.0B raised. 190 of them build drones, vehicles or vessels.
-- Data stays horizontal. 145 general-purpose companies build real-world data. Agriculture, defense and ocean/space have none.
-- Safety is thin. Evaluation and assurance has 60 companies and $993M, the least-funded layer. Twelve niches have five or fewer firms.
+- 2,641 companies span 61 countries. The US (935) and China (512) hold 55%. Known private funding totals $145.9B.
+- Money favors brains over bodies. Foundation-model firms raised $56.8B across 322 companies. Robot-body makers raised $28.1B across 774.
+- General-purpose players lead all domains: 775 firms, $51.5B. Manufacturing follows with 442 and $33.3B; defense has 312 and $20.6B.
+- The field is young. 546 firms, one in five, started since 2022. Among foundation-model firms it is half: 160 of 322.
+- The stack is shifting to data. 210 real-world data firms raised $23.8B. Two-thirds of first-person human-data firms (36 of 54) started since 2022.
+- Humanoids lead new hardware: 144 bipedal and 174 wheeled makers. Each group raised about $11B. 81 wheeled makers started since 2022.
+- The most crowded niches are component suppliers (269), data and software tooling (237), factory automation (231) and perception software (212).
+- Nine niches have five or fewer companies, including home cooking (3), litter cleanup (3), aquaculture (4) and robot field service (4).
+- Safety is thin. Only 73 firms, with $1.2B, build evaluation and assurance tools. None target healthcare or home robots.
 
 ## Top countries
 
@@ -136,7 +136,7 @@ _Snapshot: December 2026 · 2,641 companies · 61 countries_
 - Funding amount known for 32% of companies; capital totals exclude public companies and corporate units.
 - Headcount known for 42%; most figures are estimates.
 - Founding year known for 76%.
-- Only 33% of records were independently fact-checked; the rest are single-pass web profiles.
+- Only 45% of records went through the fact-check pass; the rest are single-pass web profiles.
 - 48 companies carry discovery-level data only: profiling was blocked or failed.
 - The long tail is not exhausted: the last gap round still found 418 new names.
 - Snapshot as of December 2026. Rounds, valuations and headcounts move fast.

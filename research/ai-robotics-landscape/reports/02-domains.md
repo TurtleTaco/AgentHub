@@ -2,6 +2,14 @@
 
 _Plain-language cards. Counts are multi-label: a company can sit in up to 3 domains._
 
+## How the domains group
+
+- **The Shared Stack** (General-purpose / cross-domain): No single worksite; buyers are robot makers and integrators across industries; value comes from reusable bodies, brains, chips and data. _Largest pool (775 firms, $51.5B): sell data, simulation and cross-robot models to robot builders._
+- **Production Lines** (Manufacturing, Logistics & warehousing, Science & lab automation, Recycling & environment): Indoor, repeatable lines and cells; enterprise operators buy on payback; robots mostly separated from people, handling varied items at speed. _Best near-term fit: sim-to-real grasping and RL for high-mix manipulation; payback proofs drive sales._
+- **Field & Road Machines** (Transport & mobility, Agriculture & forestry, Construction & mining, Energy, utilities & infrastructure): Outdoor, semi-structured roads, fields and sites; asset-heavy fleet owners buy retrofit autonomy; navigation and perception beat dexterity; regulators gate scale. _Edge-case simulation and rare-event data for perception and navigation; safety validation is the product._
+- **Robots Among People** (Healthcare, Commercial services & retail, Home & consumer): Unstructured spaces shared with patients, customers and families; hospitals, shops and households buy; safety, trust and price decide. _Long-tail dexterity and human-aware behavior; needs diverse home and ward data, teleop fleets, privacy safeguards._
+- **Frontier & Battlefield** (Defense & public safety, Ocean & space): Remote, harsh or contested settings with jammed or no comms; governments, navies and space agencies buy; few people nearby. _Simulation is essential since real data is scarce; RL for autonomy without GPS or links; dual-use scrutiny._
+
 ## General-purpose / cross-domain
 
 **Early pilots** · 775 companies · $51.5B private capital

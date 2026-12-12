@@ -393,18 +393,18 @@
   }
  ],
  "overview": {
-  "title": "AI robotics: money and newcomers move up to models",
-  "lead": "Across 2,629 companies in 61 countries with $145.7B in known private funding, capital and newcomers cluster in general-purpose robot brains and data, while safety and vertical niches stay thin.",
+  "title": "Physical AI: 2,641 companies, money flowing to robot brains",
+  "lead": "AI robotics is young and US-China heavy, with money chasing robot brains and data while suppliers crowd in and safety stays thin.",
   "findings": [
-   "The US (930) and China (511) hold 55% of 2,629 companies. Japan is next, at 122.",
-   "The field is young. 539 companies were founded in 2022 or later. Transport is the exception: only 16 of 278.",
-   "Money follows models. Foundation and world models raised $56.0B across 273 companies. That is the most of any stack layer.",
-   "Newcomers are moving up the stack. About 45% of model and data companies date from 2022+, versus 11% in autonomy software.",
-   "Humanoids are crowded. There are 146 wheeled and 124 bipedal makers. Each group raised over $10B.",
-   "Perception software is crowded but thinly funded. 182 companies share $2.7B, about $15M each.",
-   "Defense is a top cluster: 256 companies, $20.0B raised. 190 of them build drones, vehicles or vessels.",
-   "Data stays horizontal. 145 general-purpose companies build real-world data. Agriculture, defense and ocean/space have none.",
-   "Safety is thin. Evaluation and assurance has 60 companies and $993M, the least-funded layer. Twelve niches have five or fewer firms."
+   "2,641 companies span 61 countries. The US (935) and China (512) hold 55%. Known private funding totals $145.9B.",
+   "Money favors brains over bodies. Foundation-model firms raised $56.8B across 322 companies. Robot-body makers raised $28.1B across 774.",
+   "General-purpose players lead all domains: 775 firms, $51.5B. Manufacturing follows with 442 and $33.3B; defense has 312 and $20.6B.",
+   "The field is young. 546 firms, one in five, started since 2022. Among foundation-model firms it is half: 160 of 322.",
+   "The stack is shifting to data. 210 real-world data firms raised $23.8B. Two-thirds of first-person human-data firms (36 of 54) started since 2022.",
+   "Humanoids lead new hardware: 144 bipedal and 174 wheeled makers. Each group raised about $11B. 81 wheeled makers started since 2022.",
+   "The most crowded niches are component suppliers (269), data and software tooling (237), factory automation (231) and perception software (212).",
+   "Nine niches have five or fewer companies, including home cooking (3), litter cleanup (3), aquaculture (4) and robot field service (4).",
+   "Safety is thin. Only 73 firms, with $1.2B, build evaluation and assurance tools. None target healthcare or home robots."
   ]
  },
  "method": {
@@ -412,7 +412,7 @@
    "Discovery: 28 segment sweeps by parallel web-research agents, plus a funding-news sweep (2,819 raw names, 1,867 unique).",
    "Gap-fill: 2 rounds of gap hunters given the known-name list (+445, then +418 new names).",
    "Profiling: batches of 12 companies researched on the web: HQ, founding year, funding, headcount, products, target problems (2,641 companies kept).",
-   "Fact-check: the first 101 batches were challenged by a second agent (877 records checked). Skipped after that to save time.",
+   "Fact-check: the first 101 batches were challenged by a second agent (1,176 records checked, 877 confirmed or corrected). Skipped after that to save time.",
    "Ontology: 3 independent proposals, merged, stress-tested twice, then finalized: 3 facets, 351 nodes.",
    "Classification: each company tagged with up to 3 nodes per facet, plus its unique angle (2,641 classified).",
    "Statistics: counts, funding, overlap matrices, crowded and sparse nodes computed in code, not by agents.",
@@ -422,10 +422,599 @@
    "Funding amount known for 32% of companies; capital totals exclude public companies and corporate units.",
    "Headcount known for 42%; most figures are estimates.",
    "Founding year known for 76%.",
-   "Only 33% of records were independently fact-checked; the rest are single-pass web profiles.",
+   "Only 45% of records went through the fact-check pass; the rest are single-pass web profiles.",
    "48 companies carry discovery-level data only: profiling was blocked or failed.",
    "The long tail is not exhausted: the last gap round still found 418 new names.",
    "Snapshot as of December 2026. Rounds, valuations and headcounts move fast."
+  ]
+ },
+ "archetypes": [
+  {
+   "group": "The Shared Stack",
+   "domains": [
+    "d-gen"
+   ],
+   "what_unites": "No single worksite; buyers are robot makers and integrators across industries; value comes from reusable bodies, brains, chips and data.",
+   "implication": "Largest pool (775 firms, $51.5B): sell data, simulation and cross-robot models to robot builders."
+  },
+  {
+   "group": "Production Lines",
+   "domains": [
+    "d-mfg",
+    "d-log",
+    "d-sci",
+    "d-env"
+   ],
+   "what_unites": "Indoor, repeatable lines and cells; enterprise operators buy on payback; robots mostly separated from people, handling varied items at speed.",
+   "implication": "Best near-term fit: sim-to-real grasping and RL for high-mix manipulation; payback proofs drive sales."
+  },
+  {
+   "group": "Field & Road Machines",
+   "domains": [
+    "d-trn",
+    "d-ag",
+    "d-bld",
+    "d-en"
+   ],
+   "what_unites": "Outdoor, semi-structured roads, fields and sites; asset-heavy fleet owners buy retrofit autonomy; navigation and perception beat dexterity; regulators gate scale.",
+   "implication": "Edge-case simulation and rare-event data for perception and navigation; safety validation is the product."
+  },
+  {
+   "group": "Robots Among People",
+   "domains": [
+    "d-hl",
+    "d-svc",
+    "d-hm"
+   ],
+   "what_unites": "Unstructured spaces shared with patients, customers and families; hospitals, shops and households buy; safety, trust and price decide.",
+   "implication": "Long-tail dexterity and human-aware behavior; needs diverse home and ward data, teleop fleets, privacy safeguards."
+  },
+  {
+   "group": "Frontier & Battlefield",
+   "domains": [
+    "d-def",
+    "d-fr"
+   ],
+   "what_unites": "Remote, harsh or contested settings with jammed or no comms; governments, navies and space agencies buy; few people nearby.",
+   "implication": "Simulation is essential since real data is scarce; RL for autonomy without GPS or links; dual-use scrutiny."
+  }
+ ],
+ "whitespace": {
+  "lead": "Become the neutral referee for millions of deployed robots: prove each AI update is safe, score every task, reconstruct every incident, and recycle that evidence into retraining and insurance.",
+  "themes": [
+   {
+    "name": "Robot safety evidence",
+    "why": "New EU rules from Dec 2026 make robot updates and incidents legal evidence questions; insurers and certifiers need a neutral supplier."
+   },
+   {
+    "name": "Learning from deployed fleets",
+    "why": "Demo data plateaus; deployed fleets generate failures and fixes daily. Scoring and learning from them is the team's core skill."
+   },
+   {
+    "name": "Robot data economy",
+    "why": "Robot data now trades and increasingly comes from homes, yet nobody prices it by usefulness or protects privacy without hurting models."
+   },
+   {
+    "name": "Robot afterlife economy",
+    "why": "Millions of robots leased now will be returned, resold and scrapped in the 2030s; grading and teardown have almost no players."
+   },
+   {
+    "name": "Neglected field frontiers",
+    "why": "Forestry, fish farms and nuclear sites have under 15 robot firms each; messy physics favors simulation and trial-and-error learning over hand-coding."
+   }
+  ],
+  "avoid": [
+   {
+    "area": "Generalist robot brains",
+    "why": "80 vision-language-action model firms raised $16.7B; Skild AI, Physical Intelligence (π) lead."
+   },
+   {
+    "area": "Hosted fine-tuning and RL services",
+    "why": "RL and post-training node: 23 firms, $16.4B; PI API, microagi and Dream Labs sell fine-tuning."
+   },
+   {
+    "area": "Teleop and first-person data factories",
+    "why": "Teleop (52 firms, $18.4B) and human-video data (54 firms, $19.2B); Scale AI, Generalist AI dominate."
+   },
+   {
+    "area": "Annotation and labeling services",
+    "why": "30 firms, $16.7B raised; Scale AI, Labelbox, Encord and Sama compete on price and scale."
+   },
+   {
+    "area": "World models and neural simulators",
+    "why": "73 firms, $16.4B combined; World Labs, Runway, Waymo and Wayve lead generative world simulation."
+   },
+   {
+    "area": "Scenario simulation and pre-deployment validation",
+    "why": "Vehicle simulation: 37 firms, $10.3B; validation: 52 firms, $6.1B; Applied Intuition and Foretellix lead."
+   },
+   {
+    "area": "Fleet plumbing: updates, orchestration, teleop",
+    "why": "Orchestration 84 firms, teleoperation 83, monitoring 37; Formant, Viam, Brain Corp, Miru already serve fleets."
+   },
+   {
+    "area": "Robot log, replay and debug tools",
+    "why": "Data infrastructure: 30 firms, $831M; Nominal, Foxglove, Sift and Rerun own engineer tooling. Integrate instead."
+   }
+  ],
+  "ranked": [
+   {
+    "rank": 1,
+    "title": "Safety proof for every robot AI update",
+    "theme": "Robot safety evidence",
+    "one_liner": "Shows exactly what each retraining changed in a robot's behavior, whether it got worse, and packages that proof for EU certifiers and insurers.",
+    "thesis": [
+     "From 20 Jan 2027, EU rules require certifier review of self-learning safety functions and five-year update logs.",
+     "Weekly retraining makes full recertification uneconomic: certify the operating range once, then verify each change.",
+     "Update plumbing is crowded (Viam, Miru); scenario testers rerun test suites but cannot say what changed.",
+     "Waymo's 3,067-vehicle software recall shows one bad update reaches a whole fleet at once."
+    ],
+    "wedge": "Behavior-diff report: replay fleet logs against the new model, flag regressions per hazard, auto-draft the certifier dossier.",
+    "customers": "EU-bound humanoid and mobile-manipulator makers, robot fleet operators, EU certifiers, robot insurers",
+    "why_team": "They build the fine-tuning, human-feedback training and distillation that cause regressions, so they know where to probe.",
+    "nearest_players": [
+     "Saphira AI (Saphira, Inc.)",
+     "Applied Intuition",
+     "SafeWorld",
+     "NVIDIA",
+     "LatentWorlds AI",
+     "Copper Robotics Inc."
+    ],
+    "crowdedness": 3,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "trust",
+     "infra",
+     "fleet",
+     "native"
+    ],
+    "first_12_months": [
+     "Co-write an update-evidence template with one EU certifier such as TÜV SÜD or Nemko",
+     "Ship behavior-diff checks on two open robot model families, e.g. GR00T and pi0",
+     "Sign three EU-bound robot makers before their first 2027 update cycle",
+     "Validate that replay predictions match real regressions on two partner fleets"
+    ],
+    "kill_criteria": [
+     "NVIDIA, Applied Intuition or TÜV SÜD/Accenture bundle update evidence for free",
+     "Certifiers reject simulation-replay evidence, or makers freeze models sold into the EU",
+     "Targeted checks miss regressions that full test reruns catch"
+    ]
+   },
+   {
+    "rank": 2,
+    "title": "Neutral judges that score robot work",
+    "theme": "Learning from deployed fleets",
+    "one_liner": "Neutral AI models that score whether a robot finished a task or is about to fail, used for retraining, billing and safety.",
+    "thesis": [
+     "Reward models (scores that guide trial-and-error learning) are built in-house today; nobody sells one neutrally.",
+     "Pay-per-task robot contracts and robot lenders like Cenotian need proof the work was actually done.",
+     "The same scorer, distilled small, becomes an independent early-warning monitor beside any robot brain.",
+     "Every scored task enlarges a cross-brand failure library that rivals cannot copy."
+    ],
+    "wedge": "Progress-and-failure scoring API for packing and kitting, sold to fine-tuning platforms and for pay-per-task billing.",
+    "customers": "Robot fine-tuning platforms, robots-as-a-service operators, robot financiers and insurers, safety-controller vendors",
+    "why_team": "Reward modeling, calibration and distillation are core skills; multi-robot data engineering builds the labeled training corpus.",
+    "nearest_players": [
+     "Most Robotic",
+     "XDOF",
+     "Google DeepMind (Gemini Robotics, Genie, MuJoCo)",
+     "Deploy Robotics (Deploy)",
+     "Konnex (Konnex World)",
+     "FORT Robotics"
+    ],
+    "crowdedness": 2,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "infra",
+     "native",
+     "trust"
+    ],
+    "first_12_months": [
+     "Train progress and failure scorers on licensed multi-robot episodes with human-checked labels",
+     "Beat Gemini Robotics-ER on a public calibration benchmark across ten robot types",
+     "Plug into openpi, GR00T and LeRobot training stacks as a reward add-on",
+     "Two financiers use verdicts as payment milestones; hit 98% agreement with human auditors"
+    ],
+    "kill_criteria": [
+     "Gemini Robotics-ER or NVIDIA Cosmos match accuracy for free within 12 months",
+     "Buyers accept vendor dashboards; nobody pays for third-party verdicts",
+     "Distilled monitor false-stop rate stays above 1%, killing throughput"
+    ]
+   },
+   {
+    "rank": 3,
+    "title": "Robot black box and incident forensics",
+    "theme": "Robot safety evidence",
+    "one_liner": "A tamper-proof recorder plus simulation replay that shows whether a robot accident was caused by the model, sensors, operator or surroundings.",
+    "thesis": [
+     "EU Product Liability Directive (Dec 2026) lets courts demand logs; missing logs mean presumed defect.",
+     "Insurers now write humanoid cover (Tokio Marine HCC, Koop) but lack loss data to price it.",
+     "Log tools (Foxglove, Heex) serve engineers; none give court-grade, chain-of-custody cause attribution.",
+     "Pooled, anonymized incidents become a cross-brand loss database and recorder standard, like car telematics."
+    ],
+    "wedge": "Recorder software kit binding each action to model version; insurers get risk scores, adjusters get reconstruction reports.",
+    "customers": "Robot insurers, loss adjusters, product-liability law firms, EU-bound robot makers, large fleet operators",
+    "why_team": "Rebuilding incidents in simulation and rerunning the robot's model what-if style answers causation; log-viewer firms cannot.",
+    "nearest_players": [
+     "Foxglove (Foxglove Technologies, Inc.)",
+     "Heex Technologies",
+     "Alias Robotics",
+     "Alloy Robotics (Alloy)",
+     "Koop Technologies (Koop Insurance)",
+     "Valgo"
+    ],
+    "crowdedness": 3,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "trust",
+     "data",
+     "fleet"
+    ],
+    "first_12_months": [
+     "Ship recorder for ROS 2, Unitree and AgiBot robots meeting EU log rules",
+     "Partner with Koop or Tokio Marine HCC: recorder installed for premium discount",
+     "Reconstruct 20-50 real incidents; publish an anonymized failure taxonomy",
+     "Propose an open robot event-recorder format to ISO and IEEE working groups"
+    ],
+    "kill_criteria": [
+     "Foxglove, Alloy or NVIDIA Halos ship court-grade logging within 12 months",
+     "Insurers keep pricing robot cover without telemetry or reconstruction by 2028",
+     "OEMs refuse anonymized incident sharing even with legal shielding"
+    ]
+   },
+   {
+    "rank": 4,
+    "title": "Fleet learning from takeovers and failures",
+    "theme": "Learning from deployed fleets",
+    "one_liner": "Turns operator takeovers and failures in a customer's fleet into safety-checked retraining of whatever robot model they license, inside their own servers.",
+    "thesis": [
+     "Trial-and-error learning on deployment data halves failures (PI RECAP, AgiBot LWD), but labs keep it in-house.",
+     "Crowded at the edges: PI API, microagi ($55M) and Dream Labs ($90M) already sell fine-tuning.",
+     "Openings: reward models from takeovers, nightly updates in the buyer's own servers, owner-held model copies.",
+     "Site success rate drives robots-as-a-service margins, and deployment experience compounds with fleet size."
+    ],
+    "wedge": "On-premises takeover-to-reward pipeline with nightly safety-gated updates for GR00T, openpi and other open models.",
+    "customers": "Robots-as-a-service operators and integrators running 50+ manipulators on licensed or open models",
+    "why_team": "Feedback-driven post-training (as in chatbot RLHF), reward modeling and simulation safety gates are what demo fine-tuners lack.",
+    "nearest_players": [
+     "Physical Intelligence (π)",
+     "microagi (MicroAGI)",
+     "Enact",
+     "Neuracore",
+     "NVIDIA",
+     "General Instinct"
+    ],
+    "crowdedness": 4,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "data",
+     "fleet",
+     "infra"
+    ],
+    "first_12_months": [
+     "Sign three operators with 50+ robots each, deploying on their own servers",
+     "Ship takeover miner and reward model on GR00T and openpi checkpoints",
+     "Cut takeovers per robot-hour 30% within 90 days versus vendor updates",
+     "Price per robot-month, with a share tied to measured improvement"
+    ],
+    "kill_criteria": [
+     "PI or NVIDIA ship self-serve on-premises learning from takeovers by 2027",
+     "Gains under 20% versus plain fine-tuning on the same corrections",
+     "Fewer than 30% of target fleets allow third-party model updates"
+    ]
+   },
+   {
+    "rank": 5,
+    "title": "Price robot data by measured usefulness",
+    "theme": "Robot data economy",
+    "one_liner": "A neutral service that measures how much a robot dataset actually improves a buyer's model, so data can be priced fairly.",
+    "thesis": [
+     "Robot data now trades (Kinetic Blocks, Maniformer, Mecka) but is priced by hours, not usefulness.",
+     "Buyers want proof of performance gains; research methods (CUPID, DataMIL) exist but nobody productizes them.",
+     "EU Data Act licences push fleet logs to market; operators need a price to negotiate rights.",
+     "Certified improvement ('lift') scores can become the market's pricing standard, like credit ratings."
+    ],
+    "wedge": "Train the buyer's model with and without a dataset on sealed neutral servers; issue a certified lift score.",
+    "customers": "Robot data marketplaces and vendors, model labs and robot makers buying data, fleet operators",
+    "why_team": "Valuation needs credible training runs at foundation-model scale plus provenance-tracked data pipelines; both are home turf.",
+    "nearest_players": [
+     "Kinetic Blocks (Kinetic Blocks AS)",
+     "Maniformer (Shanghai Maniformer Embodied Intelligence Technology Co., Ltd.)",
+     "Mecka AI (Mecka)",
+     "Scale AI (Physical AI Data Engine)",
+     "XDOF",
+     "Encord"
+    ],
+    "crowdedness": 2,
+    "horizon": "Next (2028-30)",
+    "lenses": [
+     "data",
+     "native"
+    ],
+    "first_12_months": [
+     "Publish an open lift benchmark: five base robot models, fixed tasks, sim plus real",
+     "Attach lift scores to listings on Kinetic Blocks or Maniformer",
+     "Score purchases for two labs; show predicted versus realized gains",
+     "Pilot fleet-log licensing with three operators on a standard rights template"
+    ],
+    "kill_criteria": [
+     "Lift scores fail to transfer across buyer models (rank correlation under 0.5)",
+     "Third-party robot-data spend stays under $1B a year by 2029",
+     "Marketplaces or labs build lift scoring in-house"
+    ]
+   },
+   {
+    "rank": 6,
+    "title": "Attack-test and harden robot AI models",
+    "theme": "Robot safety evidence",
+    "one_liner": "Finds ways to trick robot AI models with words, images or instructions into unsafe actions, then retrains them to resist.",
+    "thesis": [
+     "2025-26 papers show prompts, stickers and instruction edits can steer robot models to targeted actions.",
+     "Cyber vendors (VicOne, Alias Robotics) test networks and perception; nobody sells model-level hardening.",
+     "DARPA says operational red-teaming for battlefield physical AI does not yet exist.",
+     "Risk grows with every robot in public spaces; insurers will want robustness evidence."
+    ],
+    "wedge": "Automated attack harness run on a customer's robot model in simulation, delivered with a hardening fine-tune.",
+    "customers": "Robot model labs, home-robot and humanoid makers, defense primes, DARPA and DIU programs",
+    "why_team": "Chatbot red-teaming and feedback-based hardening playbooks transfer directly; simulation scales attacks without breaking real robots.",
+    "nearest_players": [
+     "VicOne Inc.",
+     "Alias Robotics",
+     "Asim",
+     "Laplace Intelligence",
+     "SafeWorld",
+     "Gray Swan AI"
+    ],
+    "crowdedness": 3,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "trust"
+    ],
+    "first_12_months": [
+     "Release an open physical-attack benchmark across five public robot models",
+     "Paid red-team plus hardening engagements with three robot model labs",
+     "Hardening recipe halves attack success without lowering task success",
+     "Win one defense red-team contract for autonomous ground systems"
+    ],
+    "kill_criteria": [
+     "Robot-brain labs keep red-teaming and hardening fully in-house",
+     "Attacks found in simulation fail to transfer to real robots",
+     "VicOne or Gray Swan extend into robot-model hardening within a year"
+    ]
+   },
+   {
+    "rank": 7,
+    "title": "Privacy and consent layer for robot data",
+    "theme": "Robot data economy",
+    "one_liner": "Removes faces, bodies and screens from home-robot video without hurting model quality, tracks which data trained each model, and proves deletion.",
+    "thesis": [
+     "Home robots and first-person video vendors film inside homes; GDPR and Illinois biometric-law (BIPA) exposure grows.",
+     "FCC acted in July 2026 after camera feeds from thousands of home robots leaked.",
+     "1X and Figure redact in-house; smaller makers and data vendors cannot, and generic anonymizers ignore model quality.",
+     "No firm among 2,641 sells data lineage or certified 'unlearning' (erasing data from trained models)."
+    ],
+    "wedge": "Redact-and-replace API for first-person data vendors, certifying robot models trained on it lose under 2% performance.",
+    "customers": "First-person data vendors, home and eldercare robot makers, robot fine-tuning platforms, remote-operation providers",
+    "why_team": "Generative replacement, distillation onto robot chips, lineage at data scale, and the training skill unlearning requires.",
+    "nearest_players": [
+     "understand.ai GmbH",
+     "brighter AI",
+     "Macrodata Labs",
+     "1X Technologies (formerly Halodi Robotics)",
+     "Figure AI (Figure, Inc.)",
+     "Matic Robots"
+    ],
+    "crowdedness": 3,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "data",
+     "infra"
+    ],
+    "first_12_months": [
+     "Ship redact-and-replace models for faces, bodies and screens, under 20ms on robot chips",
+     "Prove redacted data trains robot models within 2% of raw-data baseline",
+     "Sign three first-person data vendors; obtain a BIPA legal opinion and audit",
+     "Ship lineage software kit for LeRobot, openpi and GR00T; pilot unlearning with one platform"
+    ],
+    "kill_criteria": [
+     "Redaction costs more than 5% robot-model performance on standard benchmarks",
+     "Vendors treat consent forms as enough and will not pay",
+     "Home-robot installed base stays under 100k units by 2029"
+    ]
+   },
+   {
+    "rank": 8,
+    "title": "Robot disassembly of motors and actuators",
+    "theme": "Robot afterlife economy",
+    "one_liner": "Learned robot cells that take apart electric motors and retired robot joints to recover rare-earth magnets and reusable parts, paid per kilogram.",
+    "thesis": [
+     "Millions of robots and EVs built 2025-30 retire in the 2030s; their motors and joints are worth remanufacturing.",
+     "Rare-earth export controls make recovered magnets strategic for Western supply chains.",
+     "Commercial disassembly targets batteries (R3) and laptops (Molg); motor teardown is still academic research.",
+     "Many product variants and contact-heavy steps suit pretrained models plus trial-and-error learning, not fixed automation."
+    ],
+    "wedge": "Robot cell extracting intact rotor magnets from mixed e-motors; later, robot-joint teardown for remanufacture.",
+    "customers": "Magnet recyclers (HyProMag, Heraeus Remloy), EV dismantlers, robot-maker take-back programs",
+    "why_team": "Long, contact-heavy manipulation across many variants is their strength; design-file-to-simulation plus RL compounds with each new model.",
+    "nearest_players": [
+     "R3 Robotics (formerly Circu Li-ion S.A.)",
+     "Molg",
+     "Apple Inc. (Daisy recycling robots and home-robotics program)",
+     "Revise Robotics",
+     "Sortera Technologies (formerly Sortera Alloys)"
+    ],
+    "crowdedness": 2,
+    "horizon": "Next (2028-30)",
+    "lenses": [
+     "frontier"
+    ],
+    "first_12_months": [
+     "Partner one magnet recycler; log teardowns of 200 motor and actuator models",
+     "Build CAD-to-simulation pipeline generating fastener, adhesive and housing variants",
+     "Demo 90% intact-magnet extraction on motor models never seen before",
+     "Sign a paid per-kg pilot and one robot-maker take-back deal"
+    ],
+    "kill_criteria": [
+     "Hydrogen or shred-and-leach recycling beats robotic extraction on cost per kg",
+     "Cell handles under 60% of unseen motor models",
+     "Recovered-magnet price premium vanishes as export controls ease"
+    ]
+   },
+   {
+    "rank": 9,
+    "title": "Used-robot grading and resale value index",
+    "theme": "Robot afterlife economy",
+    "one_liner": "A test cell and wear models that grade returned robots, re-tune their AI for worn joints, and publish resale values for lenders.",
+    "thesis": [
+     "Humanoid leasing is scaling in China; returned units have no grading standard.",
+     "Used Unitree G1s trade near half of list price; lenders cannot underwrite resale values.",
+     "Uptime monitoring is crowded (FANUC ZDT, eROBOT), but nobody turns wear data into asset value.",
+     "Worn joints change how robots move; redeployed units need model re-tuning to keep success rates."
+    ],
+    "wedge": "Scripted benchmark cell outputs health grade, remaining-life estimate, re-tuned model and valuation report per unit.",
+    "customers": "Robot lessors, rental platforms, robots-as-a-service fleets, lenders, maker certified-used programs",
+    "why_team": "Benchmark design, measuring each worn body's real physics in simulation, and fine-tuning for body drift are native skills.",
+    "nearest_players": [
+     "Cenotian",
+     "Qingtianzu (擎天租)",
+     "FANUC Corporation",
+     "eROBOT, j.s.a.",
+     "Robolution (로볼루션)",
+     "Autumn Labs"
+    ],
+    "crowdedness": 2,
+    "horizon": "Next (2028-30)",
+    "lenses": [
+     "fleet"
+    ],
+    "first_12_months": [
+     "Build grading cell for Unitree G1/Go2 and AgiBot units",
+     "Grade 1,000 returned units with a Chinese leasing platform",
+     "Publish quarterly resale-value index by model, hours and grade",
+     "Sign one lender using grades in loan-to-value terms"
+    ],
+    "kill_criteria": [
+     "Refurbishment exceeds 40% of new price; robots become disposable",
+     "Cenotian or makers launch resale guarantees from their own data",
+     "Lessors won't pay over $300 per grading report"
+    ]
+   },
+   {
+    "rank": 10,
+    "title": "Learned crane control for forestry machines",
+    "theme": "Neglected field frontiers",
+    "one_liner": "Autonomy for the crane and cutting head of forestry machines, licensed to equipment makers and retrofitters, starting with utility wildfire clearing.",
+    "thesis": [
+     "Utility wildfire liability and timber labor shortages cap clearing; skilled crane operators take years to train.",
+     "Driving retrofits are taken (Bedrock, Teleo, Kodama); the crane and cutting head still need humans.",
+     "Komatsu Forest and Ponsse launched 2026 machines with no autonomy; they need a control partner.",
+     "Flexible, hidden, varied trees defeat hand-coded aids; data plus simulation plus RL wins."
+    ],
+    "wedge": "Crane-tip autonomy for mulcher and feller heads on utility rights-of-way, licensed per machine-hour.",
+    "customers": "Forestry equipment makers (Komatsu, Ponsse, Deere), retrofitters like Kodama, utility vegetation contractors",
+    "why_team": "Forest simulation plus RL for heavy-contact crane work; data pipelines turn operator logs into control models.",
+    "nearest_players": [
+     "Kodama Systems Inc.",
+     "Teleo",
+     "Bedrock Robotics",
+     "BurnBot",
+     "TreeX Robotics",
+     "Komatsu Forest"
+    ],
+    "crowdedness": 3,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "frontier"
+    ],
+    "first_12_months": [
+     "Instrument 10 contractor machines; log 5k hours of operator crane data",
+     "Build a forest simulator from corridor lidar with cuttable, bending trees",
+     "Ship supervised crane mode targeting 30% more acres per operator-day",
+     "Sign one equipment-maker or Kodama-style retrofit integration deal"
+    ],
+    "kill_criteria": [
+     "Kodama or Bedrock add crane autonomy within 12 months",
+     "Crane mode fails to raise acres per operator-day 30% in trials",
+     "Equipment makers refuse third-party access to crane hydraulics"
+    ]
+   },
+   {
+    "rank": 11,
+    "title": "Underwater repair autonomy for fish farms",
+    "theme": "Neglected field frontiers",
+    "one_liner": "Software that lets underwater robots patch net holes and remove dead fish in salmon pens, then service offshore wind farms.",
+    "thesis": [
+     "Exposed offshore salmon sites shrink weather windows; underwater pilots and divers there are scarce and at risk.",
+     "Inspection autonomy is arriving (Remora, Probotic); hands-on work on flexible nets is still manual.",
+     "Murky water, flexible nets and currents defeat land-trained models; simulation plus RL is the edge.",
+     "Aquaculture robotics is nearly empty: 4 companies, $22M raised in the 2,641-company map."
+    ],
+    "wedge": "Net-hole patching and dead-fish retrieval on existing underwater robots, licensed per pen-month.",
+    "customers": "Underwater-robot service firms, salmon farmers (Mowi, SalMar), robot makers, offshore-wind maintenance operators",
+    "why_team": "Simulating flexible nets and currents, plus RL on pooled pen video, is exactly where hand-coded autonomy fails.",
+    "nearest_players": [
+     "Remora Robotics",
+     "Probotic",
+     "SoSub",
+     "Vaarst",
+     "Greensea IQ",
+     "Stingray Marine Solutions"
+    ],
+    "crowdedness": 3,
+    "horizon": "Now (2026-27)",
+    "lenses": [
+     "frontier"
+    ],
+    "first_12_months": [
+     "Partner one Norwegian underwater-robot service firm; log 10k pen-hours of pilot work",
+     "Build a net-pen simulator: flexible nets, currents, fish schools, murky water",
+     "Ship inspection plus assisted hole patching on one robot model at 20 pens",
+     "Sign one robot-maker licence; scope offshore-wind cable and monopile tasks"
+    ],
+    "kill_criteria": [
+     "Remora or Probotic ship repair autonomy before our first paid pilot",
+     "Learned patching fails to cut pilot or diver time 50% at sea",
+     "Underwater-robot makers refuse to license third-party autonomy"
+    ]
+   },
+   {
+    "rank": 12,
+    "title": "Learned autonomy for nuclear waste and fusion",
+    "theme": "Neglected field frontiers",
+    "one_liner": "Software that learns from expert remote operators to sort radioactive waste, with regulator-ready safety evidence, later maintaining fusion plants.",
+    "thesis": [
+     "UK NDA, US DOE and TEPCO spend billions yearly on decades of slow remote-controlled work.",
+     "Sellafield and Oldbury remote-control trials with touch feedback produce demonstration data nobody learns from.",
+     "Integrators (AtkinsRéalis, Veolia) own the cells but lack learned-model and safety-case skills.",
+     "Nuclear and hazardous robotics: 14 companies, $55M; fusion keeps demand growing past 2040."
+    ],
+    "wedge": "Supervised autonomy plus regulator evidence packs for sort-and-segregate cells, sold through AtkinsRéalis or Veolia.",
+    "customers": "Nuclear integrators (AtkinsRéalis, Veolia, Jacobs), Sellafield and NDA, DOE cleanup contractors, UKAEA",
+    "why_team": "Reward models from operator corrections plus simulation checks give regulators auditable evidence remote-control-only vendors lack.",
+    "nearest_players": [
+     "AtkinsRéalis (ARCTEC / Createc)",
+     "Extend Robotics",
+     "Veolia Nuclear Solutions",
+     "The Shadow Robot Company Ltd",
+     "Salem Robotics Inc."
+    ],
+    "crowdedness": 3,
+    "horizon": "Later (2031+)",
+    "lenses": [
+     "frontier"
+    ],
+    "first_12_months": [
+     "Join RAICo trials; record expert remote operation on inactive waste mock-ups",
+     "Build a digital twin of the cell with realistic waste variety",
+     "Show 50% fewer operator interventions with evidence the UK nuclear regulator can review",
+     "Sign an integrator teaming deal; bid on NDA and UKAEA remote-handling R&D"
+    ],
+    "kill_criteria": [
+     "Regulators signal no path to accepting learned models in safety cases by 2030",
+     "Extend Robotics or AtkinsRéalis ship accepted learned autonomy first",
+     "No paid pilot within 24 months of starting procurement talks"
+    ]
+   }
   ]
  }
 }

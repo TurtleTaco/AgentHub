@@ -1,0 +1,984 @@
+{
+"trust": {
+"lens": "Trust, assurance and evaluation (note: the web search budget ran out mid-review, so legacy forensic-engineering firms li",
+"kept": [
+{
+"title": "Evidentiary robot recorder and forensics lab",
+"one_liner": "Tamper-evident decision recorder plus neutral sim-based forensics attributing robot incidents to model, sensors, operator or environment.",
+"thesis": [
+"From Jan 2027, EU self-evolving safety systems must record decision data and retain it one year.",
+"EU PLD (Dec 2026) lets courts order logs; non-disclosure triggers a presumed defect.",
+"Debug tools like Foxglove and Alloy serve engineers; none sell court-grade, chain-of-custody evidence.",
+"Insurers need neutral causal attribution across model, sensors, operator and environment."
+],
+"wedge": "Annex III-ready signed recorder binding each action to model hash; per-incident forensic sim replay.",
+"customers": "EU-bound humanoid and mobile-manipulator OEMs, liability insurers, claims adjusters, product-liability law firms",
+"why_team": "Real2sim replay plus model-internals skill enables counterfactual causation that log-viewer companies cannot offer.",
+"nearest_players": [
+"Alias Robotics",
+"Alloy Robotics (Alloy)",
+"Saphira AI (Saphira, Inc.)",
+"Foxglove (Foxglove Technologies, Inc.)",
+"Heex Technologies",
+"World Mechanics"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Ship tamper-evident recorder meeting Annex III one-year decision and five-year version logs",
+"Integrate with MCAP, Foxglove and Rerun instead of competing on visualization",
+"Sign 3 EU-bound humanoid or mobile-manipulator OEMs before the Jan 2027 deadline",
+"Deliver paid reconstructions for one insurer or product-liability law firm"
+],
+"kill_criteria": [
+"Foxglove, Alloy or NVIDIA Halos OS ship evidentiary logging within 12 months",
+"Notified bodies accept OEM in-house logs; no third-party recorder demand",
+"No insurer or law firm pays for neutral reconstruction by end-2027"
+],
+"evidence": [
+"EUR-Lex Reg. 2023/1230 Annex III 1.2.1: self-evolving safety systems must record decision data and keep it one year",
+"Alloy Robotics: $8M seed at $80M valuation, Aug 2026, root-cause agents for engineers, not evidence (theaiinsider.tech)",
+"Alias Robotics BlackBox: forensic recorder for industrial arms (casestudies.aliasrobotics.com); Saphira sells incident-investigation agents",
+"No humanoid black-box startup or robot recorder standard found; Winfield's ethical black box is still research (robohub.org)"
+]
+},
+{
+"title": "Model-delta evidence for robot policy updates",
+"one_liner": "Pinpoints what each fine-tune or distillation changed in a robot policy and generates targeted delta-safety evidence for certifiers.",
+"thesis": [
+"From Jan 2027, self-evolving ML safety functions need notified-body conformity assessment in the EU.",
+"Annex III also mandates a five-year tracing log of every uploaded safety-software version.",
+"Scenario testers (SafeWorld, Asim) rerun suites; none explain which behaviors a weight update changed.",
+"Weekly fine-tunes make full recertification uneconomic: certify the envelope, verify each delta."
+],
+"wedge": "Behavior-diff CI: locate what a fine-tune changed, generate targeted tests, emit signed delta report.",
+"customers": "EU-bound humanoid OEMs, robot FM licensors, notified bodies, fleet operators shipping OTA updates",
+"why_team": "Post-training insiders know how RLHF, fine-tuning and distillation shift behavior, and where to probe.",
+"nearest_players": [
+"Saphira AI (Saphira, Inc.)",
+"SafeWorld",
+"Asim",
+"NVIDIA",
+"Foretellix",
+"Applied Intuition"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Co-define an update-assessment method with one notified body in Halos Inspection Lab",
+"Ship behavior-diff CI on two open VLA families, e.g. GR00T and pi0",
+"Pilot with 3 EU-bound OEMs, running tests on SafeWorld or Isaac Lab-Arena",
+"Feed delta-assessment method into CEN/CENELEC machinery-AI harmonised standards"
+],
+"kill_criteria": [
+"NVIDIA or TÜV SÜD/Accenture bundle update recertification into their tooling",
+"Notified bodies accept static certification, or delegated acts dilute self-evolving rules",
+"Delta-targeted tests miss regressions that full-suite reruns catch"
+],
+"evidence": [
+"EUR-Lex 2023/1230 Annex III 1.2.1(f): five-year tracing log of uploaded safety-software versions",
+"SafeWorld ($12.2M seed) launched a safety benchmark with NVIDIA on Isaac Lab-Arena, Dec 2026 (therobotreport.com)",
+"TÜV SÜD + Accenture Physical AI Safety Suite, Oct 2026: digital-twin evidence packages for certification (newsroom.accenture.com)",
+"NVIDIA Halos AI Systems Inspection Lab: ANAB-accredited, 40+ members, recognized by TÜVs, UL and SGS (nvidia.com)"
+]
+},
+{
+"title": "Adversarial hardening for robot foundation models",
+"one_liner": "Finds model-level attacks on robot policies (language, visual, instruction) and fixes them with adversarial post-training, not just reports.",
+"thesis": [
+"2025-26 papers show prompts, patches and instruction edits steer VLAs to targeted actions.",
+"DARPA says operational red-teaming for battlefield physical AI does not yet exist.",
+"Cyber vendors (VicOne, Alias) test perception and networks; nobody sells policy-level hardening.",
+"Insurers and regulators will want adversarial robustness evidence before public-space deployment."
+],
+"wedge": "Automated attack harness on a customer VLA in sim, delivered with an adversarial fine-tuning patch.",
+"customers": "Robot FM labs, home-robot and humanoid OEMs, defense primes and DARPA/DIU programs",
+"why_team": "LLM red-teaming and RLHF/RLAIF hardening playbooks transfer directly; sim scales attacks safely.",
+"nearest_players": [
+"VicOne Inc.",
+"Alias Robotics",
+"Asim",
+"Laplace Intelligence",
+"SafeWorld",
+"Gray Swan AI"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Release open physical-attack benchmark across 5 public VLAs, beyond SABER and RoboJailBench",
+"Paid red-team plus hardening engagements with 3 robot FM labs",
+"Adversarial post-training recipe halving attack success without hurting task success",
+"Win one defense red-team contract for autonomous manipulation or ground systems"
+],
+"kill_criteria": [
+"Brain labs keep red-teaming and hardening fully in-house",
+"Sim-found attacks fail to transfer to real robots",
+"VicOne or Gray Swan extend into VLA hardening within a year"
+],
+"evidence": [
+"VicOne Radeis (Aug 2026): free Isaac Sim attack extension plus paid pre-deployment cyber-safety platform (vicone.com)",
+"Asim (YC F26) tests misuse and ambiguous instructions; Laplace runs what-if red-teaming of AVs and robots",
+"WEF: DARPA says operational red-teaming for battlefield physical AI does not exist",
+"Only academic work found (SABER, Q-DIG, RoboJailBench 2026); no commercial VLA-hardening vendor"
+]
+},
+{
+"title": "Independent learned failure-prediction monitor",
+"one_liner": "A distilled, separately trained monitor that predicts policy failure early beside any VLA and feeds certified safety controllers.",
+"thesis": [
+"Generalist VLAs cannot be fully verified; assurance needs an independent, diverse monitoring channel.",
+"2026 papers: deployed VLA monitors weak (AUROC 0.41-0.69); lightweight probes outperform VLM judges.",
+"NVIDIA Halos and FORT certify zones and e-stops, not semantic failure prediction.",
+"Multi-vendor fleets need one monitor across brains; each lab monitors only its own."
+],
+"wedge": "Early-warning monitor for mobile manipulators triggering slowdown or teleop handoff, shipped on FORT/Halos hardware.",
+"customers": "Integrators running multi-vendor VLAs, safety-controller vendors, RaaS fleet operators, insurers",
+"why_team": "Reward modeling and distillation map directly to compact, calibrated failure predictors trained on fleet rollouts.",
+"nearest_players": [
+"Asim",
+"FORT Robotics",
+"NVIDIA",
+"Google DeepMind (Gemini Robotics, Genie, MuJoCo)",
+"Deploy Robotics (Deploy)",
+"scaledrive.ai"
+],
+"crowdedness": 3,
+"horizon": "Next (2028-30)",
+"first_12_months": [
+"Train on 10k+ hours of success/failure rollouts across three VLA backbones",
+"Beat SAFE and Hide-and-Seek baselines on lead time, AUROC and latency",
+"Ship as an option in FORT or another safety-controller vendor's stack",
+"Open TÜV pre-assessment as an advisory, non-rated safety channel"
+],
+"kill_criteria": [
+"NVIDIA Halos or brain labs bundle calibrated failure prediction for free",
+"False-stop rate above 1% kills throughput in pilots",
+"Integrators won't share cross-vendor failure data for training"
+],
+"evidence": [
+"arXiv 2605.30834 Hide-and-Seek: probe beats VLM monitor by 13%, 2,000x faster; academic only",
+"NVIDIA Halos for Robotics: Outside-In/Inside-Out safety on IGX Thor; FORT integrated (automate.org)",
+"Asim (YC F26) building a runtime safety layer; Gemini Robotics 2 adds protective stops that are not safety-rated",
+"landscape_brief: l-evl-runtime has 21 companies / $58M, mostly safety sensors"
+]
+}
+],
+"dropped": [
+{
+"title": "Actuarial risk engine for robot fleets",
+"why": "Valgo (YC W26; Stanford validation-textbook authors; Floodgate, Menlo) already turns sim into loss estimates; Cenotian, Koop, Risklytics, Armilla and AIUC fill the rest."
+},
+{
+"title": "Cross-vendor near-miss exchange and hazard surveillance",
+"why": "No paying buyer, OEMs won't share, and regulators or the AI Incident Database may run it free; fold it into the forensics lab's incident data."
+}
+]
+},
+"infra": {
+"lens": "Model infrastructure and post-training as a service. Note: the shared web-search budget ran out after 6 searches. The re",
+"kept": [
+{
+"title": "Reward and verification layer for robot work",
+"one_liner": "Calibrated success, progress and failure-mode models that any fine-tuning shop or RaaS operator plugs in for RL, data curation and billing.",
+"thesis": [
+"Fine-tuning is commoditizing: PI API, Dream Labs, Dreamscale, microagi and General Instinct all sell it.",
+"RL from deployment experience (Recap-style) needs reward and value signals; demos alone plateau.",
+"Reward models today are in-house (XDOF SARM2, Deploy RoboJudge, Parametric, Deft); none is sold neutrally.",
+"Pay-per-task RaaS and robot financing need auditable, third-party evidence that tasks were completed."
+],
+"wedge": "Dense progress-and-failure reward API for kitting and packing, sold to fine-tuning platforms and for RaaS billing.",
+"customers": "Robot fine-tuning platforms, RaaS operators, robot financiers and insurers",
+"why_team": "Reward modeling and RLAIF are core skills; multi-embodiment data engineering builds the labeled corpus.",
+"nearest_players": [
+"Most Robotic",
+"XDOF",
+"Macrodata Labs",
+"Google DeepMind (Gemini Robotics, Genie, MuJoCo)",
+"NVIDIA",
+"Konnex (Konnex World)"
+],
+"crowdedness": 2,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Train progress/failure reward model on licensed multi-embodiment episodes with human-verified labels.",
+"Beat Gemini Robotics-ER on a public calibration benchmark across ten embodiments.",
+"Ship as RL reward plug-in for openpi, GR00T and LeRobot training stacks.",
+"Two RaaS billing pilots; one financier or insurer using scores in underwriting."
+],
+"kill_criteria": [
+"Gemini Robotics-ER or NVIDIA Cosmos match accuracy for free within 12 months.",
+"PI and NVIDIA ship built-in value functions that customers find sufficient.",
+"RaaS buyers and sellers reject third-party scores in billing disputes."
+],
+"evidence": [
+"Gemini Robotics-ER 1.5 already offers success detection and progress estimation in Gemini API preview (developers.googleblog.com, Sep 2025)",
+"XDOF SARM2 reward model is used for its own data curation; Deploy RoboJudge, Parametric judge and Deft reward model are all in-house (company_lines.txt)",
+"Most Robotic (YC S26) Instance success detector is pilot-stage and eval-only; its site lists no product (mostrobotic.com)",
+"Fine-tuning is commoditized: PI API beta Oct 2026 (unite.ai), Dream Labs $90M seed, Dreamscale fine-tuning at $6.84/GPU-hr (company_lines.txt)"
+]
+},
+{
+"title": "Behavioral change evidence for policy updates",
+"one_liner": "Measures how each fine-tune, RL update or distillation changes robot behavior and exports change-impact evidence a notified body can accept.",
+"thesis": [
+"Rollout plumbing is taken: Viam, Cybernetic Physics, LatentWorlds and Miru already do OTA, canaries, policy CI/CD.",
+"Missing piece: statistical proof that a new checkpoint is no worse, per site and per hazard.",
+"EU Machinery Regulation from 20 Jan 2027 makes learned-behavior updates a conformity question.",
+"Waymo's 3,067-vehicle OTA recall shows one regression reaches the whole fleet at once."
+],
+"wedge": "Paired-checkpoint regression report: world-model log replay plus learned success scoring, with confidence bounds per hazard.",
+"customers": "Robot OEMs shipping OTA policy updates into EU; notified bodies; safety-case tool vendors",
+"why_team": "Evaluation, reward models, world-model simulation and real-robot validation together; post-training teams know how regressions fail.",
+"nearest_players": [
+"Saphira AI (Saphira, Inc.)",
+"LatentWorlds AI",
+"Viam",
+"Copper Robotics Inc.",
+"Antioch",
+"Fern (Ishiki Labs, Inc.)"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Build paired-checkpoint replay harness with learned success scoring and statistical bounds.",
+"Validate replay predictions against real regressions on two partner fleets.",
+"Export evidence into Saphira-style safety cases; co-develop template with a notified body.",
+"Sign three EU-bound OEM design partners before first 2027 OTA cycle."
+],
+"kill_criteria": [
+"Notified bodies or Saphira build behavioral regression testing themselves.",
+"OEMs freeze models sold into the EU, avoiding per-update conformity evidence.",
+"Replay scores fail to predict real-world regressions better than chance."
+],
+"evidence": [
+"Viam does OTA staged/canary rollouts; Cybernetic Physics does canary rollouts; LatentWorlds sells policy CI/CD (company_lines.txt)",
+"Saphira AI Continuous Validation keeps safety cases in sync with design changes; users include 1X and RobCo (data/companies.json)",
+"EU Machinery Reg. 2023/1230 applies from 20 Jan 2027; self-evolving ML safety functions need a notified body (bakermckenzie.com)",
+"Waymo OTA software recall of 3,067 vehicles, Dec 2025 (techcrunch.com/2025/12/05)"
+]
+},
+{
+"title": "Provenance and unlearning for robot models",
+"one_liner": "Tracks which customer, home and teleop episodes trained each robot checkpoint, enforces consent, and proves erasure through certified unlearning.",
+"thesis": [
+"Fine-tuners promise customers own their data (microagi); they will need proof of isolation and deletion.",
+"Home robots stream in-home video; the 1X expert-mode backlash shows consent is a launch risk.",
+"GDPR Art. 17 and EU AI Act training-data duties hit models trained on personal video.",
+"No company in the 2,641-company map sells lineage or unlearning for robot models."
+],
+"wedge": "Episode-to-checkpoint lineage ledger plus retrain-free unlearning for one fine-tuning platform's customer-exit requests.",
+"customers": "Robot fine-tuning platforms, home and eldercare robot OEMs, robot data vendors",
+"why_team": "Data engineering for lineage at scale, plus the training and distillation expertise certified unlearning needs.",
+"nearest_players": [
+"Macrodata Labs",
+"microagi (MicroAGI)",
+"Matic Robots",
+"understand.ai GmbH",
+"Hugging Face (LeRobot / Pollen Robotics)"
+],
+"crowdedness": 1,
+"horizon": "Next (2028-30)",
+"first_12_months": [
+"Ship lineage SDK hooking LeRobot, openpi and GR00T training pipelines.",
+"Benchmark VLA unlearning: forget one customer's data, verify with membership-inference audits.",
+"Pilot with one fine-tuning platform and one home-robot OEM.",
+"Publish erasure-certificate spec with a data-protection authority or auditor."
+],
+"kill_criteria": [
+"Regulators accept anonymization alone; no demand for model-level erasure proof.",
+"Brain labs keep all data in-house; customers never ask for deletion evidence.",
+"Home robot installed base stays under 100k units by 2029."
+],
+"evidence": [
+"microagi tells customers they keep their data and models, and that their data will not improve shared models (siliconangle.com, 2026-07-16)",
+"Macrodata Labs offers irreversible bystander face blurring only, with no lineage or unlearning (company_lines.txt)",
+"1X NEO 'expert mode' teleop sparked privacy and bystander-consent backlash (techradar.com; tomsguide.com)",
+"Federated unlearning is still unsolved for GDPR Art. 17 (arxiv.org/html/2401.05146v3); company_lines.txt has zero mentions of unlearning or federated learning"
+]
+}
+],
+"dropped": [
+{
+"title": "Deployment RL loop for open-weight robots",
+"why": "Occupied: PI API hosted fine-tuning (Oct 2026), microagi RL-post-trains GR00T 2 ($55M), General Instinct, Dream Labs ($90M), Enact, AgiBot SOP. The open part (rewards) is kept as item 1."
+},
+{
+"title": "Private on-device learning for home robots (as framed)",
+"why": "Few home OEMs, and all build personalization in-house. Reframed into item 3, the provenance and unlearning layer."
+},
+{
+"title": "Release control plane for robot policies (as framed)",
+"why": "Viam, Cybernetic Physics, LatentWorlds and Miru already do rollout and canaries. Narrowed to item 2, behavioral regression evidence."
+},
+{
+"title": "Brain transplants and support for orphaned fleets",
+"why": "Too small and services-heavy: locked firmware, robots cheap to scrap, free community rescues (OpenMoxie), no clear payer."
+},
+{
+"title": "Distill frontier robot brains onto cheap chips",
+"why": "Occupied: General Instinct does exactly this plus pi0.7 post-training; Liquid AI, Edge Impulse, NVIDIA and chip toolchains bundle it. Equivalence testing folded into item 2."
+}
+]
+},
+"data": {
+"lens": "Physical-AI data economy. The shared web-search budget ran out partway through, so the competitor checks on the last thr",
+"kept": [
+{
+"title": "RL-from-deployment for licensed-model fleets",
+"one_liner": "Turns fleet rollouts and operator takeovers into reward models and RL updates, on top of whatever base model the fleet licenses.",
+"thesis": [
+"Pi API (Oct 2026) and Cosmos sell SFT fine-tuning on demos; RL-from-experience stays in-house at labs.",
+"RECAP and LWD show RL on deployment data halves failures; operators lack teams to run it.",
+"Site success rate drives RaaS margin; demos plateau while deployment experience compounds with fleet size.",
+"Neighbors (microagi, Enact, Neuracore) sell demo-driven fine-tuning, not reward models plus RL loops."
+],
+"wedge": "Intervention-and-failure miner plus success reward model, feeding offline-RL updates to a customer's licensed VLA.",
+"customers": "RaaS operators and robot OEMs running 50+ units on pi, GR00T or open VLAs.",
+"why_team": "Reward modeling, RLHF-style post-training and distillation are their core; real robots let them prove gains.",
+"nearest_players": [
+"Physical Intelligence (π)",
+"microagi (MicroAGI)",
+"Enact",
+"NVIDIA",
+"Neuracore",
+"Most Robotic"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Ship reward model and intervention miner on open plus partner fleet logs.",
+"Sign three RaaS fleets of 50+ units; integrate pi and GR00T checkpoints.",
+"Halve intervention rate on one fleet in eight weeks versus SFT-only baseline.",
+"Gate every update with sim plus shadow-mode regression before edge distillation."
+],
+"kill_criteria": [
+"Pi API or GR00T bundles RL-from-deployment as a feature by 2027.",
+"RL gains fail to beat equal-cost extra teleop demos on two fleets.",
+"Operators refuse log access even with on-prem training."
+],
+"evidence": [
+"Pi API beta, Oct 2026 (unite.ai): hosted fine-tuning on uploaded demos; no RL, reward model or fleet loop",
+"PI pi*0.6 RECAP (arXiv 2511.14759): RL from experience cuts failures 2x or more; in-house only",
+"microagi $55M seed, Jul 2026 (SiliconANGLE): model-agnostic fine-tuning on customer data, demo-based",
+"company_lines: Enact (YC S26) recovery-data fine-tuning; Most Robotic success detector; NVIDIA Cosmos-RL toolkit"
+]
+},
+{
+"title": "Lift-based valuation for robot datasets",
+"one_liner": "Neutral compute-to-data service that measures each dataset's marginal policy lift, so marketplaces, labs and fleet owners can price robot data.",
+"thesis": [
+"Robot data now trades (Kinetic Blocks, Maniformer, Mecka), but is priced by hours, not usefulness.",
+"Humanoid Analytics, Sep 2026: buyers need proof of performance gains; no established method exists.",
+"Kinetic Blocks grades file and content quality; nobody measures downstream lift on buyer models.",
+"Data Act data licences and training-rights fights will push deployment data to market, which needs valuation."
+],
+"wedge": "Lift audit: train buyer's model with and without a dataset slice in escrowed compute; issue certified score.",
+"customers": "Data marketplaces and vendors certifying listings; labs and OEMs vetting purchases.",
+"why_team": "Valuation needs credible training runs at scale; data engineering enables escrowed, provenance-tracked evaluation.",
+"nearest_players": [
+"Kinetic Blocks (Kinetic Blocks AS)",
+"Maniformer (Shanghai Maniformer Embodied Intelligence Technology Co., Ltd.)",
+"Mecka AI (Mecka)",
+"Scale AI (Physical AI Data Engine)",
+"Robocurve",
+"BitRobot Network"
+],
+"crowdedness": 2,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Publish open lift benchmark: five base VLAs, fixed eval tasks, sim plus real.",
+"Partner with Kinetic Blocks or Maniformer to attach lift scores to listings.",
+"Certify ten vendor datasets; show scores predict buyer-measured gains.",
+"Add Data Act-aligned license templates and provenance manifests."
+],
+"kill_criteria": [
+"Lift scores fail to transfer across buyer base models (rank correlation under 0.5).",
+"Third-party robot-data spend stays under $1B/yr by 2029.",
+"Marketplaces build lift scoring in-house."
+],
+"evidence": [
+"Humanoid Analytics, Sep 2026: hours are an unreliable value measure; buyers need performance proof; no method exists",
+"Kinetic Blocks beta, Sep 2026: verification, quality grades, licensing and payment rails; no lift measurement",
+"Automation World / CMS Law 2026: Data Act requires per-customer data licences; vendors often keep training rights",
+"company_lines: data-exchange players Maniformer, Mecka, Gerra, BitRobot, NATIX, Origin Lab"
+]
+},
+{
+"title": "Incident reconstruction and loss data for robots",
+"one_liner": "Tamper-evident event recorder plus sim reconstruction of robot incidents, sold to insurers, then pooled into an anonymized cross-OEM near-miss database.",
+"thesis": [
+"EU Product Liability Directive covers software and AI from Dec 2026, adding evidence-disclosure duties and defect presumptions.",
+"Insurers now write humanoid cover but lack loss data; WTW flags fleet-wide software-fault risk.",
+"Heex and Foxglove log events; Koop and Cenotian underwrite; nobody reconstructs causation or pools incidents.",
+"Machinery Regulation (Jan 2027) and machinery AI rules (Aug 2028) expect logging and traceability."
+],
+"wedge": "Claims-grade incident reconstruction: replay robot logs in sim, attribute cause, deliver report to insurer and OEM.",
+"customers": "Robotics insurers, MGAs and reinsurers; large deployers; OEM safety and legal teams.",
+"why_team": "Simulation replay, counterfactual policy analysis and tamper-evident data pipelines map directly to causation questions.",
+"nearest_players": [
+"Koop Technologies (Koop Insurance)",
+"Cenotian",
+"Heex Technologies",
+"Foxglove (Foxglove Technologies, Inc.)",
+"Nominal",
+"SafeWorld"
+],
+"crowdedness": 2,
+"horizon": "Next (2028-30)",
+"first_12_months": [
+"Release open robot event-recorder schema; propose it to ISO TC299 working groups.",
+"Partner with one robotics MGA (e.g., Koop) to reconstruct live claims.",
+"Reconstruct 50 real incidents in sim; publish anonymized failure taxonomy.",
+"Sign three OEMs trading near-miss data for cross-fleet benchmarks."
+],
+"kill_criteria": [
+"OEMs refuse anonymized sharing over liability, even with legal shielding.",
+"Insurers still price robot cover without telemetry or reconstruction by 2028.",
+"Cenotian or Koop builds reconstruction in-house first."
+],
+"evidence": [
+"company_lines: Koop (Lloyd's-backed robotics cover) and Cenotian ($48M AI underwriting) offer no incident reconstruction",
+"company_lines: Heex event-triggered capture, Foxglove logging, SafeWorld pre-deployment safety tests; none pool incidents",
+"WTW Aug 2026; Tokio Marine HCC humanoid cover Nov 2026: liability hinges on malfunction evidence",
+"EU Directive 2024/2853 (new PLD): transposition deadline 9 Dec 2026; software and AI updates in scope"
+]
+},
+{
+"title": "Privacy-safe pipeline for home and egocentric data",
+"one_liner": "Redacts and generatively replaces people, faces and screens in home-robot and egocentric data, certified to preserve policy performance.",
+"thesis": [
+"Dozens of vendors film homes and workers for egocentric data, so BIPA and GDPR exposure is growing.",
+"1X blurs faces and Figure plans blur-and-replace in-house; smaller OEMs and data vendors cannot.",
+"FCC acted in July 2026 after camera feeds from thousands of home robots leaked.",
+"Generic anonymizers ignore whether redaction degrades policies; proving parity needs training expertise."
+],
+"wedge": "Redaction-plus-replacement API for egocentric data vendors, with a policy-parity certificate per dataset.",
+"customers": "Egocentric data vendors, home-robot OEMs, and teleop providers operating inside homes.",
+"why_team": "Generative replacement, distillation to robot SoCs, and training runs proving no policy loss.",
+"nearest_players": [
+"understand.ai GmbH",
+"1X Technologies (formerly Halodi Robotics)",
+"Figure AI (Figure, Inc.)",
+"Matic Robots",
+"brighter AI"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Ship redaction-replacement models for faces, bodies, screens and documents, under 20ms on Jetson.",
+"Show redacted data trains policies within 2% of raw-data baseline.",
+"Sign three egocentric data vendors; obtain a BIPA legal opinion and audit.",
+"Pilot real-time teleop-stream redaction with one home-robot OEM."
+],
+"kill_criteria": [
+"Redaction costs more than 5% policy performance on standard benchmarks.",
+"Data vendors treat consent forms as sufficient and will not pay.",
+"Generic anonymizers add policy-parity claims at a lower price."
+],
+"evidence": [
+"Web search Dec 2026: 1X blurs faces by default; Figure plans detect, blur and replace in-house",
+"K&L Gates (via search): FCC July 2026 action after early-2026 leak of home-robot camera and audio feeds",
+"company_lines: egocentric collectors Mecka ($254M), Build AI, Humyn Labs, Human Archive, Toloka",
+"understand.ai (dSPACE) anonymizes AV data; brighter AI is a known anonymizer, robotics entry not checked (search budget ran out)"
+]
+}
+],
+"dropped": [
+{
+"title": "Day-one data for new robot bodies",
+"why": "NVIDIA's open-source SOMA Retargeter configures new robots, and Skild/Generalist cross-body models make per-body data less needed. Retargeting is a feature, not a company."
+},
+{
+"title": "Data co-ops for fragmented robot verticals",
+"why": "Heavy governance work, cash-poor members and free-rider risk. Carbon Robotics, Deere and Bonsai already own vertical models, and the team's training edge goes unused."
+}
+]
+},
+"fleet": {
+"lens": "Installed-base and fleet aftermath (adversarial review). The shared web-search budget ran out after about 10 searches. L",
+"kept": [
+{
+"title": "Deployment RL for open-weight robot fleets",
+"one_liner": "Inside the operator's VPC, turn takeovers and failures into reward models and safety-gated RL updates for open-weight robot policies.",
+"thesis": [
+"Fine-tuning on customer data is now crowded; RL from deployment interventions remains mostly in-house at labs.",
+"Pi RECAP and AgiBot LWD show intervention-driven RL works, but neither sells it on-prem.",
+"Pi API is cloud-hosted; large buyers want site-specific weights kept in their own VPC.",
+"Owner-held weights double as continuity insurance if the robot vendor fails."
+],
+"wedge": "On-prem takeover-to-reward-model pipeline with nightly RL fine-tunes for GR00T, openpi and DM0 bases.",
+"customers": "RaaS operators and integrators running 50+ manipulators on open-weight bases",
+"why_team": "Their reward modeling, RLHF-style post-training and sim gating are exactly what fine-tuning platforms lack.",
+"nearest_players": [
+"microagi (MicroAGI)",
+"Physical Intelligence (π)",
+"Neuracore",
+"LatentWorlds AI",
+"Enact",
+"Viam"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Sign three operators with 50+ robots on open-weight bases, on-prem.",
+"Ship intervention-to-reward pipeline plus LWD-style offline-to-online RL on GR00T, openpi.",
+"Show 30% fewer interventions per robot-hour versus vendor updates within 90 days.",
+"Price per robot-month, with a share tied to measured intervention reduction."
+],
+"kill_criteria": [
+"Pi or NVIDIA ship self-serve on-prem RL-from-interventions.",
+"Under 30% of target fleets allow third-party weight updates.",
+"Gains under 20% versus plain supervised fine-tuning on same corrections."
+],
+"evidence": [
+"microagi raised a $55M seed (Jul 2026) for Atlas, which fine-tunes models on each factory's own data (SiliconANGLE, Semafor)",
+"Pi API beta (13 Oct 2026): cloud-hosted fine-tuning and inference only; Formic, Deft, Ultra and Chef among users (theaiinsider.tech)",
+"AgiBot Finch and Columbia LWD (May 2026, arXiv 2605.00416): fleet-scale offline-to-online RL from interventions, built in-house",
+"company_lines: Neuracore, LatentWorlds, Enact (YC S26), Moonlake and Simplexity ($280M, shadow-mode loops) are adjacent"
+]
+},
+{
+"title": "Learned-policy release gating and change dossiers",
+"one_liner": "Statistical log-replay and canary gates for learned robot-policy updates that output the substantial-modification evidence EU notified bodies and insurers need.",
+"thesis": [
+"OTA plumbing is crowded; deciding whether a new policy is safe to ship is not.",
+"Machinery Regulation applies 20 Jan 2027; software revisions can trigger full re-assessment.",
+"Success rates from a few rollouts are statistically weak; operators need sample-efficient promotion decisions.",
+"Waymo's 3,067-vehicle recall shows learned-policy releases regress in the field."
+],
+"wedge": "Replay 30 days of fleet logs against candidate policy, compute regression confidence, auto-draft change dossier.",
+"customers": "Humanoid and mobile-manipulator OEM safety teams; EU RaaS operators shipping weekly updates",
+"why_team": "They build the post-training that causes regressions, so they know which evals catch them.",
+"nearest_players": [
+"Applied Intuition",
+"Copper Robotics Inc.",
+"LatentWorlds AI",
+"Saphira AI (Saphira, Inc.)",
+"Moonlake AI",
+"NVIDIA"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Build log-replay plus world-model counterfactual eval for mobile manipulators.",
+"Co-develop update-evidence template with TÜV SÜD or Nemko.",
+"Land two EU humanoid OEMs as Machinery Regulation applies.",
+"Integrate with Miru, Viam and ATC rollouts rather than building OTA."
+],
+"kill_criteria": [
+"Applied Intuition Dana ships manipulator policy gating with notified-body evidence.",
+"Notified bodies reject sim-replay evidence for update conformity.",
+"No OEM pays over $100k/year; gating built in-house."
+],
+"evidence": [
+"Applied Intuition launched Dana (22 Jul 2026), an agentic build, test, deploy and operate platform for physical AI; about $830M ARR (Sacra)",
+"OTA layer already occupied: Agency Tool Company ATC Deploy (Robot Report), Miru (YC), Viam, Canonical, InOrbit OpenRobOps; Mind and Rhoda build canaries in-house",
+"Reg (EU) 2026/1744 Digital Omnibus, in force 27 Jul 2026, moves machinery AI to AI Act Annex I Section B (Eurogip, euaiact.com)",
+"NVIDIA Isaac Sim CI/CD promotion-gate guide (Jun 2026); Copper Robotics turns field logs into regression tests (company_lines)"
+]
+},
+{
+"title": "Robot telematics and incident forensics for insurers",
+"one_liner": "Tamper-evident robot recorders feeding insurer risk scores, plus sim reconstruction that attributes incidents to model version, hardware or operator.",
+"thesis": [
+"EU PLD, due for transposition by 9 Dec 2026, makes software and updates a product-liability risk.",
+"New robot insurers lack loss data; auto telematics shows recorders unlock pricing.",
+"Robot log tools serve engineers; none produce tamper-evident, court-grade causal attribution.",
+"Claims spanning OEM, model vendor, integrator and operator need neutral reconstruction."
+],
+"wedge": "Recorder SDK logging sensors, actions, model hash; insurer gets risk score, adjusters get reconstruction reports.",
+"customers": "Robot insurers and MGAs, loss adjusters, OEM legal teams, large fleet operators",
+"why_team": "Real-to-sim reconstruction and counterfactual policy replay; insurers and legal-tech cannot build this.",
+"nearest_players": [
+"Koop Technologies (Koop Insurance)",
+"Heex Technologies",
+"Foxglove (Foxglove Technologies, Inc.)",
+"Roboto AI (Roboto Technologies, Inc.)",
+"World Mechanics",
+"Gitinama Inc."
+],
+"crowdedness": 2,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Ship recorder SDK for ROS 2, Unitree and AgiBot SDKs.",
+"Partner with Koop or Tokio Marine HCC: recorder for premium discount.",
+"Reconstruct 20 real incidents; validate attribution with OEM engineers.",
+"Join ISO 25785 or IEEE robot event-data work."
+],
+"kill_criteria": [
+"OEMs ship built-in recorders and insurers accept self-reporting.",
+"Insurers won't pay above standard adjuster fees for reconstruction.",
+"Too few insured incidents before 2029 to sustain revenue."
+],
+"evidence": [
+"Engineering log tools without attribution: Foxglove ($59M), Heex event triggers, Roboto AI, Ember, Nominal ($395M) (company_lines)",
+"Koop places a Lloyd's-backed robotics and AV liability package; Adrian Flux and Tokio Marine HCC launched a humanoid policy (Oct 2026)",
+"World Mechanics ($30M) and Freestyle Research do policy interpretability, not incident forensics (company_lines)",
+"EU PLD 2024/2853 transposition deadline 9 Dec 2026; covers software, AI and updates (EUR-Lex)"
+]
+},
+{
+"title": "Robot condition grading and residual-value index",
+"one_liner": "Cross-brand wear models plus a test cell that grade robots, re-fit policies to worn bodies, and price residual value for lessors.",
+"thesis": [
+"Humanoid leasing is scaling in China; returned units have no grading standard.",
+"Used Unitree G1s trade near half of list; lenders can't underwrite residuals.",
+"Uptime monitoring is crowded, but nobody turns wear data into asset value.",
+"Worn joints shift dynamics; redeployed bodies need policy re-fit to keep success rates."
+],
+"wedge": "Scripted benchmark cell outputs health grade, remaining-life estimate, re-fit policy and valuation report per unit.",
+"customers": "Robot lessors, rental platforms, RaaS fleets, lenders, OEM certified-pre-owned programs",
+"why_team": "Benchmark design, sim-calibrated system ID, time-series pretraining and body-drift fine-tuning are native skills.",
+"nearest_players": [
+"Cenotian",
+"Qingtianzu (擎天租)",
+"FANUC Corporation",
+"eROBOT, j.s.a.",
+"Robolution (로볼루션)",
+"Autumn Labs"
+],
+"crowdedness": 2,
+"horizon": "Next (2028-30)",
+"first_12_months": [
+"Build grading cell for Unitree G1/Go2 and AgiBot units.",
+"Grade 1,000 returned units with a Chinese leasing platform.",
+"Publish quarterly residual-value index by model, hours and grade.",
+"Sign one lender using grades in loan-to-value terms."
+],
+"kill_criteria": [
+"Refurbishment exceeds 40% of new price; robots become disposable.",
+"Cenotian or OEMs launch residual guarantees from their own data.",
+"Lessors won't pay over $300 per grading report."
+],
+"evidence": [
+"TMTPost (2026): Unitree G1 about 99k yuan new, about 50k used; Qingtianzu runs its own leasing stack",
+"Cenotian ($48M seed): AI underwriting and technical verification for industrial robot project finance (company_lines)",
+"Health monitoring already occupied: FANUC ZDT, eROBOT, OKsystem Checkbot, Autumn Labs, Motherboard Labs, Mantle Machines (company_lines)",
+"Refurbishment today is industrial-arm overhaul (Robolution); no humanoid grading player in the 2,641-company list"
+]
+}
+],
+"dropped": [
+{
+"title": "Cross-vendor robot health and wear model",
+"why": "Monitoring is crowded (FANUC ZDT, ABB, eROBOT, OKsystem, Autumn Labs, Motherboard Labs, Mantle) and OEMs control telemetry; merged into condition grading."
+},
+{
+"title": "Orphaned-fleet continuity and re-brain service",
+"why": "Demand is episodic; escrow incumbents can add model weights; Skild, FieldAI and OpenMind take on re-brains. Continuity becomes a selling point for owner-held weights."
+}
+]
+},
+"native": {
+"lens": "Robot-native economy",
+"kept": [
+{
+"title": "Independent Outcome Audit for Robot Contracts",
+"one_liner": "Neutral learned judges that verify robot task output from logs, settling outcome-priced RaaS bills and robot-financing performance milestones.",
+"thesis": [
+"Robot financiers like Cenotian fund deployments until machines prove themselves; proof needs a neutral measure.",
+"Vendor self-reports (coverage maps, photo checks) carry a conflict of interest under per-outcome pricing.",
+"Open success judges (RoboReward, Robometer) exist, but no one sells calibrated, contract-grade verdicts.",
+"Crypto PoPW networks (Konnex, Fabric) target token markets, leaving enterprise contracts unserved."
+],
+"wedge": "Site-acceptance and monthly output audit for robot financiers and outcome-priced RaaS in warehouses.",
+"customers": "Robot financiers and lessors, enterprise RaaS buyers, multi-vendor sites, insurers",
+"why_team": "Reward modeling and calibration are core skills; verdicts double as reward signals for post-training.",
+"nearest_players": [
+"Konnex (Konnex World)",
+"Most Robotic",
+"Deploy Robotics (Deploy)",
+"Cenotian",
+"Hivebotics (Hivebotics Pte. Ltd.)",
+"Robocurve"
+],
+"crowdedness": 2,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Sign two robot financiers to use our verdicts as payment milestones.",
+"Train judges on picking, palletizing, floor cleaning; hit 98% auditor agreement.",
+"Ship signed evidence bundles: clip, sensor trace, verdict, calibration score.",
+"Prove cross-site transfer with under 50 labels per new site."
+],
+"kill_criteria": [
+"Buyers accept vendor dashboards; no one pays a third party.",
+"Financiers keep human-specialist audits; judges add no cost advantage.",
+"Open judges reach contract-grade accuracy, commoditizing verdicts."
+],
+"evidence": [
+"Konnex docs: validators turn sensor logs into PoPW receipts; crypto-native, token-settled (docs.konnex.world)",
+"Cenotian $48M pre-seed, Dec 2026: funds projects until the machine proves itself (dealroom.co; tech.eu)",
+"Deploy RoboJudge, Most Robotic Instance, Hivebotics photo-verify: in-house or eval-only, not neutral audit (company_lines.txt)",
+"RoboReward (arXiv 2601.00675), RoboJev, Robometer: open judges; frontier VLMs still weak at robot reward"
+]
+},
+{
+"title": "Robot Data Valuation and Rights Clearing",
+"one_liner": "Influence-based scoring that prices robot data by measured policy lift, plus rights and consent clearing for fleet-sourced logs.",
+"thesis": [
+"Robot data deals are opaque; no accepted method attributes a site's data to model gains.",
+"Marketplaces grade files by format and checks, not by downstream policy improvement.",
+"Influence methods (CUPID, DataMIL, QoQ) work in research; no company productizes them.",
+"Operators now negotiate data-rights clauses; they need a price to negotiate with."
+],
+"wedge": "Data-valuation API for labs: score candidate datasets by predicted policy lift before purchase.",
+"customers": "Robot model labs buying data; marketplaces; fleet operators negotiating data rights",
+"why_team": "Large-scale training plus data engineering lets us run influence estimates at foundation-model scale.",
+"nearest_players": [
+"XDOF",
+"Kinetic Blocks (Kinetic Blocks AS)",
+"Hebbian Robotics",
+"Voxel51",
+"Encord",
+"Maniformer (Shanghai Maniformer Embodied Intelligence Technology Co., Ltd.)"
+],
+"crowdedness": 2,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Benchmark valuation on open sets (LeRobot, Open X-Embodiment); publish lift predictions.",
+"Score purchases for two labs; show predicted versus realized policy lift.",
+"Embed scores in one marketplace (e.g., Kinetic Blocks) as pricing signal.",
+"Pilot fleet-log licensing with three operators using standard rights template."
+],
+"kill_criteria": [
+"Predicted lift fails to rank datasets better than simple heuristics.",
+"Labs value data in-house; refuse sharing model access for scoring.",
+"OEM contracts lock fleet data, starving the clearing business."
+],
+"evidence": [
+"Automation World 2026: no accepted method attributes one site's data to fleet gains; deal revenue opaque (arXiv 2510.24990)",
+"CUPID (arXiv 2506.19121), QoQ, ATHENA: influence-based robot data selection; no startup found productizing it",
+"XDOF ($70M) curates its own data with reward models; Kinetic Blocks grades listings, not lift (company_lines.txt)",
+"Brain Corp keeps 50k-robot, 25M-hour fleet data in-house for UCSD research: OEM lock-in risk (theaiinsider.tech)"
+]
+},
+{
+"title": "Model-Update Risk Scoring for Robot Insurers",
+"one_liner": "Re-score each robot fleet's accident risk after every model update by replaying logged incidents and near-misses in simulation.",
+"thesis": [
+"Robot insurance launches accelerate: TMHCC, 1B HUMANO-SURE, Zurich/YAS, China Pacific per-day cover.",
+"Telemetry underwriting (YAS/Mint) is emerging, but no one scores risk per model version.",
+"EU Product Liability Directive (Dec 2026) and Machinery Regulation (Jan 2027) raise software-update liability.",
+"Logging is commoditizing (Foxglove, Heex, Copper); the scarce layer is counterfactual risk inference."
+],
+"wedge": "Per-release risk report: replay a fleet's incident library against new model, deliver insurer-ready score.",
+"customers": "Robot insurers and MGAs, robot financiers, OEMs needing EU update evidence",
+"why_team": "Sim replay, real2sim, eval design and reward models are exactly the counterfactual risk stack.",
+"nearest_players": [
+"Cenotian",
+"Koop Technologies (Koop Insurance)",
+"SafeWorld",
+"Copper Robotics Inc.",
+"Foxglove (Foxglove Technologies, Inc.)",
+"Nominal"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Build incident library format on MCAP; import logs from two OEM partners.",
+"Validate risk scores against claims and incident history with one insurer.",
+"Ship release-gate report usable as EU Machinery Regulation update evidence.",
+"Sign data-sharing deal with one robot MGA or financier."
+],
+"kill_criteria": [
+"Insurers keep day-rate pricing; ignore model-version risk scores.",
+"Sim replay fails to predict real incident rates across versions.",
+"OEMs refuse to share logs with third-party scorers."
+],
+"evidence": [
+"1B plans HUMANO-SURE EU humanoid liability cover for early 2027 (roboticsandautomationnews.com, Dec 2026)",
+"YAS Digital and Mint JV feeds machine telemetry into robot underwriting (completeaitraining.com)",
+"Cenotian $48M: AI underwriting plus specialist technical verification; SafeWorld tests control software in site twins (tech.eu; company_lines.txt)",
+"ABB: Machinery Regulation requires logging safety-software interventions for self-evolving machines (new.abb.com)"
+]
+}
+],
+"dropped": [
+{
+"title": "Cross-Body Skill Compiler and Certification",
+"why": "Porting is brain-lab turf (Skild, PI, Dream Labs $90M, Flexion, Mbodi); skill-store certification demand tiny, SafeWorld adjacent."
+},
+{
+"title": "Physical Work API for Software Agents",
+"why": "Anthropic MHS, AWS MCP and UR own the interface; Formant, InOrbit, Cyberwave, OpenMind add agent endpoints."
+},
+{
+"title": "Neutral Traffic Control for Mixed-Robot Buildings",
+"why": "Crowded: Otis Integrated Dispatch, Schindler CoLab, TKE, Mitsubishi, Olivaw, Elvio, Ottonomy already do multi-vendor lifts."
+}
+]
+},
+"frontier": {
+"lens": "Adjacent frontiers and under-served domains. Note: the shared web-search budget ran out after 9 queries. Subsea, forestr",
+"kept": [
+{
+"title": "Net-pen intervention autonomy for subsea ROVs",
+"one_liner": "Autonomy for ROVs that patch net holes and retrieve dead fish in salmon pens, licensed to ROV makers and service firms, then extended to offshore wind.",
+"thesis": [
+"Exposed offshore salmon sites shorten weather windows; ROV pilots and divers there are scarce and at risk.",
+"Inspection autonomy is already arriving (Remora, Probotic); work on flexible nets is still manual.",
+"Turbid water, flexible nets and currents defeat models trained on land; simulation plus RL is the edge.",
+"The same stack carries over to offshore-wind inspection and repair, hull work and decommissioning."
+],
+"wedge": "Net-hole patching and dead-fish retrieval autonomy on existing ROVs. Inspection is table stakes. Licensed per pen-month.",
+"customers": "ROV service firms, salmon farmers (Mowi, SalMar), ROV makers, offshore-wind O&M operators",
+"why_team": "Simulation of flexible nets and currents, plus RL on pooled pen video, is exactly where hand-coded autonomy fails.",
+"nearest_players": [
+"Remora Robotics",
+"Probotic",
+"SoSub",
+"Vaarst",
+"Greensea IQ",
+"Stingray Marine Solutions"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Partner one Norwegian ROV service firm; log 10k pen-hours including pilot interventions.",
+"Build a net-pen simulator: flexible nets, currents, fish schools, turbidity.",
+"Ship inspection plus assisted hole patching on one ROV model at 20 pens.",
+"Sign one ROV-maker licence; scope offshore-wind cable and monopile tasks."
+],
+"kill_criteria": [
+"Remora or Probotic ship intervention autonomy before our first paid pilot.",
+"Learned patching fails to cut pilot or diver time 50% at sea.",
+"ROV makers refuse to license third-party autonomy."
+],
+"evidence": [
+"Remora raised NOK 164M (~$16M, Hatch Blue) and is adding AI net-integrity inspection; Mowi expanded its contract (seafoodsource.com, thefishsite.com)",
+"Probotic's Probot has an autonomous net-pen inspection mode (A2-Inspect), in its last prototype series before production (thefishsite.com)",
+"SoSub's APAMA NRS ROV inspects and repairs salmon nets (premier.tas.gov.au, 2025)",
+"General subsea autonomy is taken: Vaarst ($20M, Level-4 SubSLAM), Greensea IQ, Nauticus ToolKITT (company_lines.txt)"
+]
+},
+{
+"title": "Learned crane and boom control for forestry",
+"one_liner": "Crane and boom autonomy plus a forest world model, licensed to equipment makers and retrofitters, automating felling, processing and mulching heads.",
+"thesis": [
+"Utility wildfire liability and timber labour shortages cap clearing capacity; operators take years to train.",
+"Retrofit autonomy for driving is crowded (Bedrock, Teleo, Kodama); the crane and cutting head still need a skilled operator.",
+"Komatsu Forest and Ponsse launched new machines in 2026 with no autonomy; they need a crane-control partner.",
+"Trees are flexible, hidden and varied: data plus simulation plus RL beats hand-coded crane aids."
+],
+"wedge": "Crane-tip autonomy for mulcher and feller heads on utility rights-of-way, licensed per machine-hour to contractors.",
+"customers": "Forestry equipment makers (Komatsu, Ponsse, Deere), retrofitters like Kodama, utility vegetation contractors",
+"why_team": "Forest simulation plus RL for crane work that involves heavy contact; a data pipeline turns operator logs into control policies.",
+"nearest_players": [
+"Kodama Systems Inc.",
+"Teleo",
+"Bedrock Robotics",
+"BurnBot",
+"TreeX Robotics",
+"Komatsu Forest"
+],
+"crowdedness": 3,
+"horizon": "Now (2026-27)",
+"first_12_months": [
+"Instrument 10 contractor machines; log 5k hours of operator crane and terrain data.",
+"Build a procedural forest simulator from corridor lidar, with cuttable, bending trees.",
+"Ship supervised crane mode; target 30% more acres per operator-day.",
+"Sign one equipment-maker or Kodama-style retrofit integration deal."
+],
+"kill_criteria": [
+"Kodama or Bedrock add crane autonomy within 12 months.",
+"Crane mode fails to raise acres per operator-day 30% in trials.",
+"Equipment makers refuse third-party control access to the hydraulics."
+],
+"evidence": [
+"Kodama raised $7M in Oct 2026 ($14M total), selling teleoperation plus supervised autonomy for skidders (therobotreport.com, agfundernews.com)",
+"Teleo (acquired; one operator runs several machines) and Bedrock Robotics ($950M) own retrofit autonomy for heavy equipment (company_lines.txt)",
+"BurnBot: Mercury Insurance strategic investment (May 2026), PG&E work, AiDASH partnership (dealroom.co, satnews.com)",
+"Komatsu Forest (Aug 2026) and Ponsse (FinnMetko 2026) launches include no autonomy (komatsuforest.com, ponsse.com)"
+]
+},
+{
+"title": "Disassembly brain for motors and actuators",
+"one_liner": "Learned disassembly policies that extract magnets and reusable parts from e-motors and retired robot actuators, sold per kg to recyclers.",
+"thesis": [
+"Rare-earth export controls make recovered NdFeB magnets strategic; China's suspension of the controls ends Nov 2026.",
+"Commercial robotic disassembly targets batteries (R3) and laptops (Molg); motor disassembly is still research.",
+"Millions of robots and EVs built in 2025-30 retire in the 2030s; their actuators are worth remanufacturing.",
+"Unseen products with many variants suit pretrained policies plus RL, not fixed automation."
+],
+"wedge": "Robotic cell removing intact rotor magnets from mixed e-motors; later, robot actuator teardown for remanufacture.",
+"customers": "Magnet recyclers (HyProMag, Heraeus Remloy), EV dismantlers, robot-maker take-back and remanufacturing programs",
+"why_team": "Long, contact-heavy manipulation across many product variants; CAD-to-simulation plus RL and fleet data compound.",
+"nearest_players": [
+"R3 Robotics (formerly Circu Li-ion S.A.)",
+"Molg",
+"Apple Inc. (Daisy recycling robots and home-robotics program)",
+"Revise Robotics",
+"Sortera Technologies (formerly Sortera Alloys)"
+],
+"crowdedness": 2,
+"horizon": "Next (2028-30)",
+"first_12_months": [
+"Partner one magnet recycler; log teardowns of 200 motor and actuator models.",
+"Build a CAD-to-simulation pipeline generating fastener, adhesive and housing variants.",
+"Demo 90% intact-magnet extraction on motor models the cell has not seen.",
+"Sign a paid per-kg pilot and one robot-maker actuator take-back deal."
+],
+"kill_criteria": [
+"Hydrogen or shred-and-leach recycling beats robotic extraction on cost per kg.",
+"Cell handles under 60% of unseen models.",
+"Export controls ease and the premium for recovered magnets vanishes."
+],
+"evidence": [
+"R3 Robotics raised €20M (Feb 2026) for EV battery and whole-EV dismantling, not motors (tech.eu, electrive.com)",
+"Motor disassembly is still academic: KIT at ICRA 2026; RISE Design-for-Disassembly with ABB and TRATON (ri.se)",
+"WMG/AMRC: end-of-life e-machines are mostly shredded or hand-dismantled overseas (warwick.ac.uk)",
+"No commercial motor-magnet disassembly startup found; Tuurny pulls chips from boards, Molg does laptops (IEEE Spectrum, company_lines.txt)"
+]
+},
+{
+"title": "Learned autonomy for nuclear and fusion cells",
+"one_liner": "Autonomy plus safety-case evidence, licensed to nuclear integrators, that learns from haptic teleoperation to sort and segregate radioactive waste, and later to maintain fusion plants.",
+"thesis": [
+"The UK NDA, US DOE EM and TEPCO spend billions yearly on decades of slow teleoperated work.",
+"RAICo haptic-arm trials at Sellafield and Oldbury produce demonstration data that goes unused.",
+"Integrators (AtkinsRéalis, Veolia) own the cells but lack learned-policy and safety-assurance skills.",
+"Fusion plants need fully remote maintenance inside the vessel, extending demand beyond 2040."
+],
+"wedge": "Supervised autonomy plus evidence packs for Auto-SAS-style sort-and-segregate cells, sold through AtkinsRéalis or Veolia.",
+"customers": "Nuclear integrators (AtkinsRéalis, Veolia, Jacobs), NDA/Sellafield, DOE EM contractors, UKAEA",
+"why_team": "Reward models from operator corrections plus simulation checks give regulators auditable evidence that teleop-only vendors lack.",
+"nearest_players": [
+"AtkinsRéalis (ARCTEC / Createc)",
+"Extend Robotics",
+"Veolia Nuclear Solutions",
+"The Shadow Robot Company Ltd",
+"Salem Robotics Inc."
+],
+"crowdedness": 3,
+"horizon": "Next (2028-30)",
+"first_12_months": [
+"Join RAICo trials; record haptic teleoperation on inactive sort-and-segregate mock-ups.",
+"Build a digital twin of the cell with realistic waste variety and failure cases.",
+"Show 50% fewer operator interventions with an evidence pack the UK regulator (ONR) can review.",
+"Sign an integrator teaming agreement; bid on NDA and UKAEA remote-handling R&D."
+],
+"kill_criteria": [
+"ONR or DOE won't accept learned policies in safety cases before 2030.",
+"Extend Robotics or AtkinsRéalis ship accepted learned autonomy first.",
+"No paid pilot within 24 months of starting procurement talks."
+],
+"evidence": [
+"Extend Robotics (UK, has nuclear work) already sells VR teleoperation that turns operator sessions into robot skills (company_lines.txt)",
+"NDA Auto-SAS runs autonomous waste sort-and-segregate with ARCTEC; RAICo Phase 2 is £7.5M (gov.uk, find-tender; carried over from the proposal, not re-checked)",
+"Sellafield haptic quadruped swabbing trial (Feb 2026); Oldbury teleop debris sorting (Jun 2026) (gov.uk)",
+"Nuclear and hazardous node: 14 companies, $55M; none sells learned-policy safety evidence (landscape_brief.md)"
+]
+}
+],
+"dropped": [
+{
+"title": "Mine-detection foundation model and clearance assurance",
+"why": "Taken: UADamage flies an RGB/thermal/magnetometer/GPR fusion drone, Dropla pairs multi-sensor fusion with ground robots, and Safe Pro has 60k+ detections, 3.2M images and a Forterra ground-robot deal."
+},
+{
+"title": "Repair intelligence for deployed robot fleets",
+"why": "Crowded at seed stage (Mantle, Roboworx, Motherboard Labs, Dawn, Resix, Ember, Formant) and robot makers keep telemetry closed. The robots-repairing-robots idea is folded into the disassembly item."
+}
+]
+}
+}

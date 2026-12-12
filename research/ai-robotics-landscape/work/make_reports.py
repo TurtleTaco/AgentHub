@@ -84,16 +84,16 @@ L = ["# White space for a data + foundation-model + RL + simulation + robotics t
 if W.get("lead"):
     L += [f"> {W['lead']}", ""]
 if W.get("themes"):
-    L += ["## Themes", ""] + [f"- **{t['name']}:** {t['why']}" for t in W["themes"]] + [""]
+    L += ["_Lenses: trust = trust & assurance, infra = model infrastructure, data = data economy, fleet = fleet aftermath, native = robot-native economy, frontier = under-served domains._", "", "## Themes", ""] + [f"- **{t['name']}:** {t['why']}" for t in W["themes"]] + [""]
 if W.get("avoid"):
     L += ["## Avoid head-to-head", ""] + [f"- **{a['area']}:** {a['why']}" for a in W["avoid"]] + [""]
 if W.get("ranked"):
-    L += ["## Ranked opportunities", "", "| # | Opportunity | Theme | Horizon | Crowding (0-5) |", "|---:|---|---|---|---:|"]
-    L += [f"| {r['rank']} | {r['title']} | {r.get('theme', '')} | {r.get('horizon', '')} | {r.get('crowdedness', '')} |" for r in W["ranked"]] + [""]
+    L += ["## Ranked opportunities", "", "| # | Opportunity | Theme | Horizon | Crowding (0-5) | Lenses |", "|---:|---|---|---|---:|---:|"]
+    L += [f"| {r['rank']} | {r['title']} | {r.get('theme', '')} | {r.get('horizon', '')} | {r.get('crowdedness', '')} | {len(r.get('lenses', []))} |" for r in W["ranked"]] + [""]
     for r in W["ranked"]:
         L += [f"### {r['rank']}. {r['title']}", "", r["one_liner"], ""] + [f"- {t}" for t in r.get("thesis", [])] + ["",
               f"- **First product:** {r.get('wedge', '')}", f"- **Buyers:** {r.get('customers', '')}",
-              f"- **Team edge:** {r.get('why_team', '')}", f"- **Nearest players:** {', '.join(r.get('nearest_players', []))}",
+              f"- **Team edge:** {r.get('why_team', '')}", f"- **Found by lenses:** {', '.join(r.get('lenses', []))}", f"- **Nearest players:** {', '.join(r.get('nearest_players', []))}",
               "- **First 12 months:**"] + [f"  - {t}" for t in r.get("first_12_months", [])] + ["- **Stop if:**"] + [
               f"  - {t}" for t in r.get("kill_criteria", [])] + [""]
 open(D("reports", "03-white-space.md"), "w").write("\n".join(L))

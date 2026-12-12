@@ -11,7 +11,7 @@
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--mut:light-dark(#4a5163,#a3abc2);
 --zone:light-dark(#eef2ff,#131a2e);--line:light-dark(#d6dcef,#26304d);--strip:light-dark(#1240e0,#1a3fc4);
---acc:light-dark(#1240e0,#7d9bff);--dom:light-dark(#257de0,#338ced);--lay:light-dark(#f47230,#e76624);--pro:light-dark(#00b894,#00a888);
+--acc:light-dark(#1240e0,#7d9bff);--onacc:light-dark(#ffffff,#0a0d18);--dom:light-dark(#257de0,#338ced);--lay:light-dark(#f47230,#e76624);--pro:light-dark(#00b894,#00a888);
 --card:light-dark(#ffffff,#0f1424)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -27,8 +27,8 @@ header{background:var(--strip);color:#fff}
 .wrap{max-width:1240px;margin:0 auto;padding:0 16px}
 .top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 16px}
 .brand{font-family:"Space Grotesk";font-weight:600;font-size:18px;white-space:nowrap}
-nav{display:flex;gap:4px;overflow-x:auto;flex:1}
-nav a{color:#dfe6ff;text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1 1 520px}
+nav a{flex:none;color:#dfe6ff;text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
 nav a[aria-current=page]{background:#fff;color:#1240e0;font-weight:600}
 section{display:none;padding:28px 0 56px}section.on{display:block}
 .lead{color:var(--mut);max-width:70ch;margin:10px 0 0}
@@ -52,7 +52,7 @@ section{display:none;padding:28px 0 56px}section.on{display:block}
 .ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
 .seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
 .seg button{border:0;background:var(--card);padding:10px 14px;min-height:44px}
-.seg button[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--onacc);font-weight:600}
 input[type=search],select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:10px 12px;min-height:44px;font-size:16px}
 .mapbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:16px}
 @media(max-width:900px){.mapbox{grid-template-columns:minmax(0,1fr)}}
@@ -87,11 +87,7 @@ table.dir{width:100%;border-collapse:collapse;font-size:14px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:10px;align-content:start}
 .card h3{font-size:19px}
 .tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;border-radius:4px;background:var(--zone);color:var(--ink)}
-.tag.now{background:#d9f5ec;color:#065f46}.tag.next{background:#e3e9ff;color:#1e3a8a}.tag.later{background:#f3e8ff;color:#5b21b6}
-:root[data-theme=dark] .tag.now,:root:not([data-theme=light]) .tag.now{background:light-dark(#d9f5ec,#0f3b2e);color:light-dark(#065f46,#9ff0d0)}
-.tag.now{background:light-dark(#d9f5ec,#0f3b2e);color:light-dark(#065f46,#9ff0d0)}
-.tag.next{background:light-dark(#e3e9ff,#16224a);color:light-dark(#1e3a8a,#b9c8ff)}
-.tag.later{background:light-dark(#f3e8ff,#2c1747);color:light-dark(#5b21b6,#dcc4ff)}
+.tag.now{background:light-dark(#d9f5ec,#0f3b2e);color:light-dark(#065f46,#9ff0d0)}.tag.next{background:light-dark(#e3e9ff,#1a2650);color:light-dark(#1e3a8a,#c3d0ff)}.tag.later{background:light-dark(#f3e8ff,#2e1a4d);color:light-dark(#5b21b6,#e0ccff)}
 .card ul{margin:0;padding-left:18px}.card li{margin:2px 0}
 .kv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:14px}
 .kv dt{color:var(--mut)}.kv dd{margin:0}
@@ -110,6 +106,7 @@ dialog::backdrop{background:rgba(5,10,30,.55)}
 .legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--c)}
 details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--card)}
 summary{cursor:pointer;font-weight:600}
+.lanes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
 .steps{display:grid;gap:8px;counter-reset:s;padding:0;list-style:none}
 .steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start}
 .steps li::before{counter-increment:s;content:counter(s);font:600 15px/2em "Space Grotesk";text-align:center;background:var(--zone);border:1px solid var(--line);border-radius:6px}
@@ -143,6 +140,7 @@ summary{cursor:pointer;font-weight:600}
    <div class="panel"><h3>Where they are based</h3><div class="bars" id="ov-ctry"></div></div>
   </div>
   <div class="panel" style="margin-top:20px"><h3>What this means</h3><ul class="finding" id="ov-find"></ul></div>
+  <div class="panel" id="ov-ws" style="margin-top:20px" hidden></div>
  </section>
 
  <section id="map">
@@ -201,6 +199,7 @@ summary{cursor:pointer;font-weight:600}
   <p class="lead" id="ws-lead"></p>
   <div class="ctrl"><div class="chips" id="ws-themes"></div></div>
   <div class="panel" id="ws-themedesc" style="margin-bottom:20px" hidden></div>
+  <div class="panel" id="ws-time" style="margin-bottom:20px" hidden></div>
   <div class="panel" id="ws-avoid" style="margin-bottom:20px"></div>
   <div class="cards" id="ws-cards"></div>
  </section>
@@ -258,6 +257,8 @@ function overview(){
   bars($('#ov-ctry'),h.by_country.filter(x=>x[0]&&x[0]!=='Unknown').slice(0,12).map(x=>({label:x[0],v:x[1]})),'acc');
   if(I&&I.overview){ if(I.overview.title)$('#ov-title').textContent=I.overview.title; $('#ov-lead').textContent=I.overview.lead||'';
     $('#ov-find').innerHTML=(I.overview.findings||[]).map(x=>`<li>${esc(x)}</li>`).join('');}
+  if(I&&I.whitespace&&I.whitespace.ranked.length){const W=I.whitespace,el=$('#ov-ws');el.hidden=false;
+    el.innerHTML=`<h3>White space for a data + model + RL + simulation team</h3><p class="sm" style="margin:0 0 8px">${esc(W.lead||'')}</p><ol class="sm" style="margin:0;padding-left:1.4em">${W.ranked.slice(0,5).map(r=>`<li><b>${esc(r.title)}</b>: ${esc(r.one_liner)}</li>`).join('')}</ol><p style="margin:10px 0 0"><a href="#whitespace">See all ${W.ranked.length} opportunities</a></p>`;}
 }
 
 /* ---------- mind map ---------- */
@@ -417,17 +418,20 @@ function domains(){
   $('#dcards').querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>openInMap(b.dataset.node));
 }
 let wsTheme='';
+const LENS={trust:'Trust & assurance',infra:'Model infrastructure',data:'Data economy',fleet:'Fleet aftermath',native:'Robot-native economy',frontier:'Under-served frontiers'};
 function whitespace(){
   const W=(I&&I.whitespace)||{ranked:[],themes:[],avoid:[]};
   $('#ws-lead').textContent=W.lead||'';
-  $('#ws-themes').innerHTML=[['','All'],...W.themes.map(t=>[t.name,t.name])].map(([v,l])=>`<button class="chip" data-t="${esc(v)}" aria-pressed="${wsTheme===v}" style="${wsTheme===v?'background:var(--acc);color:#fff;border-color:var(--acc)':''}">${esc(l)}</button>`).join('');
+  $('#ws-themes').innerHTML=[['','All'],...W.themes.map(t=>[t.name,t.name])].map(([v,l])=>`<button class="chip" data-t="${esc(v)}" aria-pressed="${wsTheme===v}" style="${wsTheme===v?'background:var(--acc);color:var(--onacc);border-color:var(--acc)':''}">${esc(l)}</button>`).join('');
   $('#ws-themes').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{wsTheme=b.dataset.t;whitespace()});
   if(W.themes.length){const el=$('#ws-themedesc');el.hidden=false;el.innerHTML=`<h3>Themes</h3><ul class="finding">${W.themes.map(t=>`<li><b>${esc(t.name)}</b> — ${esc(t.why)}</li>`).join('')}</ul>`;}
   $('#ws-avoid').innerHTML=`<h3>Avoid head-to-head</h3><ul class="finding">${W.avoid.map(a=>`<li><b>${esc(a.area)}</b> — ${esc(a.why)}</li>`).join('')}</ul>`;
   const hz=h=>/now|2026|2027/i.test(h)?'now':/later|2031|2032|2033|2035/i.test(h)?'later':'next';
   const meter=v=>`<span class="meter" title="crowdedness ${v}/5">${[1,2,3,4,5].map(i=>`<i class="${i<=v?'on':''}"></i>`).join('')}</span>`;
+  const lanes=[['now','Now (2026-27)'],['next','Next (2028-30)'],['later','Later (2031+)']];
+  if(W.ranked.length){const el=$('#ws-time');el.hidden=false;el.innerHTML=`<h3>When each opportunity matures</h3><div class="lanes">${lanes.map(([k,l])=>`<div><p class="sm" style="margin:0 0 6px"><span class="tag ${k}">${l}</span></p><ol class="sm" style="margin:0;padding-left:1.4em">${W.ranked.filter(r=>hz(r.horizon)===k).map(r=>`<li value="${esc(r.rank)}">${esc(r.title)}</li>`).join('')||'<li style="list-style:none" class="muted">none</li>'}</ol></div>`).join('')}</div>`;}
   $('#ws-cards').innerHTML=W.ranked.filter(r=>!wsTheme||r.theme===wsTheme).map(r=>`<article class="card">
-    <div style="display:flex;gap:12px;align-items:center"><span class="rank">${esc(r.rank)}</span><div><span class="tag ${hz(r.horizon)}">${esc(r.horizon)}</span> <span class="tag">${esc(r.theme)}</span></div></div>
+    <div style="display:flex;gap:12px;align-items:center"><span class="rank">${esc(r.rank)}</span><div><span class="tag ${hz(r.horizon)}">${esc(r.horizon)}</span> <span class="tag">${esc(r.theme)}</span>${(r.lenses||[]).length>1?` <span class="tag" title="${esc(r.lenses.map(l=>LENS[l]||l).join(', '))}">Found by ${r.lenses.length} of 6 lenses</span>`:''}</div></div>
     <h3>${esc(r.title)}</h3><p>${esc(r.one_liner)}</p>
     <ul class="sm">${(r.thesis||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
     <dl class="kv"><dt>First product</dt><dd>${esc(r.wedge)}</dd><dt>Buyers</dt><dd>${esc(r.customers)}</dd><dt>Team edge</dt><dd>${esc(r.why_team)}</dd><dt>Crowding</dt><dd>${meter(r.crowdedness||0)} ${esc(r.crowdedness)}/5</dd></dl>
