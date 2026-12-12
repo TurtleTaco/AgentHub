@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI + Robotics landscape 2026</title>
+<meta name="claude:search" content="An interactive market map of the AI and robotics (physical AI) industry as of December 2026. Explore a collapsible mind map of companies by application domain, stack layer and core problem, an overlap heatmap, a searchable company directory with profiles, plain-language domain briefs and ranked white-space opportunities. Styled like a clean engineering datasheet with a cobalt title strip.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0a0d18);--ink:light-dark(#0b0d12,#e9ecf5);--mut:light-dark(#4a5163,#a3abc2);
+--zone:light-dark(#eef2ff,#131a2e);--line:light-dark(#d6dcef,#26304d);--strip:light-dark(#1240e0,#1a3fc4);
+--acc:light-dark(#1240e0,#7d9bff);--dom:light-dark(#257de0,#338ced);--lay:light-dark(#f47230,#e76624);--pro:light-dark(#00b894,#00a888);
+--card:light-dark(#ffffff,#0f1424)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;font-weight:600;line-height:1.1;margin:0}
+h1{font-size:clamp(28px,4.2vw,46px)}h2{font-size:clamp(22px,2.8vw,30px)}h3{font-size:18px}
+a{color:var(--acc)}
+pre,.scroll{overflow-x:auto}code{overflow-wrap:anywhere}html{scroll-padding-top:72px}
+button,select,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header{background:var(--strip);color:#fff}
+.wrap{max-width:1240px;margin:0 auto;padding:0 16px}
+.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding:14px 16px}
+.brand{font-family:"Space Grotesk";font-weight:600;font-size:18px;white-space:nowrap}
+nav{display:flex;gap:4px;overflow-x:auto;flex:1}
+nav a{color:#dfe6ff;text-decoration:none;padding:10px 12px;border-radius:6px;white-space:nowrap;min-height:44px;display:flex;align-items:center}
+nav a[aria-current=page]{background:#fff;color:#1240e0;font-weight:600}
+section{display:none;padding:28px 0 56px}section.on{display:block}
+.lead{color:var(--mut);max-width:70ch;margin:10px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0}
+.kpi{background:var(--card);padding:16px}
+.kpi b{display:block;font:600 34px/1 "Space Grotesk"}.kpi span{color:var(--mut);font-size:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:20px}
+.panel{background:var(--zone);border:1px solid var(--line);border-radius:8px;padding:18px}
+.panel h3{margin-bottom:12px}
+.bars{display:grid;gap:6px}
+.bar{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:14px;cursor:pointer;border-radius:4px;padding:2px 0}
+.bar:hover{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.bar .t{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut)}
+.track{height:14px;background:color-mix(in srgb,var(--line) 55%,transparent);border-radius:0 4px 4px 0}
+.fill{height:100%;border-radius:0 4px 4px 0;background:var(--dom)}
+.fill.lay{background:var(--lay)}.fill.pro{background:var(--pro)}.fill.acc{background:var(--acc)}
+.finding{display:grid;gap:10px;margin:18px 0 0;padding:0;list-style:none}
+.finding li{padding-left:18px;position:relative}
+.finding li::before{content:"";position:absolute;left:0;top:.6em;width:8px;height:8px;border-radius:2px;background:var(--acc)}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.seg button{border:0;background:var(--card);padding:10px 14px;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--acc);color:#fff;font-weight:600}
+input[type=search],select{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:10px 12px;min-height:44px;font-size:16px}
+.mapbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:16px}
+@media(max-width:900px){.mapbox{grid-template-columns:minmax(0,1fr)}}
+#mapwrap{border:1px solid var(--line);border-radius:8px;overflow:auto;max-height:78vh;background:var(--card)}
+#map text{font:13px Inter,sans-serif;fill:currentColor}
+#map .lk{fill:none;stroke:var(--line);stroke-width:1.5}
+#map .nd{cursor:pointer}
+#map .nd:hover text{text-decoration:underline}
+.side{background:var(--zone);border:1px solid var(--line);border-radius:8px;padding:16px;max-height:78vh;overflow:auto}
+.side h3{margin:4px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 10px;font-size:13px;cursor:pointer;min-height:32px}
+.chip.d{border-color:var(--dom)}.chip.l{border-color:var(--lay)}.chip.p{border-color:var(--pro)}
+.list{display:grid;gap:2px;margin-top:8px}
+.list button{display:flex;justify-content:space-between;gap:8px;text-align:left;border:0;background:transparent;padding:8px 6px;border-radius:6px;min-height:40px}
+.list button:hover{background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.list small{color:var(--mut);white-space:nowrap}
+.muted{color:var(--mut)}.sm{font-size:14px}
+.heat{border-collapse:separate;border-spacing:2px;font-size:13px}
+.heat th{font-weight:500;color:var(--mut);text-align:left;padding:4px 6px;vertical-align:bottom}
+.heat thead th{writing-mode:vertical-rl;transform:rotate(180deg);height:210px;white-space:nowrap}
+.heat td{width:40px;height:30px;text-align:center;border-radius:4px;cursor:pointer;font-variant-numeric:tabular-nums}
+.heat td:hover{outline:2px solid var(--ink)}
+table.dir{width:100%;border-collapse:collapse;font-size:14px}
+.dir th{text-align:left;color:var(--mut);font-weight:500;border-bottom:2px solid var(--line);padding:8px 6px;cursor:pointer;white-space:nowrap}
+.dir td{border-bottom:1px solid var(--line);padding:8px 6px;vertical-align:top}
+.dir tbody tr{cursor:pointer}.dir tbody tr:hover{background:var(--zone)}
+.num{text-align:right;font-variant-numeric:tabular-nums}
+.pager{display:flex;gap:8px;align-items:center;margin-top:12px}
+.pager button,.btn{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:8px 14px;min-height:44px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:10px;align-content:start}
+.card h3{font-size:19px}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:3px 8px;border-radius:4px;background:var(--zone);color:var(--ink)}
+.tag.now{background:#d9f5ec;color:#065f46}.tag.next{background:#e3e9ff;color:#1e3a8a}.tag.later{background:#f3e8ff;color:#5b21b6}
+:root[data-theme=dark] .tag.now,:root:not([data-theme=light]) .tag.now{background:light-dark(#d9f5ec,#0f3b2e);color:light-dark(#065f46,#9ff0d0)}
+.tag.now{background:light-dark(#d9f5ec,#0f3b2e);color:light-dark(#065f46,#9ff0d0)}
+.tag.next{background:light-dark(#e3e9ff,#16224a);color:light-dark(#1e3a8a,#b9c8ff)}
+.tag.later{background:light-dark(#f3e8ff,#2c1747);color:light-dark(#5b21b6,#dcc4ff)}
+.card ul{margin:0;padding-left:18px}.card li{margin:2px 0}
+.kv{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:4px 10px;font-size:14px}
+.kv dt{color:var(--mut)}.kv dd{margin:0}
+.meter{display:inline-flex;gap:3px;vertical-align:middle}.meter i{width:12px;height:8px;border-radius:2px;background:var(--line)}.meter i.on{background:var(--lay)}
+.rank{font:600 30px/1 "Space Grotesk";color:var(--acc)}
+dialog{border:0;padding:0;border-radius:12px;max-width:min(760px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(5,10,30,.55)}
+.dlg{padding:22px;display:grid;gap:12px;max-height:86vh;overflow:auto}
+.dlg header{background:none;color:inherit;display:flex;justify-content:space-between;gap:12px;align-items:start}
+.x{border:1px solid var(--line);background:var(--card);border-radius:8px;width:44px;height:44px;font-size:20px;flex:none}
+.prod{border-left:3px solid var(--lay);padding:4px 10px;margin:6px 0}
+.prod b{font-weight:600}
+.load{padding:60px 0;color:var(--mut)}
+.prog{height:6px;background:var(--line);border-radius:3px;overflow:hidden;max-width:420px;margin-top:10px}.prog i{display:block;height:100%;width:0;background:var(--acc)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin-top:8px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px;background:var(--c)}
+details{border:1px solid var(--line);border-radius:8px;padding:10px 14px;background:var(--card)}
+summary{cursor:pointer;font-weight:600}
+.steps{display:grid;gap:8px;counter-reset:s;padding:0;list-style:none}
+.steps li{display:grid;grid-template-columns:2.2em minmax(0,1fr);gap:10px;align-items:start}
+.steps li::before{counter-increment:s;content:counter(s);font:600 15px/2em "Space Grotesk";text-align:center;background:var(--zone);border:1px solid var(--line);border-radius:6px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.bar{grid-template-columns:minmax(0,8em) minmax(0,1fr) 3.6em}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header>
+ <div class="wrap top">
+  <div class="brand">AI + Robotics landscape · Dec 2026</div>
+  <nav id="nav" aria-label="Sections">
+   <a href="#overview">Overview</a><a href="#map">Mind map</a><a href="#overlap">Overlaps</a><a href="#companies">Companies</a><a href="#domains">Domains</a><a href="#whitespace">White space</a><a href="#method">Method</a>
+  </nav>
+ </div>
+</header>
+<main class="wrap">
+ <div id="loading" class="load">Loading the research data…<div class="prog"><i id="progbar"></i></div><div id="progtxt" class="sm"></div></div>
+
+ <section id="overview">
+  <h1 id="ov-title">The robot body and brain layers are crowded. The layer that runs millions of deployed robots is still thin.</h1>
+  <p class="lead" id="ov-lead"></p>
+  <div class="kpis" id="kpis"></div>
+  <div class="grid2">
+   <div class="panel"><h3>Companies by application domain</h3><div class="bars" id="ov-dom"></div><p class="sm muted">Multi-label: a company can sit in up to 3 domains. Click a bar to open it in the mind map.</p></div>
+   <div class="panel"><h3>Companies by stack layer</h3><div class="bars" id="ov-lay"></div><p class="sm muted">Bottom of the stack (chips) to top (services). Click a bar to open it.</p></div>
+  </div>
+  <div class="grid2" style="margin-top:20px">
+   <div class="panel"><h3>Private capital by domain (known rounds, $B)</h3><div class="bars" id="ov-fund"></div><p class="sm muted">Excludes public companies and corporate divisions. Many rounds are undisclosed.</p></div>
+   <div class="panel"><h3>Where they are based</h3><div class="bars" id="ov-ctry"></div></div>
+  </div>
+  <div class="panel" style="margin-top:20px"><h3>What this means</h3><ul class="finding" id="ov-find"></ul></div>
+ </section>
+
+ <section id="map">
+  <h2>Mind map: what everyone is working on</h2>
+  <p class="lead">Pick a lens. Click a branch to open it; click a company to read its profile. The panel shows each branch's overlaps with the other two lenses.</p>
+  <div class="ctrl">
+   <div class="seg" role="group" aria-label="Lens">
+    <button data-f="domain" aria-pressed="true">Where (domain)</button><button data-f="layer" aria-pressed="false">What (stack layer)</button><button data-f="problem" aria-pressed="false">Why (problem)</button>
+   </div>
+   <input type="search" id="mapq" placeholder="Find a company…" aria-label="Find a company in the map" list="conames">
+   <button class="btn" id="mapall">Open all branches</button>
+  </div>
+  <div class="mapbox">
+   <div id="mapwrap"><svg id="mapsvg" role="img" aria-label="Collapsible mind map of AI and robotics companies"></svg></div>
+   <aside class="side" id="side"><p class="muted">Select a branch to see its definition, size, funding, top companies and how it overlaps with the other lenses.</p></aside>
+  </div>
+  <div class="legend"><span style="--c:var(--dom)">Domain lens</span><span style="--c:var(--lay)">Stack-layer lens</span><span style="--c:var(--pro)">Problem lens</span><span class="muted">Circle size = number of companies</span></div>
+ </section>
+
+ <section id="overlap">
+  <h2>Overlaps and unique areas</h2>
+  <p class="lead">Each cell counts companies tagged with both the row and the column. Dark cells are crowded intersections; empty cells are untested combinations. Click a cell to list its companies.</p>
+  <div class="ctrl"><div class="seg" role="group" aria-label="Matrix" id="mxseg">
+   <button data-m="domain_x_layer" aria-pressed="true">Domain × layer</button><button data-m="domain_x_problem" aria-pressed="false">Domain × problem</button><button data-m="layer_x_problem" aria-pressed="false">Layer × problem</button><button data-m="domain_x_domain" aria-pressed="false">Domain × domain</button>
+  </div></div>
+  <div class="scroll"><table class="heat" id="heat"></table></div>
+  <div class="panel" id="cell" style="margin-top:16px"><p class="muted">Click a cell to see who sits at that intersection.</p></div>
+  <div class="grid2" style="margin-top:20px">
+   <div class="panel"><h3>Most crowded niches</h3><div class="bars" id="crowd"></div></div>
+   <div class="panel"><h3>Thin niches (5 or fewer companies)</h3><p class="sm muted">Sparse spots are either white space or dead ends. Click one to open it.</p><div class="chips" id="sparse"></div></div>
+  </div>
+  <div class="panel" style="margin-top:20px"><h3>Unique players</h3><p class="sm muted">Companies alone in their primary domain + layer combination.</p><div class="chips" id="uniq"></div></div>
+ </section>
+
+ <section id="companies">
+  <h2>Company directory</h2>
+  <div class="ctrl">
+   <input type="search" id="cq" placeholder="Search name, product, focus…" aria-label="Search companies">
+   <select id="cdom" aria-label="Domain"></select><select id="clay" aria-label="Stack layer"></select>
+   <select id="cctry" aria-label="Country"></select><select id="cstage" aria-label="Stage"></select>
+  </div>
+  <p class="sm muted" id="ccount"></p>
+  <div class="scroll"><table class="dir stack" id="ctab"><thead><tr><th data-k="n">Company</th><th data-k="c">HQ</th><th data-k="f" class="num">Founded</th><th data-k="s">Stage</th><th data-k="t" class="num">Raised</th><th data-k="eb">People</th><th data-k="dom">Domain</th></tr></thead><tbody></tbody></table></div>
+  <div class="pager"><button id="pprev">Previous</button><span id="ppage" class="sm"></span><button id="pnext">Next</button></div>
+ </section>
+
+ <section id="domains">
+  <h2>The domains, in plain language</h2>
+  <p class="lead">Fourteen places where robots are being put to work. Each card: what it is, how mature it is, the hard problems, and who leads.</p>
+  <div class="panel" id="d-arch" style="margin-top:20px" hidden></div>
+  <div class="cards" id="dcards" style="margin-top:20px"></div>
+ </section>
+
+ <section id="whitespace">
+  <h2>Where a data + foundation-model + RL + simulation team should play</h2>
+  <p class="lead" id="ws-lead"></p>
+  <div class="ctrl"><div class="chips" id="ws-themes"></div></div>
+  <div class="panel" id="ws-themedesc" style="margin-bottom:20px" hidden></div>
+  <div class="panel" id="ws-avoid" style="margin-bottom:20px"></div>
+  <div class="cards" id="ws-cards"></div>
+ </section>
+
+ <section id="method">
+  <h2>How this was built</h2>
+  <ol class="steps" id="msteps"></ol>
+  <div class="panel" style="margin-top:20px"><h3>Caveats</h3><ul class="finding" id="mcave"></ul></div>
+ </section>
+</main>
+
+<dialog id="dlg"><div class="dlg" id="dlgbody"></div></dialog>
+<datalist id="conames"></datalist>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmtM=m=>m==null?'–':m>=1000?'$'+(m/1000).toFixed(1)+'B':'$'+Math.round(m)+'M';
+const FC={domain:'var(--dom)',layer:'var(--lay)',problem:'var(--pro)'};
+let C=[],byId={},O,S,I,NODE={},L1OF={},FACET={};
+
+async function getJSON(url,track){
+  const r=await fetch(url); if(!r.ok) throw new Error(url+' '+r.status);
+  if(!track||!r.body) return r.json();
+  const rd=r.body.getReader(); let got=0, chunks=[];
+  for(;;){const {done,value}=await rd.read(); if(done)break; chunks.push(value); got+=value.length;
+    $('#progtxt').textContent=(got/1048576).toFixed(1)+' MB received'; $('#progbar').style.width=Math.min(95,got/40000)+'%';}
+  const b=new Uint8Array(got); let o=0; for(const c of chunks){b.set(c,o);o+=c.length}
+  return JSON.parse(new TextDecoder().decode(b));
+}
+
+function nodeIndex(){
+  for(const f of O.facets){FACET[f.id]=f; for(const n of f.nodes){NODE[n.id]={...n,facet:f.id,level:1};
+    for(const c of n.children){NODE[c.id]={...c,facet:f.id,level:2,parent:n.id};L1OF[c.id]=n.id}}}
+}
+const l1=x=>L1OF[x]||x;
+const tagsOf=(c,f)=>f==='domain'?c.d:f==='layer'?c.l:c.p;
+function members(id){const f=NODE[id].facet;return C.filter(c=>(tagsOf(c,f)||[]).some(t=>t===id||l1(t)===id))}
+const funding=cs=>cs.reduce((a,c)=>a+((c.s==='Public'||c.s==='Corporate / division')?0:(c.t||0)),0);
+
+function bars(el,rows,cls,fmt){const mx=Math.max(...rows.map(r=>r.v),1);
+  el.innerHTML=rows.map(r=>`<div class="bar" data-id="${esc(r.id||'')}" title="${esc(r.label)}: ${esc(fmt?fmt(r.v):r.v)}"><span class="t">${esc(r.label)}</span><span class="track"><span class="fill ${cls||''}" style="width:${(100*r.v/mx).toFixed(1)}%;display:block"></span></span><span class="v">${esc(fmt?fmt(r.v):r.v)}</span></div>`).join('');
+  el.querySelectorAll('.bar[data-id]').forEach(b=>b.addEventListener('click',()=>{if(b.dataset.id&&NODE[b.dataset.id])openInMap(b.dataset.id)}));
+}
+
+function overview(){
+  const h=S.headline;
+  $('#kpis').innerHTML=[[h.companies.toLocaleString(),'companies profiled'],[h.countries,'countries'],['$'+h.private_funding_usd_b+'B','private capital in known rounds'],[h.founded_2022_plus.toLocaleString(),'founded 2022 or later']].map(k=>`<div class="kpi"><b>${esc(k[0])}</b><span>${esc(k[1])}</span></div>`).join('');
+  const l1s=f=>FACET[f].nodes.map(n=>({id:n.id,label:n.label,v:S.nodes[n.id].count}));
+  bars($('#ov-dom'),l1s('domain').sort((a,b)=>b.v-a.v));
+  bars($('#ov-lay'),l1s('layer'),'lay');
+  bars($('#ov-fund'),FACET.domain.nodes.map(n=>({id:n.id,label:n.label,v:S.nodes[n.id].funding_usd_m/1000})).sort((a,b)=>b.v-a.v),'acc',v=>'$'+v.toFixed(1)+'B');
+  bars($('#ov-ctry'),h.by_country.filter(x=>x[0]&&x[0]!=='Unknown').slice(0,12).map(x=>({label:x[0],v:x[1]})),'acc');
+  if(I&&I.overview){ if(I.overview.title)$('#ov-title').textContent=I.overview.title; $('#ov-lead').textContent=I.overview.lead||'';
+    $('#ov-find').innerHTML=(I.overview.findings||[]).map(x=>`<li>${esc(x)}</li>`).join('');}
+}
+
+/* ---------- mind map ---------- */
+let mapFacet='domain', open=new Set(), mapSel=null;
+function buildTree(){
+  const f=FACET[mapFacet];
+  const kids=f.nodes.map(n=>{
+    const node={id:n.id,name:n.label,count:S.nodes[n.id].count,lvl:1};
+    if(open.has(n.id)) node.children=n.children.map(c=>{
+      const cn={id:c.id,name:c.label,count:S.nodes[c.id].count,lvl:2};
+      if(open.has(c.id)){const ms=members(c.id).sort((a,b)=>(b.t||0)-(a.t||0));
+        cn.children=ms.slice(0,12).map(m=>({id:'co:'+m.id,name:m.n,lvl:3,count:1}));
+        if(ms.length>12) cn.children.push({id:'more:'+c.id,name:'+'+(ms.length-12)+' more…',lvl:3,count:1,more:true});}
+      return cn});
+    return node});
+  return {id:'root',name:'AI + Robotics ('+C.length.toLocaleString()+')',count:C.length,lvl:0,children:kids};
+}
+function drawMap(){
+  const svg=d3.select("#mapsvg"); svg.selectAll('*').remove();
+  const root=d3.hierarchy(buildTree()); const dx=26, dy=250;
+  d3.tree().nodeSize([dx,dy]).separation((a,b)=>a.parent===b.parent?1:1.3)(root);
+  let x0=Infinity,x1=-Infinity,ymax=0; root.each(d=>{x0=Math.min(x0,d.x);x1=Math.max(x1,d.x);ymax=Math.max(ymax,d.y)});
+  const W=ymax+400, H=x1-x0+dx*2;
+  svg.attr('viewBox',[-40,x0-dx,W+20,H]).attr('width',W).attr('height',H);
+  svg.append('g').selectAll('path').data(root.links()).join('path').attr('class','lk')
+    .attr('d',d3.linkHorizontal().x(d=>d.y).y(d=>d.x));
+  const r=d=>d.data.lvl===3?4:Math.max(5,Math.min(22,Math.sqrt(d.data.count)*1.3));
+  const g=svg.append('g').selectAll('g').data(root.descendants()).join('g').attr('class','nd')
+    .attr('transform',d=>`translate(${d.y},${d.x})`).attr('tabindex',0).attr('role','button')
+    .attr('aria-label',d=>d.data.name+(d.data.lvl&&d.data.lvl<3?', '+d.data.count+' companies':''));
+  g.append('circle').attr('r',r).attr('fill',d=>d.data.lvl===0?'var(--ink)':d.data.lvl===3?'var(--card)':FC[mapFacet])
+    .attr('fill-opacity',d=>d.data.lvl===2?.55:1).attr('stroke',d=>d.data.id===mapSel?'var(--ink)':FC[mapFacet]).attr('stroke-width',d=>d.data.id===mapSel?3:1.5);
+  g.append('text').attr('dy','0.32em').attr('x',d=>r(d)+6)
+    .text(d=>d.data.lvl===1||d.data.lvl===2?`${d.data.name} (${d.data.count})`:d.data.name)
+    .attr('font-weight',d=>d.data.lvl<=1?600:400).attr('fill-opacity',d=>d.data.more?.7:1);
+  const act=(ev,d)=>{const id=d.data.id;
+    if(id.startsWith('co:')) return showCo(id.slice(3));
+    if(id.startsWith('more:')) return side(id.slice(5));
+    if(id==='root') return;
+    if(open.has(id)) open.delete(id); else open.add(id);
+    mapSel=id; side(id); drawMap();};
+  g.on('click',act).on('keydown',(ev,d)=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();act(ev,d)}});
+}
+function coTags(cs,f){const m={};for(const c of cs)for(const t of new Set((tagsOf(c,f)||[]).map(l1)))m[t]=(m[t]||0)+1;
+  return Object.entries(m).sort((a,b)=>b[1]-a[1]).slice(0,6)}
+function side(id){
+  const n=NODE[id], st=S.nodes[id], ms=members(id).sort((a,b)=>(b.t||0)-(a.t||0));
+  const other=['domain','layer','problem'].filter(f=>f!==n.facet);
+  const ov=other.map(f=>`<p class="sm muted" style="margin:10px 0 4px">Overlaps on the ${f==='domain'?'domain':f==='layer'?'stack-layer':'problem'} lens</p><div class="chips">${coTags(ms,f).map(([t,k])=>`<button class="chip ${f[0]}" data-node="${esc(t)}">${esc(NODE[t]?.label||t)} · ${k}</button>`).join('')}</div>`).join('');
+  const kids=n.level===1?`<p class="sm muted" style="margin:10px 0 4px">Branches</p><div class="chips">${n.children.map(c=>`<button class="chip" data-node="${esc(c.id)}">${esc(c.label)} · ${S.nodes[c.id].count}</button>`).join('')}</div>`:'';
+  $('#side').innerHTML=`<span class="tag">${esc(n.facet)} · level ${n.level}</span><h3>${esc(n.label)}</h3><p class="sm">${esc(n.definition||'')}</p>
+   <dl class="kv"><dt>Companies</dt><dd>${st.count}</dd><dt>Private capital</dt><dd>${fmtM(st.funding_usd_m)}</dd><dt>Founded 2022+</dt><dd>${st.founded_2022_plus} (${st.count?Math.round(100*st.founded_2022_plus/st.count):0}%)</dd></dl>
+   ${kids}${ov}<p class="sm muted" style="margin:12px 0 0">Companies, most funded first</p>
+   <div class="list">${ms.slice(0,150).map(c=>`<button data-co="${esc(c.id)}"><span>${esc(c.n)}</span><small>${esc(c.c||'')} · ${fmtM(c.t)}</small></button>`).join('')}</div>${ms.length>150?`<p class="sm muted">…and ${ms.length-150} more (see Companies tab)</p>`:''}`;
+  $('#side').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>showCo(b.dataset.co));
+  $('#side').querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>openInMap(b.dataset.node));
+  $('#side').scrollTop=0;
+}
+function openInMap(id){
+  const n=NODE[id]; if(!n) return; mapFacet=n.facet;
+  $$('.seg [data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===mapFacet));
+  open.add(n.level===2?n.parent:id); mapSel=id; location.hash='map'; drawMap(); side(id);
+}
+
+/* ---------- overlaps ---------- */
+let mx='domain_x_layer';
+function heat(){
+  const m=S.matrices[mx], max=Math.max(1,...m.values.flat());
+  const ramp=['#cce3fd','#9dc8f7','#6aabf1','#338ced','#2370cd','#1757ac','#0e3d7e'];
+  const col=v=>v===0?'transparent':ramp[Math.min(ramp.length-1,Math.floor(Math.sqrt(v/max)*ramp.length))];
+  const ink=v=>v/max>0.25?'#fff':'#0b0d12';
+  $('#heat').innerHTML=`<thead><tr><th></th>${m.cols.map(c=>`<th scope="col">${esc(NODE[c].label)}</th>`).join('')}</tr></thead><tbody>${m.rows.map((r,i)=>`<tr><th scope="row">${esc(NODE[r].label)}</th>${m.values[i].map((v,j)=>`<td data-r="${esc(r)}" data-c="${esc(m.cols[j])}" style="background:${col(v)};color:${ink(v)}" title="${esc(NODE[r].label)} × ${esc(NODE[m.cols[j]].label)}: ${v}">${v||''}</td>`).join('')}</tr>`).join('')}</tbody>`;
+  $('#heat').querySelectorAll('td').forEach(td=>td.onclick=()=>cell(td.dataset.r,td.dataset.c));
+}
+function cell(r,c){
+  const fr=NODE[r].facet, fc=NODE[c].facet;
+  const cs=C.filter(x=>(tagsOf(x,fr)||[]).some(t=>l1(t)===r)&&(tagsOf(x,fc)||[]).some(t=>l1(t)===c)).sort((a,b)=>(b.t||0)-(a.t||0));
+  $('#cell').innerHTML=`<h3>${esc(NODE[r].label)} × ${esc(NODE[c].label)} · ${cs.length} companies</h3><div class="list">${cs.slice(0,200).map(x=>`<button data-co="${esc(x.id)}"><span>${esc(x.n)} <small>${esc(x.ua||x.o||'')}</small></span><small>${esc(x.c||'')} · ${fmtM(x.t)}</small></button>`).join('')||'<p class="muted">No company combines these two yet.</p>'}</div>`;
+  $('#cell').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>showCo(b.dataset.co));
+}
+function overlapLists(){
+  bars($('#crowd'),S.crowded_l2.slice(0,15).map(id=>({id,label:NODE[id].label,v:S.nodes[id].count})),'lay');
+  $('#sparse').innerHTML=S.sparse_l2.map(id=>`<button class="chip ${NODE[id].facet[0]}" data-node="${esc(id)}">${esc(NODE[id].label)} · ${S.nodes[id].count}</button>`).join('');
+  $('#sparse').querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>openInMap(b.dataset.node));
+  $('#uniq').innerHTML=S.unique_combo_companies.map(id=>byId[id]).filter(Boolean).sort((a,b)=>a.n.localeCompare(b.n)).map(c=>`<button class="chip" data-co="${esc(c.id)}" title="${esc(c.ua||'')}">${esc(c.n)}</button>`).join('');
+  $('#uniq').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>showCo(b.dataset.co));
+}
+
+/* ---------- directory ---------- */
+let page=0, sortK='t', sortD=-1, rows=[];
+function filt(){
+  const q=$('#cq').value.trim().toLowerCase(), d=$('#cdom').value, l=$('#clay').value, ct=$('#cctry').value, sg=$('#cstage').value;
+  rows=C.filter(c=>(!d||(c.d||[]).some(t=>l1(t)===d))&&(!l||(c.l||[]).some(t=>l1(t)===l))&&(!ct||c.c===ct)&&(!sg||c.s===sg)&&
+    (!q||(c.n+' '+(c.o||'')+' '+(c.fa||[]).join(' ')+' '+(c.pr||[]).map(p=>p[0]+' '+p[1]).join(' ')).toLowerCase().includes(q)));
+  rows.sort((a,b)=>{const A=sortK==='dom'?domL(a):a[sortK], B=sortK==='dom'?domL(b):b[sortK];
+    if(A==null&&B==null)return 0; if(A==null)return 1; if(B==null)return -1; return (A>B?1:A<B?-1:0)*sortD});
+  page=0; dir();
+}
+const domL=c=>c.d&&c.d[0]?NODE[l1(c.d[0])]?.label:'';
+function dir(){
+  const P=50, n=rows.length, pg=rows.slice(page*P,page*P+P);
+  $('#ccount').textContent=n.toLocaleString()+' companies match';
+  $('#ctab tbody').innerHTML=pg.map(c=>`<tr data-co="${esc(c.id)}"><td><b>${esc(c.n)}</b><br><span class="sm muted">${esc((c.o||'').length>120?(c.o||'').slice(0,(c.o||'').lastIndexOf(' ',118))+'…':(c.o||''))}</span></td><td>${esc([c.city,c.c].filter(Boolean).join(', '))}</td><td class="num">${esc(c.f||'')}</td><td>${esc(c.s||'')}</td><td class="num">${fmtM(c.t)}</td><td>${esc(c.eb&&c.eb!=='Unknown'?c.eb:'')}</td><td>${esc(domL(c)||'')}</td></tr>`).join('');
+  $('#ctab tbody').querySelectorAll('tr').forEach(tr=>tr.onclick=()=>showCo(tr.dataset.co));
+  $('#ppage').textContent=n?`Page ${page+1} of ${Math.ceil(n/P)}`:'';
+  $('#pprev').disabled=page===0; $('#pnext').disabled=(page+1)*P>=n;
+}
+function dirSetup(){
+  const opt=(el,lab,vals)=>{el.innerHTML=`<option value="">${lab}</option>`+vals.map(v=>`<option value="${esc(v[0])}">${esc(v[1])}</option>`).join('')};
+  opt($('#cdom'),'All domains',FACET.domain.nodes.map(n=>[n.id,n.label]));
+  opt($('#clay'),'All stack layers',FACET.layer.nodes.map(n=>[n.id,n.label]));
+  const cc={};C.forEach(c=>cc[c.c]=(cc[c.c]||0)+1);
+  opt($('#cctry'),'All countries',Object.entries(cc).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,`${k} (${v})`]));
+  const ss={};C.forEach(c=>ss[c.s]=(ss[c.s]||0)+1);
+  opt($('#cstage'),'All stages',Object.entries(ss).sort((a,b)=>b[1]-a[1]).map(([k,v])=>[k,`${k} (${v})`]));
+  ['#cq','#cdom','#clay','#cctry','#cstage'].forEach(s=>$(s).addEventListener('input',filt));
+  $$('#ctab th').forEach(th=>th.onclick=()=>{const k=th.dataset.k; if(sortK===k)sortD=-sortD; else{sortK=k;sortD=(k==='t'||k==='f')?-1:1} filt()});
+  $('#pprev').onclick=()=>{page--;dir()}; $('#pnext').onclick=()=>{page++;dir()};
+  $('#conames').innerHTML=C.map(c=>`<option value="${esc(c.n)}">`).join('');
+  filt();
+}
+
+/* ---------- company profile ---------- */
+function showCo(id){
+  const c=byId[id]; if(!c) return;
+  const tg=(arr,f)=>(arr||[]).map(t=>`<button class="chip ${f}" data-node="${esc(t)}">${esc(NODE[t]?.label||t)}</button>`).join('');
+  $('#dlgbody').innerHTML=`<header><div><h2>${esc(c.n)}</h2><p class="muted sm" style="margin:4px 0 0">${esc([c.city,c.c].filter(Boolean).join(', '))}${c.f?' · founded '+esc(c.f):''}${c.st&&c.st!=='active'?' · '+esc(c.st):''}</p></div><button class="x" id="dlgx" aria-label="Close">×</button></header>
+   <p>${esc(c.o||'')}</p>${c.ua?`<p class="sm"><b>What sets it apart:</b> ${esc(c.ua)}</p>`:''}
+   <dl class="kv"><dt>Stage</dt><dd>${esc(c.fs||c.s||'Unknown')}</dd><dt>Raised</dt><dd>${fmtM(c.t)}${c.lr?' · last: '+esc(c.lr):''}</dd>${c.v?`<dt>Valuation</dt><dd>${fmtM(c.v)}</dd>`:''}<dt>People</dt><dd>${esc(c.e||'Unknown')}</dd>${c.bm?`<dt>Model</dt><dd>${esc(c.bm)}</dd>`:''}${(c.ki||[]).length?`<dt>Investors</dt><dd>${esc(c.ki.join(', '))}</dd>`:''}${c.w?`<dt>Website</dt><dd><a href="${esc(/^https?:/.test(c.w)?c.w:'https://'+c.w)}" target="_blank" rel="noopener">${esc(c.w)}</a></dd>`:''}</dl>
+   ${(c.fa||[]).length?`<div><p class="sm muted" style="margin:0 0 4px">Focus</p><div class="chips">${c.fa.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}</div></div>`:''}
+   ${(c.tp||[]).length?`<div><p class="sm muted" style="margin:0 0 4px">Problems it attacks</p><ul style="margin:0;padding-left:18px">${c.tp.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:''}
+   ${(c.pr||[]).length?`<div><p class="sm muted" style="margin:0 0 4px">Products (${c.pr.length})</p>${c.pr.map(p=>`<div class="prod"><b>${esc(p[0])}</b>${p[1]?` <span class="tag">${esc(p[1])}</span>`:''}${p[3]?` <span class="sm muted">${esc(p[3])}</span>`:''}<div class="sm">${esc(p[2]||'')}</div></div>`).join('')}</div>`:''}
+   ${c.tr?`<p class="sm"><b>Traction:</b> ${esc(c.tr)}</p>`:''}
+   <div><p class="sm muted" style="margin:0 0 4px">Where it sits on the map</p><div class="chips">${tg(c.d,'d')}${tg(c.l,'l')}${tg(c.p,'p')}</div></div>
+   ${(c.src||[]).length?`<p class="sm muted">Sources: ${c.src.map((s,i)=>`<a href="${esc(s)}" target="_blank" rel="noopener">${i+1}</a>`).join(' ')}</p>`:''}`;
+  const d=$('#dlg'); if(!d.open) d.showModal();
+  $('#dlgx').onclick=()=>d.close();
+  $('#dlgbody').querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>{d.close();openInMap(b.dataset.node)});
+}
+$('#dlg').addEventListener('click',e=>{if(e.target===$('#dlg'))$('#dlg').close()});
+
+/* ---------- domains + white space ---------- */
+function domains(){
+  const D=(I&&I.domains)||[];
+  const A=(I&&I.archetypes)||[];
+  if(A.length){const el=$('#d-arch');el.hidden=false;el.innerHTML=`<h3>How the 14 domains group</h3><div class="cards">${A.map(a=>`<div><p style="margin:0 0 4px"><b>${esc(a.group)}</b></p><p class="sm" style="margin:0 0 6px">${esc(a.what_unites)}</p><div class="chips">${(a.domains||[]).map(id=>{const n=NODE[id];return n?`<button class="chip" data-node="${esc(id)}">${esc(n.label)}</button>`:''}).join('')}</div>${a.implication?`<p class="sm muted" style="margin:6px 0 0">${esc(a.implication)}</p>`:''}</div>`).join('')}</div>`;
+    el.querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>openInMap(b.dataset.node));}
+  $('#dcards').innerHTML=FACET.domain.nodes.map(n=>{const x=D.find(d=>d.id===n.id)||{}; const st=S.nodes[n.id];
+    return `<article class="card"><div><span class="tag">${esc(x.maturity||'')}</span></div><h3>${esc(n.label)}</h3><p class="sm">${esc(x.what||n.definition)}</p>
+    ${(x.sub_segments||[]).length?`<p class="sm muted" style="margin:0">${x.sub_segments.map(esc).join(' · ')}</p>`:''}
+    <dl class="kv"><dt>Companies</dt><dd>${st.count}</dd><dt>Private capital</dt><dd>${fmtM(st.funding_usd_m)}</dd>${x.why_now?`<dt>Why now</dt><dd>${esc(x.why_now)}</dd>`:''}</dl>
+    ${(x.key_problems||[]).length?`<div><p class="sm muted" style="margin:0">Hard problems</p><ul class="sm">${x.key_problems.map(p=>`<li>${esc(p)}</li>`).join('')}</ul></div>`:''}
+    ${(x.leaders||[]).length?`<div><p class="sm muted" style="margin:0 0 4px">Leaders</p><div class="chips">${x.leaders.map(l=>{const c=C.find(c=>c.n===l||c.n.startsWith(l));return c?`<button class="chip" data-co="${esc(c.id)}">${esc(l)}</button>`:`<span class="chip">${esc(l)}</span>`}).join('')}</div></div>`:''}
+    ${x.white_space?`<p class="sm"><b>Gap:</b> ${esc(x.white_space)}</p>`:''}
+    <button class="btn" data-node="${esc(n.id)}">Open in mind map</button></article>`}).join('');
+  $('#dcards').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>showCo(b.dataset.co));
+  $('#dcards').querySelectorAll('[data-node]').forEach(b=>b.onclick=()=>openInMap(b.dataset.node));
+}
+let wsTheme='';
+function whitespace(){
+  const W=(I&&I.whitespace)||{ranked:[],themes:[],avoid:[]};
+  $('#ws-lead').textContent=W.lead||'';
+  $('#ws-themes').innerHTML=[['','All'],...W.themes.map(t=>[t.name,t.name])].map(([v,l])=>`<button class="chip" data-t="${esc(v)}" aria-pressed="${wsTheme===v}" style="${wsTheme===v?'background:var(--acc);color:#fff;border-color:var(--acc)':''}">${esc(l)}</button>`).join('');
+  $('#ws-themes').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{wsTheme=b.dataset.t;whitespace()});
+  if(W.themes.length){const el=$('#ws-themedesc');el.hidden=false;el.innerHTML=`<h3>Themes</h3><ul class="finding">${W.themes.map(t=>`<li><b>${esc(t.name)}</b> — ${esc(t.why)}</li>`).join('')}</ul>`;}
+  $('#ws-avoid').innerHTML=`<h3>Avoid head-to-head</h3><ul class="finding">${W.avoid.map(a=>`<li><b>${esc(a.area)}</b> — ${esc(a.why)}</li>`).join('')}</ul>`;
+  const hz=h=>/now|2026|2027/i.test(h)?'now':/later|2031|2032|2033|2035/i.test(h)?'later':'next';
+  const meter=v=>`<span class="meter" title="crowdedness ${v}/5">${[1,2,3,4,5].map(i=>`<i class="${i<=v?'on':''}"></i>`).join('')}</span>`;
+  $('#ws-cards').innerHTML=W.ranked.filter(r=>!wsTheme||r.theme===wsTheme).map(r=>`<article class="card">
+    <div style="display:flex;gap:12px;align-items:center"><span class="rank">${esc(r.rank)}</span><div><span class="tag ${hz(r.horizon)}">${esc(r.horizon)}</span> <span class="tag">${esc(r.theme)}</span></div></div>
+    <h3>${esc(r.title)}</h3><p>${esc(r.one_liner)}</p>
+    <ul class="sm">${(r.thesis||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul>
+    <dl class="kv"><dt>First product</dt><dd>${esc(r.wedge)}</dd><dt>Buyers</dt><dd>${esc(r.customers)}</dd><dt>Team edge</dt><dd>${esc(r.why_team)}</dd><dt>Crowding</dt><dd>${meter(r.crowdedness||0)} ${esc(r.crowdedness)}/5</dd></dl>
+    ${(r.nearest_players||[]).length?`<div><p class="sm muted" style="margin:0 0 4px">Nearest players</p><div class="chips">${r.nearest_players.map(l=>{const c=C.find(c=>c.n===l||c.n.startsWith(l));return c?`<button class="chip" data-co="${esc(c.id)}">${esc(l)}</button>`:`<span class="chip">${esc(l)}</span>`}).join('')}</div></div>`:''}
+    <details><summary>First 12 months and kill criteria</summary><p class="sm muted" style="margin:8px 0 2px">First 12 months</p><ul class="sm">${(r.first_12_months||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul><p class="sm muted" style="margin:8px 0 2px">Stop if</p><ul class="sm">${(r.kill_criteria||[]).map(t=>`<li>${esc(t)}</li>`).join('')}</ul></details>
+  </article>`).join('');
+  $('#ws-cards').querySelectorAll('[data-co]').forEach(b=>b.onclick=()=>showCo(b.dataset.co));
+}
+function method(){
+  const M=(I&&I.method)||{steps:[],caveats:[]};
+  $('#msteps').innerHTML=M.steps.map(s=>`<li><span>${esc(s)}</span></li>`).join('');
+  $('#mcave').innerHTML=M.caveats.map(s=>`<li>${esc(s)}</li>`).join('');
+}
+
+/* ---------- routing ---------- */
+const VIEWS=['overview','map','overlap','companies','domains','whitespace','method'];
+function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'overview';
+  $$('main section').forEach(s=>s.classList.toggle('on',s.id===v));
+  $$('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v)); $$('#nav a[aria-current]').forEach(a=>a.setAttribute('aria-current','page'));
+  if(v==='map'&&!$("#mapsvg").childElementCount) drawMap();
+}
+
+async function init(){
+  try{
+    [O,S,I]=await Promise.all([getJSON('data/ontology.json'),getJSON('data/stats.json'),getJSON('data/insights.json').catch(()=>null)]);
+    C=await getJSON('data/companies.json',true);
+  }catch(e){$('#loading').textContent='Could not load the data: '+e.message;return}
+  C.forEach(c=>byId[c.id]=c); nodeIndex();
+  $('#loading').remove();
+  overview(); overlapLists(); heat(); dirSetup(); domains(); whitespace(); method();
+  $$('.seg [data-f]').forEach(b=>b.onclick=()=>{mapFacet=b.dataset.f; open=new Set(); mapSel=null;
+    $$('.seg [data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b)); drawMap();
+    $('#side').innerHTML='<p class="muted">Select a branch.</p>'});
+  $$('#mxseg [data-m]').forEach(b=>b.onclick=()=>{mx=b.dataset.m; $$('#mxseg [data-m]').forEach(x=>x.setAttribute('aria-pressed',x===b)); heat()});
+  $('#mapall').onclick=()=>{FACET[mapFacet].nodes.forEach(n=>open.add(n.id)); drawMap()};
+  $('#mapq').addEventListener('change',()=>{const c=C.find(c=>c.n.toLowerCase()===$('#mapq').value.trim().toLowerCase()); if(!c)return;
+    const t=(tagsOf(c,mapFacet)||[])[0]; if(t){open.add(l1(t));open.add(t);mapSel=t;drawMap();side(t)} showCo(c.id)});
+  window.addEventListener('hashchange',route); route();
+}
+init();
+}
+</script>
+</body>
+</html>

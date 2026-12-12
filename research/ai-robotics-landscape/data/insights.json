@@ -1,0 +1,431 @@
+{
+ "domains": [
+  {
+   "id": "d-gen",
+   "what": "Build general robot bodies, shared AI 'brains', chips, parts, data and software that robots in many industries can reuse.",
+   "why_now": "Foundation models trained on video and teleoperation let one AI control many robots; cheap Chinese hardware lowers costs.",
+   "maturity": "Early pilots",
+   "sub_segments": [
+    "General-purpose humanoid robots",
+    "Cross-robot AI brains",
+    "Training data and simulation",
+    "Chips, hands and components",
+    "Fleet and developer tools"
+   ],
+   "key_problems": [
+    "Reliability far below factory standards outside demos and controlled pilots",
+    "Scarce real-world robot training data; no internet-scale equivalent yet",
+    "Unproven unit economics: humanoids cost ~$100K with unclear payback",
+    "Safety certification for mobile robots working beside people"
+   ],
+   "leaders": [
+    "NVIDIA",
+    "Skild AI",
+    "Physical Intelligence (π)",
+    "Figure AI (Figure, Inc.)",
+    "Unitree Robotics (宇树科技, Hangzhou Yushu Technology)",
+    "Scale AI (Physical AI Data Engine)"
+   ],
+   "white_space": "Services to deploy, maintain and finance general-purpose robots at customer sites; only ~28 firms, $221M raised."
+  },
+  {
+   "id": "d-mfg",
+   "what": "Robot arms, humanoids, AI vision and software that weld, assemble, machine, inspect and pack goods in factories.",
+   "why_now": "Labor shortages and reshoring push automation; AI now handles varied, small-batch work old robots couldn't.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Automotive and battery plants",
+    "Electronics and AI-server assembly",
+    "Welding, machining and fabrication",
+    "Aerospace and defense production",
+    "Food and textile handling"
+   ],
+   "key_problems": [
+    "Programming and integration often cost more than the robot itself",
+    "Handling flexible parts like cables, fabric and food",
+    "Humanoids still slower and less flexible than human line workers",
+    "High-mix, low-volume plants can't justify custom automation cells"
+   ],
+   "leaders": [
+    "FANUC Corporation",
+    "ABB Robotics",
+    "Agile Robots SE (思灵机器人)",
+    "Figure AI (Figure, Inc.)",
+    "Hadrian (Hadrian Automation)",
+    "Path Robotics"
+   ],
+   "white_space": "Food, textile and apparel factories: under 40 firms and ~$220M raised despite huge manual workforces."
+  },
+  {
+   "id": "d-log",
+   "what": "Robots store, pick, pack, sort and move goods inside warehouses and yards, and load and unload trucks.",
+   "why_now": "E-commerce volumes, warehouse labor shortages, and AI that grasps unfamiliar items make automation pay back faster.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Goods-to-person mobile robots",
+    "Automated storage and retrieval",
+    "AI piece picking and packing",
+    "Truck unloading and palletizing",
+    "Autonomous forklifts and yard trucks"
+   ],
+   "key_problems": [
+    "Reliably picking millions of varied, soft or shiny items at human speed",
+    "Unloading jumbled trailers of mixed boxes without human help",
+    "Fitting robots into legacy warehouse software and buildings cheaply",
+    "Justifying payback for mid-size warehouses with big seasonal peaks"
+   ],
+   "leaders": [
+    "Amazon (Amazon Robotics, Lab126 agentic-AI robotics group, Personal Robotics, Discovery Labs)",
+    "Symbotic Inc.",
+    "AutoStore",
+    "Geek+ (Geekplus, 极智嘉)",
+    "Locus Robotics",
+    "Exotec"
+   ],
+   "white_space": "Affordable, rentable automation for small and mid-size warehouses, which mostly still run on manual labor."
+  },
+  {
+   "id": "d-trn",
+   "what": "AI driving systems let cars, robotaxis, trucks, delivery robots, drones, aircraft and ships move people and goods with little human control.",
+   "why_now": "Driverless robotaxis now carry hundreds of thousands of paid rides weekly; end-to-end AI driving cuts development costs.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Robotaxis and shuttles",
+    "Driver assistance for private cars",
+    "Autonomous freight trucking",
+    "Last-mile delivery robots and drones",
+    "Autonomous aircraft and ships"
+   ],
+   "key_problems": [
+    "Proving safety in rare edge cases to regulators and the public",
+    "Cutting vehicle hardware and remote-support costs to reach profitability",
+    "Patchwork city, state and national rules slowing expansion across markets",
+    "Certifying self-flying aircraft and long-range drones with aviation regulators"
+   ],
+   "leaders": [
+    "Waymo LLC",
+    "Baidu Apollo Go (萝卜快跑 Luobo Kuaipao)",
+    "Pony.ai (Pony AI Inc., 小马智行)",
+    "Tesla, Inc. (Optimus / FSD / Robotaxi)",
+    "Aurora Innovation",
+    "Zipline International Inc."
+   ],
+   "white_space": "Robots to clean, charge and inspect growing robotaxi fleets; depot work is still done by hand."
+  },
+  {
+   "id": "d-ag",
+   "what": "Self-driving tractors, weeding and spraying robots, drones, harvest robots and smart collars do field, orchard, greenhouse and livestock work.",
+   "why_now": "Seasonal labor shortages, herbicide resistance and cheaper vision AI; Deere and others now sell retrofit autonomy kits.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Autonomous tractors and field machines",
+    "Precision weeding and spraying",
+    "Orchard, vineyard and berry robots",
+    "Greenhouse and indoor farm automation",
+    "Livestock and dairy automation"
+   ],
+   "key_problems": [
+    "Robotic picking of delicate fruit remains too slow and costly",
+    "Short seasons leave expensive machines idle most of the year",
+    "Thin farm margins and dealer-led buying slow new-vendor adoption",
+    "Reliable perception in dust, mud, glare and varied crop conditions"
+   ],
+   "leaders": [
+    "Deere & Company (John Deere), incl. Blue River Technology",
+    "DJI Agriculture (SZ DJI Technology Co.)",
+    "CNH Industrial N.V. (CNH; brands Case IH, New Holland, Raven)",
+    "Carbon Robotics",
+    "Halter",
+    "XAG Co., Ltd. (XAircraft, 极飞科技)"
+   ],
+   "white_space": "Forestry and aquaculture: labor-heavy, dangerous work with only a handful of funded robotics startups."
+  },
+  {
+   "id": "d-bld",
+   "what": "Robots and autonomy kits dig, haul, drill, survey, lay bricks, print buildings and install solar panels on job sites and mines.",
+   "why_now": "Worker shortages, critical-minerals demand, the AI data-center and solar build-out, and retrofit autonomy kits.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Autonomous earthmoving equipment",
+    "Mine haulage and drilling autonomy",
+    "Layout, survey and site capture",
+    "Solar and data-center build robots",
+    "3D printing and robotic prefab"
+   ],
+   "key_problems": [
+    "Every construction site differs and changes daily, unlike fixed mine routes",
+    "Safety rules and liability for driverless machines near workers",
+    "Fragmented contractors buy per project, slowing fleet-wide technology adoption",
+    "Dexterous finishing trades like drywall, electrical and plumbing remain manual"
+   ],
+   "leaders": [
+    "Caterpillar Inc. (Cat MineStar Command / autonomy)",
+    "Komatsu Ltd. (FrontRunner AHS)",
+    "Sandvik AB (AutoMine, Sandvik Mining and Rock Solutions)",
+    "Epiroc AB",
+    "Bedrock Robotics",
+    "ICON (ICON Technology, Inc.)"
+   ],
+   "white_space": "Interior finishing trades: huge labor need, yet just 15 startups sharing $115M of funding."
+  },
+  {
+   "id": "d-en",
+   "what": "Drones and legged or crawling robots inspect, clean and increasingly repair power plants, grids, wind and solar farms, pipes and data centers.",
+   "why_now": "AI data-center demand strains grids, utilities plan record upgrades, and experienced field technicians are retiring.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Oil, gas & process plants",
+    "Power grid & utilities",
+    "Wind & solar upkeep",
+    "Data center operations",
+    "Water, rail & bridges"
+   ],
+   "key_problems": [
+    "Moving from inspection-only to robots that actually repair and maintain",
+    "Safety certification for explosive, high-voltage and nuclear environments",
+    "Long-range drone flights still limited by beyond-line-of-sight rules",
+    "Fitting robot data into utilities' slow, conservative asset-management workflows"
+   ],
+   "leaders": [
+    "Gecko Robotics",
+    "ANYbotics",
+    "Percepto",
+    "Boston Dynamics",
+    "Aerones",
+    "Watney (Watney Robotics Inc.)"
+   ],
+   "white_space": "Water, sewer, rail and bridge upkeep: aging public assets with under twenty robotics players and almost no venture funding."
+  },
+  {
+   "id": "d-hl",
+   "what": "Robots help surgeons operate more precisely, restore movement through exoskeletons and bionic limbs, deliver hospital supplies and keep seniors company.",
+   "why_now": "Medtronic and J&J now challenge Intuitive in the U.S., while nurse shortages and aging populations push automation.",
+   "maturity": "Mature",
+   "sub_segments": [
+    "General & orthopedic surgery",
+    "Catheter & micro-surgery",
+    "Rehab, prosthetics & exoskeletons",
+    "Hospital logistics & pharmacy",
+    "Eldercare companions"
+   ],
+   "key_problems": [
+    "High system prices and long payback for smaller hospitals",
+    "Proving better patient outcomes, not just precision, to win reimbursement",
+    "Regulatory path for autonomous, not just surgeon-controlled, procedures",
+    "Hospital robots navigating crowded wards and connecting to clinical IT"
+   ],
+   "leaders": [
+    "Intuitive Surgical, Inc.",
+    "Stryker Corporation (Mako SmartRobotics)",
+    "Medtronic plc",
+    "Shanghai MicroPort MedBot (Group) Co., Ltd.",
+    "Ottobock SE & Co. KGaA",
+    "Cornerstone Robotics (CSR, 康诺思腾)"
+   ],
+   "white_space": "Hands-on care robots that lift, bathe or toilet patients; eldercare startups mostly build companions instead."
+  },
+  {
+   "id": "d-sci",
+   "what": "Robots and AI plan and run lab experiments around the clock to discover drugs and materials, and automate cell-therapy manufacturing.",
+   "why_now": "AI models now propose experiments faster than humans can test them; robotic labs supply the missing real-world data.",
+   "maturity": "Early pilots",
+   "sub_segments": [
+    "Drug discovery biology labs",
+    "Chemistry & materials discovery",
+    "Cell therapy biomanufacturing",
+    "Cloud labs & orchestration software"
+   ],
+   "key_problems": [
+    "Lab instruments from different vendors rarely work together smoothly",
+    "Unproven whether AI-run labs make discoveries customers will pay for",
+    "Delicate, varied bench tasks still need skilled human hands",
+    "Strict drug-manufacturing rules make approving new automation slow and costly"
+   ],
+   "leaders": [
+    "Lila Sciences",
+    "Periodic Labs",
+    "Insilico Medicine (InSilico Medicine Cayman TopCo)",
+    "Cellares",
+    "Automata (Automata Technologies)",
+    "Tecan Group AG"
+   ],
+   "white_space": "Affordable plug-in autonomy for ordinary academic and small-biotech labs; most money funds giant purpose-built AI science factories."
+  },
+  {
+   "id": "d-hm",
+   "what": "Robots vacuum floors, mow lawns, clean pools, keep people company, teach kids, and increasingly attempt general chores like laundry and tidying.",
+   "why_now": "Robot foundation models and cheap Chinese hardware make chore robots plausible; home humanoids now take preorders.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Floor & window cleaning",
+    "Lawn, yard & pool",
+    "Home humanoids & chore robots",
+    "Companions & robot pets",
+    "Education & toy robots"
+   ],
+   "key_problems": [
+    "Folding laundry and tidying clutter remain unreliable in messy, varied homes",
+    "Chore robots cost about $20,000; mass market needs a fraction",
+    "Cameras and remote human operators inside homes raise privacy concerns",
+    "Safety around children, pets and frail elderly people is unproven"
+   ],
+   "leaders": [
+    "Dreame Technology (追觅科技)",
+    "Roborock (Beijing Roborock Technology Co., Ltd. / 石头科技)",
+    "Ecovacs Robotics (科沃斯机器人)",
+    "Positec Technology (宝时得) – WORX / Kress",
+    "1X Technologies (formerly Halodi Robotics)",
+    "Sunday (Sunday Robotics)"
+   ],
+   "white_space": "Affordable single-task robots for laundry, dishes and decluttering, priced between premium vacuums and $20,000 humanoids."
+  },
+  {
+   "id": "d-svc",
+   "what": "Robots cook, serve, clean floors, restock shelves, patrol buildings and mow grounds for restaurants, hotels, stores and property managers.",
+   "why_now": "Rising wages and staff shortages, cheap Chinese hardware, and AI models that handle messy real-world tasks.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Restaurant kitchen automation",
+    "Serving & delivery robots",
+    "Commercial floor cleaning",
+    "Security patrol robots",
+    "Retail shelf restocking"
+   ],
+   "key_problems": [
+    "Robots still struggle with varied, delicate hands-on tasks like cooking and restocking",
+    "Thin restaurant and retail margins make payback periods hard to justify",
+    "Working safely around crowds, children and cluttered public spaces",
+    "Every site differs, so installation, upkeep and staff retraining stay costly"
+   ],
+   "leaders": [
+    "Pudu Robotics (普渡机器人)",
+    "KEENON Robotics (擎朗智能)",
+    "Brain Corp (Brain Corporation)",
+    "Miso Robotics",
+    "Galbot (Galaxy General Robot / 银河通用)",
+    "Telexistence Inc. (TX Inc., テレイグジスタンス)"
+   ],
+   "white_space": "One robot handling many store jobs (cleaning, restocking, delivery) instead of a separate machine for each."
+  },
+  {
+   "id": "d-def",
+   "what": "Drones, robot boats and ground vehicles that scout, strike, intercept enemy drones and support police, fire and rescue crews.",
+   "why_now": "Ukraine proved cheap drones decisive; NATO rearmament and Pentagon mass-drone buying are funding startups fast.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Strike drones & loitering munitions",
+    "Reconnaissance drones",
+    "Counter-drone defense",
+    "Naval surface & undersea drones",
+    "Police & emergency drones"
+   ],
+   "key_problems": [
+    "Operating when GPS and radio links are jammed",
+    "Mass-producing cheap drones fast enough while unit costs keep falling",
+    "Keeping humans accountable for lethal decisions made by autonomous systems",
+    "Turning quick pilot orders into stable multi-year production contracts"
+   ],
+   "leaders": [
+    "Anduril Industries",
+    "Shield (formerly Shield AI)",
+    "Helsing SE",
+    "Saronic Technologies",
+    "Skydio, Inc.",
+    "AeroVironment, Inc. (AV)"
+   ],
+   "white_space": "Demining and explosive clearance: only five companies and almost no funding despite huge post-war demand."
+  },
+  {
+   "id": "d-fr",
+   "what": "Uncrewed boats and subsea drones map oceans and inspect assets; robotic spacecraft service satellites in orbit and explore the Moon.",
+   "why_now": "Defense budgets, cheap launch and NASA lunar contracts now pay for autonomy replacing costly crewed ships and missions.",
+   "maturity": "Early pilots",
+   "sub_segments": [
+    "Ocean survey & data",
+    "Subsea inspection & repair",
+    "Hull cleaning & upkeep",
+    "On-orbit servicing & transport",
+    "Lunar & planetary surface"
+   ],
+   "key_problems": [
+    "Underwater communication and navigation without GPS or radio remain severely limited.",
+    "Docking with satellites never designed to be grabbed or refueled.",
+    "Few paying commercial buyers beyond governments, navies and oil-and-gas operators.",
+    "Surviving months unattended: biofouling, corrosion, radiation, lunar dust and night."
+   ],
+   "leaders": [
+    "Saildrone, Inc.",
+    "True Anomaly",
+    "Astroscale Holdings Inc.",
+    "Starfish Space",
+    "Ocean Infinity",
+    "Intuitive Machines"
+   ],
+   "white_space": "Robots that repair rather than inspect: subsea intervention, hull upkeep and orbital labor draw under 5% of domain funding."
+  },
+  {
+   "id": "d-env",
+   "what": "AI cameras and robots sort recyclables, dismantle batteries and electronics, collect litter, replant degraded land and hunt pests.",
+   "why_now": "Packaging producer-pay laws, recycled-content mandates, sorter labor shortages and EV battery retirements make automated sorting pay.",
+   "maturity": "Scaling",
+   "sub_segments": [
+    "Recycling & waste sorting",
+    "Battery & e-waste disassembly",
+    "Litter & waterway cleanup",
+    "Carbon removal & land restoration",
+    "Chemical-free pest control"
+   ],
+   "key_problems": [
+    "Grasping messy, dirty, deformed items reliably at high conveyor speeds.",
+    "Thin margins: commodity prices for recovered materials swing wildly.",
+    "Every battery pack and laptop model comes apart differently.",
+    "Small cleanup and remediation markets lack clear paying buyers."
+   ],
+   "leaders": [
+    "AMP (formerly AMP Robotics)",
+    "TOMRA Systems ASA",
+    "Sortera Technologies (formerly Sortera Alloys)",
+    "Greyparrot",
+    "Bulk Handling Systems (BHS) / Max-AI",
+    "R3 Robotics (formerly Circu Li-ion S.A.)"
+   ],
+   "white_space": "Automated disassembly of EV batteries and electronics is nascent: seven companies, about $70M, against a fast-growing end-of-life wave."
+  }
+ ],
+ "overview": {
+  "title": "Physical AI: 2,641 companies, money flowing to robot brains",
+  "lead": "AI robotics is young and US-China heavy, with money chasing robot brains and data while suppliers crowd in and safety stays thin.",
+  "findings": [
+   "2,641 companies span 61 countries. The US (935) and China (512) hold 55%. Known private funding totals $145.9B.",
+   "Money favors brains over bodies. Foundation-model firms raised $56.8B across 322 companies. Robot-body makers raised $28.1B across 774.",
+   "General-purpose players lead all domains: 775 firms, $51.5B. Manufacturing follows with 442 and $33.3B; defense has 312 and $20.6B.",
+   "The field is young. 546 firms, one in five, started since 2022. Among foundation-model firms it is half: 160 of 322.",
+   "The stack is shifting to data. 210 real-world data firms raised $23.8B. Two-thirds of first-person human-data firms (36 of 54) started since 2022.",
+   "Humanoids lead new hardware: 144 bipedal and 174 wheeled makers. Each group raised about $11B. 81 wheeled makers started since 2022.",
+   "The most crowded niches are component suppliers (269), data and software tooling (237), factory automation (231) and perception software (212).",
+   "Nine niches have five or fewer companies, including home cooking (3), litter cleanup (3), aquaculture (4) and robot field service (4).",
+   "Safety is thin. Only 73 firms, with $1.2B, build evaluation and assurance tools. None target healthcare or home robots."
+  ]
+ },
+ "method": {
+  "steps": [
+   "Discovery: 28 segment sweeps by parallel web-research agents, plus a funding-news sweep (2,819 raw names, 1,867 unique).",
+   "Gap-fill: 2 rounds of gap hunters given the known-name list (+445, then +418 new names).",
+   "Profiling: batches of 12 companies researched on the web: HQ, founding year, funding, headcount, products, target problems (2,641 companies kept).",
+   "Fact-check: the first 101 batches were challenged by a second agent (877 records checked). Skipped after that to save time.",
+   "Ontology: 3 independent proposals, merged, stress-tested twice, then finalized: 3 facets, 351 nodes.",
+   "Classification: each company tagged with up to 3 nodes per facet, plus its unique angle (2,641 classified).",
+   "Statistics: counts, funding, overlap matrices, crowded and sparse nodes computed in code, not by agents.",
+   "White space: 6 strategic lenses, each attacked by a competitor-hunting agent, then one ranked synthesis."
+  ],
+  "caveats": [
+   "Funding amount known for 32% of companies; capital totals exclude public companies and corporate units.",
+   "Headcount known for 42%; most figures are estimates.",
+   "Founding year known for 76%.",
+   "Only 33% of records were independently fact-checked; the rest are single-pass web profiles.",
+   "48 companies carry discovery-level data only: profiling was blocked or failed.",
+   "The long tail is not exhausted: the last gap round still found 418 new names.",
+   "Snapshot as of December 2026. Rounds, valuations and headcounts move fast."
+  ]
+ }
+}

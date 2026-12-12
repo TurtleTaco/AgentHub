@@ -105,7 +105,7 @@ def slug(s):
 
 def load_batches():
     seg = {}
-    for f in glob.glob(os.path.join(ROOT, "work", "batches", "b*.json")) + glob.glob(os.path.join(ROOT, "work", "batches", "g*.json")):
+    for f in glob.glob(os.path.join(ROOT, "work", "batches", "b*.json")) + glob.glob(os.path.join(ROOT, "work", "batches", "g*.json")) + glob.glob(os.path.join(ROOT, "work", "batches", "h*.json")):
         bid = os.path.basename(f)[:-5]
         for r in json.load(open(f)):
             seg[(bid, r["name"])] = r
@@ -127,7 +127,8 @@ def read_journals(paths):
                 lab = labels.get(r["key"], "")
                 kind, _, bid = lab.partition(":")
                 if kind == "profile" and "profiles" in r["result"]:
-                    prof[bid] = r["result"]["profiles"]
+                    if r["result"]["profiles"] or bid not in prof:
+                        prof[bid] = r["result"]["profiles"]
                 elif kind == "verify" and "checks" in r["result"]:
                     ver[bid] = r["result"]["checks"]
     return prof, ver

@@ -1,0 +1,416 @@
+# AI + robotics landscape brief (data as of 2026-12)
+- companies: 2641 (classified 2641), countries: 61
+- private capital raised (known rounds only): $145.9B; founded 2022+: 546
+- top countries: United States 935, China 512, Japan 124, Germany 112, South Korea 97, United Kingdom 91, Canada 76, France 74, Switzerland 64, India 60, Israel 52, Netherlands 46
+- stages: Unknown 748, Seed 531, Public 311, Series A 253, Acquired 157, Series B 153, Late-stage private 131, Corporate / division 125, Series C 70, Bootstrapped 68, Series D+ 44, Grant / state / research 40, Private (undisclosed) 10
+
+## Ontology nodes: count | private funding $M | share founded 2022+
+### facet domain: Where, and for whom, are the company's robots or autonomy put to work?
+- d-gen General-purpose / cross-domain: 775 cos | $51517M | new 235
+  - d-gen-robots General-purpose robots: 53 | $10572M | new 29 | e.g. Figure AI (Figure, Inc.), NEURA Robotics GmbH, Apptronik, XPeng (XPeng Robotics / IRON; 小鹏机器人)
+  - d-gen-brains Any-robot AI brains: 83 | $12396M | new 47 | e.g. Skild AI, Luma AI (Luma Labs), Physical Intelligence (π), Advanced Machine Intelligence Labs (AMI Labs)
+  - d-gen-multi Multi-industry field autonomy: 54 | $1328M | new 7 | e.g. Skydio, Inc., Autonomous Solutions, Inc. (ASI), Exyn Technologies, Inc. (rebranded Exyn, 2026), Applied EV (Applied Electric Vehicles Pty Ltd)
+  - d-gen-suppliers Parts & component suppliers: 269 | $4833M | new 45 | e.g. Black Sesame Technologies (黑芝麻智能), D-Robotics (地瓜机器人), Sharpa, SiMa.ai
+  - d-gen-tooling Data & software suppliers: 237 | $24518M | new 95 | e.g. Scale AI (Physical AI Data Engine), World Labs, Applied Intuition, Runway (Runway AI, Inc.)
+  - d-gen-native Services for robot fleets: 32 | $221M | new 9 | e.g. Sift (Sift Stack), Cenotian, Formant, Ottopia Technologies
+  - d-gen-research Research, education & developers: 143 | $3123M | new 45 | e.g. D-Robotics (地瓜机器人), Galaxea AI (星海图), LimX Dynamics (逐际动力), Hugging Face (LeRobot / Pollen Robotics)
+  - d-gen-ecosystem Ecosystem builders & investors: 16 | $410M | new 4 | e.g. Zhejiang Humanoid Robot Innovation Center Co., Ltd. (浙江人形机器人创新中心), Beijing Humanoid Robot Innovation Center (X-Humanoid, 北京人形机器人创新中心), SoftBank Group Corp. (incl. SoftBank Robotics Group), SAIC Motor Corporation (上汽集团)
+- d-mfg Manufacturing: 442 cos | $33319M | new 115
+  - d-mfg-general Cross-industry factory automation: 231 | $7118M | new 55 | e.g. Agile Robots SE (思灵机器人), NEURA Robotics GmbH, Mind Robotics, Ottobock SE & Co. KGaA
+  - d-mfg-auto Automotive & battery plants: 86 | $25087M | new 25 | e.g. Prometheus (formerly Project Prometheus), Agile Robots SE (思灵机器人), Figure AI (Figure, Inc.), Mind Robotics
+  - d-mfg-electronics Electronics & AI-hardware assembly: 79 | $4955M | new 17 | e.g. Agile Robots SE (思灵机器人), AI² Robotics (智平方 Zhipingfang), TARS (它石智航, Tashi Zhihang), Bright Machines
+  - d-mfg-metal Fabrication & machining: 73 | $3155M | new 13 | e.g. Hadrian (Hadrian Automation), Path Robotics, Standard Bots, Estun Automation Co., Ltd. (南京埃斯顿自动化股份有限公司)
+  - d-mfg-aero Aerospace, defense & shipbuilding: 52 | $17381M | new 18 | e.g. Prometheus (formerly Project Prometheus), Hadrian (Hadrian Automation), Path Robotics, Gecko Robotics
+  - d-mfg-food Food processing & packing: 33 | $215M | new 6 | e.g. Sojo Industries, Robovision, Chef Robotics, TechMagic (テックマジック)
+  - d-mfg-textile Textiles, apparel & laundries: 14 | $21M | new 7 | e.g. Silana (Silana GmbH), sewts GmbH, Gobano Robotics, Sakar Robotics
+- d-log Logistics & warehousing: 299 cos | $11212M | new 57
+  - d-log-picking Piece picking & packing: 73 | $3599M | new 27 | e.g. Rhoda AI, Exotec, Locus Robotics, PsiBot (灵初智能, Lingchu Intelligence)
+  - d-log-storage Automated storage & micro-fulfillment: 43 | $1059M | new 5 | e.g. Exotec, Fabric (Get Fabric, Inc.; formerly CommonSense Robotics), Mytra, Addverb Technologies
+  - d-log-amr Goods-to-person & cart AMRs: 91 | $1613M | new 6 | e.g. Agility (formerly Agility Robotics; rebranded Mar 5, 2026), Locus Robotics, Pudu Robotics (普渡机器人), Preferred Networks (PFN) / Preferred Robotics
+  - d-log-forklift Autonomous forklifts & pallet movers: 52 | $419M | new 5 | e.g. SEER Robotics (仙工智能), Vecna Robotics, UISEE Technologies (驭势科技), ForwardX Robotics (灵动科技)
+  - d-log-unload Truck unloading & palletizing: 51 | $929M | new 10 | e.g. Mech-Mind Robotics (Mech-Mind), Dexterity, Inc. (Dexterity AI), Xingyuanzhi Robotics (星源智 / 北京星源智机器人科技有限公司), Tutor Intelligence
+  - d-log-sort Parcel sorting & induction: 28 | $2807M | new 4 | e.g. Figure AI (Figure, Inc.), Robotera (Robot Era, 星动纪元), Addverb Technologies, Ambi Robotics (Ambidextrous Laboratories Inc.)
+  - d-log-inventory Inventory scanning: 8 | $359M | new 1 | e.g. Dexory (formerly BotsAndUs), Gather AI, Verity AG, UVIONIX Innovations
+  - d-log-yards Yards, ports & airports: 44 | $1724M | new 4 | e.g. Forterra (formerly Robotic Research), TIER IV, Inc., Oxa (formerly Oxbotica), UISEE Technologies (驭势科技)
+- d-trn Transport & mobility: 299 cos | $17610M | new 19
+  - d-trn-robotaxi Robotaxis & shuttles: 69 | $9817M | new 4 | e.g. Waymo LLC, Rivian Automotive (autonomy & robotaxi program), Wayve (Wayve Technologies Ltd), Nuro, Inc.
+  - d-trn-cars Privately owned cars: 99 | $6401M | new 4 | e.g. Rivian Automotive (autonomy & robotaxi program), Wayve (Wayve Technologies Ltd), Applied Intuition, XPeng (XPeng Robotics / IRON; 小鹏机器人)
+  - d-trn-freight Freight trucking & rail: 34 | $3791M | new 2 | e.g. Waabi (Waabi Innovation Inc.), Inceptio Technology (嬴彻科技), Gatik, CargoX (CargoX Holding LLC)
+  - d-trn-lastmile Last-mile ground delivery: 48 | $3560M | new 4 | e.g. Nuro, Inc., COOWA Technology (酷哇科技, formerly Cowarobot), Starship Technologies, CargoX (CargoX Holding LLC)
+  - d-trn-drone Small-parcel drone delivery: 37 | $218M | new 0 | e.g. Manna Aero (Manna Drone Delivery), Unifly, Pablo Air (파블로항공), Aeronext Inc. (株式会社エアロネクスト)
+  - d-trn-aviation Air cargo & self-flying aircraft: 24 | $1590M | new 1 | e.g. Skyryse, Inc., Wisk Aero (Wisk), Reliable Robotics, Elroy Air, Inc.
+  - d-trn-shipping Commercial shipping & boats: 16 | $154M | new 0 | e.g. Orca AI, Sea Machines Robotics, Zeabuz AS, Mirai Robotics
+  - d-trn-vehicle-svc Vehicle & aircraft servicing: 21 | $504M | new 4 | e.g. UVeye, Rocsys, Asylon Robotics (Asylon, Inc.), Donecle
+- d-ag Agriculture & forestry: 151 cos | $3563M | new 15
+  - d-ag-field Field-crop machinery: 47 | $778M | new 5 | e.g. Autonomous Solutions, Inc. (ASI), Carbon Robotics, Solinftec, FJ Dynamics (FJD)
+  - d-ag-weeding Field-crop weeding & spraying: 33 | $435M | new 5 | e.g. Carbon Robotics, Solinftec, Greeneye Technology, Aigen, Inc.
+  - d-ag-specialty Orchards, vineyards & open-field berries: 38 | $359M | new 5 | e.g. Monarch Tractor, Burro (Augean Robotics, Inc.), Advanced Farm Technologies (Advanced Farm), Orchard Robotics (Orchard, 'The AI Farming Company')
+  - d-ag-indoor Greenhouses & vertical farms: 32 | $1797M | new 1 | e.g. Plenty (Plenty Unlimited Inc.), Bowery Farming, Oishii Farm Corporation (Oishii), Robovision
+  - d-ag-livestock Livestock, dairy, poultry & insects: 13 | $621M | new 1 | e.g. Halter, Monarch Tractor, Brumby (formerly GrazeMate), GEA Group AG
+  - d-ag-aqua Aquaculture & fisheries: 4 | $22M | new 0 | e.g. Remora Robotics, Deep Trekker Inc., CHASING (Chasing Innovation / 深圳潜行创新科技有限公司), Shinkei Systems
+  - d-ag-pollination Bees & pollination: 5 | $28M | new 0 | e.g. BloomX (formerly Bumblebee AI), Arugga AI Farming, HarvestX Inc. (HarvestX株式会社), Beewise (Beewise Technologies)
+  - d-ag-forestry Forestry & reforestation: 10 | $47M | new 1 | e.g. Treeswift (formerly Trefos), Kodama Systems Inc., Flash Forest, Marut Drones (Marut Dronetech Pvt Ltd)
+- d-bld Construction & mining: 139 cos | $11741M | new 19
+  - d-bld-earthmoving Earthmoving & heavy equipment: 23 | $1724M | new 3 | e.g. Bedrock Robotics, Autonomous Solutions, Inc. (ASI), Gravis Robotics, TerraFirma
+  - d-bld-layout Layout, survey & site capture: 16 | $514M | new 3 | e.g. FieldAI, Dusty Robotics, Feima Robotics (Shenzhen Feima Robotics Technology Co., Ltd., 深圳飞马机器人科技有限公司), Rugged Robotics
+  - d-bld-trades On-site trades & finishing: 21 | $118M | new 1 | e.g. Monumental, All3, Raise Robotics, Okibo
+  - d-bld-printing 3D printing & offsite prefab: 16 | $1104M | new 0 | e.g. ICON (ICON Technology, Inc.), Mighty Buildings, Reframe Systems, All3
+  - d-bld-energy Solar, grid & data-center build-out: 27 | $494M | new 9 | e.g. Built Robotics, Watney (Watney Robotics Inc.), RoboForce Inc., Planted (Planted Solar)
+  - d-bld-surface Surface mines & quarries: 43 | $4323M | new 3 | e.g. Atoms (formerly City Storage Systems / CloudKitchens), TIER IV, Inc., Mariana Minerals, Gravis Robotics
+  - d-bld-underground Underground mining & tunneling: 19 | $3953M | new 3 | e.g. The Boring Company, Exyn Technologies, Inc. (rebranded Exyn, 2026), Flyability SA, sensmore
+  - d-bld-exploration Drilling & blasting: 7 | $3M | new 0 | e.g. Durin, Normet Group Oy, Orica Limited, Welltec A/S
+- d-en Energy, utilities & infrastructure: 147 cos | $2218M | new 31
+  - d-en-plants Oil, gas & process plants: 61 | $1488M | new 14 | e.g. FieldAI, Gecko Robotics, Juwei Technology (具微科技), Percepto
+  - d-en-grid Power grid & utilities: 37 | $355M | new 8 | e.g. Zhongke Diwuji / FiveAges (中科第五纪), Percepto, Skyfish (Skyfish Corporation), Treeswift (formerly Trefos)
+  - d-en-wind Wind turbines: 14 | $255M | new 0 | e.g. Aerones, SkySpecs, Voliro AG, Vaarst
+  - d-en-solar Solar farm upkeep: 11 | $184M | new 1 | e.g. SkySpecs, Raptor Maps, Swap Robotics, Reset Company (리셋컴퍼니)
+  - d-en-water Water, sewers & dams: 13 | $30M | new 0 | e.g. Robosea (博雅工道（北京）机器人科技有限公司, Boya Gongdao), Solaris Inc. (株式会社ソラリス), EyeROV (IROV Technologies Pvt Ltd), Coratia Technologies Pvt Ltd
+  - d-en-civil Rail, bridges & public infrastructure: 15 | $15M | new 1 | e.g. Bubble Robotics GmbH, Sitegeist GmbH, Hangzhou Yuchuang Robotics Technology Co., Ltd. (杭州宇创机器人科技有限公司), Octobotics Tech Pvt. Ltd.
+  - d-en-nuclear Nuclear & hazardous sites: 14 | $55M | new 4 | e.g. Flyability SA, Armatrix (Armatrix Automations Pvt Ltd), ExRobotics B.V., Eddyfi Technologies
+  - d-en-datacenter Data centers: 12 | $176M | new 9 | e.g. Watney (Watney Robotics Inc.), RoboForce Inc., Exclaim Robotics, Darwin Robotics
+- d-hl Healthcare: 305 cos | $5836M | new 38
+  - d-hl-surgery General & orthopedic surgery: 48 | $1121M | new 5 | e.g. Cornerstone Robotics (CSR, 康诺思腾), Moon Surgical, Sovato Health, Ganymed Robotics
+  - d-hl-micro Micro, eye & neurosurgery: 22 | $2008M | new 3 | e.g. Neuralink Corp., Medical Microinstruments, Inc. (MMI), StairMed (Shanghai StairMed Technology Co., Ltd. / 上海阶梯医疗科技有限公司), ForSight Robotics
+  - d-hl-interventional Catheter & endoluminal procedures: 24 | $321M | new 4 | e.g. Capstan Medical, Robocath (Robocath by Stereotaxis), Mosaic Intelligence Labs, Inc., MedInTech (메디인테크)
+  - d-hl-dental Dental & specialty procedures: 18 | $245M | new 1 | e.g. Mendaera, Inc., XACT Robotics, Perfint Healthcare Pvt. Ltd., Perceptive (formerly Cyberdontics)
+  - d-hl-diagnostics Diagnostics & incision-free therapy: 18 | $183M | new 1 | e.g. Mendaera, Inc., Vexev, Apricity Robotics, Inc., Dopl Technologies Inc.
+  - d-hl-rehab Rehab, prosthetics & mobility aids: 100 | $1942M | new 9 | e.g. Neuralink Corp., Ottobock SE & Co. KGaA, StairMed (Shanghai StairMed Technology Co., Ltd. / 上海阶梯医疗科技有限公司), Wandercraft
+  - d-hl-hospital Hospital operations & pharmacy: 60 | $1367M | new 9 | e.g. Galbot (Galaxy General Robot / 银河通用), Collaborative Robotics (Cobot), Diligent Robotics, CurifyLabs Oy
+  - d-hl-eldercare Eldercare & assisted living: 48 | $288M | new 9 | e.g. temi (Temi Global / temi USA Inc., formerly Roboteam Home), Intuition Robotics, Andromeda Robotics, Tombot, Inc.
+- d-sci Science & lab automation: 60 cos | $2624M | new 15
+  - d-sci-bio Biology & drug discovery: 30 | $851M | new 6 | e.g. Insilico Medicine (InSilico Medicine Cayman TopCo), Lila Sciences, Automata (Automata Technologies), Vivodyne
+  - d-sci-chem Chemistry & materials discovery: 25 | $1257M | new 9 | e.g. Insilico Medicine (InSilico Medicine Cayman TopCo), Lila Sciences, Periodic Labs, Warp Sciences (Warp)
+  - d-sci-biomfg Cell therapy & biomanufacturing: 12 | $1088M | new 1 | e.g. Cellares, Ori Biotech (Oribiotech Ltd), Multiply Labs, Cellino (Cellino Biotech)
+  - d-sci-general General & cloud labs: 17 | $138M | new 5 | e.g. Automata (Automata Technologies), Tetsuwan Scientific, Opentrons Labworks Inc., Emerald Cloud Lab (ECL)
+- d-hm Home & consumer: 158 cos | $3140M | new 30
+  - d-hm-floor Floor & window cleaning: 17 | $668M | new 0 | e.g. Dreame Technology (追觅科技), Matic Robots, iRobot Corporation, Shenzhen PICEA Robotics Co., Ltd. (杉川机器人)
+  - d-hm-yard Lawn, yard & pool: 20 | $582M | new 0 | e.g. Dreame Technology (追觅科技), Yarbo, Segway-Ninebot (Ninebot Limited / 九号公司) – Navimow, Husqvarna Group
+  - d-hm-chores Household chores & home humanoids: 38 | $1963M | new 16 | e.g. Aria Robotics, The Bot Company, Sunday (Sunday Robotics), Preferred Networks (PFN) / Preferred Robotics
+  - d-hm-companion Companions & robot pets: 42 | $335M | new 11 | e.g. Zeroth Robotics (元点机器人, Suzhou Joyin Technology Co.), Vbot / Vita Dynamics (维他动力（北京）科技有限公司), Miko (formerly Emotix), AheadForm (首形科技)
+  - d-hm-edu Education, toys & hobby: 46 | $206M | new 4 | e.g. Zeroth Robotics (元点机器人, Suzhou Joyin Technology Co.), Miko (formerly Emotix), Wonder Workshop (formerly Play-i; now part of MORAVIA Education), Petoi
+  - d-hm-kitchen Home cooking: 3 | $45M | new 0 | e.g. Zimplistic Pte. Ltd. (Rotimatic), Moley Robotics, Posha (formerly Nymble)
+  - d-hm-wearable Consumer exoskeletons: 11 | $109M | new 2 | e.g. WIRobotics (위로보틱스), Hurotics Inc. (휴로틱스), Skip, RoboCT (Hangzhou RoboCT Technology Development Co., Ltd.; 杭州程天科技发展有限公司)
+- d-svc Commercial services & retail: 259 cos | $13532M | new 55
+  - d-svc-kitchen Restaurant kitchens: 35 | $7147M | new 6 | e.g. Wonder (Wonder Group), incl. Spyce / Infinite Kitchen, Atoms (formerly City Storage Systems / CloudKitchens), Sharpa, Dyna Robotics
+  - d-svc-kiosk Food & drink kiosks: 17 | $29M | new 0 | e.g. Appetronix, Artly (Artly AI / Artly Coffee), Bolk, Crown Digital
+  - d-svc-hospitality Hotels & indoor delivery: 57 | $2374M | new 14 | e.g. Dataa Robotics (达闼机器人股份有限公司; robotics arm of CloudMinds / 达闼科技), LimX Dynamics (逐际动力), Anyverse Dynamics (Wujie Dongli / 无界动力（北京）技术研发有限公司; also reported as Boundless Dynamics), Pudu Robotics (普渡机器人)
+  - d-svc-retail Retail stores: 37 | $1487M | new 14 | e.g. Galbot (Galaxy General Robot / 银河通用), Telexistence Inc. (TX Inc., テレイグジスタンス), Brain Corp (Brain Corporation), Zerith Robotics (合肥零次方机器人有限公司, Hefei Zerith Robotics Co., Ltd.)
+  - d-svc-cleaning Commercial cleaning & facades: 45 | $1401M | new 5 | e.g. Dataa Robotics (达闼机器人股份有限公司; robotics arm of CloudMinds / 达闼科技), Pudu Robotics (普渡机器人), Preferred Networks (PFN) / Preferred Robotics, Brain Corp (Brain Corporation)
+  - d-svc-security Private security & patrol: 45 | $1708M | new 9 | e.g. Flock Safety (Flock Group Inc.), Dataa Robotics (达闼机器人股份有限公司; robotics arm of CloudMinds / 达闼科技), Terra Industries, Asylon Robotics (Asylon, Inc.)
+  - d-svc-grounds Grounds & property upkeep: 19 | $790M | new 0 | e.g. COOWA Technology (酷哇科技, formerly Cowarobot), FJ Dynamics (FJD), Scythe Robotics, Viabot Inc.
+  - d-svc-experience Wellness, entertainment & telepresence: 41 | $574M | new 14 | e.g. EngineAI (Shenzhen EngineAI Robotics / 众擎机器人), temi (Temi Global / temi USA Inc., formerly Roboteam Home), AheadForm (首形科技), 10Beauty
+- d-def Defense & public safety: 312 cos | $20568M | new 61
+  - d-def-strike Strike drones & loitering munitions: 59 | $5150M | new 15 | e.g. Helsing SE, STARK Defence (SKD SE), Destinus (Destinus Group BV), Neros Technologies
+  - d-def-cca Combat & large military drones: 29 | $9276M | new 0 | e.g. Shield (formerly Shield AI), Helsing SE, TEKEVER, Leonardo
+  - d-def-isr Small reconnaissance drones: 78 | $7283M | new 12 | e.g. Shield (formerly Shield AI), Skydio, Inc., TEKEVER, Raphe mPhibr
+  - d-def-cuas Counter-drone & electronic warfare: 44 | $3406M | new 14 | e.g. UFORCE, STARK Defence (SKD SE), Epirus Inc., Destinus (Destinus Group BV)
+  - d-def-ground Ground robots & soldier systems: 69 | $2850M | new 17 | e.g. Applied Intuition, UFORCE, Forterra (formerly Robotic Research), FERNRIDE (FERNRIDE GmbH)
+  - d-def-naval Naval surface & undersea drones: 80 | $8263M | new 16 | e.g. Helsing SE, Saronic Technologies, UFORCE, STARK Defence (SKD SE)
+  - d-def-demining Demining & explosive clearance: 7 | $5M | new 0 | e.g. Dropla Tech ApS (Dropla), Broswarm, Beijing Lingtian Intelligent Equipment Group Co., Ltd. (北京凌天智能装备集团股份有限公司; 'Tianlong' robot series), Gardarika Tres
+  - d-def-response Police, fire & emergency response: 56 | $2151M | new 10 | e.g. Flock Safety (Flock Group Inc.), Skydio, Inc., BRINC Drones (BRINC), XTEND AI Robotics
+- d-fr Ocean & space: 107 cos | $2719M | new 16
+  - d-fr-subsea Subsea inspection & repair: 24 | $96M | new 5 | e.g. Vaarst, Planys Technologies, Robosea (博雅工道（北京）机器人科技有限公司, Boya Gongdao), Kongsberg Ferrotech AS
+  - d-fr-survey Ocean survey & data: 38 | $335M | new 5 | e.g. Saildrone, Inc., Online Oceans, Coratia Technologies Pvt Ltd, TideWise
+  - d-fr-hull Hull cleaning & vessel upkeep: 12 | $29M | new 1 | e.g. Kongsberg Ferrotech AS, SR Robotics Sp. z o.o., Nautica Technologies AG, AquaAirX Autonomous Systems Pvt Ltd
+  - d-fr-orbit On-orbit servicing, transport & security: 22 | $1367M | new 3 | e.g. True Anomaly, Quantum Space, Inc., Starfish Space, Portal Space Systems
+  - d-fr-planetary Lunar & planetary surface: 15 | $817M | new 2 | e.g. ICON (ICON Technology, Inc.), Space Quarters Inc. (株式会社Space Quarters), Cosmic Robotics, Neurospace (NEUROSPACE GmbH)
+  - d-fr-inspace In-space manufacturing & assembly: 8 | $39M | new 2 | e.g. Rendezvous Robotics, Space Quarters Inc. (株式会社Space Quarters), Outpost Technologies Corporation, Tensr (Tensr, Inc.)
+  - d-fr-labor Orbital robotic labor: 7 | $6M | new 0 | e.g. Icarus Robotics (Icarus), ORBIT Robotics, MDA Space Ltd., GITAI Inc.
+  - d-fr-resources Space resources & mining: 5 | $98M | new 2 | e.g. AstroForge, Karman+ (Karman Plus), Interlune, OffWorld Inc.
+- d-env Recycling & environment: 44 cos | $564M | new 4
+  - d-env-sorting Recycling & waste sorting: 25 | $420M | new 2 | e.g. AMP (formerly AMP Robotics), THEKER Robotics, Sortera Technologies (formerly Sortera Alloys), Waste Robotics Inc.
+  - d-env-disassembly Disassembly & material recovery: 9 | $165M | new 2 | e.g. Fairmat (FAIRMAT), Sortera Technologies (formerly Sortera Alloys), R3 Robotics (formerly Circu Li-ion S.A.), Reset Company (리셋컴퍼니)
+  - d-env-cleanup Litter & waterway cleanup: 3 | $0M | new 0 | e.g. RanMarine Technology B.V., Clearbot (Clear Robotics), Angsa Robotics GmbH
+  - d-env-remediation Carbon removal & land remediation: 4 | $8M | new 0 | e.g. Terranova Inc., AirSeed Technologies, Applied Carbon (formerly Climate Robotics), Dendra Systems (formerly BioCarbon Engineering)
+  - d-env-pests Pest & vector control: 4 | $16M | new 0 | e.g. Marut Drones (Marut Dronetech Pvt Ltd), TRIC Robotics, Tornyol (Tornyol Systems SAS), Agrobot
+### facet layer: What does the company build in the physical-AI stack, from silicon at the bottom to services at the top?
+- l-chips Chips & compute: 70 cos | $3332M | new 12
+  - l-chip-soc Robot main processors: 28 | $1528M | new 6 | e.g. Black Sesame Technologies (黑芝麻智能), D-Robotics (地瓜机器人), SiMa.ai, SEER Robotics (仙工智能)
+  - l-chip-driving Driving chips & controllers: 19 | $0M | new 1 | e.g. Rivian Automotive (autonomy & robotaxi program), XPeng (XPeng Robotics / IRON; 小鹏机器人), Black Sesame Technologies (黑芝麻智能), Qualcomm (Dragonwing Robotics, Snapdragon Ride, Arduino)
+  - l-chip-npu Edge AI accelerators: 16 | $1514M | new 2 | e.g. SiMa.ai, Axelera AI B.V., Hailo Technologies, EdgeCortix Inc.
+  - l-chip-control Motor-control & safety chips: 7 | $0M | new 0 | e.g. Tashan Technology (他山科技), Texas Instruments Inc., EYOU Robotics / Eyoubot (江苏意优机器人科技有限公司), STMicroelectronics N.V.
+  - l-chip-offboard Off-robot inference & links: 10 | $790M | new 4 | e.g. Dataa Robotics (达闼机器人股份有限公司; robotics arm of CloudMinds / 达闼科技), Preferred Networks (PFN) / Preferred Robotics, NAVER LABS (네이버랩스), Noetra Corp.
+- l-sensors Sensors: 189 cos | $4454M | new 27
+  - l-sns-lidar Lidar: 27 | $106M | new 1 | e.g. SiLC Technologies, Inc., Feima Robotics (Shenzhen Feima Robotics Technology Co., Ltd., 深圳飞马机器人科技有限公司), Treeswift (formerly Trefos), Benewake (北醒光子)
+  - l-sns-camera Cameras & 3D vision: 55 | $2205M | new 3 | e.g. Flock Safety (Flock Group Inc.), Mech-Mind Robotics (Mech-Mind), Zhuoyu Technology (ZYT; 卓驭科技; formerly DJI Automotive), UVeye
+  - l-sns-radar Radar & ultrasonic: 17 | $474M | new 1 | e.g. Arbe Robotics Ltd., Uhnder, Inc., Teradar (TeraDar, Inc.), Spartan Radar (now a brand of Pro-Vision Solutions)
+  - l-sns-tactile Tactile sensors & e-skin: 44 | $957M | new 13 | e.g. PaXini Tech (帕西尼感知科技), Wonik Robotics (원익로보틱스), Sanctuary AI (Sanctuary Cognitive Systems Corp.), AGILINK (Shanghai AGILINK Innovation Intelligent Technology)
+  - l-sns-force Force-torque sensors: 11 | $154M | new 1 | e.g. OnRobot A/S, AIDIN Robotics (에이딘로보틱스), Bota Systems AG, Flexiv (非夕科技)
+  - l-sns-nav Positioning & inertial: 25 | $326M | new 5 | e.g. Raphe mPhibr, Vatn Systems, Point One Navigation, Preneu (프리뉴)
+  - l-sns-novel New sensing types: 20 | $243M | new 3 | e.g. Prophesee, Perceptive (formerly Cyberdontics), Norbert Health, Quadsat (QuadSAT ApS)
+- l-actuation Actuators, hands & power: 233 cos | $3422M | new 51
+  - l-act-reducers Rotary reducers & bearings: 21 | $4M | new 0 | e.g. AILOS Robotics, Harmonic Drive Systems Inc., THK Co., Ltd., HIWIN Technologies Corp. (上銀科技)
+  - l-act-screws Linear actuators & roller screws: 20 | $151M | new 4 | e.g. Xynova (Xinuo Future, 曦诺未来), AeiROBOT (AEI Robot), Quintrans, Tension Dynamics
+  - l-act-motors Motors & drives: 40 | $59M | new 1 | e.g. Direct Drive Tech Limited (本末科技 / 本末动力（北京）科技股份有限公司), Estun Automation Co., Ltd. (南京埃斯顿自动化股份有限公司), Hoverfly Technologies, Atlas Motion Systems
+  - l-act-joints Integrated joint modules: 65 | $349M | new 14 | e.g. Direct Drive Tech Limited (本末科技 / 本末动力（北京）科技股份有限公司), UniX AI (优理奇机器人科技（苏州）有限公司), MagicLab (魔法原子, Magiclab Robotics Technology (Wuxi) Co., Ltd.), Enact Intelligence (Eta Robotics AG)
+  - l-act-novel Artificial muscles & novel actuators: 21 | $22M | new 7 | e.g. Solaris Inc. (株式会社ソラリス), Allonic, WATER Robotics, Daxo Robotics
+  - l-act-power Batteries & power: 12 | $8M | new 1 | e.g. WiBotic, SPITA Labs, Kraken Robotics, DAIHEN Corporation
+  - l-hnd-dexterous Dexterous hands: 88 | $2688M | new 25 | e.g. Robotera (Robot Era, 星动纪元), Sharpa, Mech-Mind Robotics (Mech-Mind), PaXini Tech (帕西尼感知科技)
+  - l-hnd-grippers Grippers & end-of-arm tooling: 36 | $481M | new 6 | e.g. EKA Robotics, Inc., OnRobot A/S, AGILINK (Shanghai AGILINK Innovation Intelligent Technology), Jodell Robotics (Suzhou Jodell Robotics Co., Ltd., 苏州钧舵机器人)
+- l-bodies Robot bodies: 774 cos | $28067M | new 181
+  - l-bod-humanoid Bipedal humanoids: 144 | $10930M | new 55 | e.g. Agile Robots SE (思灵机器人), Figure AI (Figure, Inc.), NEURA Robotics GmbH, Aria Robotics
+  - l-bod-mobilemanip Wheeled & upper-body humanoids: 174 | $10706M | new 81 | e.g. Galbot (Galaxy General Robot / 银河通用), AI² Robotics (智平方 Zhipingfang), Spirit AI (千寻智能, Qianxun Intelligence), TARS (它石智航, Tashi Zhihang)
+  - l-bod-legged Quadrupeds & wheel-legs: 55 | $1428M | new 18 | e.g. LimX Dynamics (逐际动力), EngineAI (Shenzhen EngineAI Robotics / 众擎机器人), Direct Drive Tech Limited (本末科技 / 本末动力（北京）科技股份有限公司), Juwei Technology (具微科技)
+  - l-bod-arms Industrial arms & cobots: 107 | $5378M | new 14 | e.g. Agile Robots SE (思灵机器人), NEURA Robotics GmbH, Mind Robotics, Standard Bots
+  - l-bod-amr Industrial AMRs & forklifts: 112 | $3973M | new 7 | e.g. Agile Robots SE (思灵机器人), Locus Robotics, Pudu Robotics (普渡机器人), Wonik Robotics (원익로보틱스)
+  - l-bod-service Service, delivery & home robots: 159 | $3128M | new 9 | e.g. Dataa Robotics (达闼机器人股份有限公司; robotics arm of CloudMinds / 达闼科技), Dreame Technology (追觅科技), Gecko Robotics, Pudu Robotics (普渡机器人)
+  - l-bod-wearable Exoskeletons & wearables: 81 | $747M | new 6 | e.g. Ottobock SE & Co. KGaA, Halter, Wandercraft, WIRobotics (위로보틱스)
+  - l-bod-social Social & expressive robots: 69 | $435M | new 14 | e.g. Zeroth Robotics (元点机器人, Suzhou Joyin Technology Co.), Intuition Robotics, Miko (formerly Emotix), Andromeda Robotics
+- l-systems Robotic machines & workcells: 512 cos | $19338M | new 64
+  - l-bod-fixed Industrial workcells & machines: 126 | $2682M | new 22 | e.g. ICON (ICON Technology, Inc.), Path Robotics, Bright Machines, Mighty Buildings
+  - l-sys-handling Storage & sorting systems: 91 | $1706M | new 10 | e.g. Exotec, Fabric (Get Fabric, Inc.; formerly CommonSense Robotics), AMP (formerly AMP Robotics), Mytra
+  - l-sys-medical Surgical & clinical systems: 145 | $3755M | new 14 | e.g. Neuralink Corp., Cornerstone Robotics (CSR, 康诺思腾), Medical Microinstruments, Inc. (MMI), StairMed (Shanghai StairMed Technology Co., Ltd. / 上海阶梯医疗科技有限公司)
+  - l-sys-food Kitchen stations & robotic restaurants: 47 | $6399M | new 4 | e.g. Wonder (Wonder Group), incl. Spyce / Infinite Kitchen, Atoms (formerly City Storage Systems / CloudKitchens), Miso Robotics, Creator (formerly Momentum Machines)
+  - l-sys-lab Lab automation hardware: 46 | $2621M | new 9 | e.g. Insilico Medicine (InSilico Medicine Cayman TopCo), Cellares, Lila Sciences, Periodic Labs
+  - l-sys-farm Farm & barn systems: 31 | $1719M | new 1 | e.g. Plenty (Plenty Unlimited Inc.), Bowery Farming, Oishii Farm Corporation (Oishii), 4AG Robotics (formerly TechBrew Robotics)
+  - l-sys-implements Smart implements & attachments: 31 | $476M | new 5 | e.g. Carbon Robotics, Burro (Augean Robotics, Inc.), TerraClear, Greeneye Technology
+- l-vehicles Vehicles, drones & craft: 527 cos | $27522M | new 61
+  - l-veh-road Road & rail vehicles: 38 | $1838M | new 3 | e.g. DiDi Autonomous Driving (滴滴自动驾驶), Zoox, Inc., COOWA Technology (酷哇科技, formerly Cowarobot), Hello Robotaxi (哈啰Robotaxi), robotaxi venture of Hello Group
+  - l-veh-offroad Off-road & site machines: 105 | $4929M | new 12 | e.g. The Boring Company, Epirus Inc., UISEE Technologies (驭势科技), Built Robotics
+  - l-veh-ag Farm tractors & field robots: 65 | $557M | new 7 | e.g. Monarch Tractor, Solinftec, Burro (Augean Robotics, Inc.), Advanced Farm Technologies (Advanced Farm)
+  - l-veh-drone Reusable small drones: 158 | $9084M | new 12 | e.g. Shield (formerly Shield AI), Flock Safety (Flock Group Inc.), Skydio, Inc., TEKEVER
+  - l-veh-munition Expendable strike drones & interceptors: 52 | $5874M | new 14 | e.g. Helsing SE, UFORCE, STARK Defence (SKD SE), Destinus (Destinus Group BV)
+  - l-veh-aircraft Large uncrewed aircraft & eVTOL: 42 | $4529M | new 0 | e.g. Helsing SE, TEKEVER, Wisk Aero (Wisk), Elroy Air, Inc.
+  - l-veh-marine Surface & underwater vessels: 90 | $4722M | new 16 | e.g. Saronic Technologies, UFORCE, STARK Defence (SKD SE), Saildrone, Inc.
+  - l-veh-space Spacecraft, landers & rovers: 36 | $1468M | new 4 | e.g. True Anomaly, Quantum Space, Inc., Starfish Space, Portal Space Systems
+- l-software Robot software infrastructure: 208 cos | $8470M | new 68
+  - l-sw-os Robot OS & runtimes: 42 | $2732M | new 14 | e.g. Applied Intuition, LimX Dynamics (逐际动力), TIER IV, Inc., 42dot (포티투닷)
+  - l-sw-middleware Middleware & real-time comms: 14 | $114M | new 4 | e.g. Apex.AI, Inc., Ottopia Technologies, Kyber, Cerulion
+  - l-sw-programming Robot & machine programming: 88 | $3157M | new 27 | e.g. Hadrian (Hadrian Automation), Vention, Standard Bots, RobCo (RobCo GmbH)
+  - l-sw-learning Robot-learning frameworks: 19 | $655M | new 12 | e.g. Hugging Face (LeRobot / Pollen Robotics), Viam, microagi (MicroAGI), Edge Impulse (a Qualcomm company)
+  - l-sw-kits Dev kits & open hardware: 53 | $1231M | new 13 | e.g. D-Robotics (地瓜机器人), Hugging Face (LeRobot / Pollen Robotics), RoboParty (萝博派对), Wonder Workshop (formerly Play-i; now part of MORAVIA Education)
+  - l-sw-deploy Deployment, CI & configuration: 16 | $1494M | new 6 | e.g. Mind Robotics, Liquid AI, Inc., Viam, Edge Impulse (a Qualcomm company)
+- l-autonomy Autonomy software: 573 cos | $37177M | new 76
+  - l-aut-driving Driverless (L4) stacks: 66 | $7398M | new 4 | e.g. Waymo LLC, Nuro, Inc., Waabi (Waabi Innovation Inc.), DiDi Autonomous Driving (滴滴自动驾驶)
+  - l-aut-adas Driver assistance (L2-L3): 44 | $5162M | new 1 | e.g. Rivian Automotive (autonomy & robotaxi program), Wayve (Wayve Technologies Ltd), Applied Intuition, Zhuoyu Technology (ZYT; 卓驭科技; formerly DJI Automotive)
+  - l-aut-retrofit Retrofit autonomy kits: 97 | $7174M | new 9 | e.g. Atoms (formerly City Storage Systems / CloudKitchens), Bedrock Robotics, Skyryse, Inc., Forterra (formerly Robotic Research)
+  - l-aut-airsea Flight & vessel autonomy: 72 | $10452M | new 14 | e.g. Shield (formerly Shield AI), True Anomaly, Skydio, Inc., Skyryse, Inc.
+  - l-aut-perception Perception & guidance: 212 | $2784M | new 20 | e.g. Epirus Inc., Mech-Mind Robotics (Mech-Mind), UVeye, AMP (formerly AMP Robotics)
+  - l-aut-nav Navigation & SLAM: 58 | $1393M | new 9 | e.g. FieldAI, Starship Technologies, SEER Robotics (仙工智能), Starfish Space
+  - l-aut-motion Motion planning & control: 27 | $110M | new 7 | e.g. Realtime Robotics, Sazhi Robotics, Armatrix (Armatrix Automations Pvt Ltd), Jacobi Robotics
+  - l-aut-swarm Swarm & multi-agent autonomy: 63 | $5335M | new 19 | e.g. Saronic Technologies, UFORCE, STARK Defence (SKD SE), Forterra (formerly Robotic Research)
+- l-models Foundation & world models: 322 cos | $56776M | new 160
+  - l-mod-vla Generalist VLA models: 80 | $16742M | new 46 | e.g. Skild AI, Figure AI (Figure, Inc.), NEURA Robotics GmbH, Physical Intelligence (π)
+  - l-mod-crossbody Cross-body & whole-body models: 31 | $6647M | new 21 | e.g. Skild AI, Physical Intelligence (π), AI² Robotics (智平方 Zhipingfang), COOWA Technology (酷哇科技, formerly Cowarobot)
+  - l-mod-driving Driving & mobility models: 33 | $7763M | new 3 | e.g. Rivian Automotive (autonomy & robotaxi program), Wayve (Wayve Technologies Ltd), Nuro, Inc., Waabi (Waabi Innovation Inc.)
+  - l-mod-world World & video-action models: 52 | $9068M | new 30 | e.g. World Labs, Luma AI (Luma Labs), Advanced Machine Intelligence Labs (AMI Labs), Runway (Runway AI, Inc.)
+  - l-mod-reasoning Embodied reasoning, memory & agents: 40 | $1631M | new 24 | e.g. Advanced Machine Intelligence Labs (AMI Labs), Liquid AI, Inc., Xingyuanzhi Robotics (星源智 / 北京星源智机器人科技有限公司), Intuition Robotics
+  - l-mod-vertical Industry-specific models: 89 | $21495M | new 36 | e.g. Prometheus (formerly Project Prometheus), Helsing SE, Mind Robotics, Path Robotics
+  - l-mod-fewshot Learn-from-demo adapters: 21 | $138M | new 12 | e.g. CarbonSix (카본식스), Machenta, Micropsi Industries, Artly (Artly AI / Artly Coffee)
+  - l-mod-tactile Touch-vision models: 17 | $1073M | new 9 | e.g. Sharpa, EKA Robotics, Inc., UniX AI (优理奇机器人科技（苏州）有限公司), Tacta Systems
+- l-data Real-world data: 210 cos | $23821M | new 93
+  - l-dat-teleop Teleop demos & data factories: 52 | $18432M | new 24 | e.g. Scale AI (Physical AI Data Engine), Apptronik, Galaxea AI (星海图), Labelbox
+  - l-dat-human Egocentric human data: 54 | $19217M | new 36 | e.g. Scale AI (Physical AI Data Engine), TARS (它石智航, Tashi Zhihang), Generalist AI, Inc. (Generalist), PsiBot (灵初智能, Lingchu Intelligence)
+  - l-dat-capture Capture hardware: 70 | $1329M | new 29 | e.g. PsiBot (灵初智能, Lingchu Intelligence), GenRobot (简智机器人 / 简智新创（北京）机器人科技有限公司), Sunday (Sunday Robotics), Lumos Robotics (鹿明机器人)
+  - l-dat-touch Tactile, force & EMG data: 19 | $545M | new 11 | e.g. PaXini Tech (帕西尼感知科技), OnRobot A/S, OYMotion Technologies (Shanghai Aoyi Information Technology, 傲意科技), Human Archive
+  - l-dat-annotation Annotation & labeling: 30 | $16691M | new 6 | e.g. Scale AI (Physical AI Data Engine), Labelbox, Encord, Sama (Samasource Impact Sourcing, Inc.)
+  - l-dat-infra Data infrastructure & curation: 30 | $831M | new 13 | e.g. Nominal, Encord, Foretellix, Sift (Sift Stack)
+  - l-dat-exchange Data marketplaces & networks: 20 | $706M | new 5 | e.g. Hugging Face (LeRobot / Pollen Robotics), Mecka AI (Mecka), AXIS Robotics (Anima Technology Pte. Ltd.), PrismaX
+  - l-dat-fleet Data from deployed fleets: 11 | $11M | new 4 | e.g. Ruqi Mobility (如祺出行 / OnTime), Sentante (UAB Inovatyvi Medicina), NATIX Network, Tepa Robotics (테파로보틱스)
+- l-sim Simulation & synthetic data: 148 cos | $23832M | new 42
+  - l-sim-physics Physics simulators & RL environments: 35 | $3018M | new 16 | e.g. Skild AI, Genesis AI, Zeromatter (Zeromatter Technologies, Inc.), RoboScience (机器科学; Beijing Jike Future Technology)
+  - l-sim-av Vehicle, mission & sensor simulation: 37 | $10346M | new 6 | e.g. Shield (formerly Shield AI), Nuro, Inc., Applied Intuition, Epirus Inc.
+  - l-sim-synthetic Synthetic data & 3D assets: 31 | $2604M | new 12 | e.g. World Labs, Galbot (Galaxy General Robot / 银河通用), Zeromatter (Zeromatter Technologies, Inc.), Agon
+  - l-sim-twin Digital twins & offline programming: 38 | $632M | new 5 | e.g. Vention, Wandelbots GmbH, Waytous (慧拓智能 / Qingdao Vehicle Intelligence Pioneers, 'Vipioneers'), Realtime Robotics
+  - l-sim-neural Generative world simulators: 21 | $7376M | new 8 | e.g. Waymo LLC, Wayve (Wayve Technologies Ltd), Waabi (Waabi Innovation Inc.), Runway (Runway AI, Inc.)
+  - l-sim-real2sim Real-to-sim & spatial maps: 24 | $416M | new 8 | e.g. Lyte AI, Inc., Cesium (Bentley Systems), Gritt, Gewu Tongzhi (格物通智)
+- l-eval Evaluation, safety & assurance: 73 cos | $1210M | new 28
+  - l-evl-bench Benchmarks & model evals: 29 | $468M | new 16 | e.g. GenRobot (简智机器人 / 简智新创（北京）机器人科技有限公司), Encord, Sama (Samasource Impact Sourcing, Inc.), RLWRLD (RealWorld)
+  - l-evl-redteam Red-teaming, verification & interpretability: 12 | $536M | new 8 | e.g. Nominal, Foretellix, World Mechanics, SafeWorld
+  - l-evl-cert Certification & compliance: 13 | $138M | new 4 | e.g. Apex.AI, Inc., Cenotian, Ottometric, Koop Technologies (Koop Insurance)
+  - l-evl-runtime Runtime safety layers: 21 | $58M | new 3 | e.g. Inxpect S.p.A., Algorized, Sonair, NexCOBOT Co., Ltd. (NEXCOM group)
+  - l-evl-cyber Cybersecurity & robot identity: 6 | $20M | new 2 | e.g. OpenMind, peaq (Peaq Foundation Ltd.), Zuppa Geo Navigation Technologies (ZUPPA), Canonical Ltd.
+- l-ops Fleet operations software: 353 cos | $12505M | new 64
+  - l-ops-monitor Fleet monitoring & observability: 37 | $638M | new 9 | e.g. Agility (formerly Agility Robotics; rebranded Mar 5, 2026), Brain Corp (Brain Corporation), Orca AI, Avidbots
+  - l-ops-orchestration Multi-vendor orchestration: 84 | $2665M | new 15 | e.g. Exotec, Locus Robotics, Mariana Minerals, Fabric (Get Fabric, Inc.; formerly CommonSense Robotics)
+  - l-ops-process Lab & factory orchestration: 44 | $3530M | new 13 | e.g. Hadrian (Hadrian Automation), Lila Sciences, Bright Machines, Automata (Automata Technologies)
+  - l-ops-teleop Teleoperation & remote help: 83 | $2641M | new 14 | e.g. Bedrock Robotics, Ruqi Mobility (如祺出行 / OnTime), Reliable Robotics, Vay (Vay Technology GmbH)
+  - l-ops-mission Drone-in-a-box & site missions: 36 | $2446M | new 4 | e.g. Flock Safety (Flock Group Inc.), Skydio, Inc., BRINC Drones (BRINC), Percepto
+  - l-ops-traffic Airspace & traffic management: 13 | $63M | new 0 | e.g. Unifly, Skye Air Mobility, Autolane, TechEagle (TechEagle Innovations)
+  - l-ops-asset Asset intelligence platforms: 57 | $1209M | new 5 | e.g. Gecko Robotics, Dexory (formerly BotsAndUs), Percepto, ANYbotics
+  - l-ops-docks Docks, lockers & charging points: 26 | $127M | new 5 | e.g. Rocsys, Orbit Fab, Inc., WiBotic, Bubble Robotics GmbH
+- l-services Deployment, services & capital: 411 cos | $34165M | new 86
+  - l-svc-raas Robots-as-a-service & leasing: 115 | $2482M | new 27 | e.g. Agility (formerly Agility Robotics; rebranded Mar 5, 2026), Path Robotics, Locus Robotics, Dexory (formerly BotsAndUs)
+  - l-svc-integration Integration & deployment engineering: 67 | $59M | new 13 | e.g. Unchained Robotics GmbH, Vound (Vound AI Inc.), Launchpad Build AI (Launchpad), Maxbyte
+  - l-svc-operator Autonomous service operators: 101 | $3969M | new 10 | e.g. Waymo LLC, DiDi Autonomous Driving (滴滴自动驾驶), Zoox, Inc., TEKEVER
+  - l-svc-facility Robot-run production: 82 | $10157M | new 22 | e.g. Wonder (Wonder Group), incl. Spyce / Infinite Kitchen, Hadrian (Hadrian Automation), Plenty (Plenty Unlimited Inc.), Insilico Medicine (InSilico Medicine Cayman TopCo)
+  - l-svc-hitl Human-in-the-loop robot labor: 26 | $606M | new 11 | e.g. Vay (Vay Technology GmbH), Telexistence Inc. (TX Inc., テレイグジスタンス), Tutor Intelligence, Asylon Robotics (Asylon, Inc.)
+  - l-svc-field Field service & maintenance: 4 | $0M | new 3 | e.g. Robolution (로볼루션), Roboworx, GMO AI & Robotics Trading Co., Ltd. (GMO AIR; GMO AI&ロボティクス商事), Mantle Machines
+  - l-svc-capital Capital, insurance & machine economy: 15 | $17016M | new 4 | e.g. Prometheus (formerly Project Prometheus), Atoms (formerly City Storage Systems / CloudKitchens), Cenotian, Konnex (Konnex World)
+  - l-svc-mfg Contract manufacturing of robots: 17 | $130M | new 2 | e.g. Foundry Robotics, Hellbender Inc., NEXFORM, Robolution (로볼루션)
+### facet problem: Which capability gap, learning bottleneck or economic problem does the company mainly attack?
+- p-manip Manipulation & dexterity: 318 cos | $12695M | new 97
+  - p-man-dexterity In-hand dexterity: 16 | $654M | new 10 | e.g. PsiBot (灵初智能, Lingchu Intelligence), Sanctuary AI (Sanctuary Cognitive Systems Corp.), SynapX (章鱼动力), RLWRLD (RealWorld)
+  - p-man-unseen Picking unseen & cluttered items: 44 | $2127M | new 9 | e.g. Galbot (Galaxy General Robot / 银河通用), Mech-Mind Robotics (Mech-Mind), Vention, Covariant (formerly Embodied Intelligence)
+  - p-man-deformable Soft & deformable objects: 59 | $3542M | new 21 | e.g. Mind Robotics, Spirit AI (千寻智能, Qianxun Intelligence), TARS (它石智航, Tashi Zhihang), X Square Robot (自变量机器人)
+  - p-man-contact Contact-rich assembly: 29 | $2207M | new 9 | e.g. Agile Robots SE (思灵机器人), Tacta Systems, Micropsi Industries, Enact Intelligence (Eta Robotics AG)
+  - p-man-tools Tool use & process skills: 51 | $876M | new 9 | e.g. Path Robotics, GrayMatter Robotics, RoboForce Inc., Persona AI Inc.
+  - p-man-heavy Heavy & bulky loads: 55 | $794M | new 15 | e.g. Dexterity, Inc. (Dexterity AI), Mytra, Slip Robotics, Maven Robotics
+  - p-man-bimanual Two-arm & mobile manipulation: 33 | $1154M | new 15 | e.g. Galaxea AI (星海图), Nimble Robotics, Inc., Watney (Watney Robotics Inc.), Maven Robotics
+  - p-man-touch Touch-informed control: 60 | $1907M | new 19 | e.g. Sharpa, PaXini Tech (帕西尼感知科技), EKA Robotics, Inc., Sanctuary AI (Sanctuary Cognitive Systems Corp.)
+- p-loco Locomotion & body control: 83 cos | $2828M | new 23
+  - p-loc-biped Bipedal balance & walking: 16 | $654M | new 7 | e.g. EngineAI (Shenzhen EngineAI Robotics / 众擎机器人), Wandercraft, Beijing Humanoid Robot Innovation Center (X-Humanoid, 北京人形机器人创新中心), PNDbotics
+  - p-loc-terrain Rough terrain & wheel-legs: 25 | $1456M | new 7 | e.g. Dreame Technology (追觅科技), LimX Dynamics (逐际动力), Direct Drive Tech Limited (本末科技 / 本末动力（北京）科技股份有限公司), Juwei Technology (具微科技)
+  - p-loc-wbc Whole-body agility & loco-manipulation: 13 | $359M | new 9 | e.g. Humanoid (SKL Robotics Ltd), Flexion Robotics AG (Flexion), URobotics, Current Robotics (元流)
+  - p-loc-climb Climbing & crawling: 23 | $365M | new 1 | e.g. Gecko Robotics, Solaris Inc. (株式会社ソラリス), LEBO ROBOTICS Inc. (LEBO ROBOTICS株式会社), Octobotics Tech Pvt. Ltd.
+  - p-loc-aerial Aerial contact & manipulation: 9 | $26M | new 0 | e.g. Voliro AG, Hummingbird Systems, Infravision, Avestec Technologies
+- p-nav Navigation & driving: 278 cos | $23209M | new 36
+  - p-nav-traffic Dense traffic & long-tail driving: 48 | $9515M | new 2 | e.g. Waymo LLC, Rivian Automotive (autonomy & robotaxi program), Wayve (Wayve Technologies Ltd), Nuro, Inc.
+  - p-nav-offroad Off-road & unstructured terrain: 25 | $85M | new 4 | e.g. Burro (Augean Robotics, Inc.), driveblocks GmbH, AION Robotics, Flo Mobility
+  - p-nav-denied GPS- & comms-denied navigation: 60 | $7798M | new 15 | e.g. Shield (formerly Shield AI), STARK Defence (SKD SE), Forterra (formerly Robotic Research), Destinus (Destinus Group BV)
+  - p-nav-mapless Map-free & vision-only navigation: 35 | $4882M | new 9 | e.g. Wayve (Wayve Technologies Ltd), Skydio, Inc., DeepRoute.ai (元戎启行), FieldAI
+  - p-nav-people Navigating among people: 38 | $579M | new 5 | e.g. Starship Technologies, Brain Corp (Brain Corporation), Diligent Robotics, RIVR (RIVR Technologies AG, formerly Swiss-Mile)
+  - p-nav-bvlos Beyond-line-of-sight drone flight: 41 | $2094M | new 1 | e.g. Flock Safety (Flock Group Inc.), Skydio, Inc., Percepto, Manna Aero (Manna Drone Delivery)
+  - p-nav-pilot Piloting aircraft & ships: 32 | $1691M | new 1 | e.g. Skyryse, Inc., Wisk Aero (Wisk), Reliable Robotics, Orca AI
+  - p-nav-motion Motion planning & collision avoidance: 10 | $65M | new 1 | e.g. Realtime Robotics, byte robotics, Robotmaster (a Hypertherm Associates brand), Energid Technologies
+- p-percep Perception & scene understanding: 267 cos | $5938M | new 28
+  - p-per-3d 3D perception in clutter: 28 | $175M | new 2 | e.g. Mech-Mind Robotics (Mech-Mind), SiLC Technologies, Inc., RealSense (RealSense, Inc.), Inbolt
+  - p-per-harsh Seeing in bad conditions: 36 | $781M | new 4 | e.g. Arbe Robotics Ltd., Uhnder, Inc., Teradar (TeraDar, Inc.), Prophesee
+  - p-per-people Detecting & predicting people: 10 | $29M | new 1 | e.g. Algorized, Roborus, Enova Robotics, Vueron Technology
+  - p-per-spatial Spatial & semantic understanding: 15 | $1295M | new 4 | e.g. World Labs, Perceptron AI (Perceptron Inc.), Feima Robotics (Shenzhen Feima Robotics Technology Co., Ltd., 深圳飞马机器人科技有限公司), SpAItial
+  - p-per-recognition Telling plants & materials apart: 56 | $745M | new 5 | e.g. AMP (formerly AMP Robotics), Carbon Robotics, Solinftec, TerraClear
+  - p-per-lowcost Low-cost, camera-first sensing: 75 | $2624M | new 8 | e.g. XPeng (XPeng Robotics / IRON; 小鹏机器人), Zhuoyu Technology (ZYT; 卓驭科技; formerly DJI Automotive), DeepRoute.ai (元戎启行), Hailo Technologies
+  - p-per-fusion Calibration & sensor fusion: 23 | $352M | new 2 | e.g. Lyte AI, Inc., Point One Navigation, NODAR, CHC Navigation (上海华测导航技术股份有限公司)
+  - p-per-medical Seeing inside the body: 51 | $415M | new 4 | e.g. Mendaera, Inc., XACT Robotics, Mosaic Intelligence Labs, Inc., Ganymed Robotics
+- p-gen Generalization & robot learning: 164 cos | $32794M | new 94
+  - p-gen-openworld Open-world task generalization: 48 | $9436M | new 21 | e.g. NEURA Robotics GmbH, Physical Intelligence (π), AI² Robotics (智平方 Zhipingfang), Robotera (Robot Era, 星动纪元)
+  - p-gen-xbody One brain, many bodies: 34 | $5577M | new 23 | e.g. Skild AI, Physical Intelligence (π), COOWA Technology (酷哇科技, formerly Cowarobot), Generalist AI, Inc. (Generalist)
+  - p-gen-fewshot Few-shot adaptation: 26 | $945M | new 17 | e.g. Generalist AI, Inc. (Generalist), Zhongke Diwuji / FiveAges (中科第五纪), Archetype AI, CarbonSix (카본식스)
+  - p-gen-longhorizon Long tasks, planning & memory: 17 | $1290M | new 9 | e.g. Advanced Machine Intelligence Labs (AMI Labs), Dyna Robotics, UniX AI (优理奇机器人科技（苏州）有限公司), Stateful Robotics
+  - p-gen-language Language grounding & reasoning: 21 | $42M | new 12 | e.g. OpenMind, Breaker, Metacognition AI, Kinematic Trees Ltd.
+  - p-gen-worldmodel Physical common sense & prediction: 25 | $4763M | new 15 | e.g. Luma AI (Luma Labs), Advanced Machine Intelligence Labs (AMI Labs), General Intuition, Decart (Decart AI)
+  - p-gen-rl RL & post-training: 23 | $16438M | new 16 | e.g. Prometheus (formerly Project Prometheus), Physical Intelligence (π), Anyverse Dynamics (Wujie Dongli / 无界动力（北京）技术研发有限公司; also reported as Boundless Dynamics), Odyssey
+  - p-gen-continual Learning on the job: 8 | $19M | new 3 | e.g. Gewu Tongzhi (格物通智), Stateful Robotics, IntuiCell (Intui) — IntuiCell AB, InLoop Robotics (InLoop Robotics GmbH)
+- p-data Data & simulation bottleneck: 301 cos | $35241M | new 129
+  - p-dat-demos Scaling robot demo data: 78 | $17649M | new 32 | e.g. Scale AI (Physical AI Data Engine), Spirit AI (千寻智能, Qianxun Intelligence), Labelbox, Telexistence Inc. (TX Inc., テレイグジスタンス)
+  - p-dat-human Learning from humans: 81 | $23629M | new 47 | e.g. Scale AI (Physical AI Data Engine), Skild AI, TARS (它石智航, Tashi Zhihang), General Intuition
+  - p-dat-modalities Missing touch, force & EMG: 35 | $1443M | new 17 | e.g. Sharpa, PaXini Tech (帕西尼感知科技), Wonik Robotics (원익로보틱스), GenRobot (简智机器人 / 简智新创（北京）机器人科技有限公司)
+  - p-dat-longtail Labeling, curation & rare cases: 56 | $762M | new 17 | e.g. Helm.ai, Encord, Foretellix, Sama (Samasource Impact Sourcing, Inc.)
+  - p-dat-sharing Data sharing, rights & exchange: 22 | $1080M | new 5 | e.g. Galaxea AI (星海图), Ruqi Mobility (如祺出行 / OnTime), Hugging Face (LeRobot / Pollen Robotics), Beijing Humanoid Robot Innovation Center (X-Humanoid, 北京人形机器人创新中心)
+  - p-dat-sim2real Sim-to-real transfer: 43 | $2734M | new 19 | e.g. Galbot (Galaxy General Robot / 银河通用), Genesis AI, Lyte AI, Inc., Zeromatter (Zeromatter Technologies, Inc.)
+  - p-dat-scenarios Generating worlds at scale: 48 | $5331M | new 17 | e.g. World Labs, Applied Intuition, Runway (Runway AI, Inc.), Decart (Decart AI)
+  - p-dat-eval Measuring robot competence: 33 | $17359M | new 17 | e.g. Scale AI (Physical AI Data Engine), Runway (Runway AI, Inc.), Nominal, XDOF
+- p-safe Safety, reliability & trust: 198 cos | $10237M | new 43
+  - p-saf-people Working safely near people: 56 | $873M | new 10 | e.g. Lyte AI, Inc., Collaborative Robotics (Cobot), 1X Technologies (formerly Halodi Robotics), WIRobotics (위로보틱스)
+  - p-saf-validation Validation before deployment: 52 | $6111M | new 15 | e.g. Waymo LLC, Nuro, Inc., Waabi (Waabi Innovation Inc.), Applied Intuition
+  - p-saf-cert Certification & regulatory approval: 62 | $2899M | new 5 | e.g. Zoox, Inc., Skyryse, Inc., Wisk Aero (Wisk), Anyverse Dynamics (Wujie Dongli / 无界动力（北京）技术研发有限公司; also reported as Boundless Dynamics)
+  - p-saf-reliability Reliability & failure recovery: 23 | $320M | new 10 | e.g. Dyna Robotics, Applied EV (Applied Electric Vehicles Pty Ltd), Blue Water Autonomy, Ottopia Technologies
+  - p-saf-interp Interpretability & accountability: 5 | $50M | new 4 | e.g. World Mechanics, MOTOR Ai, Freestyle Research, Skana Robotics
+  - p-saf-security Cybersecurity & jamming resilience: 26 | $74M | new 7 | e.g. Delian Alliance Industries, OpenMind, Quadsat (QuadSAT ApS), Lendurai OÜ
+- p-hw Hardware capability & cost: 411 cos | $13610M | new 108
+  - p-hw-actuation Strong, precise actuation: 68 | $60M | new 10 | e.g. Direct Drive Tech Limited (本末科技 / 本末动力（北京）科技股份有限公司), Cognibotics AB, Haribit / BIT Huahui Intelligent Technology (北京理工华汇智能科技有限公司, 理工华汇), Ti5 Robot (钛虎机器人; Titanium Tiger Robot Technology (Shanghai) / Axion Motion Technologies (Suzhou))
+  - p-hw-hands Compact, durable hands: 54 | $1312M | new 13 | e.g. Robotera (Robot Era, 星动纪元), Wonik Robotics (원익로보틱스), Xynova (Xinuo Future, 曦诺未来), AGILINK (Shanghai AGILINK Innovation Intelligent Technology)
+  - p-hw-energy Endurance & energy autonomy: 43 | $943M | new 8 | e.g. Halter, Quantum Space, Inc., Saildrone, Inc., Solinftec
+  - p-hw-compute Onboard electronics & compute: 62 | $3488M | new 11 | e.g. Rivian Automotive (autonomy & robotaxi program), XPeng (XPeng Robotics / IRON; 小鹏机器人), Black Sesame Technologies (黑芝麻智能), D-Robotics (地瓜机器人)
+  - p-hw-morphology New & nature-inspired bodies: 24 | $102M | new 10 | e.g. Robeauté, TriOrb Inc. (株式会社TriOrb), Robosea (博雅工道（北京）机器人科技有限公司, Boya Gongdao), Solaris Inc. (株式会社ソラリス)
+  - p-hw-bom Lower hardware cost: 147 | $2536M | new 42 | e.g. D-Robotics (地瓜机器人), Hugging Face (LeRobot / Pollen Robotics), EngineAI (Shenzhen EngineAI Robotics / 众擎机器人), Standard Bots
+  - p-hw-mass Mass manufacturing: 55 | $5991M | new 19 | e.g. Saronic Technologies, Figure AI (Figure, Inc.), DiDi Autonomous Driving (滴滴自动驾驶), Apptronik
+  - p-hw-modular Modular & reconfigurable hardware: 31 | $186M | new 9 | e.g. THEKER Robotics, Rendezvous Robotics, Capra Robotics ApS, MUSE Inc. (株式会社MUSE)
+- p-ext Hazardous & extreme environments: 318 cos | $19287M | new 52
+  - p-ext-hazardous Explosive, nuclear & toxic sites: 45 | $325M | new 7 | e.g. ANYbotics, Roboteam, Flyability SA, Korial (formerly Energy Robotics GmbH)
+  - p-ext-underground Underground mines & tunnels: 14 | $3904M | new 2 | e.g. The Boring Company, Exyn Technologies, Inc. (rebranded Exyn, 2026), OffWorld Inc., Normet Group Oy
+  - p-ext-heights Heights & facades: 22 | $202M | new 1 | e.g. Aerones, Lucid Bots, Inc., Voliro AG, Donecle
+  - p-ext-deepsea Deep sea: 23 | $65M | new 3 | e.g. Vaarst, Planys Technologies, Kongsberg Ferrotech AS, SR Robotics Sp. z o.o.
+  - p-ext-space Space & planetary conditions: 41 | $2284M | new 5 | e.g. True Anomaly, ICON (ICON Technology, Inc.), Quantum Space, Inc., Starfish Space
+  - p-ext-disaster Disasters, fire & demining: 29 | $1198M | new 3 | e.g. Flock Safety (Flock Group Inc.), BRINC Drones (BRINC), Seneca (Amor Fati Industries, Inc.), Prodrone Co., Ltd. (株式会社プロドローン)
+  - p-ext-contested Keeping soldiers safe: 104 | $4641M | new 16 | e.g. Saronic Technologies, TEKEVER, Forterra (formerly Robotic Research), Saildrone, Inc.
+  - p-ext-mass Cheap mass & drone defense: 74 | $6796M | new 19 | e.g. Helsing SE, UFORCE, STARK Defence (SKD SE), Epirus Inc.
+- p-econ Economics & business model: 674 cos | $32568M | new 151
+  - p-eco-retrofit Retrofitting existing machines: 85 | $2700M | new 15 | e.g. Bedrock Robotics, Skyryse, Inc., Autonomous Solutions, Inc. (ASI), Gravis Robotics
+  - p-eco-pricing Pricing & financing: 78 | $1404M | new 18 | e.g. Locus Robotics, Humanoid (SKL Robotics Ltd), RobCo (RobCo GmbH), Tutor Intelligence
+  - p-eco-integration Integration & programming effort: 199 | $2110M | new 62 | e.g. Vention, Standard Bots, SEER Robotics (仙工智能), RobCo (RobCo GmbH)
+  - p-eco-highmix High-mix flexibility: 108 | $3024M | new 33 | e.g. AI² Robotics (智平方 Zhipingfang), Path Robotics, Walden Robotics, RobCo (RobCo GmbH)
+  - p-eco-sovereign Reshoring & supply-chain sovereignty: 161 | $13649M | new 38 | e.g. Helsing SE, Saronic Technologies, Hadrian (Hadrian Automation), Skydio, Inc.
+  - p-lab-throughput Throughput & 24/7 capacity: 103 | $10079M | new 9 | e.g. The Boring Company, Wonder (Wonder Group), incl. Spyce / Infinite Kitchen, Cellares, Bowery Farming
+  - p-eco-utilization Fleet utilization & demand: 28 | $1280M | new 5 | e.g. Ruqi Mobility (如祺出行 / OnTime), May Mobility, Hello Robotaxi (哈啰Robotaxi), robotaxi venture of Hello Group, CargoX (CargoX Holding LLC)
+- p-labor Labor gaps: 852 cos | $53490M | new 134
+  - p-lab-skilled Skilled-trade shortages: 96 | $18024M | new 23 | e.g. Prometheus (formerly Project Prometheus), Hadrian (Hadrian Automation), ICON (ICON Technology, Inc.), Path Robotics
+  - p-lab-repetitive Warehouse & factory line work: 199 | $7300M | new 29 | e.g. Agile Robots SE (思灵机器人), Mind Robotics, Agility (formerly Agility Robotics; rebranded Mar 5, 2026), Exotec
+  - p-lab-service Service-sector staffing: 150 | $10779M | new 25 | e.g. Wonder (Wonder Group), incl. Spyce / Infinite Kitchen, Atoms (formerly City Storage Systems / CloudKitchens), Galbot (Galaxy General Robot / 银河通用), Sharpa
+  - p-lab-seasonal Farm labor: 86 | $1863M | new 7 | e.g. Bowery Farming, Halter, Monarch Tractor, Oishii Farm Corporation (Oishii)
+  - p-lab-care Care & clinical staff shortages: 83 | $748M | new 15 | e.g. ForSight Robotics, Diligent Robotics, temi (Temi Global / temi USA Inc., formerly Roboteam Home), Moon Surgical
+  - p-lab-operators Driver & operator shortages: 157 | $10488M | new 11 | e.g. Atoms (formerly City Storage Systems / CloudKitchens), Waabi (Waabi Innovation Inc.), DiDi Autonomous Driving (滴滴自动驾驶), Bedrock Robotics
+  - p-lab-strain Injury-prone & straining work: 90 | $961M | new 11 | e.g. Ottobock SE & Co. KGaA, Agility (formerly Agility Robotics; rebranded Mar 5, 2026), Dexterity, Inc. (Dexterity AI), Wandercraft
+  - p-lab-general Many jobs, one robot: 39 | $7311M | new 19 | e.g. Figure AI (Figure, Inc.), NEURA Robotics GmbH, Apptronik, AI² Robotics (智平方 Zhipingfang)
+- p-hri Human-robot interaction & daily life: 311 cos | $5595M | new 49
+  - p-hri-social Companionship & emotional bonds: 57 | $487M | new 18 | e.g. Zeroth Robotics (元点机器人, Suzhou Joyin Technology Co.), Vbot / Vita Dynamics (维他动力（北京）科技有限公司), Intuition Robotics, Miko (formerly Emotix)
+  - p-hri-expressive Human-like faces & expression: 28 | $67M | new 9 | e.g. AheadForm (首形科技), Enchanted Tools, Dynamic Creatures, FLÆ Robotics (FLAE ROBOTICS a.s.)
+  - p-hri-collab Working alongside people: 28 | $260M | new 2 | e.g. Rethink Robotics, Collaborative Robotics (Cobot), Burro (Augean Robotics, Inc.), 6 River Systems (6RS)
+  - p-hri-augment Augmenting human strength & mobility: 23 | $149M | new 3 | e.g. WIRobotics (위로보틱스), Verve Motion (Verve, Inc.), Hurotics Inc. (휴로틱스), Skip
+  - p-hri-assist Restoring function: 100 | $1947M | new 11 | e.g. Neuralink Corp., Ottobock SE & Co. KGaA, StairMed (Shanghai StairMed Technology Co., Ltd. / 上海阶梯医疗科技有限公司), Wandercraft
+  - p-hri-presence Telepresence & avatars: 18 | $165M | new 2 | e.g. temi (Temi Global / temi USA Inc., formerly Roboteam Home), Sovato Health, Minerva Humanoids, Inc., Dopl Technologies Inc.
+  - p-hri-play Learning, play & entertainment: 50 | $86M | new 5 | e.g. Miko (formerly Emotix), Wonder Workshop (formerly Play-i; now part of MORAVIA Education), BotLab Dynamics Pvt Ltd (defence subsidiary: Vayudh), Dynamic Creatures
+  - p-hri-home Household chores & free time: 54 | $2650M | new 10 | e.g. Aria Robotics, Dreame Technology (追觅科技), The Bot Company, Sunday (Sunday Robotics)
+- p-fleet Fleet scale & operations: 263 cos | $13459M | new 71
+  - p-flt-interop Mixed-vendor interoperability: 60 | $1892M | new 15 | e.g. UFORCE, Forterra (formerly Robotic Research), Autonomous Solutions, Inc. (ASI), SEER Robotics (仙工智能)
+  - p-flt-swarm Multi-robot & swarm coordination: 63 | $6638M | new 17 | e.g. Shield (formerly Shield AI), STARK Defence (SKD SE), Harmattan AI, HavocAI (Havoc)
+  - p-flt-monitor Monitoring & incident triage: 19 | $216M | new 10 | e.g. Sift (Sift Stack), Foxglove (Foxglove Technologies, Inc.), Formant, Rerun (Rerun Technologies AB)
+  - p-flt-supervision Scaling remote supervision: 63 | $2923M | new 16 | e.g. True Anomaly, Ruqi Mobility (如祺出行 / OnTime), Wisk Aero (Wisk), Dexterity, Inc. (Dexterity AI)
+  - p-flt-uptime Maintenance & uptime: 21 | $224M | new 8 | e.g. Viam, SkySpecs, Cogniteam Ltd., Robolution (로볼루션)
+  - p-flt-site Building & IT integration: 39 | $168M | new 5 | e.g. Agility (formerly Agility Robotics; rebranded Mar 5, 2026), Gather AI, SVT Robotics, Botsync
+  - p-flt-energy Charging & energy logistics: 16 | $119M | new 2 | e.g. Rocsys, Orbit Fab, Inc., WiBotic, A2Z Drone Delivery
+  - p-flt-loop Fleet learning loops: 12 | $1520M | new 5 | e.g. Mind Robotics, Simplexity Robotics (至简动力), Covariant (formerly Embodied Intelligence), Neuracore
+- p-out Precision, quality & sustainability: 533 cos | $16780M | new 65
+  - p-out-clinical Precise, safer care: 106 | $3599M | new 10 | e.g. Neuralink Corp., Cornerstone Robotics (CSR, 康诺思腾), Medical Microinstruments, Inc. (MMI), StairMed (Shanghai StairMed Technology Co., Ltd. / 上海阶梯医疗科技有限公司)
+  - p-out-quality Consistent, defect-free production: 85 | $7331M | new 10 | e.g. Wonder (Wonder Group), incl. Spyce / Infinite Kitchen, Hadrian (Hadrian Automation), Cellares, Bright Machines
+  - p-out-inspect Inspection & in-situ repair: 129 | $1840M | new 12 | e.g. UVeye, Gecko Robotics, Dexory (formerly BotsAndUs), Percepto
+  - p-out-discovery Faster experiments & discovery: 50 | $1541M | new 14 | e.g. Insilico Medicine (InSilico Medicine Cayman TopCo), Lila Sciences, Periodic Labs, Warp Sciences (Warp)
+  - p-out-inputs Cutting chemicals & inputs: 58 | $1755M | new 6 | e.g. Plenty (Plenty Unlimited Inc.), Oishii Farm Corporation (Oishii), Carbon Robotics, Solinftec
+  - p-out-circular Material recovery & circularity: 31 | $435M | new 2 | e.g. AMP (formerly AMP Robotics), Fairmat (FAIRMAT), Sortera Technologies (formerly Sortera Alloys), R3 Robotics (formerly Circu Li-ion S.A.)
+  - p-out-climate Clean-energy build-out & restoration: 32 | $366M | new 5 | e.g. Built Robotics, RoboForce Inc., Planted (Planted Solar), Gritt
+  - p-out-access Reach, access & affordability: 92 | $1790M | new 14 | e.g. Cornerstone Robotics (CSR, 康诺思腾), Elroy Air, Inc., Mighty Buildings, ForSight Robotics
+
+## Most crowded level-2 nodes
+- d-gen-suppliers Parts & component suppliers: 269
+- d-gen-tooling Data & software suppliers: 237
+- d-mfg-general Cross-industry factory automation: 231
+- l-aut-perception Perception & guidance: 212
+- p-eco-integration Integration & programming effort: 199
+- p-lab-repetitive Warehouse & factory line work: 199
+- l-bod-mobilemanip Wheeled & upper-body humanoids: 174
+- p-eco-sovereign Reshoring & supply-chain sovereignty: 161
+- l-bod-service Service, delivery & home robots: 159
+- l-veh-drone Reusable small drones: 158
+- p-lab-operators Driver & operator shortages: 157
+- p-lab-service Service-sector staffing: 150
+- p-hw-bom Lower hardware cost: 147
+- l-sys-medical Surgical & clinical systems: 145
+- l-bod-humanoid Bipedal humanoids: 144
+- d-gen-research Research, education & developers: 143
+- p-out-inspect Inspection & in-situ repair: 129
+- l-bod-fixed Industrial workcells & machines: 126
+- l-svc-raas Robots-as-a-service & leasing: 115
+- l-bod-amr Industrial AMRs & forklifts: 112
+- p-eco-highmix High-mix flexibility: 108
+- l-bod-arms Industrial arms & cobots: 107
+- p-out-clinical Precise, safer care: 106
+- l-veh-offroad Off-road & site machines: 105
+- p-ext-contested Keeping soldiers safe: 104
+
+## Sparse level-2 nodes (<=5 companies)
+- d-hm-kitchen Home cooking: 3
+- d-env-cleanup Litter & waterway cleanup: 3
+- d-ag-aqua Aquaculture & fisheries: 4
+- d-env-remediation Carbon removal & land remediation: 4
+- d-env-pests Pest & vector control: 4
+- d-ag-pollination Bees & pollination: 5
+- d-fr-resources Space resources & mining: 5
+- l-svc-field Field service & maintenance: 4
+- p-saf-interp Interpretability & accountability: 5
+
+## Domain (rows) x layer (cols) company counts
+cols: Chips & compute | Sensors | Actuators, hands & power | Robot bodies | Robotic machines & workcells | Vehicles, drones & craft | Robot software infrastructure | Autonomy software | Foundation & world models | Real-world data | Simulation & synthetic data | Evaluation, safety & assurance | Fleet operations software | Deployment, services & capital
+- General-purpose / cross-domain: 53 | 120 | 173 | 179 | 6 | 41 | 108 | 87 | 138 | 177 | 89 | 63 | 68 | 58
+- Manufacturing: 2 | 33 | 57 | 205 | 101 | 8 | 80 | 80 | 95 | 29 | 34 | 12 | 35 | 84
+- Logistics & warehousing: 4 | 14 | 8 | 154 | 73 | 28 | 13 | 79 | 43 | 5 | 9 | 4 | 67 | 56
+- Transport & mobility: 21 | 31 | 7 | 38 | 9 | 91 | 13 | 143 | 37 | 14 | 28 | 12 | 56 | 74
+- Agriculture & forestry: 0 | 6 | 1 | 6 | 53 | 88 | 3 | 45 | 7 | 0 | 1 | 2 | 13 | 31
+- Construction & mining: 0 | 4 | 0 | 21 | 29 | 52 | 5 | 53 | 13 | 2 | 8 | 3 | 28 | 30
+- Energy, utilities & infrastructure: 0 | 7 | 15 | 54 | 12 | 50 | 1 | 18 | 11 | 5 | 4 | 0 | 60 | 40
+- Healthcare: 0 | 11 | 19 | 149 | 148 | 5 | 6 | 48 | 16 | 8 | 3 | 0 | 18 | 24
+- Science & lab automation: 0 | 0 | 0 | 3 | 46 | 0 | 3 | 1 | 8 | 2 | 0 | 1 | 32 | 28
+- Home & consumer: 3 | 3 | 9 | 136 | 6 | 3 | 21 | 12 | 23 | 7 | 3 | 0 | 3 | 10
+- Commercial services & retail: 4 | 9 | 9 | 163 | 55 | 23 | 9 | 38 | 29 | 9 | 6 | 1 | 43 | 49
+- Defense & public safety: 3 | 26 | 14 | 32 | 2 | 228 | 8 | 128 | 11 | 2 | 12 | 3 | 38 | 22
+- Ocean & space: 1 | 5 | 4 | 4 | 2 | 96 | 4 | 31 | 0 | 0 | 0 | 0 | 19 | 16
+- Recycling & environment: 0 | 2 | 1 | 6 | 26 | 10 | 0 | 13 | 4 | 2 | 0 | 0 | 2 | 15

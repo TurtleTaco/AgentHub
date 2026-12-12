@@ -28,6 +28,7 @@ for f in onto["facets"]:
 cls = {}
 if os.path.exists(D("data", "classification.json")):
     cls = json.load(open(D("data", "classification.json")))
+    cls = {k: v for k, v in cls.items() if k in comp}
 bad = collections.Counter()
 for p in sys.argv[1:]:
     labels = {}
